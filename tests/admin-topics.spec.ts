@@ -1,0 +1,31 @@
+import { test, expect } from "@playwright/test";
+test("admin groups lessons by topic, filters topics and preserves Pro writes", async ({ page }) => {
+  const access: Record<string, string> = {};
+  let lastWrite: unknown;
+  await page.route("**/api/health", route => route.fulfill({ json: { ok: true } }));
+  await page.route("**/api/admin/me", route => route.fulfill({ json: { email: "admin@example.com" } }));
+  await page.route("**/api/admin/data", route => route.fulfill({ json: { access, plans: [], overview: { users: 0, pro_users: 0, revenue: "0" }, users: [], payments: [] } }));
+  await page.route("**/api/admin/access", route => {
+    const body = route.request().postDataJSON(); lastWrite = body; access[body.id] = body.access;
+    return route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/admin");
+  await page.getByRole("button", { name: "Nội dung", exact: true }).click();
+  await expect(page.locator(".admin-topic-group").first().locator("summary")).toContainText("Chào hỏi và giới thiệu bản thân");
+  await expect(page.locator(".admin-topic-group").first().locator(".admin-topic-count")).toHaveText("15 bài học");
+  await page.getByLabel("Quyền truy cập bài Chào khi gặp mặt", { exact: true }).selectOption("pro");
+  await expect.poll(() => lastWrite).toEqual({ id: "a1-01-01", access: "pro" });
+  await expect(page.getByLabel("Quyền truy cập bài Chào khi gặp mặt", { exact: true })).toHaveValue("pro");
+  const topicAccess = page.getByLabel("Quyền truy cập chủ đề A1 Chào hỏi và giới thiệu bản thân", { exact: true });
+  await topicAccess.selectOption("pro");
+  await expect.poll(() => lastWrite).toEqual({ id: "topic-A1-1", access: "pro" });
+  await expect(page.getByLabel("Quyền truy cập bài Chào khi gặp mặt", { exact: true })).toBeDisabled();
+  await topicAccess.selectOption("free");
+  await expect(page.getByLabel("Quyền truy cập bài Chào khi gặp mặt", { exact: true })).toBeEnabled();
+  await expect(page.getByLabel("Quyền truy cập bài Chào khi gặp mặt", { exact: true })).toHaveValue("pro");
+  await page.getByLabel("Tìm bài học hoặc câu").fill("Bảng chữ cái và đánh vần");
+  await expect(page.locator(".admin-topic-group")).toHaveCount(1);
+  await expect(page.locator(".admin-topic-group")).toHaveAttribute("open", "");
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

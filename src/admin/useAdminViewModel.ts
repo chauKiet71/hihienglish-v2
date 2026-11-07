@@ -1,3 +1,4 @@
+import { groupLessons } from "./groupLessons";
 import { useEffect, useMemo, useState } from "react";
 import type React from "react";
 import { lessons } from "../data/lessons";
@@ -92,8 +93,9 @@ export function useAdminViewModel() {
 
   const filteredLessons = useMemo(() => lessons.filter(item =>
     (level === "all" || item.level === level) &&
-    `${item.title} ${item.subtitle} ${item.grammar} ${item.sentences.map(s => s.vi + s.en).join(" ")}`.toLocaleLowerCase("vi").includes(query.toLocaleLowerCase("vi"))
+    `${item.topic ?? ""} ${item.title} ${item.subtitle} ${item.grammar} ${item.sentences.map(s => s.vi + s.en).join(" ")}`.toLocaleLowerCase("vi").includes(query.toLocaleLowerCase("vi"))
   ), [level, query]);
+  const topicGroups = useMemo(() => groupLessons(filteredLessons), [filteredLessons]);
   const source = remote || draft;
   const restricted = Object.values(source.access).filter(value => value === "pro").length;
 
@@ -126,7 +128,7 @@ export function useAdminViewModel() {
     section, setSection, draft, setDraft, query, setQuery, level, setLevel,
     expanded, setExpanded, editing, setEditing, sidebarOpen, setSidebarOpen,
     notice, storageFailed, mode, setMode, remote, setRemote, email, setEmail,
-    password, setPassword, loginError, filteredLessons, source, restricted,
+    password, setPassword, loginError, filteredLessons, topicGroups, source, restricted,
     login, logout, select, setAccess, savePlan, removePlan,
   };
 }

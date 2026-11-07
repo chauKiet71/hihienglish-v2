@@ -47,6 +47,7 @@ export function useStudyViewModel() {
   const contentAccess = useContentAccessViewModel(authUser?.id);
   const [authChecked, setAuthChecked] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
+  const [proRequired, setProRequired] = useState<string | null>(null);
   const [pendingImport, setPendingImport] = useState(false);
   const [syncReady, setSyncReady] = useState(false);
   const [syncStatus, setSyncStatus] = useState<"pending" | "syncing" | "synced" | "error">("pending");
@@ -67,7 +68,7 @@ export function useStudyViewModel() {
   const mainRef = useRef<HTMLElement>(null);
   const helpReturnFocusRef = useRef<HTMLElement | null>(null);
 
-  useOverlayScrollLock(helpOpen || authOpen || pendingImport);
+  useOverlayScrollLock(helpOpen || authOpen || pendingImport || proRequired !== null);
 
   const acceptAccount = useCallback((user: AppUser) => {
     setAuthUser(user);
@@ -240,7 +241,7 @@ export function useStudyViewModel() {
     let allowed: Sentence[];
     try { const snapshot = await contentAccess.refresh(); allowed = item.sentences.filter(sentence => canStudySentence(snapshot, item, sentence)); }
     catch { setToast("Chưa kiểm tra được quyền học. Hãy kiểm tra kết nối và thử lại."); return; }
-    if (!allowed.length) { setToast("Bài học này dành cho tài khoản Pro."); navigate("upgrade"); return; }
+    if (!allowed.length) { setProRequired(item.title); return; }
     const requested = item.sentences[index ?? study.positions[item.id] ?? 0];
     const allowedIndex = Math.max(0, allowed.findIndex(sentence => sentence.id === requested?.id));
     setSession({ lesson: item, sentences: allowed, review: false, returnToTopic: page === "topicLessons" });
@@ -257,7 +258,7 @@ export function useStudyViewModel() {
       try { const snapshot = await contentAccess.refresh();
         const originalCount = sentences.length;
         sentences = sentences.filter(sentence => { const lesson = lessonBySentenceId.get(sentence.id); return lesson ? canStudySentence(snapshot, lesson, sentence) : sentence.id.startsWith("custom-"); });
-        if (!sentences.length) { setToast("Các câu này thuộc nội dung Pro."); navigate("upgrade"); return; }
+        if (!sentences.length) { setProRequired("Các câu bạn muốn luyện lại"); return; }
         if (sentences.length < originalCount) setToast("Đã bỏ qua các câu Pro chưa được mở khóa.");
       } catch { setToast("Chưa kiểm tra được quyền học. Hãy thử lại khi có kết nối."); return; }
     }
@@ -375,6 +376,6 @@ export function useStudyViewModel() {
     lastLesson, currentLevel, openHelp, navigate, openTopic, openProfile, startLesson, startReview, exitPractice,
     toggleSaved, completeSentence, moveSentence, selectSentence, nextSentence,
     toggleSound, saveDraft, logout, chooseImport,
-    filteredLessons, savedSentences, contentAccess,
+    filteredLessons, savedSentences, contentAccess, proRequired, setProRequired,
   };
 }

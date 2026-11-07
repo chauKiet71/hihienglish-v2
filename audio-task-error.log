@@ -128,3 +128,8 @@ b2-05-04: 402 {"error":"insufficient credits","required":1724}
 b2-05-05: 402 {"error":"insufficient credits","required":1740}
 b2-05-06: 402 {"error":"insufficient credits","required":1753}
 b2-05-07: 402 {"error":"insufficient credits","required":1790}
+b2-05-03: 402 {"error":"insufficient credits","required":1766}
+b2-05-04: 402 {"error":"insufficient credits","required":1724}
+b2-05-05: 402 {"error":"insufficient credits","required":1740}
+b2-05-06: 402 {"error":"insufficient credits","required":1753}
+b2-05-07: 402 {"error":"insufficient credits","required":1790}

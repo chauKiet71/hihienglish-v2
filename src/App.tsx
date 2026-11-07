@@ -1,3 +1,4 @@
+import { topicAccessId } from "./lib/contentAccess";
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 import {
@@ -29,6 +30,7 @@ import { CelebrationConfetti } from "./components/CelebrationConfetti";
 import { StudyHeader } from "./components/StudyHeader";
 import { AuthDialog } from "./components/AuthDialog";
 import { ProgressImportDialog } from "./components/ProgressImportDialog";
+import { ProRequiredDialog } from "./components/ProRequiredDialog";
 import { UpgradePage } from "./components/UpgradePage";
 import { SidebarProCard } from "./components/SidebarProCard";
 import { ProfilePage } from "./components/ProfilePage";
@@ -51,7 +53,7 @@ function App() {
     lastLesson, openHelp, navigate, openTopic, openProfile, startLesson, startReview, exitPractice,
     toggleSaved, completeSentence, moveSentence, selectSentence, nextSentence,
     toggleSound, saveDraft, logout, chooseImport,
-    filteredLessons, savedSentences, contentAccess
+    filteredLessons, savedSentences, contentAccess, proRequired, setProRequired
   } = useStudyViewModel();
   const savedModel = useSavedViewModel(study.saved, setStudy, contentAccess.snapshot);
   const proStatus = useProStatusViewModel(authUser, authChecked);
@@ -292,6 +294,7 @@ function App() {
                         onClick={() => openTopic(topic.number)}>
                         <span>CHỦ ĐỀ {String(topic.number).padStart(2, "0")}</span>
                         <strong>{topic.name}</strong>
+                        {contentAccess.snapshot?.access[topicAccessId(level, topic.number)] === "pro" && <span className="topic-pro-badge"><Crown size={12} fill="currentColor" aria-hidden="true"/> Pro</span>}
                       </button>)}
                     </div>
                   </div>
@@ -467,6 +470,7 @@ function App() {
         />
       )}
       {authOpen && <AuthDialog user={authUser} onClose={() => setAuthOpen(false)} onAuthenticated={acceptAccount} onLogout={logout}/>}
+      {proRequired !== null && <ProRequiredDialog onClose={() => setProRequired(null)} onUpgrade={() => { setProRequired(null); navigate("upgrade"); }} />}
       {pendingImport && <ProgressImportDialog onChoose={chooseImport}/>}
     </div>
   );
