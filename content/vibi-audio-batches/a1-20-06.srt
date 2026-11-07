@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,880
+I like apples because they're sweet.
+
+2
+00:00:02,237 --> 00:00:04,040
+I like soup because it's warm.
+
+3
+00:00:04,243 --> 00:00:06,120
+I like math because it's interesting.
+
+4
+00:00:06,476 --> 00:00:08,200
+I like swimming because it's fun.
+
+5
+00:00:08,534 --> 00:00:10,760
+I like reading because I learn new things.
+
+6
+00:00:11,044 --> 00:00:13,160
+I like spring because the weather is warm.
+
+7
+00:00:13,503 --> 00:00:15,880
+I like sunny days because I can go outside.
+
+8
+00:00:16,165 --> 00:00:18,680
+I don't like rainy days because I can't play ball.
+
+9
+00:00:18,990 --> 00:00:20,680
+I don't like coffee because it's bitter.
+
+10
+00:00:20,883 --> 00:00:23,720
+I don't like onions because they smell too strong.
+
+11
+00:00:23,959 --> 00:00:27,000
+My younger sister likes drawing because she loves colors.
+
+12
+00:00:27,198 --> 00:00:29,720
+My father likes running because it makes him feel good.
+
+13
+00:00:30,021 --> 00:00:32,759
+My mother likes gardening because she loves flowers.
+
+14
+00:00:33,034 --> 00:00:35,960
+My older sister likes the library because it's quiet there.
+
+15
+00:00:36,278 --> 00:00:38,920
+I don't like getting up late because then I have to rush.
+
+16
+00:00:39,171 --> 00:00:41,640
+I like having breakfast because it gives me energy.
+
+17
+00:00:41,837 --> 00:00:43,320
+Why do you like basketball?
+
+18
+00:00:43,585 --> 00:00:45,720
+Because I like playing with my teammates.
+
+19
+00:00:46,159 --> 00:00:48,280
+I choose this shirt because it fits me.
+
+20
+00:00:48,725 --> 00:00:51,240
+I love my home because my family is there.
+

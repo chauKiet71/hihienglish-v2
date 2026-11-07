@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,880
+There are four seasons in a year.
+
+2
+00:00:02,209 --> 00:00:04,040
+Spring is one of the seasons.
+
+3
+00:00:04,319 --> 00:00:06,040
+Many trees bloom in spring.
+
+4
+00:00:06,460 --> 00:00:08,200
+I like looking at spring flowers.
+
+5
+00:00:08,478 --> 00:00:09,960
+Summer comes after spring.
+
+6
+00:00:10,185 --> 00:00:11,400
+Summer is often hot.
+
+7
+00:00:11,616 --> 00:00:13,000
+We go swimming in summer.
+
+8
+00:00:13,270 --> 00:00:14,600
+Summer days can be long.
+
+9
+00:00:14,880 --> 00:00:16,200
+Autumn comes after summer.
+
+10
+00:00:16,441 --> 00:00:19,160
+In many places, leaves change color in autumn.
+
+11
+00:00:19,514 --> 00:00:21,160
+I like the cool autumn air.
+
+12
+00:00:21,414 --> 00:00:22,840
+Autumn comes before winter.
+
+13
+00:00:23,110 --> 00:00:25,000
+Winter is the last season of the year.
+
+14
+00:00:25,186 --> 00:00:27,160
+Winter is cold in many places.
+
+15
+00:00:27,494 --> 00:00:28,920
+I wear a coat in winter.
+
+16
+00:00:29,105 --> 00:00:31,320
+It snows in winter in some places.
+
+17
+00:00:31,668 --> 00:00:33,400
+Which season do you like best?
+
+18
+00:00:33,699 --> 00:00:35,080
+I like spring best.
+
+19
+00:00:35,494 --> 00:00:37,320
+My younger sister likes summer.
+
+20
+00:00:37,685 --> 00:00:39,400
+Each season has different weather.
+

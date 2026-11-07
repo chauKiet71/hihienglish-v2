@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:04,040
+I want to design a six-week course on evaluating information online.
+
+2
+00:00:04,217 --> 00:00:08,520
+Before choosing materials, I need to know what skills learners already have.
+
+3
+00:00:08,731 --> 00:00:13,320
+A short survey would ask where they usually read news and which step they find difficult.
+
+4
+00:00:13,534 --> 00:00:17,240
+The first goal is to distinguish a claim from the evidence offered to support it.
+
+5
+00:00:17,426 --> 00:00:21,800
+The second goal is to compare conflicting sources without relying solely on instinct.
+
+6
+00:00:22,012 --> 00:00:26,600
+Each week, learners would watch a short video and then complete an application task.
+
+7
+00:00:26,826 --> 00:00:31,320
+Videos would include captions and transcripts so learners could choose a suitable format.
+
+8
+00:00:31,520 --> 00:00:35,240
+Text materials should be downloadable for use when the connection is unstable.
+
+9
+00:00:35,333 --> 00:00:39,800
+The in-person session would focus on how different groups evaluate the same source.
+
+10
+00:00:40,016 --> 00:00:43,320
+The teacher would ask why the groups reached different conclusions.
+
+11
+00:00:43,537 --> 00:00:48,120
+If the debate becomes too broad, the teacher will bring everyone back to the original question.
+
+12
+00:00:48,225 --> 00:00:52,680
+The final task would ask learners to write an evaluation with clearly stated limits.
+
+13
+00:00:53,195 --> 00:00:57,640
+They would need to identify which evidence supports their conclusion and what remains unknown.
+
+14
+00:00:57,876 --> 00:01:01,320
+I would publish the marking criteria before assigning the final task.
+
+15
+00:01:01,554 --> 00:01:04,840
+Mid-course feedback would give learners a chance to revise their reasoning.
+
+16
+00:01:04,916 --> 00:01:09,320
+A question forum would be available to learners who cannot ask during the live session.
+
+17
+00:01:09,504 --> 00:01:14,120
+The teacher needs a clear response schedule so questions on the forum are not overlooked.
+
+18
+00:01:14,458 --> 00:01:18,360
+I would pilot the course with a small group before opening general enrolment.
+
+19
+00:01:18,703 --> 00:01:22,920
+Afterwards, I would review which goals learners met and where they faced barriers.
+
+20
+00:01:23,215 --> 00:01:28,040
+Course design is an evidence-led process of revision that goes beyond choosing a platform.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-04",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 4,
+  "title": "Mô tả tóc và mắt",
+  "sentences": [
+    {
+      "id": "a1-08-04-01",
+      "vi": "Tóc của tôi màu đen.",
+      "en": "My hair is black.",
+      "explanation": "“Hair” thường là danh từ không đếm được khi nói chung nên dùng “is”."
+    },
+    {
+      "id": "a1-08-04-02",
+      "vi": "Tóc của bạn ấy màu nâu.",
+      "en": "Her hair is brown.",
+      "explanation": "“Her” chỉ tóc của bạn nữ; “brown” là tính từ màu sắc."
+    },
+    {
+      "id": "a1-08-04-03",
+      "vi": "Bạn ấy có tóc dài.",
+      "en": "She has long hair.",
+      "explanation": "“She” đi với “has”; “long” đứng trước danh từ “hair”."
+    },
+    {
+      "id": "a1-08-04-04",
+      "vi": "Bạn ấy có tóc ngắn.",
+      "en": "He has short hair.",
+      "explanation": "“He” đi với “has”; “short” mô tả độ dài tóc."
+    },
+    {
+      "id": "a1-08-04-05",
+      "vi": "Tóc bạn ấy xoăn.",
+      "en": "Her hair is curly.",
+      "explanation": "“Curly” là tính từ chỉ tóc xoăn, đứng sau “is”."
+    },
+    {
+      "id": "a1-08-04-06",
+      "vi": "Tóc bạn ấy thẳng.",
+      "en": "His hair is straight.",
+      "explanation": "“Straight” là tính từ chỉ tóc thẳng; “hair” đi với “is”."
+    },
+    {
+      "id": "a1-08-04-07",
+      "vi": "Bạn ấy có mái tóc vàng.",
+      "en": "She has blonde hair.",
+      "explanation": "“Blonde” mô tả màu tóc vàng; “hair” không thêm “s”."
+    },
+    {
+      "id": "a1-08-04-08",
+      "vi": "Tôi có mắt nâu.",
+      "en": "I have brown eyes.",
+      "explanation": "“Eyes” số nhiều vì nói về đôi mắt; “brown” đứng trước danh từ."
+    },
+    {
+      "id": "a1-08-04-09",
+      "vi": "Bạn ấy có mắt xanh dương.",
+      "en": "He has blue eyes.",
+      "explanation": "“He” dùng “has”; “eyes” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-08-04-10",
+      "vi": "Mắt của bạn ấy màu xanh lá.",
+      "en": "Her eyes are green.",
+      "explanation": "“Eyes” số nhiều đi với “are”; “green” đứng sau động từ."
+    },
+    {
+      "id": "a1-08-04-11",
+      "vi": "Mắt của tôi màu nâu sẫm.",
+      "en": "My eyes are dark brown.",
+      "explanation": "“Dark brown” là nâu sẫm; “eyes” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-08-04-12",
+      "vi": "Bạn có tóc màu gì?",
+      "en": "What color is your hair?",
+      "explanation": "“What color” hỏi màu; “hair” là chủ ngữ số ít về ngữ pháp."
+    },
+    {
+      "id": "a1-08-04-13",
+      "vi": "Tóc tôi màu nâu sẫm.",
+      "en": "My hair is dark brown.",
+      "explanation": "“Dark” đứng trước “brown” để chỉ sắc nâu đậm."
+    },
+    {
+      "id": "a1-08-04-14",
+      "vi": "Mắt bạn màu gì?",
+      "en": "What color are your eyes?",
+      "explanation": "“Eyes” số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-08-04-15",
+      "vi": "Mắt tôi màu nâu nhạt.",
+      "en": "My eyes are light brown.",
+      "explanation": "“Light brown” là nâu nhạt; “eyes” đi với “are”."
+    },
+    {
+      "id": "a1-08-04-16",
+      "vi": "Tóc bạn ấy dài hơn tóc tôi.",
+      "en": "Her hair is longer than mine.",
+      "explanation": "“Longer than” là so sánh hơn; “mine” thay cho “my hair”."
+    },
+    {
+      "id": "a1-08-04-17",
+      "vi": "Tóc tôi ngắn hơn tóc bạn ấy.",
+      "en": "My hair is shorter than hers.",
+      "explanation": "“Hers” thay cho “her hair”; “shorter than” là ngắn hơn."
+    },
+    {
+      "id": "a1-08-04-18",
+      "vi": "Hai anh em có cùng màu mắt.",
+      "en": "The two brothers have the same eye color.",
+      "explanation": "“The same eye color” nghĩa là cùng màu mắt; chủ ngữ số nhiều dùng “have”."
+    },
+    {
+      "id": "a1-08-04-19",
+      "vi": "Bạn ấy có tóc nâu và mắt xanh.",
+      "en": "She has brown hair and blue eyes.",
+      "explanation": "“And” nối hai đặc điểm; “hair” không đếm được, “eyes” số nhiều."
+    },
+    {
+      "id": "a1-08-04-20",
+      "vi": "Tôi dễ nhận ra bạn ấy nhờ mái tóc đỏ.",
+      "en": "I recognize her by her red hair.",
+      "explanation": "“By” nêu đặc điểm giúp nhận ra; “red” đứng trước “hair”."
+    }
+  ]
+}

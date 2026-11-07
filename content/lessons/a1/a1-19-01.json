@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-01",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 1,
+  "title": "Dùng trong và ngoài",
+  "sentences": [
+    {
+      "id": "a1-19-01-01",
+      "vi": "Quả táo ở trong hộp.",
+      "en": "The apple is in the box.",
+      "explanation": "“In” chỉ quả táo ở bên trong hộp."
+    },
+    {
+      "id": "a1-19-01-02",
+      "vi": "Chiếc hộp ở trong phòng.",
+      "en": "The box is in the room.",
+      "explanation": "“In the room” chỉ vị trí bên trong phòng."
+    },
+    {
+      "id": "a1-19-01-03",
+      "vi": "Con mèo ở trong nhà.",
+      "en": "The cat is inside the house.",
+      "explanation": "“Inside” nhấn mạnh vị trí ở bên trong."
+    },
+    {
+      "id": "a1-19-01-04",
+      "vi": "Con chó ở ngoài nhà.",
+      "en": "The dog is outside the house.",
+      "explanation": "“Outside” nghĩa là ở bên ngoài."
+    },
+    {
+      "id": "a1-19-01-05",
+      "vi": "Bạn có ở trong lớp không?",
+      "en": "Are you in the classroom?",
+      "explanation": "“In the classroom” hỏi người có ở bên trong lớp không."
+    },
+    {
+      "id": "a1-19-01-06",
+      "vi": "Có, tôi đang ở trong lớp.",
+      "en": "Yes, I'm in the classroom.",
+      "explanation": "“I'm” là “I am”; “in” chỉ bên trong."
+    },
+    {
+      "id": "a1-19-01-07",
+      "vi": "Em trai tôi ở ngoài sân.",
+      "en": "My younger brother is outside in the yard.",
+      "explanation": "“Outside” là bên ngoài nhà; “in the yard” là ở sân."
+    },
+    {
+      "id": "a1-19-01-08",
+      "vi": "Chúng tôi chơi ở ngoài.",
+      "en": "We play outside.",
+      "explanation": "“Outside” đứng cuối câu để chỉ nơi chơi ngoài trời."
+    },
+    {
+      "id": "a1-19-01-09",
+      "vi": "Trời đang mưa, hãy vào trong.",
+      "en": "It's raining. Come inside.",
+      "explanation": "“Come inside” là đi vào trong; “is raining” chỉ mưa đang diễn ra."
+    },
+    {
+      "id": "a1-19-01-10",
+      "vi": "Tôi cất giày trong tủ.",
+      "en": "I keep my shoes in the cupboard.",
+      "explanation": "“Keep ... in” là cất vật bên trong tủ."
+    },
+    {
+      "id": "a1-19-01-11",
+      "vi": "Chìa khóa có ở trong túi không?",
+      "en": "Are the keys in the bag?",
+      "explanation": "“Keys” số nhiều nên dùng “are”; “in” là bên trong."
+    },
+    {
+      "id": "a1-19-01-12",
+      "vi": "Không, chìa khóa ở ngoài túi.",
+      "en": "No, the keys are outside the bag.",
+      "explanation": "“Outside the bag” nghĩa là ở ngoài túi."
+    },
+    {
+      "id": "a1-19-01-13",
+      "vi": "Chúng tôi ăn trong nhà khi trời lạnh.",
+      "en": "We eat indoors when it's cold.",
+      "explanation": "“Indoors” là trong nhà; “when” chỉ lúc trời lạnh."
+    },
+    {
+      "id": "a1-19-01-14",
+      "vi": "Mẹ tôi làm vườn ở ngoài trời.",
+      "en": "My mother gardens outdoors.",
+      "explanation": "“Outdoors” nghĩa là ngoài trời; “gardens” là làm vườn."
+    },
+    {
+      "id": "a1-19-01-15",
+      "vi": "Nước ở trong chai.",
+      "en": "The water is in the bottle.",
+      "explanation": "“In the bottle” chỉ nước bên trong chai."
+    },
+    {
+      "id": "a1-19-01-16",
+      "vi": "Chai nước ở ngoài cặp.",
+      "en": "The water bottle is outside the schoolbag.",
+      "explanation": "“Outside” chỉ chai không ở trong cặp."
+    },
+    {
+      "id": "a1-19-01-17",
+      "vi": "Hãy đặt sách vào trong hộp.",
+      "en": "Put the books in the box.",
+      "explanation": "“Put ... in” là đặt vật vào bên trong."
+    },
+    {
+      "id": "a1-19-01-18",
+      "vi": "Hãy lấy sách ra khỏi hộp.",
+      "en": "Take the books out of the box.",
+      "explanation": "“Out of” chỉ chuyển động từ trong ra ngoài."
+    },
+    {
+      "id": "a1-19-01-19",
+      "vi": "Người bán đang ở trong cửa hàng.",
+      "en": "The shop assistant is inside the store.",
+      "explanation": "“Inside the store” chỉ người ở bên trong cửa hàng."
+    },
+    {
+      "id": "a1-19-01-20",
+      "vi": "Khách hàng đang chờ ngoài cửa.",
+      "en": "The customer is waiting outside the door.",
+      "explanation": "“Outside the door” chỉ vị trí bên ngoài cửa."
+    }
+  ]
+}

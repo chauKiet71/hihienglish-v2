@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-08",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 8,
+  "title": "Hỏi nghề nghiệp",
+  "sentences": [
+    {
+      "id": "a1-01-08-01",
+      "vi": "Bạn làm nghề gì?",
+      "en": "What do you do?",
+      "explanation": "“What do you do?” là cách hỏi nghề nghiệp phổ biến; “do” đầu câu là trợ động từ."
+    },
+    {
+      "id": "a1-01-08-02",
+      "vi": "Bạn làm công việc gì?",
+      "en": "What is your job?",
+      "explanation": "“Your job” là chủ ngữ số ít nên dùng “is” trong câu hỏi."
+    },
+    {
+      "id": "a1-01-08-03",
+      "vi": "Bạn có phải giáo viên không?",
+      "en": "Are you a teacher?",
+      "explanation": "Đảo “are” lên trước “you”; “a” đứng trước nghề nghiệp số ít “teacher”."
+    },
+    {
+      "id": "a1-01-08-04",
+      "vi": "Tôi là giáo viên.",
+      "en": "I'm a teacher.",
+      "explanation": "Khi nói nghề nghiệp bằng danh từ đếm được số ít, cần mạo từ “a”."
+    },
+    {
+      "id": "a1-01-08-05",
+      "vi": "Tôi là học sinh.",
+      "en": "I'm a student.",
+      "explanation": "“Student” là danh từ đếm được số ít, vì vậy dùng “a”."
+    },
+    {
+      "id": "a1-01-08-06",
+      "vi": "Anh ấy là bác sĩ.",
+      "en": "He is a doctor.",
+      "explanation": "“He” đi với “is”; thêm “a” trước nghề nghiệp số ít “doctor”."
+    },
+    {
+      "id": "a1-01-08-07",
+      "vi": "Cô ấy là y tá.",
+      "en": "She is a nurse.",
+      "explanation": "“She” dùng “is”; “a nurse” chỉ một người làm nghề y tá."
+    },
+    {
+      "id": "a1-01-08-08",
+      "vi": "Bố bạn làm nghề gì?",
+      "en": "What does your father do?",
+      "explanation": "“Your father” là ngôi thứ ba số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-01-08-09",
+      "vi": "Bố tôi là kỹ sư.",
+      "en": "My father is an engineer.",
+      "explanation": "Dùng “an” trước âm nguyên âm đầu của “engineer”."
+    },
+    {
+      "id": "a1-01-08-10",
+      "vi": "Mẹ tôi làm ở bệnh viện.",
+      "en": "My mother works at a hospital.",
+      "explanation": "“My mother” là ngôi thứ ba số ít nên “work” thêm “s”; “at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-01-08-11",
+      "vi": "Bạn làm việc ở đâu?",
+      "en": "Where do you work?",
+      "explanation": "“Where” hỏi địa điểm; câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-01-08-12",
+      "vi": "Tôi làm việc ở một cửa hàng.",
+      "en": "I work at a shop.",
+      "explanation": "“At a shop” chỉ địa điểm làm việc; “a” dùng vì “shop” là danh từ số ít."
+    },
+    {
+      "id": "a1-01-08-13",
+      "vi": "Anh ấy làm việc ở trường học.",
+      "en": "He works at a school.",
+      "explanation": "“He” khiến động từ hiện tại đơn “work” thêm “s”."
+    },
+    {
+      "id": "a1-01-08-14",
+      "vi": "Chị bạn làm nghề gì?",
+      "en": "What does your sister do?",
+      "explanation": "Câu hỏi hiện tại đơn với chủ ngữ số ít “your sister” dùng “does”."
+    },
+    {
+      "id": "a1-01-08-15",
+      "vi": "Chị tôi là đầu bếp.",
+      "en": "My sister is a chef.",
+      "explanation": "“Chef” là danh từ nghề nghiệp số ít nên có mạo từ “a”."
+    },
+    {
+      "id": "a1-01-08-16",
+      "vi": "Bạn của bạn có phải tài xế không?",
+      "en": "Is your friend a driver?",
+      "explanation": "“Your friend” là chủ ngữ số ít nên câu hỏi với “to be” bắt đầu bằng “is”."
+    },
+    {
+      "id": "a1-01-08-17",
+      "vi": "Vâng, anh ấy là tài xế.",
+      "en": "Yes, he is a driver.",
+      "explanation": "“He” đi với “is”; danh từ nghề nghiệp số ít “driver” có “a”."
+    },
+    {
+      "id": "a1-01-08-18",
+      "vi": "Không, anh ấy là thợ máy.",
+      "en": "No, he is a mechanic.",
+      "explanation": "“No” trả lời phủ định câu hỏi trước; “a mechanic” nêu nghề đúng của anh ấy."
+    },
+    {
+      "id": "a1-01-08-19",
+      "vi": "Tôi muốn trở thành bác sĩ.",
+      "en": "I want to be a doctor.",
+      "explanation": "“Want to be” diễn tả mong muốn trở thành; nghề nghiệp số ít cần “a”."
+    },
+    {
+      "id": "a1-01-08-20",
+      "vi": "Bạn muốn làm nghề gì?",
+      "en": "What do you want to be?",
+      "explanation": "“Want to be” hỏi nghề mong muốn trong tương lai; “do” tạo câu hỏi hiện tại đơn."
+    }
+  ]
+}

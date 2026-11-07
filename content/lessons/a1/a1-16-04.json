@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-04",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 4,
+  "title": "Hỏi thời tiết hôm nay",
+  "sentences": [
+    {
+      "id": "a1-16-04-01",
+      "vi": "Hôm nay thời tiết thế nào?",
+      "en": "What's the weather like today?",
+      "explanation": "“What's ... like?” hỏi đặc điểm thời tiết."
+    },
+    {
+      "id": "a1-16-04-02",
+      "vi": "Hôm nay trời nắng.",
+      "en": "It's sunny today.",
+      "explanation": "“It” là chủ ngữ giả cho thời tiết; “sunny” là nắng."
+    },
+    {
+      "id": "a1-16-04-03",
+      "vi": "Ngoài trời có nóng không?",
+      "en": "Is it hot outside?",
+      "explanation": "Đảo “is” lên đầu để hỏi; “outside” chỉ ngoài trời."
+    },
+    {
+      "id": "a1-16-04-04",
+      "vi": "Có, ngoài trời rất nóng.",
+      "en": "Yes, it's very hot outside.",
+      "explanation": "“Very” nhấn mạnh mức độ nóng."
+    },
+    {
+      "id": "a1-16-04-05",
+      "vi": "Sáng nay có mưa không?",
+      "en": "Is it raining this morning?",
+      "explanation": "“Is it raining” hỏi mưa đang diễn ra."
+    },
+    {
+      "id": "a1-16-04-06",
+      "vi": "Không, sáng nay trời khô ráo.",
+      "en": "No, it's dry this morning.",
+      "explanation": "“Dry” nghĩa là khô ráo; “this morning” chỉ sáng nay."
+    },
+    {
+      "id": "a1-16-04-07",
+      "vi": "Trời có nhiều mây không?",
+      "en": "Is it cloudy?",
+      "explanation": "“Cloudy” nghĩa là nhiều mây."
+    },
+    {
+      "id": "a1-16-04-08",
+      "vi": "Có, bầu trời đầy mây.",
+      "en": "Yes, the sky is full of clouds.",
+      "explanation": "“Full of” nghĩa là đầy; “clouds” là mây."
+    },
+    {
+      "id": "a1-16-04-09",
+      "vi": "Hôm nay có gió không?",
+      "en": "Is it windy today?",
+      "explanation": "“Windy” nghĩa là có gió; “today” là hôm nay."
+    },
+    {
+      "id": "a1-16-04-10",
+      "vi": "Có, gió khá mạnh.",
+      "en": "Yes, it's quite windy.",
+      "explanation": "“Quite” chỉ mức độ khá; “windy” là nhiều gió."
+    },
+    {
+      "id": "a1-16-04-11",
+      "vi": "Nhiệt độ hôm nay là bao nhiêu?",
+      "en": "What's the temperature today?",
+      "explanation": "“Temperature” là nhiệt độ; “what's” hỏi thông tin."
+    },
+    {
+      "id": "a1-16-04-12",
+      "vi": "Hôm nay là hai mươi lăm độ.",
+      "en": "It's twenty-five degrees today.",
+      "explanation": "“Degrees” là độ, ở dạng số nhiều sau con số."
+    },
+    {
+      "id": "a1-16-04-13",
+      "vi": "Chiều nay trời có ấm không?",
+      "en": "Will it be warm this afternoon?",
+      "explanation": "“Will it be” hỏi thời tiết vào thời điểm sắp tới."
+    },
+    {
+      "id": "a1-16-04-14",
+      "vi": "Có, chiều nay sẽ ấm hơn.",
+      "en": "Yes, it will be warmer this afternoon.",
+      "explanation": "“Warmer” là ấm hơn; “will be” nói tương lai."
+    },
+    {
+      "id": "a1-16-04-15",
+      "vi": "Ngày mai thời tiết sẽ thế nào?",
+      "en": "What will the weather be like tomorrow?",
+      "explanation": "“Will ... be like” hỏi đặc điểm thời tiết tương lai."
+    },
+    {
+      "id": "a1-16-04-16",
+      "vi": "Ngày mai có thể mưa.",
+      "en": "It may rain tomorrow.",
+      "explanation": "“May” diễn tả khả năng; sau nó dùng “rain” nguyên mẫu."
+    },
+    {
+      "id": "a1-16-04-17",
+      "vi": "Bạn có xem dự báo thời tiết không?",
+      "en": "Do you check the weather forecast?",
+      "explanation": "“Weather forecast” là dự báo thời tiết; “do you” hỏi thói quen."
+    },
+    {
+      "id": "a1-16-04-18",
+      "vi": "Có, tôi xem dự báo mỗi sáng.",
+      "en": "Yes, I check it every morning.",
+      "explanation": "“It” thay cho dự báo; “every morning” chỉ thói quen."
+    },
+    {
+      "id": "a1-16-04-19",
+      "vi": "Thời tiết cuối tuần này có đẹp không?",
+      "en": "Will the weather be nice this weekend?",
+      "explanation": "“This weekend” chỉ cuối tuần này; “will” hỏi tương lai."
+    },
+    {
+      "id": "a1-16-04-20",
+      "vi": "Tôi hy vọng trời nắng.",
+      "en": "I hope it will be sunny.",
+      "explanation": "“Hope” diễn tả mong muốn; “will be sunny” nói thời tiết sắp tới."
+    }
+  ]
+}

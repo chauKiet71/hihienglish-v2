@@ -1,0 +1,80 @@
+1
+00:00:00,083 --> 00:00:02,040
+Write the way from the door to the desk.
+
+2
+00:00:02,338 --> 00:00:03,720
+Go straight into the room.
+
+3
+00:00:04,081 --> 00:00:05,400
+Turn left at the chair.
+
+4
+00:00:05,770 --> 00:00:07,160
+The desk is on your right.
+
+5
+00:00:07,450 --> 00:00:08,760
+The book is on the desk.
+
+6
+00:00:09,003 --> 00:00:11,160
+Write the way from the desk to the bookshelf.
+
+7
+00:00:11,530 --> 00:00:12,680
+Walk past the bed.
+
+8
+00:00:13,081 --> 00:00:14,840
+The bookshelf is behind the bed.
+
+9
+00:00:15,261 --> 00:00:16,600
+Look at the neighborhood map.
+
+10
+00:00:17,004 --> 00:00:18,840
+The park is to the left of the school.
+
+11
+00:00:19,322 --> 00:00:21,480
+The library is to the right of the school.
+
+12
+00:00:21,883 --> 00:00:23,560
+My house is in front of the park.
+
+13
+00:00:23,686 --> 00:00:25,560
+The supermarket is behind the library.
+
+14
+00:00:25,872 --> 00:00:27,480
+Mark the bus stop on the map.
+
+15
+00:00:27,675 --> 00:00:30,120
+The bus stop is between the park and the library.
+
+16
+00:00:30,459 --> 00:00:32,520
+Draw a line from my house to the stop.
+
+17
+00:00:32,803 --> 00:00:34,680
+First, go straight to the park.
+
+18
+00:00:34,886 --> 00:00:36,760
+Then turn right at the park gate.
+
+19
+00:00:37,050 --> 00:00:38,760
+The bus stop will be on the left.
+
+20
+00:00:38,946 --> 00:00:40,680
+I've finished drawing the route on the map.
+

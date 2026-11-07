@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-03",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 3,
+  "title": "Từ chối lời mời",
+  "sentences": [
+    {
+      "id": "a2-04-03-01",
+      "vi": "Cảm ơn bạn đã mời tôi đi xem phim.",
+      "en": "Thank you for inviting me to the cinema.",
+      "explanation": "“Thank you for” theo sau bởi động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-04-03-02",
+      "vi": "Rất tiếc, tối nay tôi không đi được.",
+      "en": "I'm sorry, but I can't make it tonight.",
+      "explanation": "“Can't make it” nghĩa là không thể đến; “tonight” là tối nay."
+    },
+    {
+      "id": "a2-04-03-03",
+      "vi": "Tôi phải giúp em trai làm bài tập.",
+      "en": "I have to help my younger brother with his homework.",
+      "explanation": "“Have to” nêu việc phải làm; “help ... with” là giúp ai việc gì."
+    },
+    {
+      "id": "a2-04-03-04",
+      "vi": "Hy vọng chúng ta có thể đi lần khác.",
+      "en": "I hope we can go another time.",
+      "explanation": "“Another time” nghĩa là một dịp khác."
+    },
+    {
+      "id": "a2-04-03-05",
+      "vi": "Lời mời ăn tối của bạn thật tốt bụng.",
+      "en": "It was kind of you to invite me to dinner.",
+      "explanation": "“It was kind of you to” khen sự tử tế của người mời."
+    },
+    {
+      "id": "a2-04-03-06",
+      "vi": "Nhưng tối thứ Sáu tôi đã có hẹn với gia đình.",
+      "en": "But I already have family plans on Friday evening.",
+      "explanation": "“Already have plans” nghĩa là đã có lịch; “but” nêu lý do từ chối."
+    },
+    {
+      "id": "a2-04-03-07",
+      "vi": "Tôi rất tiếc vì không thể tham gia.",
+      "en": "I'm sorry I won't be able to join you.",
+      "explanation": "“Won't be able to” nói không thể tham gia trong tương lai."
+    },
+    {
+      "id": "a2-04-03-08",
+      "vi": "Chúc mọi người có một buổi tối vui vẻ.",
+      "en": "I hope everyone has a lovely evening.",
+      "explanation": "“Hope ... has” là lời chúc; “everyone” dùng động từ số ít."
+    },
+    {
+      "id": "a2-04-03-09",
+      "vi": "Cảm ơn bạn đã nghĩ đến tôi.",
+      "en": "Thanks for thinking of me.",
+      "explanation": "“Thinking of me” nghĩa là đã nhớ và mời tôi."
+    },
+    {
+      "id": "a2-04-03-10",
+      "vi": "Tôi muốn đi dã ngoại, nhưng Chủ nhật này tôi bận.",
+      "en": "I'd love to join the picnic, but I'm busy this Sunday.",
+      "explanation": "“I'd love to” nói mong muốn; “but” nêu trở ngại."
+    },
+    {
+      "id": "a2-04-03-11",
+      "vi": "Tôi cần đến thăm ông bà.",
+      "en": "I need to visit my grandparents.",
+      "explanation": "“Need to” nói việc cần làm."
+    },
+    {
+      "id": "a2-04-03-12",
+      "vi": "Nếu tuần sau bạn lại đi, hãy cho tôi biết nhé.",
+      "en": "Please let me know if you go again next week.",
+      "explanation": "“If” nêu điều kiện; “let me know” là cho tôi biết."
+    },
+    {
+      "id": "a2-04-03-13",
+      "vi": "Tôi không thể đến buổi họp câu lạc bộ ngày mai.",
+      "en": "I can't come to the club meeting tomorrow.",
+      "explanation": "“Can't come to” là không thể tham dự."
+    },
+    {
+      "id": "a2-04-03-14",
+      "vi": "Tôi có lịch khám răng vào cùng giờ.",
+      "en": "I have a dentist's appointment at the same time.",
+      "explanation": "“At the same time” là trùng giờ; “dentist's appointment” là lịch khám răng."
+    },
+    {
+      "id": "a2-04-03-15",
+      "vi": "Bạn có thể gửi cho tôi nội dung buổi họp không?",
+      "en": "Could you send me the meeting notes?",
+      "explanation": "“Could you” là cách nhờ lịch sự; “meeting notes” là ghi chú cuộc họp."
+    },
+    {
+      "id": "a2-04-03-16",
+      "vi": "Tôi rất cảm kích nếu bạn giúp tôi.",
+      "en": "I'd really appreciate your help.",
+      "explanation": "“I'd appreciate” là lời cảm ơn trước một cách lịch sự."
+    },
+    {
+      "id": "a2-04-03-17",
+      "vi": "Tôi e rằng thứ Bảy này không phù hợp với tôi.",
+      "en": "I'm afraid Saturday doesn't work for me.",
+      "explanation": "“I'm afraid” dùng để từ chối nhẹ nhàng; “doesn't work” là không phù hợp."
+    },
+    {
+      "id": "a2-04-03-18",
+      "vi": "Tôi đã hứa giúp mẹ dọn nhà.",
+      "en": "I promised to help my mother clean the house.",
+      "explanation": "“Promised to” nghĩa là đã hứa sẽ làm."
+    },
+    {
+      "id": "a2-04-03-19",
+      "vi": "Chúng ta thử hẹn vào tuần sau nhé?",
+      "en": "Could we meet next week instead?",
+      "explanation": "“Instead” đề xuất thời gian khác; “could we” là cách hỏi lịch sự."
+    },
+    {
+      "id": "a2-04-03-20",
+      "vi": "Cảm ơn bạn đã hiểu cho tôi.",
+      "en": "Thank you for understanding.",
+      "explanation": "Sau “thank you for” dùng “understanding”."
+    }
+  ]
+}

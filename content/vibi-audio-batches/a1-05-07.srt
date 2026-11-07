@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,640
+What do we do after school?
+
+2
+00:00:01,802 --> 00:00:02,840
+Can we play football?
+
+3
+00:00:03,174 --> 00:00:04,360
+Do you want to walk with me?
+
+4
+00:00:04,753 --> 00:00:06,360
+Would you like to watch a film with me?
+
+5
+00:00:06,716 --> 00:00:08,360
+What shall we do this afternoon?
+
+6
+00:00:08,705 --> 00:00:09,880
+We can go to the park.
+
+7
+00:00:10,176 --> 00:00:12,040
+What do you usually do with your friends?
+
+8
+00:00:12,459 --> 00:00:13,880
+We usually play badminton.
+
+9
+00:00:14,282 --> 00:00:16,120
+You and I can read books together.
+
+10
+00:00:16,520 --> 00:00:17,880
+Do you want to study English with me?
+
+11
+00:00:18,233 --> 00:00:19,640
+Shall we meet at the library?
+
+12
+00:00:20,012 --> 00:00:21,240
+Are you free on Friday?
+
+13
+00:00:21,625 --> 00:00:23,240
+I'm free after three o'clock.
+
+14
+00:00:23,444 --> 00:00:24,920
+Let's do our homework together.
+
+15
+00:00:25,120 --> 00:00:26,040
+Would you like a drink?
+
+16
+00:00:26,304 --> 00:00:27,720
+We can have lunch together.
+
+17
+00:00:27,906 --> 00:00:29,240
+Which activity do you prefer?
+
+18
+00:00:29,485 --> 00:00:30,520
+I prefer walking.
+
+19
+00:00:30,721 --> 00:00:31,880
+Let's do that tomorrow.
+
+20
+00:00:32,155 --> 00:00:33,320
+I'm happy to do this with you.
+

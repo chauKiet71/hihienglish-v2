@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,400
+I have breakfast every day.
+
+2
+00:00:01,772 --> 00:00:03,240
+I have breakfast at seven.
+
+3
+00:00:03,686 --> 00:00:05,160
+Where do you have breakfast?
+
+4
+00:00:05,516 --> 00:00:06,760
+I have breakfast at home.
+
+5
+00:00:07,257 --> 00:00:08,840
+I usually have bread and eggs.
+
+6
+00:00:09,076 --> 00:00:10,360
+I drink a glass of milk.
+
+7
+00:00:10,833 --> 00:00:12,600
+My younger sister likes cereal.
+
+8
+00:00:12,965 --> 00:00:14,680
+She adds milk to her cereal.
+
+9
+00:00:15,087 --> 00:00:17,240
+My father makes sandwiches for the family.
+
+10
+00:00:17,619 --> 00:00:18,920
+My mother eats a banana.
+
+11
+00:00:19,344 --> 00:00:21,080
+Today I'd like a bowl of noodles.
+
+12
+00:00:21,505 --> 00:00:22,920
+The noodles are still hot.
+
+13
+00:00:23,346 --> 00:00:25,560
+I eat slowly because the noodles are hot.
+
+14
+00:00:25,751 --> 00:00:27,480
+Do you have breakfast before school?
+
+15
+00:00:27,917 --> 00:00:30,440
+Yes, I don't want to go to class hungry.
+
+16
+00:00:30,565 --> 00:00:32,119
+I don't have much time this morning.
+
+17
+00:00:32,611 --> 00:00:34,120
+I eat an apple quickly.
+
+18
+00:00:34,334 --> 00:00:36,600
+After breakfast, I wash my glass.
+
+19
+00:00:36,898 --> 00:00:38,600
+I take my schoolbag to school.
+
+20
+00:00:38,924 --> 00:00:40,680
+Breakfast gives me energy to study.
+

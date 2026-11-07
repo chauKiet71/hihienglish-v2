@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-09",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 9,
+  "title": "Giải thích một quyết định tài chính",
+  "sentences": [
+    {"id":"b1-09-09-01","vi":"Bạn tôi rủ tôi đi du lịch hai ngày vào cuối tháng.","en":"My friend invited me on a two-day trip at the end of the month.","explanation":"‘Invited me on’ là rủ tham gia chuyến đi; ‘at the end of the month’ chỉ thời điểm."},
+    {"id":"b1-09-09-02","vi":"Tôi rất muốn đi vì đã lâu chúng tôi chưa có dịp gặp nhau.","en":"I really wanted to go because we had not seen each other for a long time.","explanation":"‘Because’ nêu lý do muốn đi; ‘had not seen’ chỉ quãng thời gian trước lời mời."},
+    {"id":"b1-09-09-03","vi":"Trước khi trả lời, tôi ước lượng tiền xe, chỗ ở và ăn uống.","en":"Before replying, I estimated the costs of transport, accommodation and meals.","explanation":"Sau ‘before’ dùng động từ thêm ‘-ing’; ba danh từ liệt kê các khoản của chuyến đi."},
+    {"id":"b1-09-09-04","vi":"Tôi còn hỏi liệu chúng tôi có phải mua vé tham quan riêng không.","en":"I also asked whether we would need to buy admission tickets separately.","explanation":"‘Asked whether’ dẫn câu hỏi gián tiếp; ‘separately’ là mua riêng ngoài các khoản khác."},
+    {"id":"b1-09-09-05","vi":"Hóa ra chúng tôi sẽ phải mua vé riêng cho hai địa điểm.","en":"It turned out that we would have to buy separate tickets for two places.","explanation":"‘It turned out that’ dẫn thông tin mới phát hiện; ‘would have to’ nêu khoản phải trả."},
+    {"id":"b1-09-09-06","vi":"Khi cộng tất cả, chuyến đi vượt quá khoản tôi dành cho giải trí tháng này.","en":"When I added everything up, the trip exceeded this month's leisure budget.","explanation":"‘Added everything up’ là cộng mọi khoản; ‘exceeded’ nghĩa là vượt mức dự trù."},
+    {"id":"b1-09-09-07","vi":"Tôi có thể lấy tiền từ khoản tiết kiệm, nhưng khoản đó dành cho khóa học.","en":"I could use my savings, but that money is meant for a course.","explanation":"‘Could’ nêu khả năng; ‘but’ đối chiếu với mục đích đã dành sẵn cho tiền tiết kiệm."},
+    {"id":"b1-09-09-08","vi":"Tôi quyết định không dùng tiền học cho chuyến đi này.","en":"I decided not to use the course money for this trip.","explanation":"‘Decided not to’ diễn tả quyết định không làm; ‘course money’ chỉ khoản đã để dành."},
+    {"id":"b1-09-09-09","vi":"Tôi nói với bạn rằng mình không đủ ngân sách cho chuyến đi hai ngày.","en":"I told my friend that a two-day trip was outside my budget.","explanation":"‘Told ... that’ dẫn lời giải thích; ‘outside my budget’ là vượt mức tôi có thể chi."},
+    {"id":"b1-09-09-10","vi":"Tôi nói rõ ngân sách là lý do, chứ không phải vì tôi không muốn gặp bạn.","en":"I explained that my budget was the reason, not a lack of interest in seeing my friend.","explanation":"‘Explained that’ dẫn lý do quyết định; ‘not a lack of interest’ làm rõ tôi vẫn muốn gặp bạn."},
+    {"id":"b1-09-09-11","vi":"Tôi đề xuất một chuyến đi trong ngày đến nơi gần hơn.","en":"I suggested a day trip to somewhere closer.","explanation":"‘Suggested a day trip’ nêu phương án thay thế; ‘closer’ so sánh khoảng cách."},
+    {"id":"b1-09-09-12","vi":"Đi như vậy sẽ không cần trả tiền phòng qua đêm.","en":"That option would not require us to pay for an overnight stay.","explanation":"‘Would not require’ nêu lợi ích dự kiến; ‘overnight stay’ là chỗ ở qua đêm."},
+    {"id":"b1-09-09-13","vi":"Chúng tôi vẫn có thể dành nhiều thời gian trò chuyện cùng nhau.","en":"We could still spend plenty of time talking together.","explanation":"‘Could still’ nhấn mạnh giá trị gặp gỡ vẫn giữ; sau ‘spend time’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-09-14","vi":"Bạn tôi thích gợi ý đó và bắt đầu tìm địa điểm phù hợp.","en":"My friend liked the suggestion and started looking for a suitable place.","explanation":"‘Started looking for’ diễn tả bước tiếp theo; ‘suitable place’ là nơi phù hợp."},
+    {"id":"b1-09-09-15","vi":"Tôi đề nghị chúng tôi thống nhất mức chi trước khi đặt vé.","en":"I suggested that we agree on a spending limit before booking tickets.","explanation":"‘Suggested that ... agree’ nêu đề xuất; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-09-16","vi":"Một mức chi rõ ràng giúp cả hai chọn phương tiện và hoạt động phù hợp.","en":"A clear spending limit helps us choose suitable transport and activities.","explanation":"‘Helps us choose’ nêu tác dụng; ‘spending limit’ là mức tiền định chi."},
+    {"id":"b1-09-09-17","vi":"Tôi không biết chuyến đi trong ngày sẽ tốn chính xác bao nhiêu cho đến khi xem giá vé.","en":"I will not know the exact cost of the day trip until we check the ticket prices.","explanation":"‘Will not know ... until’ giới hạn điều chưa chắc; ‘exact cost’ là tổng chi phí chính xác."},
+    {"id":"b1-09-09-18","vi":"Nếu phương án mới vẫn quá đắt, chúng tôi có thể gặp nhau ở thành phố.","en":"If the new plan is still too expensive, we can meet in the city instead.","explanation":"‘If’ nêu tình huống; ‘instead’ chỉ phương án thay thế tiếp theo."},
+    {"id":"b1-09-09-19","vi":"Tôi thấy nhẹ nhõm vì đã giải thích được lý do của mình một cách thẳng thắn.","en":"I felt relieved because I had explained my reason honestly.","explanation":"‘Felt relieved’ là cảm thấy nhẹ nhõm; ‘because’ nêu nguyên nhân cảm xúc."},
+    {"id":"b1-09-09-20","vi":"Quyết định này cho phép tôi giữ mục tiêu học tập mà vẫn dành thời gian cho bạn.","en":"This decision lets me keep my study goal while still making time for my friend.","explanation":"‘Lets me’ nêu điều quyết định cho phép; ‘while still’ nối hai mục tiêu cùng được giữ."}
+  ]
+}

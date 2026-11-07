@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-10",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 10,
+  "title": "Tóm tắt việc sau cuộc họp",
+  "sentences": [
+    {"id":"b1-11-10-01","vi":"Sau cuộc họp sáng thứ Hai, tôi viết bản tóm tắt các việc cần làm.","en":"After Monday morning's meeting, I wrote a summary of the action items.","explanation":"‘Action items’ là các việc được giao sau họp; ‘after’ nêu thời điểm viết."},
+    {"id":"b1-11-10-02","vi":"Cuộc họp bàn về việc mở đăng ký cho một buổi học cộng đồng.","en":"The meeting was about opening registration for a community workshop.","explanation":"‘Was about’ nêu chủ đề; ‘opening registration’ là bắt đầu nhận đăng ký."},
+    {"id":"b1-11-10-03","vi":"Tôi đặt tên tài liệu là 'Việc cần làm sau cuộc họp ngày thứ Hai'.","en":"I titled the document 'Action items from Monday's meeting'.","explanation":"‘Titled the document’ là đặt tên tài liệu; tiêu đề nêu rõ nội dung và mốc họp."},
+    {"id":"b1-11-10-04","vi":"Tôi ghi quyết định chung ở đầu: biểu mẫu đăng ký sẽ mở vào thứ Sáu.","en":"I put the main decision first: the registration form would open on Friday.","explanation":"‘Main decision’ là quyết định chính; ‘would open’ nêu kế hoạch từ thời điểm họp."},
+    {"id":"b1-11-10-05","vi":"An phụ trách viết các câu hỏi trong biểu mẫu trước chiều thứ Tư.","en":"An was responsible for writing the form questions by Wednesday afternoon.","explanation":"‘Was responsible for’ nêu người phụ trách; ‘by’ chỉ hạn chót."},
+    {"id":"b1-11-10-06","vi":"Bảo sẽ kiểm tra biểu mẫu trên điện thoại và máy tính vào sáng thứ Năm.","en":"Bao would test the form on a phone and a computer on Thursday morning.","explanation":"‘Would test’ nêu việc đã được giao; hai thiết bị cho thấy phạm vi kiểm tra."},
+    {"id":"b1-11-10-07","vi":"Tôi nhận viết thông báo ngắn để gửi khi biểu mẫu đã sẵn sàng.","en":"I offered to write a short announcement to send when the form was ready.","explanation":"‘Offered to write’ là chủ động nhận việc; ‘when’ nêu điều kiện gửi."},
+    {"id":"b1-11-10-08","vi":"Tôi ghi tên người phụ trách và hạn bên cạnh từng việc.","en":"I wrote the owner and deadline next to each task.","explanation":"‘Owner’ ở đây là người chịu trách nhiệm; ‘next to each task’ chỉ cách ghi rõ việc."},
+    {"id":"b1-11-10-09","vi":"Nhóm cũng quyết định giới hạn số người tham gia ở mức ba mươi.","en":"The team also decided to limit attendance to thirty people.","explanation":"‘Decided to limit’ là thống nhất giới hạn; ‘attendance’ là số người tham gia."},
+    {"id":"b1-11-10-10","vi":"Tôi đưa quyết định đó vào phần kết quả họp, không ghi như một việc chưa làm.","en":"I put that decision in the meeting outcomes, not in the list of unfinished tasks.","explanation":"‘Meeting outcomes’ là kết quả đã thống nhất; ‘not in’ phân biệt với việc còn phải làm."},
+    {"id":"b1-11-10-11","vi":"Một câu hỏi còn mở là có cần thu phí tài liệu hay không.","en":"One open question was whether we needed to charge for materials.","explanation":"‘Open question’ là điều chưa chốt; ‘whether’ dẫn lựa chọn có hoặc không."},
+    {"id":"b1-11-10-12","vi":"Quản lý sẽ xác nhận khoản phí đó với bộ phận tài chính trước chiều thứ Năm.","en":"The manager would check that fee with the finance team by Thursday afternoon.","explanation":"‘Would check ... with’ nêu bước xác nhận; ‘by Thursday afternoon’ là hạn."},
+    {"id":"b1-11-10-13","vi":"Tôi đánh dấu câu hỏi về phí là 'chờ xác nhận' để không ai tưởng đã quyết định.","en":"I marked the fee question as 'pending' so no one would think it was settled.","explanation":"‘Pending’ là đang chờ; ‘so’ nêu mục đích tránh hiểu nhầm."},
+    {"id":"b1-11-10-14","vi":"Trong bản nháp đầu, tôi đã ghi sai hạn kiểm tra biểu mẫu là chiều thứ Năm.","en":"In my first draft, I mistakenly wrote Thursday afternoon as the form-testing deadline.","explanation":"‘Mistakenly wrote’ là ghi nhầm; ‘form-testing deadline’ là hạn kiểm tra biểu mẫu."},
+    {"id":"b1-11-10-15","vi":"Tôi xem lại ghi chú và sửa thành sáng thứ Năm trước khi gửi.","en":"I checked my notes and changed it to Thursday morning before sending the summary.","explanation":"‘Changed it to’ là sửa thành; ‘before sending’ nêu bước kiểm tra trước khi gửi."},
+    {"id":"b1-11-10-16","vi":"Tôi gửi bản tóm tắt cho những người tham gia cuộc họp ngay trong ngày.","en":"I sent the summary to everyone who attended the meeting that same day.","explanation":"‘Everyone who attended’ là tất cả người dự họp; ‘that same day’ là ngay ngày đó."},
+    {"id":"b1-11-10-17","vi":"Trong email, tôi nhờ mọi người báo lại nếu tên hoặc hạn của họ chưa đúng.","en":"In the email, I asked everyone to tell me if their name or deadline was incorrect.","explanation":"‘Asked ... to tell me’ là nhờ báo lại; ‘if’ nêu trường hợp cần sửa."},
+    {"id":"b1-11-10-18","vi":"An trả lời rằng cô ấy có thể gửi câu hỏi cho biểu mẫu sớm hơn một ngày.","en":"An replied that she could send the form questions a day earlier.","explanation":"‘Replied that’ dẫn phản hồi; ‘a day earlier’ là sớm hơn một ngày."},
+    {"id":"b1-11-10-19","vi":"Tôi cập nhật hạn của An và gửi lại phiên bản đã sửa cho cả nhóm.","en":"I updated An's deadline and shared the revised version with the whole team.","explanation":"‘Updated’ là sửa thông tin; ‘revised version’ là bản đã chỉnh."},
+    {"id":"b1-11-10-20","vi":"Bản tóm tắt giúp mọi người phân biệt việc đã quyết, việc cần làm và điều còn chờ.","en":"The summary helped everyone distinguish decisions, action items, and open questions.","explanation":"‘Distinguish’ là phân biệt; ba cụm danh từ chia rõ kết quả, nhiệm vụ và câu hỏi còn mở."}
+  ]
+}

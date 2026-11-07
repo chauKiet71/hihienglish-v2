@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-14",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 14,
+  "title": "Viết phê bình độc lập về: Giới hạn của quan sát và Chủ nghĩa hoài nghi",
+  "sentences": [
+    {
+      "id": "c2-03-14-01",
+      "vi": "Bài viết tôi phê bình lấy một video ngắn làm bằng chứng rằng cuộc họp không hề có phản đối.",
+      "en": "The article I review treats a short video as proof that no one objected at the meeting.",
+      "explanation": "‘Treats ... as proof’ nêu cách dùng chứng cứ cần kiểm tra."
+    },
+    {
+      "id": "c2-03-14-02",
+      "vi": "Video chỉ ghi năm phút cuối, còn biên bản cho thấy cuộc họp kéo dài hai giờ.",
+      "en": "The video captures only the final five minutes, whereas the minutes show a two-hour meeting.",
+      "explanation": "‘Whereas’ chỉ chênh lệch phạm vi giữa nguồn và sự kiện."
+    },
+    {
+      "id": "c2-03-14-03",
+      "vi": "Từ việc không nghe phản đối trong đoạn cuối, tác giả suy ra không có phản đối nào.",
+      "en": "From hearing no objection in the final segment, the author infers that none occurred at all.",
+      "explanation": "‘From ... infers’ phơi bày bước suy luận từ phần sang toàn thể."
+    },
+    {
+      "id": "c2-03-14-04",
+      "vi": "Đó là bước suy luận không được chứng cứ hiện có bảo đảm.",
+      "en": "That inference is not warranted by the available evidence.",
+      "explanation": "‘Not warranted by’ đánh giá trực tiếp sức chứng minh."
+    },
+    {
+      "id": "c2-03-14-05",
+      "vi": "Tác giả có thể trả lời rằng không có bản ghi âm nào khác.",
+      "en": "The author might reply that no other recording exists.",
+      "explanation": "‘Might reply’ nêu phản hồi có thể của tác giả."
+    },
+    {
+      "id": "c2-03-14-06",
+      "vi": "Sự thiếu bản ghi khác khiến kết luận chưa chắc, chứ không khiến đoạn ngắn bao quát toàn bộ.",
+      "en": "The lack of another recording makes the conclusion uncertain; it does not make the short clip comprehensive.",
+      "explanation": "Dấu chấm phẩy tách thiếu nguồn khỏi chứng minh toàn bộ."
+    },
+    {
+      "id": "c2-03-14-07",
+      "vi": "Tôi đồng ý với tác giả rằng ta nên nghi ngờ những lời kể không thể kiểm tra.",
+      "en": "I agree with the author that uncheckable accounts deserve caution.",
+      "explanation": "‘I agree ... that’ công nhận phần lập luận hợp lý."
+    },
+    {
+      "id": "c2-03-14-08",
+      "vi": "Nhưng lời kể có thể được kiểm tra bằng thư mời, biên bản và lời chứng độc lập, không chỉ bằng video.",
+      "en": "Yet accounts can be checked against invitations, minutes and independent testimony, not just video.",
+      "explanation": "‘Not just’ mở rộng tập chứng cứ cần xét."
+    },
+    {
+      "id": "c2-03-14-09",
+      "vi": "Bài viết còn gọi mọi lời chứng trái chiều là 'ký ức không đáng tin'.",
+      "en": "The article also dismisses every contrary account as 'unreliable memory'.",
+      "explanation": "‘Dismisses ... as’ chỉ cách loại nguồn bằng nhãn."
+    },
+    {
+      "id": "c2-03-14-10",
+      "vi": "Ký ức có thể sai, nhưng tính có thể sai không chứng minh lời kể cụ thể này sai.",
+      "en": "Memory can fail, but fallibility alone does not show that these particular accounts are false.",
+      "explanation": "‘Alone’ phân biệt khả năng chung với trường hợp cụ thể."
+    },
+    {
+      "id": "c2-03-14-11",
+      "vi": "Một bài phê bình tốt cần xem điều kiện mỗi người đã quan sát.",
+      "en": "A sound review needs to examine the conditions under which each person observed the meeting.",
+      "explanation": "‘Under which’ nêu bối cảnh quan sát của lời chứng."
+    },
+    {
+      "id": "c2-03-14-12",
+      "vi": "Người ngồi ở hành lang có thể nghe tiếng phản đối mà không nhìn thấy người nói.",
+      "en": "Someone in the corridor might hear an objection without seeing the speaker.",
+      "explanation": "‘Without seeing’ giới hạn điều nhân chứng biết."
+    },
+    {
+      "id": "c2-03-14-13",
+      "vi": "Người ngồi trong phòng có thể thấy cử chỉ phản đối mà micro không thu được lời.",
+      "en": "Someone inside might see dissenting gestures that the microphone failed to capture.",
+      "explanation": "‘Failed to capture’ nêu giới hạn của thiết bị ghi âm."
+    },
+    {
+      "id": "c2-03-14-14",
+      "vi": "Những nguồn ấy không tự quyết định kết luận, nhưng chúng làm bức tranh phức tạp hơn.",
+      "en": "Such sources do not settle the matter, but they complicate the picture.",
+      "explanation": "‘Do not ... but’ đánh giá giá trị vừa phải của nguồn bổ sung."
+    },
+    {
+      "id": "c2-03-14-15",
+      "vi": "Tác giả cũng viện đến hoài nghi để nói rằng không thể biết chắc chuyện gì xảy ra.",
+      "en": "The author also invokes scepticism to claim that we cannot know for certain what happened.",
+      "explanation": "‘Invokes ... to claim’ nêu cách dùng hoài nghi trong lập luận."
+    },
+    {
+      "id": "c2-03-14-16",
+      "vi": "Nếu thật sự không thể biết, bài viết cũng không thể biết chắc rằng không ai phản đối.",
+      "en": "If certainty is impossible, the article cannot be certain that no one objected either.",
+      "explanation": "Câu điều kiện dùng chính chuẩn của tác giả để kiểm tra kết luận."
+    },
+    {
+      "id": "c2-03-14-17",
+      "vi": "Sự bất đối xứng ấy là lỗi chính: hoài nghi chỉ được áp cho nguồn bất lợi.",
+      "en": "That asymmetry is the central flaw: doubt is applied only to inconvenient sources.",
+      "explanation": "Dấu hai chấm giải thích lỗi bất đối xứng."
+    },
+    {
+      "id": "c2-03-14-18",
+      "vi": "Tôi đề nghị kết luận hẹp hơn rằng video không ghi nhận phản đối trong năm phút nó quay.",
+      "en": "I propose the narrower conclusion that the video records no objection during its five minutes.",
+      "explanation": "‘Narrower conclusion’ chỉnh kết luận vừa với phạm vi nguồn."
+    },
+    {
+      "id": "c2-03-14-19",
+      "vi": "Một kết luận hẹp có thể ít gây chú ý hơn, nhưng đáng tin hơn.",
+      "en": "A narrower conclusion may attract less attention, but it is more defensible.",
+      "explanation": "‘May ... but’ cân sức hút và độ vững của kết luận."
+    },
+    {
+      "id": "c2-03-14-20",
+      "vi": "Phê bình độc lập có nhiệm vụ giữ sự hoài nghi áp dụng đều cho cả lời kể lẫn hình ảnh.",
+      "en": "Independent criticism must apply scepticism evenly to testimony and images alike.",
+      "explanation": "‘Evenly ... alike’ kết luận yêu cầu cùng tiêu chuẩn cho nhiều nguồn."
+    }
+  ]
+}

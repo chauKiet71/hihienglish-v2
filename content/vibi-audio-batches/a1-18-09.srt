@@ -1,0 +1,80 @@
+1
+00:00:00,105 --> 00:00:01,320
+Thank you for helping me.
+
+2
+00:00:01,543 --> 00:00:02,200
+You're welcome.
+
+3
+00:00:02,436 --> 00:00:04,200
+Thanks for finding the right size.
+
+4
+00:00:04,467 --> 00:00:05,400
+I'm happy to help.
+
+5
+00:00:05,633 --> 00:00:07,560
+Thank you for letting me try on the shirt.
+
+6
+00:00:07,844 --> 00:00:09,320
+The shirt fits very well.
+
+7
+00:00:09,494 --> 00:00:11,080
+Thanks for explaining the price.
+
+8
+00:00:11,298 --> 00:00:13,080
+I understand the sale price now.
+
+9
+00:00:13,375 --> 00:00:14,920
+Thank you for checking the stockroom.
+
+10
+00:00:15,187 --> 00:00:16,520
+You found the shoes I wanted.
+
+11
+00:00:16,707 --> 00:00:18,200
+Thank you for wrapping the gift.
+
+12
+00:00:18,424 --> 00:00:20,040
+The wrapping paper looks lovely.
+
+13
+00:00:20,206 --> 00:00:21,640
+Thanks for giving me the receipt.
+
+14
+00:00:21,840 --> 00:00:22,920
+I'll keep this receipt.
+
+15
+00:00:23,236 --> 00:00:25,080
+Thank you for showing me the checkout counter.
+
+16
+00:00:25,466 --> 00:00:26,360
+Have a nice day.
+
+17
+00:00:26,708 --> 00:00:28,280
+Thank you, you too.
+
+18
+00:00:28,647 --> 00:00:30,440
+I'm very happy with my purchase.
+
+19
+00:00:30,747 --> 00:00:32,360
+Thank you for being so helpful.
+
+20
+00:00:32,564 --> 00:00:33,560
+See you next time.
+

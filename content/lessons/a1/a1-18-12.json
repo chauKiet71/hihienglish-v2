@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-12",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói muốn mua gì và Hỏi màu hoặc cỡ",
+  "sentences": [
+    {
+      "id": "a1-18-12-01",
+      "vi": "Hãy đọc danh sách mua hàng của An.",
+      "en": "Read An's shopping list.",
+      "explanation": "“An's” chỉ sở hữu; “shopping list” là danh sách mua hàng."
+    },
+    {
+      "id": "a1-18-12-02",
+      "vi": "An muốn mua một chiếc áo phông.",
+      "en": "An wants to buy a T-shirt.",
+      "explanation": "“Wants” đi với chủ ngữ số ít; “to buy” chỉ món định mua."
+    },
+    {
+      "id": "a1-18-12-03",
+      "vi": "An thích áo màu gì?",
+      "en": "What color shirt does An like?",
+      "explanation": "“What color” hỏi màu; sau “does” dùng “like”."
+    },
+    {
+      "id": "a1-18-12-04",
+      "vi": "Danh sách ghi áo màu xanh.",
+      "en": "The list says a blue shirt.",
+      "explanation": "“Says” diễn tả nội dung ghi trên danh sách."
+    },
+    {
+      "id": "a1-18-12-05",
+      "vi": "An cần cỡ nào?",
+      "en": "What size does An need?",
+      "explanation": "“What size” hỏi kích cỡ; sau “does” dùng “need”."
+    },
+    {
+      "id": "a1-18-12-06",
+      "vi": "An cần cỡ vừa.",
+      "en": "An needs a medium.",
+      "explanation": "“Needs” đi với An số ít; “a medium” là cỡ vừa."
+    },
+    {
+      "id": "a1-18-12-07",
+      "vi": "Hãy chọn chiếc áo phù hợp.",
+      "en": "Choose the right shirt.",
+      "explanation": "“Right shirt” là chiếc áo đúng yêu cầu; “choose” là chọn."
+    },
+    {
+      "id": "a1-18-12-08",
+      "vi": "Chiếc áo xanh cỡ vừa phù hợp.",
+      "en": "The blue shirt in medium is the right one.",
+      "explanation": "“In medium” chỉ cỡ; “the right one” là chiếc phù hợp."
+    },
+    {
+      "id": "a1-18-12-09",
+      "vi": "Hãy đọc thẻ mua hàng của Bình.",
+      "en": "Read Binh's shopping card.",
+      "explanation": "“Shopping card” là thẻ ghi nhu cầu mua; “Binh's” chỉ sở hữu."
+    },
+    {
+      "id": "a1-18-12-10",
+      "vi": "Bình muốn mua giày màu đen.",
+      "en": "Binh wants to buy black shoes.",
+      "explanation": "“Black” đứng trước “shoes”; “wants to buy” là muốn mua."
+    },
+    {
+      "id": "a1-18-12-11",
+      "vi": "Bình đi giày cỡ ba mươi tám.",
+      "en": "Binh wears size thirty-eight shoes.",
+      "explanation": "“Size thirty-eight” nêu cỡ giày."
+    },
+    {
+      "id": "a1-18-12-12",
+      "vi": "Đôi giày trắng có phù hợp không?",
+      "en": "Are the white shoes right for him?",
+      "explanation": "“Right for him” nghĩa là phù hợp với Bình; đảo “are” để hỏi."
+    },
+    {
+      "id": "a1-18-12-13",
+      "vi": "Không, Bình muốn giày màu đen.",
+      "en": "No, Binh wants black shoes.",
+      "explanation": "“No” phủ định; “black shoes” nêu màu đúng."
+    },
+    {
+      "id": "a1-18-12-14",
+      "vi": "Hãy xem hai nhãn giày.",
+      "en": "Look at the two shoe labels.",
+      "explanation": "“Two labels” số nhiều; “shoe” đứng trước “labels” để chỉ loại nhãn."
+    },
+    {
+      "id": "a1-18-12-15",
+      "vi": "Nhãn đầu ghi cỡ ba mươi bảy.",
+      "en": "The first label says size thirty-seven.",
+      "explanation": "“First” là thứ nhất; “says” dẫn nội dung nhãn."
+    },
+    {
+      "id": "a1-18-12-16",
+      "vi": "Nhãn thứ hai ghi cỡ ba mươi tám.",
+      "en": "The second label says size thirty-eight.",
+      "explanation": "“Second” là thứ hai; “says” dẫn cỡ."
+    },
+    {
+      "id": "a1-18-12-17",
+      "vi": "Hãy chọn nhãn thứ hai.",
+      "en": "Choose the second label.",
+      "explanation": "“Second label” là nhãn thứ hai, phù hợp với yêu cầu."
+    },
+    {
+      "id": "a1-18-12-18",
+      "vi": "An và Bình muốn mua cùng một món không?",
+      "en": "Do An and Binh want to buy the same item?",
+      "explanation": "“The same item” là cùng một món; hai người đi với “do”."
+    },
+    {
+      "id": "a1-18-12-19",
+      "vi": "Không, An muốn áo còn Bình muốn giày.",
+      "en": "No, An wants a shirt, and Binh wants shoes.",
+      "explanation": "“And” nối hai nhu cầu khác nhau; “wants” đi với từng người."
+    },
+    {
+      "id": "a1-18-12-20",
+      "vi": "Hãy viết màu và cỡ của từng món.",
+      "en": "Write the color and size of each item.",
+      "explanation": "“Each item” là từng món; “color and size” là màu và cỡ."
+    }
+  ]
+}

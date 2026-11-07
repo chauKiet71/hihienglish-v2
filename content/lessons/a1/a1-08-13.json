@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-13",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Hỏi ai bị đau ở đâu và Làm theo chỉ dẫn vận động",
+  "sentences": [
+    {
+      "id": "a1-08-13-01",
+      "vi": "Bạn bị đau ở đâu?",
+      "en": "Where does it hurt?",
+      "explanation": "“Where” hỏi vị trí đau; “it hurts” là cách hỏi tự nhiên."
+    },
+    {
+      "id": "a1-08-13-02",
+      "vi": "Tôi bị đau chân trái.",
+      "en": "My left leg hurts.",
+      "explanation": "“Left” đứng trước “leg”; chủ ngữ số ít làm “hurt” thêm “s”."
+    },
+    {
+      "id": "a1-08-13-03",
+      "vi": "Chân bạn đau từ khi nào?",
+      "en": "When did your leg start hurting?",
+      "explanation": "“Did” hỏi thời điểm bắt đầu; sau “did” dùng “start”."
+    },
+    {
+      "id": "a1-08-13-04",
+      "vi": "Nó bắt đầu đau sáng nay.",
+      "en": "It started hurting this morning.",
+      "explanation": "“Started” là quá khứ của “start”; “hurting” nêu cảm giác đau."
+    },
+    {
+      "id": "a1-08-13-05",
+      "vi": "Bạn có thể chỉ chỗ đau không?",
+      "en": "Can you point to the sore spot?",
+      "explanation": "Sau “can” dùng “point”; “the sore spot” là chỗ đau."
+    },
+    {
+      "id": "a1-08-13-06",
+      "vi": "Nó đau ở đầu gối.",
+      "en": "It hurts at the knee.",
+      "explanation": "“At the knee” chỉ vị trí đau; “it” thay cho chân."
+    },
+    {
+      "id": "a1-08-13-07",
+      "vi": "Bạn có thể đứng lên không?",
+      "en": "Can you stand up?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “stand”."
+    },
+    {
+      "id": "a1-08-13-08",
+      "vi": "Có, tôi đứng được.",
+      "en": "Yes, I can stand.",
+      "explanation": "“Can” diễn tả khả năng; sau “can” dùng “stand”."
+    },
+    {
+      "id": "a1-08-13-09",
+      "vi": "Hãy bước chậm một bước.",
+      "en": "Take one slow step.",
+      "explanation": "“Slow” là tính từ đứng trước “step”; câu mệnh lệnh bắt đầu bằng “Take”."
+    },
+    {
+      "id": "a1-08-13-10",
+      "vi": "Tôi có thể bước được.",
+      "en": "I can take a step.",
+      "explanation": "Sau “can” dùng “take” nguyên mẫu; “a step” là một bước."
+    },
+    {
+      "id": "a1-08-13-11",
+      "vi": "Hãy ngồi xuống ghế.",
+      "en": "Sit down on the chair.",
+      "explanation": "“Sit down” là ngồi xuống; “on” nêu vị trí ghế."
+    },
+    {
+      "id": "a1-08-13-12",
+      "vi": "Tôi sẽ ngồi một lát.",
+      "en": "I'll sit for a while.",
+      "explanation": "“I'll” là “I will”; “for a while” là trong một lát."
+    },
+    {
+      "id": "a1-08-13-13",
+      "vi": "Tay bạn có đau không?",
+      "en": "Does your arm hurt?",
+      "explanation": "“Your arm” số ít nên câu hỏi dùng “does”; sau đó dùng “hurt”."
+    },
+    {
+      "id": "a1-08-13-14",
+      "vi": "Không, tay tôi không đau.",
+      "en": "No, my arm doesn't hurt.",
+      "explanation": "“Doesn't hurt” phủ định hiện tại đơn với “my arm” số ít."
+    },
+    {
+      "id": "a1-08-13-15",
+      "vi": "Bạn có thể giơ tay phải không?",
+      "en": "Can you raise your right hand?",
+      "explanation": "Sau “can” dùng “raise” nguyên mẫu; “right” chỉ bên phải."
+    },
+    {
+      "id": "a1-08-13-16",
+      "vi": "Có, tôi có thể giơ tay phải.",
+      "en": "Yes, I can raise my right hand.",
+      "explanation": "“Can” diễn tả khả năng; sau nó dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "a1-08-13-17",
+      "vi": "Bạn muốn báo cho cô giáo không?",
+      "en": "Do you want to tell the teacher?",
+      "explanation": "“Want to + động từ nguyên mẫu” hỏi mong muốn; “do” đi với “you”."
+    },
+    {
+      "id": "a1-08-13-18",
+      "vi": "Có, tôi muốn nói với cô.",
+      "en": "Yes, I want to tell her.",
+      "explanation": "“Her” thay cho cô giáo đã nhắc; “want to” nêu mong muốn."
+    },
+    {
+      "id": "a1-08-13-19",
+      "vi": "Tôi sẽ đi cùng bạn.",
+      "en": "I'll go with you.",
+      "explanation": "“I'll” là “I will”; “with you” là cùng bạn."
+    },
+    {
+      "id": "a1-08-13-20",
+      "vi": "Cảm ơn bạn đã giúp tôi.",
+      "en": "Thank you for helping me.",
+      "explanation": "Sau giới từ “for”, động từ “help” dùng dạng “-ing”."
+    }
+  ]
+}

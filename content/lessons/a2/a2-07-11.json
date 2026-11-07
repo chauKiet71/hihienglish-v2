@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-11",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Chọn xe buýt hoặc tàu và Đọc tuyến và điểm dừng",
+  "sentences": [
+    {
+      "id": "a2-07-11-01",
+      "vi": "Chúng ta đi đến chợ mới bằng gì?",
+      "en": "How should we get to the new market?",
+      "explanation": "“How should we get to” hỏi chọn cách di chuyển."
+    },
+    {
+      "id": "a2-07-11-02",
+      "vi": "Có một chuyến tàu điện và một tuyến xe buýt.",
+      "en": "There's a metro line and a bus route.",
+      "explanation": "“There is” giới thiệu hai lựa chọn phương tiện."
+    },
+    {
+      "id": "a2-07-11-03",
+      "vi": "Tàu điện có đi thẳng đến chợ không?",
+      "en": "Does the metro go directly to the market?",
+      "explanation": "“Directly” là thẳng, không cần đổi tuyến."
+    },
+    {
+      "id": "a2-07-11-04",
+      "vi": "Không, ga gần nhất cách chợ mười phút đi bộ.",
+      "en": "No, the nearest station is a ten-minute walk from the market.",
+      "explanation": "“Ten-minute walk” là quãng đi bộ mười phút."
+    },
+    {
+      "id": "a2-07-11-05",
+      "vi": "Xe buýt dừng ở ngay trước chợ.",
+      "en": "The bus stops right in front of the market.",
+      "explanation": "“Right in front of” là ngay trước mặt."
+    },
+    {
+      "id": "a2-07-11-06",
+      "vi": "Vậy chúng ta nên chọn xe buýt.",
+      "en": "Then we should take the bus.",
+      "explanation": "“Then” rút kết luận; “should” đưa đề xuất."
+    },
+    {
+      "id": "a2-07-11-07",
+      "vi": "Chúng ta cần lên tuyến số mấy?",
+      "en": "Which bus number do we need?",
+      "explanation": "“Which bus number” hỏi số tuyến cần đi."
+    },
+    {
+      "id": "a2-07-11-08",
+      "vi": "Tuyến số sáu đi đến chợ.",
+      "en": "Bus number six goes to the market.",
+      "explanation": "“Goes to” nêu điểm đến của tuyến xe."
+    },
+    {
+      "id": "a2-07-11-09",
+      "vi": "Nó có đi qua bến này không?",
+      "en": "Does it stop at this station?",
+      "explanation": "“Does it stop at” hỏi tuyến có dừng ở bến này."
+    },
+    {
+      "id": "a2-07-11-10",
+      "vi": "Có, nhìn bảng tuyến ở đây này.",
+      "en": "Yes, look at the route board here.",
+      "explanation": "“Look at” hướng chú ý; “route board” là bảng tuyến."
+    },
+    {
+      "id": "a2-07-11-11",
+      "vi": "Trạm đầu là Nhà ga phía Đông.",
+      "en": "The first stop is East Station.",
+      "explanation": "“First stop” là trạm đầu; tên trạm viết hoa."
+    },
+    {
+      "id": "a2-07-11-12",
+      "vi": "Chúng ta đang ở trạm thứ hai.",
+      "en": "We're at the second stop.",
+      "explanation": "“Second stop” là trạm thứ hai trong tuyến."
+    },
+    {
+      "id": "a2-07-11-13",
+      "vi": "Chợ Mới là trạm thứ năm.",
+      "en": "New Market is the fifth stop.",
+      "explanation": "“Fifth” là số thứ tự thứ năm."
+    },
+    {
+      "id": "a2-07-11-14",
+      "vi": "Vậy sau khi lên, ta còn đi ba trạm.",
+      "en": "So we'll ride for three stops after getting on.",
+      "explanation": "“For three stops” là đi qua ba chặng trạm."
+    },
+    {
+      "id": "a2-07-11-15",
+      "vi": "Trạm thứ ba là Bệnh viện Hoa.",
+      "en": "The third stop is Hoa Hospital.",
+      "explanation": "“Third stop” là trạm thứ ba."
+    },
+    {
+      "id": "a2-07-11-16",
+      "vi": "Trạm thứ tư là Công viên Sông.",
+      "en": "The fourth stop is River Park.",
+      "explanation": "“Fourth stop” là trạm thứ tư."
+    },
+    {
+      "id": "a2-07-11-17",
+      "vi": "Hãy xuống ở trạm ngay sau công viên.",
+      "en": "Get off at the stop right after the park.",
+      "explanation": "“Right after” nghĩa là ngay sau; “get off” là xuống."
+    },
+    {
+      "id": "a2-07-11-18",
+      "vi": "Tôi sẽ xem bảng hiển thị trong xe.",
+      "en": "I'll watch the display inside the bus.",
+      "explanation": "“Display” là bảng hiển thị; “inside” là bên trong."
+    },
+    {
+      "id": "a2-07-11-19",
+      "vi": "Nếu lỡ trạm, chúng ta sẽ xuống trạm sau.",
+      "en": "If we miss our stop, we'll get off at the next one.",
+      "explanation": "“If” nêu tình huống; “next one” là trạm kế."
+    },
+    {
+      "id": "a2-07-11-20",
+      "vi": "Tốt, tôi đã nhớ tuyến và nơi cần xuống.",
+      "en": "Good, I remember the route and where to get off.",
+      "explanation": "“Where to get off” là nơi cần xuống xe."
+    }
+  ]
+}

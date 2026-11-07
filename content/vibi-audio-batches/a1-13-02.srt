@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,080
+What does your mother do?
+
+2
+00:00:01,519 --> 00:00:02,920
+My mother is a teacher.
+
+3
+00:00:03,307 --> 00:00:04,600
+What does your father do?
+
+4
+00:00:05,031 --> 00:00:06,680
+My father is a doctor.
+
+5
+00:00:06,961 --> 00:00:08,600
+What does Lan's sister do?
+
+6
+00:00:08,984 --> 00:00:10,120
+She is a nurse.
+
+7
+00:00:10,386 --> 00:00:11,640
+Where does your uncle work?
+
+8
+00:00:11,961 --> 00:00:13,720
+My uncle works in a restaurant.
+
+9
+00:00:14,032 --> 00:00:14,840
+Is he a chef?
+
+10
+00:00:15,223 --> 00:00:16,920
+Yes, he is a chef.
+
+11
+00:00:17,200 --> 00:00:18,840
+Is your older brother a driver?
+
+12
+00:00:19,093 --> 00:00:20,680
+No, he's a baker.
+
+13
+00:00:20,917 --> 00:00:22,920
+Who is a firefighter in your family?
+
+14
+00:00:23,179 --> 00:00:25,000
+My cousin is a firefighter.
+
+15
+00:00:25,276 --> 00:00:27,000
+What did Binh's grandmother do?
+
+16
+00:00:27,274 --> 00:00:28,200
+She was a farmer.
+
+17
+00:00:28,395 --> 00:00:29,480
+What do you want to be?
+
+18
+00:00:29,772 --> 00:00:31,480
+I want to be a veterinarian.
+
+19
+00:00:31,836 --> 00:00:33,400
+What does your friend want to be?
+
+20
+00:00:33,776 --> 00:00:35,480
+My friend wants to be a teacher.
+

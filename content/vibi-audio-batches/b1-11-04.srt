@@ -1,0 +1,76 @@
+1
+00:00:00,073 --> 00:00:04,840
+In the meeting, my team discussed how to reduce the time it took to answer customer emails.
+
+2
+00:00:05,290 --> 00:00:09,160
+I listened to my coworker present the figures before sharing my opinion.
+
+3
+00:00:09,554 --> 00:00:12,760
+On average, customers waited two days for a reply.
+
+4
+00:00:13,152 --> 00:00:16,440
+I raised my hand when the meeting leader asked for suggestions.
+
+5
+00:00:16,770 --> 00:00:23,560
+I said, 'I think we should sort the emails before replying.' I explained that simple questions could often be handled quickly.
+
+6
+00:00:23,807 --> 00:00:27,400
+More complex cases could be passed to someone with more experience.
+
+7
+00:00:27,762 --> 00:00:31,800
+I gave an example of an email that only asked about the shop's opening hours.
+
+8
+00:00:32,198 --> 00:00:35,480
+A coworker asked who would spend time sorting those emails.
+
+9
+00:00:35,717 --> 00:00:39,480
+I acknowledged that the suggestion needed to account for the team's workload.
+
+10
+00:00:39,602 --> 00:00:44,840
+I suggested trying the sorting method for one week instead of changing the process immediately.
+
+11
+00:00:45,237 --> 00:00:50,360
+During the trial week, one person would review new emails for ten minutes each morning.
+
+12
+00:00:50,836 --> 00:00:54,840
+I made it clear that this was an initial idea and welcomed other approaches.
+
+13
+00:00:55,064 --> 00:00:59,080
+Another teammate suggested using reply templates for repeated questions.
+
+14
+00:00:59,352 --> 00:01:02,360
+I agreed that reply templates could save the team time.
+
+15
+00:01:02,655 --> 00:01:05,640
+I asked whether we could test both approaches in the same week.
+
+16
+00:01:05,838 --> 00:01:10,440
+The meeting leader said the team needed to track response times to see which approach worked better.
+
+17
+00:01:10,707 --> 00:01:13,960
+I offered to record the figures before and after the trial week.
+
+18
+00:01:14,173 --> 00:01:19,480
+At the end of the meeting, the leader summarized both ideas and assigned specific tasks.
+
+19
+00:01:19,970 --> 00:01:26,760
+I realized my suggestion was more useful when I supported it with a reason, an example, and a way to test it.
+

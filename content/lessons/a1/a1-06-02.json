@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-02",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 2,
+  "title": "Hỏi tên một đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-02-01",
+      "vi": "Đây là cái gì?",
+      "en": "What is this?",
+      "explanation": "“What” hỏi tên đồ vật; “this” chỉ vật ở gần."
+    },
+    {
+      "id": "a1-06-02-02",
+      "vi": "Đó là cái gì?",
+      "en": "What is that?",
+      "explanation": "“That” dùng khi chỉ đồ vật ở xa hơn người nói."
+    },
+    {
+      "id": "a1-06-02-03",
+      "vi": "Đây có phải bút mực không?",
+      "en": "Is this a pen?",
+      "explanation": "Câu hỏi với “be” đảo “is” lên trước “this”; “a pen” là danh từ số ít."
+    },
+    {
+      "id": "a1-06-02-04",
+      "vi": "Vâng, đây là bút mực.",
+      "en": "Yes, it is a pen.",
+      "explanation": "“It” thay cho đồ vật đã hỏi; “a” dùng trước “pen”."
+    },
+    {
+      "id": "a1-06-02-05",
+      "vi": "Không, đây là bút chì.",
+      "en": "No, it is a pencil.",
+      "explanation": "“No” bác bỏ lựa chọn trước; “a pencil” nêu tên đúng."
+    },
+    {
+      "id": "a1-06-02-06",
+      "vi": "Bạn gọi vật này là gì?",
+      "en": "What do you call this?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”; “call” là gọi tên."
+    },
+    {
+      "id": "a1-06-02-07",
+      "vi": "Nó là một cái thước.",
+      "en": "It's a ruler.",
+      "explanation": "“It's” là “it is”; “a ruler” là một cái thước."
+    },
+    {
+      "id": "a1-06-02-08",
+      "vi": "Vật đó dùng để làm gì?",
+      "en": "What is that for?",
+      "explanation": "“What ... for?” hỏi công dụng của một vật."
+    },
+    {
+      "id": "a1-06-02-09",
+      "vi": "Nó dùng để vẽ đường thẳng.",
+      "en": "It's for drawing straight lines.",
+      "explanation": "Sau giới từ “for”, động từ “draw” dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-06-02-10",
+      "vi": "Tên của vật này là gì?",
+      "en": "What is this called?",
+      "explanation": "“Is ... called” hỏi tên gọi theo dạng bị động."
+    },
+    {
+      "id": "a1-06-02-11",
+      "vi": "Nó được gọi là cục tẩy.",
+      "en": "It's called an eraser.",
+      "explanation": "“It's called” nghĩa là nó được gọi là; “an” đứng trước “eraser”."
+    },
+    {
+      "id": "a1-06-02-12",
+      "vi": "Bạn có biết từ này không?",
+      "en": "Do you know this word?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-06-02-13",
+      "vi": "Tôi không biết tên tiếng Anh của nó.",
+      "en": "I don't know its English name.",
+      "explanation": "“Don't know” là phủ định hiện tại đơn với “I”; “its” chỉ của đồ vật."
+    },
+    {
+      "id": "a1-06-02-14",
+      "vi": "Bạn có thể nói tên nó không?",
+      "en": "Can you say its name?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “say”; “its” chỉ đồ vật."
+    },
+    {
+      "id": "a1-06-02-15",
+      "vi": "Xin hãy nói lại từ đó.",
+      "en": "Please say that word again.",
+      "explanation": "“Again” yêu cầu lặp lại; “please” làm lời nhờ lịch sự."
+    },
+    {
+      "id": "a1-06-02-16",
+      "vi": "Đây có phải hộp bút không?",
+      "en": "Is this a pencil case?",
+      "explanation": "Câu hỏi với “is” đặt trước “this”; “a pencil case” là hộp bút."
+    },
+    {
+      "id": "a1-06-02-17",
+      "vi": "Đúng, đây là hộp bút của tôi.",
+      "en": "Yes, it's my pencil case.",
+      "explanation": "“It's” là “it is”; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-06-02-18",
+      "vi": "Cái kéo ở đâu?",
+      "en": "Where are the scissors?",
+      "explanation": "“Scissors” là danh từ số nhiều nên câu hỏi dùng “are”."
+    },
+    {
+      "id": "a1-06-02-19",
+      "vi": "Chúng ở trong ngăn kéo.",
+      "en": "They are in the drawer.",
+      "explanation": "“They” thay cho “scissors” số nhiều; “in” chỉ vị trí bên trong."
+    },
+    {
+      "id": "a1-06-02-20",
+      "vi": "Cảm ơn, bây giờ tôi biết tên vật đó.",
+      "en": "Thanks, now I know its name.",
+      "explanation": "“Now” chỉ kết quả hiện tại; “its name” là tên của đồ vật."
+    }
+  ]
+}

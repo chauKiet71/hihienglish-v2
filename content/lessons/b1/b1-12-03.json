@@ -1,0 +1,30 @@
+{
+  "id": "b1-12-03",
+  "level": "B1",
+  "topicNumber": 12,
+  "topic": "Giải quyết vấn đề thường gặp",
+  "lessonNumber": 3,
+  "title": "Đề xuất nhiều phương án",
+  "sentences": [
+    {"id":"b1-12-03-01","vi":"Nhóm tôi dự định tổ chức buổi trao đổi sách ngoài trời vào thứ Bảy.","en":"My group planned to hold an outdoor book swap on Saturday.","explanation":"‘Planned to hold’ là dự định tổ chức; ‘book swap’ là buổi trao đổi sách."},
+    {"id":"b1-12-03-02","vi":"Dự báo nói hôm đó có thể mưa vào buổi chiều.","en":"The forecast said it might rain that afternoon.","explanation":"‘Might rain’ diễn tả khả năng có mưa, chưa phải điều chắc chắn."},
+    {"id":"b1-12-03-03","vi":"Chúng tôi cần một kế hoạch để sách không bị ướt và khách vẫn tham gia được.","en":"We needed a plan to keep the books dry and let visitors take part.","explanation":"‘To keep ... dry’ nêu mục đích; ‘take part’ nghĩa là tham gia."},
+    {"id":"b1-12-03-04","vi":"Tôi đề nghị nhóm nghĩ ra vài cách trước khi quyết định.","en":"I suggested coming up with several options before deciding.","explanation":"‘Suggested coming up with’ là đề nghị nghĩ ra; ‘before deciding’ nêu thứ tự."},
+    {"id":"b1-12-03-05","vi":"Cách thứ nhất là chuyển buổi trao đổi vào hội trường gần đó.","en":"The first option was to move the swap to a nearby hall.","explanation":"‘The first option’ giới thiệu phương án đầu; ‘move ... to’ là chuyển địa điểm."},
+    {"id":"b1-12-03-06","vi":"Hội trường có mái che, nhưng chúng tôi cần hỏi xem nó còn trống không.","en":"The hall was covered, but we needed to check whether it was available.","explanation":"‘But’ nêu điều kiện còn thiếu; ‘whether it was available’ là có thể dùng được không."},
+    {"id":"b1-12-03-07","vi":"Cách thứ hai là thuê mái bạt cho khu vực đặt bàn sách.","en":"The second option was to rent a canopy for the book tables.","explanation":"‘The second option’ mở phương án thứ hai; ‘canopy’ là mái bạt che."},
+    {"id":"b1-12-03-08","vi":"Nếu chọn cách này, chúng tôi phải kiểm tra giá thuê và chỗ dựng bạt.","en":"If we chose this option, we would need to check the rental cost and where the canopy could be set up.","explanation":"‘If ... would need to’ nêu điều cần kiểm tra; ‘rental cost’ là giá thuê."},
+    {"id":"b1-12-03-09","vi":"Cách thứ ba là dời sự kiện sang Chủ nhật nếu dự báo hôm đó tốt hơn.","en":"The third option was to move the event to Sunday if the forecast was better then.","explanation":"‘The third option’ mở phương án thứ ba; ‘if’ nêu điều kiện về dự báo."},
+    {"id":"b1-12-03-10","vi":"Tuy nhiên, đổi ngày có thể khiến một số người đã đăng ký không đến được.","en":"However, changing the date might prevent some registered visitors from coming.","explanation":"‘However’ nêu hạn chế; ‘might prevent ... from’ diễn tả khả năng không thể đến."},
+    {"id":"b1-12-03-11","vi":"Một bạn còn đề xuất rút ngắn chương trình và tổ chức vào buổi sáng.","en":"Another member suggested shortening the program and holding it in the morning.","explanation":"‘Suggested shortening ... and holding’ nêu hai thay đổi trong cùng phương án."},
+    {"id":"b1-12-03-12","vi":"Cách đó chỉ phù hợp nếu mưa thực sự bắt đầu sau giờ trưa.","en":"That would only work if the rain really started after noon.","explanation":"‘Would only work if’ nêu điều kiện để phương án có hiệu quả."},
+    {"id":"b1-12-03-13","vi":"Tôi viết mỗi phương án lên một tờ giấy để cả nhóm dễ nhìn.","en":"I wrote each option on a separate sheet of paper so everyone could see it.","explanation":"‘Each option’ là từng phương án; ‘so’ nêu mục đích trình bày."},
+    {"id":"b1-12-03-14","vi":"Tôi tránh nói ngay rằng một cách chắc chắn là tốt nhất.","en":"I avoided saying that any one option was definitely the best.","explanation":"‘Avoided saying’ là tránh khẳng định vội; ‘definitely’ nghĩa là chắc chắn."},
+    {"id":"b1-12-03-15","vi":"Trước tiên, chúng tôi cần biết hội trường có thể dùng và mái bạt tốn bao nhiêu.","en":"First, we needed to know whether the hall was available and how much the canopy would cost.","explanation":"‘Whether’ hỏi có hay không; ‘how much’ hỏi mức giá cần tìm."},
+    {"id":"b1-12-03-16","vi":"Tôi nhận gọi cho người quản lý hội trường trong chiều hôm đó.","en":"I offered to call the hall manager that afternoon.","explanation":"‘Offered to call’ là chủ động nhận việc; ‘that afternoon’ nêu thời điểm."},
+    {"id":"b1-12-03-17","vi":"Một người khác sẽ hỏi bên cho thuê bạt về giá và thời gian lắp đặt.","en":"Another member would ask the canopy rental company about the price and setup time.","explanation":"‘Would ask ... about’ nêu việc được giao; ‘setup time’ là thời gian lắp đặt."},
+    {"id":"b1-12-03-18","vi":"Chúng tôi cũng sẽ hỏi người đăng ký liệu họ có thể đến vào Chủ nhật không.","en":"We would also ask registered visitors whether they could come on Sunday.","explanation":"‘Ask ... whether’ là hỏi khả năng tham gia; ‘registered visitors’ là người đã đăng ký."},
+    {"id":"b1-12-03-19","vi":"Sau khi có đủ thông tin, nhóm sẽ so sánh các cách với nhau.","en":"Once we had enough information, the group would compare the options.","explanation":"‘Once’ nghĩa là sau khi; ‘would compare’ nêu bước kế tiếp."},
+    {"id":"b1-12-03-20","vi":"Có nhiều phương án giúp chúng tôi tìm cách vẫn tổ chức sự kiện dù thời tiết thay đổi.","en":"Having several options helped us find a way to hold the event even if the weather changed.","explanation":"‘Having several options’ nêu lợi ích của việc chuẩn bị; ‘even if’ là dù xảy ra khả năng đó."}
+  ]
+}

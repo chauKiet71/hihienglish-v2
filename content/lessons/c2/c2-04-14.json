@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-14",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 14,
+  "title": "Viết phê bình độc lập về: Tự do và áp lực và Lựa chọn tập thể",
+  "sentences": [
+    {
+      "id": "c2-04-14-01",
+      "vi": "Kế hoạch của hội đồng cho người dân chọn giữa hai phương án giao thông, nhưng cả hai đều bỏ mất lối đi bộ.",
+      "en": "The council's plan offers residents two transport options, but neither preserves the walking route.",
+      "explanation": "‘But neither’ chỉ giới hạn của tập phương án được đưa ra."
+    },
+    {
+      "id": "c2-04-14-02",
+      "vi": "Gọi cuộc bỏ phiếu ấy là 'quyền quyết định toàn diện' vì thế gây hiểu lầm.",
+      "en": "Calling that vote 'full decision-making power' is therefore misleading.",
+      "explanation": "‘Therefore’ nối tập phương án hẹp với phê bình nhãn gọi."
+    },
+    {
+      "id": "c2-04-14-03",
+      "vi": "Người dân có thể chọn giữa hai kết quả mà vẫn không được góp phần đặt câu hỏi ban đầu.",
+      "en": "Residents may choose between two outcomes while having no say in framing the original question.",
+      "explanation": "‘While’ tách quyền bỏ phiếu khỏi quyền định chương trình."
+    },
+    {
+      "id": "c2-04-14-04",
+      "vi": "Bản kế hoạch nhấn rằng quá trình này 'tự nguyện', nhưng người vắng mặt mất cơ hội phát biểu.",
+      "en": "The plan stresses that participation is 'voluntary', yet absentees lose their chance to be heard.",
+      "explanation": "‘Yet’ nêu chi phí của không tham gia dù mang tên tự nguyện."
+    },
+    {
+      "id": "c2-04-14-05",
+      "vi": "Cuộc họp tổ chức lúc hai giờ chiều khiến người làm ca ngày khó tham dự.",
+      "en": "A meeting at two in the afternoon is difficult for residents on day shifts to attend.",
+      "explanation": "‘Difficult for’ chỉ rào cản thực tế trong quy trình."
+    },
+    {
+      "id": "c2-04-14-06",
+      "vi": "Hội đồng có thể nói mọi người đều được mời, song lời mời không tạo điều kiện tham gia ngang nhau.",
+      "en": "The council may say everyone was invited, but an invitation does not create equal access.",
+      "explanation": "‘May say ... but’ phân biệt quyền hình thức với khả năng thực."
+    },
+    {
+      "id": "c2-04-14-07",
+      "vi": "Tôi công nhận rằng không có giờ họp nào phù hợp cho tất cả.",
+      "en": "I acknowledge that no meeting time suits everyone.",
+      "explanation": "‘Acknowledge that’ nhượng bộ giới hạn tổ chức."
+    },
+    {
+      "id": "c2-04-14-08",
+      "vi": "Chính vì vậy, cần nhiều kênh góp ý thay vì coi một cuộc họp là đủ.",
+      "en": "For that reason, several ways to contribute are needed rather than treating one meeting as sufficient.",
+      "explanation": "‘For that reason’ chuyển nhượng bộ thành khuyến nghị."
+    },
+    {
+      "id": "c2-04-14-09",
+      "vi": "Bản kế hoạch cũng không nói ai sẽ chịu tiếng ồn sau khi tuyến đường được mở.",
+      "en": "The plan also fails to say who will bear the noise once the route opens.",
+      "explanation": "‘Who will bear’ hỏi về phân phối hậu quả."
+    },
+    {
+      "id": "c2-04-14-10",
+      "vi": "Nếu một nhóm nhỏ chịu hầu hết tiếng ồn, đa số phiếu thuận chưa giải quyết được vấn đề công bằng.",
+      "en": "If a small group bears most of the noise, a majority vote does not by itself resolve fairness.",
+      "explanation": "Câu điều kiện giới hạn sức chính đáng của đa số."
+    },
+    {
+      "id": "c2-04-14-11",
+      "vi": "Ngược lại, nhóm chịu ảnh hưởng nặng cũng không nên mặc nhiên quyết định thay cả thành phố.",
+      "en": "Conversely, the heavily affected group should not automatically decide for the whole city.",
+      "explanation": "‘Conversely’ giữ cân bằng giữa quyền thiểu số và lợi ích chung."
+    },
+    {
+      "id": "c2-04-14-12",
+      "vi": "Điều cần thiết là công bố mức tổn hại, xét cách giảm nó và giải thích lựa chọn cuối.",
+      "en": "What is needed is to disclose the harm, consider mitigation and explain the final choice.",
+      "explanation": "Ba động từ đưa chuẩn đánh giá quá trình quyết định."
+    },
+    {
+      "id": "c2-04-14-13",
+      "vi": "Bản kế hoạch dùng từ 'đồng thuận' dù biên bản ghi nhiều ý kiến phản đối.",
+      "en": "The plan uses 'consensus' although the minutes record numerous objections.",
+      "explanation": "‘Although’ đối chiếu tuyên bố với hồ sơ."
+    },
+    {
+      "id": "c2-04-14-14",
+      "vi": "Có thể hội đồng muốn nói 'đa số ủng hộ', một khẳng định khác và hẹp hơn.",
+      "en": "The council may have meant 'majority support', a different and narrower claim.",
+      "explanation": "‘May have meant’ đưa cách sửa phù hợp với chứng cứ."
+    },
+    {
+      "id": "c2-04-14-15",
+      "vi": "Dùng đúng từ không xóa bất đồng, nhưng nó cho bất đồng vị trí chính đáng.",
+      "en": "Accurate wording does not erase disagreement, but it grants dissent a legitimate place.",
+      "explanation": "‘But’ nêu giá trị của cách gọi chính xác."
+    },
+    {
+      "id": "c2-04-14-16",
+      "vi": "Quá trình góp ý hiện nay thiếu cam kết cho biết ý kiến nào đã thay đổi bản dự thảo.",
+      "en": "The current consultation lacks a commitment to show which comments changed the draft.",
+      "explanation": "‘Which’ đòi truy vết tác động của phản hồi."
+    },
+    {
+      "id": "c2-04-14-17",
+      "vi": "Nếu phản hồi không bao giờ có thể đổi kết quả, người dân có lý do nghi ngờ mục đích tham vấn.",
+      "en": "If feedback can never alter the outcome, residents have reason to doubt the consultation's purpose.",
+      "explanation": "Câu điều kiện nêu tiêu chí cho tham vấn thực chất."
+    },
+    {
+      "id": "c2-04-14-18",
+      "vi": "Tôi đề nghị công bố bản so sánh trước và sau cùng lý do bác từng kiến nghị lớn.",
+      "en": "I propose publishing a before-and-after comparison with reasons for rejecting major proposals.",
+      "explanation": "‘I propose’ đưa biện pháp kiểm tra được sau phê bình."
+    },
+    {
+      "id": "c2-04-14-19",
+      "vi": "Hội đồng còn nên hẹn ngày đánh giá lại tác động thực tế của quyết định.",
+      "en": "The council should also set a date to review the decision's actual effects.",
+      "explanation": "‘Should also’ thêm trách nhiệm sau khi thực thi."
+    },
+    {
+      "id": "c2-04-14-20",
+      "vi": "Tự do tập thể không chỉ là có lá phiếu, mà còn là có khả năng đặt vấn đề và yêu cầu giải trình.",
+      "en": "Collective freedom involves not only a vote but also the ability to frame issues and demand reasons.",
+      "explanation": "‘Not only ... but also’ kết luận về phạm vi của tự do tập thể."
+    }
+  ]
+}

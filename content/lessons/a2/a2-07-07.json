@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-07",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 7,
+  "title": "Hỏi khi lỡ chuyến",
+  "sentences": [
+    {
+      "id": "a2-07-07-01",
+      "vi": "Tôi vừa lỡ chuyến tàu lúc tám giờ.",
+      "en": "I just missed the eight o'clock train.",
+      "explanation": "“Just missed” nghĩa là vừa lỡ; “eight o'clock train” là chuyến tám giờ."
+    },
+    {
+      "id": "a2-07-07-02",
+      "vi": "Chuyến tiếp theo khởi hành lúc nào?",
+      "en": "When does the next train leave?",
+      "explanation": "“When” hỏi giờ; “next train” là chuyến tiếp."
+    },
+    {
+      "id": "a2-07-07-03",
+      "vi": "Chuyến sau đi lúc tám giờ ba mươi.",
+      "en": "The next one leaves at eight thirty.",
+      "explanation": "“The next one” thay cho chuyến tàu tiếp theo."
+    },
+    {
+      "id": "a2-07-07-04",
+      "vi": "Tôi có cần mua vé mới không?",
+      "en": "Do I need to buy a new ticket?",
+      "explanation": "“Need to” hỏi có cần; “new ticket” là vé mới."
+    },
+    {
+      "id": "a2-07-07-05",
+      "vi": "Hãy hỏi nhân viên ở quầy vé.",
+      "en": "Ask the staff at the ticket counter.",
+      "explanation": "“At the ticket counter” chỉ nơi hỏi; “staff” là nhân viên."
+    },
+    {
+      "id": "a2-07-07-06",
+      "vi": "Tôi có thể dùng vé này cho chuyến sau không?",
+      "en": "Can I use this ticket for the next train?",
+      "explanation": "“Can I” hỏi có được phép; “for” chỉ chuyến áp dụng."
+    },
+    {
+      "id": "a2-07-07-07",
+      "vi": "Nhân viên nói vé của tôi còn dùng được.",
+      "en": "The clerk says my ticket is still valid.",
+      "explanation": "“Still valid” nghĩa là vẫn còn giá trị sử dụng."
+    },
+    {
+      "id": "a2-07-07-08",
+      "vi": "Tôi nên đợi ở sân ga nào?",
+      "en": "Which platform should I wait on?",
+      "explanation": "“Which platform” hỏi sân ga cụ thể; “on” đi với sân ga."
+    },
+    {
+      "id": "a2-07-07-09",
+      "vi": "Chuyến tám giờ ba mươi đi từ sân ga số hai.",
+      "en": "The eight thirty train leaves from platform two.",
+      "explanation": "“Leaves from” là khởi hành từ; “platform two” là sân ga số hai."
+    },
+    {
+      "id": "a2-07-07-10",
+      "vi": "Tôi sẽ xem bảng điện tử trước khi lên tàu.",
+      "en": "I'll check the display before boarding.",
+      "explanation": "“Before boarding” là trước khi lên tàu."
+    },
+    {
+      "id": "a2-07-07-11",
+      "vi": "Bạn tôi cũng lỡ chuyến xe buýt.",
+      "en": "My friend missed the bus too.",
+      "explanation": "“Missed the bus” là lỡ xe; “too” là cũng."
+    },
+    {
+      "id": "a2-07-07-12",
+      "vi": "Bạn ấy hỏi chuyến kế tiếp cách bao lâu.",
+      "en": "She asks how long until the next bus.",
+      "explanation": "“How long until” hỏi còn bao lâu đến chuyến sau."
+    },
+    {
+      "id": "a2-07-07-13",
+      "vi": "Xe buýt tiếp theo đến sau mười lăm phút.",
+      "en": "The next bus arrives in fifteen minutes.",
+      "explanation": "“In fifteen minutes” nghĩa là mười lăm phút nữa."
+    },
+    {
+      "id": "a2-07-07-14",
+      "vi": "Bạn ấy có thể đợi dưới mái che của trạm.",
+      "en": "She can wait under the bus stop shelter.",
+      "explanation": "“Under” là bên dưới; “shelter” là mái che."
+    },
+    {
+      "id": "a2-07-07-15",
+      "vi": "Trong lúc chờ, bạn ấy nhắn cho người đang đợi mình.",
+      "en": "While waiting, she texts the person who is expecting her.",
+      "explanation": "“While waiting” chỉ lúc chờ; “texts” là nhắn tin."
+    },
+    {
+      "id": "a2-07-07-16",
+      "vi": "Bạn ấy nói sẽ đến muộn một chút.",
+      "en": "She says she'll be a little late.",
+      "explanation": "“A little late” là muộn một chút."
+    },
+    {
+      "id": "a2-07-07-17",
+      "vi": "Người kia trả lời rằng không sao.",
+      "en": "The other person replies that it's okay.",
+      "explanation": "“Replies that” dẫn lời đáp; “it's okay” là không sao."
+    },
+    {
+      "id": "a2-07-07-18",
+      "vi": "Bạn tôi kiểm tra đúng số tuyến khi xe đến.",
+      "en": "My friend checks the route number when the bus arrives.",
+      "explanation": "“Route number” là số tuyến; “when” chỉ lúc xe đến."
+    },
+    {
+      "id": "a2-07-07-19",
+      "vi": "Lần này bạn ấy đã lên đúng chuyến.",
+      "en": "This time, she got on the right bus.",
+      "explanation": "“This time” đối chiếu với lần lỡ; “got on” là lên xe."
+    },
+    {
+      "id": "a2-07-07-20",
+      "vi": "Tôi sẽ đặt báo thức sớm hơn lần sau.",
+      "en": "I'll set an earlier alarm next time.",
+      "explanation": "“Earlier alarm” là báo thức sớm hơn; “next time” là lần sau."
+    }
+  ]
+}

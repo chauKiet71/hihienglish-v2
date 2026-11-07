@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,880
+What time did you get to school today?
+
+2
+00:00:02,272 --> 00:00:03,400
+I got there at seven.
+
+3
+00:00:03,897 --> 00:00:05,160
+What was your first class?
+
+4
+00:00:05,572 --> 00:00:07,240
+My first class was English.
+
+5
+00:00:07,546 --> 00:00:09,000
+What did you do in class?
+
+6
+00:00:09,315 --> 00:00:10,520
+I read a short passage.
+
+7
+00:00:10,771 --> 00:00:12,600
+Did the teacher ask any questions?
+
+8
+00:00:12,926 --> 00:00:15,240
+Yes, she asked three questions.
+
+9
+00:00:15,498 --> 00:00:16,440
+Could you answer them?
+
+10
+00:00:16,806 --> 00:00:18,520
+Yes, I raised my hand.
+
+11
+00:00:18,967 --> 00:00:20,680
+What did you study after English?
+
+12
+00:00:20,984 --> 00:00:22,040
+I studied math.
+
+13
+00:00:22,372 --> 00:00:23,800
+What did you do during the break?
+
+14
+00:00:24,000 --> 00:00:25,960
+I played with my friends in the schoolyard.
+
+15
+00:00:26,251 --> 00:00:27,480
+Did you have lunch at school?
+
+16
+00:00:27,738 --> 00:00:29,960
+Yes, I had lunch in the cafeteria.
+
+17
+00:00:30,368 --> 00:00:31,960
+Was the afternoon class fun?
+
+18
+00:00:32,275 --> 00:00:33,960
+Yes, we drew pictures.
+
+19
+00:00:34,217 --> 00:00:35,880
+What time did you leave school?
+
+20
+00:00:36,341 --> 00:00:38,760
+I left at three and did my homework at home.
+

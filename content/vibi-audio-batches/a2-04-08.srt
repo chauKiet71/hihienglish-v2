@@ -1,0 +1,92 @@
+1
+00:00:00,099 --> 00:00:01,480
+I'm sorry I'm late.
+
+2
+00:00:01,675 --> 00:00:03,720
+My bus arrived ten minutes late.
+
+3
+00:00:04,007 --> 00:00:06,200
+I texted you while I was still at the stop.
+
+4
+00:00:06,393 --> 00:00:07,480
+Did you get my message?
+
+5
+00:00:07,679 --> 00:00:09,640
+Yes, I knew you were on your way.
+
+6
+00:00:09,978 --> 00:00:12,840
+I waited inside the café because it was hot outside.
+
+7
+00:00:13,159 --> 00:00:14,520
+Thank you for waiting for me.
+
+8
+00:00:14,885 --> 00:00:16,920
+Next time, I'll take an earlier bus.
+
+9
+00:00:17,336 --> 00:00:19,000
+I left home on time this morning.
+
+10
+00:00:19,292 --> 00:00:21,480
+But it started raining heavily soon after.
+
+11
+00:00:21,744 --> 00:00:23,240
+I had to go back for an umbrella.
+
+12
+00:00:23,418 --> 00:00:25,000
+That made me a few minutes late.
+
+13
+00:00:25,405 --> 00:00:27,320
+I'm sorry I didn't tell you sooner.
+
+14
+00:00:27,610 --> 00:00:28,520
+It's okay.
+
+15
+00:00:28,870 --> 00:00:30,280
+We still have enough time.
+
+16
+00:00:30,568 --> 00:00:32,439
+The performance hasn't started yet.
+
+17
+00:00:32,980 --> 00:00:35,080
+We can go in before the doors close.
+
+18
+00:00:35,618 --> 00:00:37,880
+I'll put my umbrella away and come right in.
+
+19
+00:00:38,356 --> 00:00:40,200
+Meet me near the third row of seats.
+
+20
+00:00:40,574 --> 00:00:41,480
+I can see you.
+
+21
+00:00:41,801 --> 00:00:43,000
+I'm coming over now.
+
+22
+00:00:43,296 --> 00:00:44,520
+Thanks for understanding.
+
+23
+00:00:44,808 --> 00:00:45,720
+Let's go in now.
+

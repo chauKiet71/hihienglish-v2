@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:01,880
+How much is a double room per night?
+
+2
+00:00:02,049 --> 00:00:05,240
+A double room costs six hundred thousand dong per night.
+
+3
+00:00:05,520 --> 00:00:07,160
+Does that price include breakfast?
+
+4
+00:00:07,359 --> 00:00:10,040
+Yes, breakfast is included in the room price.
+
+5
+00:00:10,182 --> 00:00:11,880
+Does a twin room cost the same?
+
+6
+00:00:12,090 --> 00:00:14,520
+A twin room is fifty thousand dong cheaper.
+
+7
+00:00:14,706 --> 00:00:17,880
+So a twin room costs five hundred and fifty thousand dong.
+
+8
+00:00:18,079 --> 00:00:19,880
+I plan to stay for two nights.
+
+9
+00:00:20,071 --> 00:00:24,200
+Two nights in a double room will cost one million two hundred thousand dong.
+
+10
+00:00:24,388 --> 00:00:26,040
+Do I have to pay extra tax?
+
+11
+00:00:26,223 --> 00:00:28,120
+The price shown includes all fees.
+
+12
+00:00:28,408 --> 00:00:30,360
+I'd like to know the price of a room for three.
+
+13
+00:00:30,611 --> 00:00:33,720
+A room for three costs eight hundred thousand dong per night.
+
+14
+00:00:33,956 --> 00:00:35,960
+Is there a discount for a three-night stay?
+
+15
+00:00:36,131 --> 00:00:38,120
+Please check the final price before booking.
+
+16
+00:00:38,343 --> 00:00:39,480
+Can I pay when I check in?
+
+17
+00:00:39,687 --> 00:00:41,720
+Yes, you can pay at the front desk.
+
+18
+00:00:42,060 --> 00:00:44,280
+Does the hotel accept cash or cards?
+
+19
+00:00:44,462 --> 00:00:45,560
+We accept both.
+
+20
+00:00:45,752 --> 00:00:48,200
+Thanks, I'll choose a room that fits my budget.
+

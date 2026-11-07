@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-13",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 13,
+  "title": "Đối thoại học thuật về: Sự hài lòng tương đối và Thiết kế kiến trúc lựa chọn",
+  "sentences": [
+    {
+      "id": "c2-04-13-01",
+      "vi": "Linh hỏi: 'Nếu ứng dụng tự chọn gói phổ biến nhất, người dùng có thể hài lòng hơn không?'",
+      "en": "Linh asked, 'Could users be happier if the app selected the most popular plan by default?'",
+      "explanation": "Câu hỏi điều kiện mở đối thoại về mặc định và hài lòng."
+    },
+    {
+      "id": "c2-04-13-02",
+      "vi": "Quân đáp rằng một gói phổ biến không nhất thiết phù hợp với người dùng cụ thể.",
+      "en": "Quan replied that a popular plan would not necessarily suit a particular user.",
+      "explanation": "‘Not necessarily’ tách mức phổ biến khỏi phù hợp cá nhân."
+    },
+    {
+      "id": "c2-04-13-03",
+      "vi": "Linh nói người dùng vẫn có thể đổi gói nếu họ muốn.",
+      "en": "Linh said users could still switch plans if they wanted to.",
+      "explanation": "‘If they wanted to’ nêu quyền đổi trên lý thuyết."
+    },
+    {
+      "id": "c2-04-13-04",
+      "vi": "Quân hỏi liệu nút đổi có dễ tìm như nút chấp nhận hay không.",
+      "en": "Quan asked whether the switch button was as easy to find as the accept button.",
+      "explanation": "‘As ... as’ so độ dễ của hai hành động."
+    },
+    {
+      "id": "c2-04-13-05",
+      "vi": "Linh thừa nhận giao diện hiện tại làm nút chấp nhận nổi bật hơn nhiều.",
+      "en": "Linh conceded that the current interface made acceptance far more prominent.",
+      "explanation": "‘Conceded that’ công nhận thiên lệch thị giác."
+    },
+    {
+      "id": "c2-04-13-06",
+      "vi": "Quân nói sự nổi bật ấy có thể khiến người dùng tưởng gói mặc định là lời khuyên cá nhân.",
+      "en": "Quan said that prominence might make users mistake the default for personal advice.",
+      "explanation": "‘Mistake ... for’ chỉ hiểu nhầm do giao diện."
+    },
+    {
+      "id": "c2-04-13-07",
+      "vi": "Linh đề nghị ghi rõ gói ấy chỉ phổ biến, không phải tốt nhất cho mọi người.",
+      "en": "Linh proposed saying explicitly that the plan was common, not best for everyone.",
+      "explanation": "‘Not best for everyone’ giới hạn hàm ý của nhãn phổ biến."
+    },
+    {
+      "id": "c2-04-13-08",
+      "vi": "Quân đồng ý và hỏi người dùng có thể lọc theo ngân sách hay không.",
+      "en": "Quan agreed and asked whether users could filter plans by budget.",
+      "explanation": "‘Whether’ đưa tiêu chí tương hợp với nhu cầu cụ thể."
+    },
+    {
+      "id": "c2-04-13-09",
+      "vi": "Linh nói bộ lọc sẽ giúp nhưng có thể giấu những gói có ưu điểm khác.",
+      "en": "Linh said a filter would help but might hide plans with other advantages.",
+      "explanation": "‘Would help but might’ cân lợi ích và tác dụng phụ."
+    },
+    {
+      "id": "c2-04-13-10",
+      "vi": "Quân gợi ý cho người dùng thấy tiêu chí lọc và cách bỏ lọc.",
+      "en": "Quan suggested showing users both the filter criteria and how to clear them.",
+      "explanation": "‘Both ... and’ kết hợp minh bạch với quyền đổi."
+    },
+    {
+      "id": "c2-04-13-11",
+      "vi": "Linh hỏi liệu quá nhiều thông tin về bộ lọc lại khiến giao diện nặng nề.",
+      "en": "Linh asked whether too much information about filters might clutter the interface.",
+      "explanation": "‘Might clutter’ nêu lo ngại về tải nhận thức."
+    },
+    {
+      "id": "c2-04-13-12",
+      "vi": "Quân đáp rằng thông tin có thể được mở theo nhu cầu thay vì tràn ra một lúc.",
+      "en": "Quan replied that details could be revealed on demand rather than all at once.",
+      "explanation": "‘Rather than’ nêu giải pháp trình bày từng lớp."
+    },
+    {
+      "id": "c2-04-13-13",
+      "vi": "Linh chuyển sang khảo sát mức hài lòng sau khi người dùng đã chọn gói.",
+      "en": "Linh then turned to measuring satisfaction after users had selected a plan.",
+      "explanation": "‘Turned to’ chuyển chủ đề từ thiết kế sang đánh giá."
+    },
+    {
+      "id": "c2-04-13-14",
+      "vi": "Quân cảnh báo người dùng có thể đánh giá gói thấp chỉ vì thấy bạn bè mua được gói rẻ hơn.",
+      "en": "Quan warned that users might rate a plan poorly only after seeing friends pay less.",
+      "explanation": "‘Only after’ nêu ảnh hưởng của điểm so sánh mới."
+    },
+    {
+      "id": "c2-04-13-15",
+      "vi": "Linh nói sự so sánh ấy có thể chỉ ra mức giá thực sự không công bằng.",
+      "en": "Linh said that the comparison might reveal genuinely unfair pricing.",
+      "explanation": "‘Might reveal’ công nhận so sánh có giá trị chứng cứ."
+    },
+    {
+      "id": "c2-04-13-16",
+      "vi": "Quân đồng ý, miễn là so sánh những gói có cùng quyền lợi.",
+      "en": "Quan agreed, provided the plans being compared offered the same benefits.",
+      "explanation": "‘Provided’ đặt điều kiện cho phép so sánh công bằng."
+    },
+    {
+      "id": "c2-04-13-17",
+      "vi": "Linh đề nghị khảo sát cả trải nghiệm dùng lẫn mức giá để tách hai nguồn bất mãn.",
+      "en": "Linh proposed asking about both the service and the price to separate the two sources of dissatisfaction.",
+      "explanation": "‘Both ... and’ nêu hai chiều của khảo sát."
+    },
+    {
+      "id": "c2-04-13-18",
+      "vi": "Quân bổ sung rằng người dùng nên được quyền đổi gói dễ dàng sau khi nhận ra nhu cầu thật.",
+      "en": "Quan added that users should be able to change plans easily once they understand their real needs.",
+      "explanation": "‘Once’ nêu thời điểm cần quyền sửa lựa chọn."
+    },
+    {
+      "id": "c2-04-13-19",
+      "vi": "Cả hai nhận ra thiết kế mặc định ảnh hưởng sự hài lòng nhưng không quyết định nó một mình.",
+      "en": "Both recognised that defaults shape satisfaction without determining it alone.",
+      "explanation": "‘Without ... alone’ giới hạn tác động của kiến trúc lựa chọn."
+    },
+    {
+      "id": "c2-04-13-20",
+      "vi": "Họ kết luận rằng giao diện tốt làm rõ điểm so sánh và giữ đường sửa quyết định mở.",
+      "en": "They concluded that a good interface clarifies comparisons and keeps revision possible.",
+      "explanation": "‘Concluded that’ khép đối thoại bằng hai nguyên tắc thiết kế."
+    }
+  ]
+}

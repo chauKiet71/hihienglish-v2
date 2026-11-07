@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,560
+Draw a plan of your house.
+
+2
+00:00:01,868 --> 00:00:03,640
+First, draw the front door.
+
+3
+00:00:03,964 --> 00:00:05,960
+The living room is just behind the door.
+
+4
+00:00:06,297 --> 00:00:07,640
+Draw the living room here.
+
+5
+00:00:07,955 --> 00:00:10,120
+The kitchen is to the right of the living room.
+
+6
+00:00:10,497 --> 00:00:12,280
+Put the kitchen next to the living room.
+
+7
+00:00:12,755 --> 00:00:15,400
+The dining room is between the kitchen and the living room.
+
+8
+00:00:15,747 --> 00:00:17,640
+Draw a door between the two rooms.
+
+9
+00:00:17,875 --> 00:00:19,960
+The bathroom is at the end of the hallway.
+
+10
+00:00:20,387 --> 00:00:21,880
+The hallway leads to the bedroom.
+
+11
+00:00:22,064 --> 00:00:24,200
+My bedroom is to the left of the hallway.
+
+12
+00:00:24,559 --> 00:00:26,760
+My parents' bedroom is opposite mine.
+
+13
+00:00:26,968 --> 00:00:28,440
+Draw a window in my room.
+
+14
+00:00:28,906 --> 00:00:30,520
+The window faces the garden.
+
+15
+00:00:30,962 --> 00:00:32,840
+The garage is behind the house.
+
+16
+00:00:33,200 --> 00:00:35,080
+Draw the garage in the bottom corner.
+
+17
+00:00:35,594 --> 00:00:37,480
+The garden is in front of the house.
+
+18
+00:00:37,679 --> 00:00:39,240
+Write the name of each room.
+
+19
+00:00:39,652 --> 00:00:41,560
+This plan shows six rooms.
+
+20
+00:00:41,934 --> 00:00:43,320
+Now describe your plan.
+

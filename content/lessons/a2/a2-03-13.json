@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-13",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Dự tính chi phí và Chuẩn bị đồ cần mang",
+  "sentences": [
+    {
+      "id": "a2-03-13-01",
+      "vi": "Chúng ta có bao nhiêu tiền cho chuyến đi?",
+      "en": "How much money do we have for the trip?",
+      "explanation": "“How much” hỏi lượng tiền; “for the trip” chỉ mục đích."
+    },
+    {
+      "id": "a2-03-13-02",
+      "vi": "Mỗi người có khoảng một trăm nghìn đồng.",
+      "en": "Each of us has about one hundred thousand dong.",
+      "explanation": "“Each of us” là mỗi người; động từ theo số ít là “has”."
+    },
+    {
+      "id": "a2-03-13-03",
+      "vi": "Vé vào vườn hoa là bao nhiêu?",
+      "en": "How much is a ticket to the flower garden?",
+      "explanation": "“How much is” hỏi giá; “ticket to” là vé vào."
+    },
+    {
+      "id": "a2-03-13-04",
+      "vi": "Một vé giá ba mươi nghìn đồng.",
+      "en": "One ticket costs thirty thousand dong.",
+      "explanation": "“Costs” nêu giá của một vé."
+    },
+    {
+      "id": "a2-03-13-05",
+      "vi": "Chúng ta sẽ đi xe buýt khứ hồi chứ?",
+      "en": "Are we taking the bus both ways?",
+      "explanation": "“Both ways” nghĩa là cả chiều đi và chiều về."
+    },
+    {
+      "id": "a2-03-13-06",
+      "vi": "Có, tổng tiền xe là hai mươi nghìn đồng.",
+      "en": "Yes, the bus will cost twenty thousand dong in total.",
+      "explanation": "“In total” là tính tổng; “will cost” dự tính chi phí."
+    },
+    {
+      "id": "a2-03-13-07",
+      "vi": "Vậy chúng ta còn năm mươi nghìn đồng mỗi người.",
+      "en": "That leaves fifty thousand dong per person.",
+      "explanation": "“Leaves” ở đây nghĩa là còn lại; “per person” là mỗi người."
+    },
+    {
+      "id": "a2-03-13-08",
+      "vi": "Chúng ta có nên mua đồ ăn ở đó không?",
+      "en": "Should we buy food there?",
+      "explanation": "“Should we” hỏi ý kiến về kế hoạch."
+    },
+    {
+      "id": "a2-03-13-09",
+      "vi": "Tôi nghĩ mang đồ ăn theo sẽ rẻ hơn.",
+      "en": "I think bringing food will be cheaper.",
+      "explanation": "“Bringing food” làm chủ ngữ; “cheaper” là rẻ hơn."
+    },
+    {
+      "id": "a2-03-13-10",
+      "vi": "Tôi có thể làm cơm nắm ở nhà.",
+      "en": "I can make rice balls at home.",
+      "explanation": "“Rice balls” là cơm nắm; “at home” chỉ nơi làm."
+    },
+    {
+      "id": "a2-03-13-11",
+      "vi": "Tôi sẽ mang một hộp trái cây.",
+      "en": "I'll bring a box of fruit.",
+      "explanation": "“A box of” chỉ hộp đựng trái cây."
+    },
+    {
+      "id": "a2-03-13-12",
+      "vi": "Chúng ta cần bao nhiêu nước?",
+      "en": "How much water do we need?",
+      "explanation": "“How much” dùng với danh từ không đếm được như “water”."
+    },
+    {
+      "id": "a2-03-13-13",
+      "vi": "Mỗi người nên mang một chai lớn.",
+      "en": "Each person should bring a large bottle.",
+      "explanation": "“Each person” là mỗi người; “should” là nên."
+    },
+    {
+      "id": "a2-03-13-14",
+      "vi": "Tôi sẽ mang theo bình nước của mình.",
+      "en": "I'll bring my own water bottle.",
+      "explanation": "“My own” nhấn mạnh bình của bản thân."
+    },
+    {
+      "id": "a2-03-13-15",
+      "vi": "Bạn nhớ mang mũ vì ngoài đó có nắng.",
+      "en": "Remember to bring a hat because it will be sunny.",
+      "explanation": "“Remember to” là nhớ; “because” nêu lý do."
+    },
+    {
+      "id": "a2-03-13-16",
+      "vi": "Tôi cũng sẽ mang kem chống nắng.",
+      "en": "I'll bring sunscreen too.",
+      "explanation": "“Too” nghĩa là cũng; “sunscreen” là kem chống nắng."
+    },
+    {
+      "id": "a2-03-13-17",
+      "vi": "Máy ảnh có cần thiết không?",
+      "en": "Do we need a camera?",
+      "explanation": "“Do we need” hỏi có cần; “camera” là máy ảnh."
+    },
+    {
+      "id": "a2-03-13-18",
+      "vi": "Điện thoại của tôi chụp ảnh khá tốt.",
+      "en": "My phone takes pretty good pictures.",
+      "explanation": "“Takes pictures” là chụp ảnh; “pretty good” là khá tốt."
+    },
+    {
+      "id": "a2-03-13-19",
+      "vi": "Vậy chúng ta không cần mang máy ảnh.",
+      "en": "Then we don't need to bring a camera.",
+      "explanation": "“Then” kết luận; “don't need to” là không cần."
+    },
+    {
+      "id": "a2-03-13-20",
+      "vi": "Tôi sẽ kiểm tra lại đồ và tiền trước khi đi.",
+      "en": "I'll check my bag and money before we leave.",
+      "explanation": "“Before we leave” là trước lúc khởi hành."
+    }
+  ]
+}

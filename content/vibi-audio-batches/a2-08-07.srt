@@ -1,0 +1,80 @@
+1
+00:00:00,099 --> 00:00:01,960
+I'd like to confirm my reservation.
+
+2
+00:00:02,330 --> 00:00:04,760
+The booking is under the name Nguyen Mai.
+
+3
+00:00:05,117 --> 00:00:07,240
+I booked a double room for two nights.
+
+4
+00:00:07,502 --> 00:00:09,560
+My check-in date is July fifteenth.
+
+5
+00:00:09,847 --> 00:00:11,800
+My check-out date is July seventeenth.
+
+6
+00:00:12,067 --> 00:00:14,040
+Could you check those details, please?
+
+7
+00:00:14,418 --> 00:00:16,440
+I can see your reservation in our system.
+
+8
+00:00:16,762 --> 00:00:18,440
+Your room has one large bed.
+
+9
+00:00:18,798 --> 00:00:20,760
+Breakfast is included in the room price.
+
+10
+00:00:20,961 --> 00:00:23,080
+I want to make sure the room is non-smoking.
+
+11
+00:00:23,288 --> 00:00:25,240
+Yes, it's a non-smoking room.
+
+12
+00:00:25,489 --> 00:00:28,840
+My confirmation number is four two six one.
+
+13
+00:00:29,146 --> 00:00:31,000
+I received the confirmation email.
+
+14
+00:00:31,195 --> 00:00:32,280
+Do I need to print it?
+
+15
+00:00:32,496 --> 00:00:33,880
+You can show it on your phone.
+
+16
+00:00:34,219 --> 00:00:35,480
+I'll bring my ID as well.
+
+17
+00:00:35,671 --> 00:00:37,560
+I'll arrive around three in the afternoon.
+
+18
+00:00:37,849 --> 00:00:39,240
+We'll have the room ready for you.
+
+19
+00:00:39,509 --> 00:00:41,400
+Great, all the details are correct.
+
+20
+00:00:41,684 --> 00:00:43,480
+Thank you for confirming my reservation.
+

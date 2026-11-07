@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-03",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 3,
+  "title": "Nói nghề của bố mẹ",
+  "sentences": [
+    {
+      "id": "a1-13-03-01",
+      "vi": "Bố tôi là giáo viên.",
+      "en": "My father is a teacher.",
+      "explanation": "Tên nghề số ít “teacher” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-13-03-02",
+      "vi": "Bố dạy môn Toán.",
+      "en": "He teaches math.",
+      "explanation": "Với chủ ngữ “he”, động từ hiện tại đơn thêm “es”: “teaches”."
+    },
+    {
+      "id": "a1-13-03-03",
+      "vi": "Bố làm việc ở trường gần nhà.",
+      "en": "He works at a school near our home.",
+      "explanation": "“Works at” nêu nơi làm việc; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-13-03-04",
+      "vi": "Mẹ tôi là bác sĩ.",
+      "en": "My mother is a doctor.",
+      "explanation": "“A doctor” chỉ nghề bác sĩ của mẹ."
+    },
+    {
+      "id": "a1-13-03-05",
+      "vi": "Mẹ khám bệnh cho trẻ em.",
+      "en": "She sees children who are sick.",
+      "explanation": "“Sees” ở đây nghĩa là khám cho bệnh nhân; “who are sick” bổ nghĩa cho trẻ em."
+    },
+    {
+      "id": "a1-13-03-06",
+      "vi": "Mẹ làm việc ở bệnh viện.",
+      "en": "She works at a hospital.",
+      "explanation": "“At a hospital” chỉ nơi mẹ làm việc."
+    },
+    {
+      "id": "a1-13-03-07",
+      "vi": "Bố mẹ bạn làm nghề gì?",
+      "en": "What do your parents do?",
+      "explanation": "“What do ... do?” là cách hỏi nghề; “parents” là số nhiều."
+    },
+    {
+      "id": "a1-13-03-08",
+      "vi": "Bố tôi lái xe buýt.",
+      "en": "My father drives a bus.",
+      "explanation": "“Drives” đi với chủ ngữ số ít; “a bus” là xe buýt."
+    },
+    {
+      "id": "a1-13-03-09",
+      "vi": "Mẹ tôi làm bánh ở tiệm.",
+      "en": "My mother bakes at a bakery.",
+      "explanation": "“Bakes” là nướng bánh; “at a bakery” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-03-10",
+      "vi": "Bố tôi về nhà lúc sáu giờ.",
+      "en": "My father gets home at six.",
+      "explanation": "“Gets home” nghĩa là về đến nhà; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-13-03-11",
+      "vi": "Mẹ tôi bắt đầu làm việc lúc tám giờ.",
+      "en": "My mother starts work at eight.",
+      "explanation": "“Starts work” là bắt đầu làm việc; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a1-13-03-12",
+      "vi": "Bố bạn có làm việc vào thứ Bảy không?",
+      "en": "Does your father work on Saturdays?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “work”; “on Saturdays” là các thứ Bảy."
+    },
+    {
+      "id": "a1-13-03-13",
+      "vi": "Không, bố tôi nghỉ vào cuối tuần.",
+      "en": "No, my father is off on weekends.",
+      "explanation": "“Is off” nghĩa là không phải đi làm; “on weekends” chỉ cuối tuần."
+    },
+    {
+      "id": "a1-13-03-14",
+      "vi": "Mẹ bạn có thích công việc của mình không?",
+      "en": "Does your mother like her job?",
+      "explanation": "“Does” dùng với “your mother” số ít; “her job” là công việc của mẹ."
+    },
+    {
+      "id": "a1-13-03-15",
+      "vi": "Có, mẹ tôi thích giúp mọi người.",
+      "en": "Yes, she likes helping people.",
+      "explanation": "“Likes helping” nói điều mẹ thích làm; “people” là mọi người."
+    },
+    {
+      "id": "a1-13-03-16",
+      "vi": "Bố tôi làm đầu bếp trong nhà hàng.",
+      "en": "My father is a chef at a restaurant.",
+      "explanation": "“A chef” chỉ nghề đầu bếp; “at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-03-17",
+      "vi": "Mẹ tôi là y tá ở bệnh viện.",
+      "en": "My mother is a nurse at a hospital.",
+      "explanation": "“A nurse” là y tá; “at a hospital” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-03-18",
+      "vi": "Bố mẹ tôi đều đi làm bằng xe buýt.",
+      "en": "Both my parents go to work by bus.",
+      "explanation": "“Both” chỉ cả hai; “by bus” là bằng xe buýt."
+    },
+    {
+      "id": "a1-13-03-19",
+      "vi": "Tôi tự hào về công việc của bố mẹ.",
+      "en": "I'm proud of my parents' work.",
+      "explanation": "“Proud of” là tự hào về; “parents'” chỉ của cả bố mẹ."
+    },
+    {
+      "id": "a1-13-03-20",
+      "vi": "Buổi tối, bố mẹ kể về ngày làm việc.",
+      "en": "In the evening, my parents talk about their day at work.",
+      "explanation": "“Talk about” là kể về; “day at work” là ngày đi làm."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,068 --> 00:00:02,040
+Write a question about Lan's routine.
+
+2
+00:00:02,460 --> 00:00:04,200
+What does Lan do in the morning?
+
+3
+00:00:04,437 --> 00:00:05,720
+Lan usually reads.
+
+4
+00:00:06,240 --> 00:00:08,520
+Add the word “always” to the sentence.
+
+5
+00:00:08,914 --> 00:00:10,600
+Lan always has breakfast.
+
+6
+00:00:11,027 --> 00:00:13,000
+Write a question about Lan's father.
+
+7
+00:00:13,373 --> 00:00:15,240
+How does Lan's father get to work?
+
+8
+00:00:15,538 --> 00:00:16,840
+He usually takes the bus.
+
+9
+00:00:17,121 --> 00:00:18,360
+He sometimes walks.
+
+10
+00:00:18,690 --> 00:00:20,680
+Ask what Lan's mother does in the evening.
+
+11
+00:00:21,026 --> 00:00:23,000
+What does Lan's mother do in the evening?
+
+12
+00:00:23,293 --> 00:00:24,600
+She usually cooks dinner.
+
+13
+00:00:24,790 --> 00:00:26,440
+She rarely watches television.
+
+14
+00:00:26,744 --> 00:00:28,760
+Write a sentence with the word “never”.
+
+15
+00:00:29,117 --> 00:00:30,840
+I never arrive at school late.
+
+16
+00:00:31,225 --> 00:00:33,640
+Ask how often your friend goes to the library.
+
+17
+00:00:34,029 --> 00:00:35,800
+How often do you go to the library?
+
+18
+00:00:36,170 --> 00:00:37,800
+I go to the library once a week.
+
+19
+00:00:38,096 --> 00:00:40,360
+My younger sibling plays ball twice a week.
+
+20
+00:00:40,684 --> 00:00:42,840
+I always check my timetable in the evening.
+

@@ -1,0 +1,30 @@
+{
+  "id": "b1-07-01",
+  "level": "B1",
+  "topicNumber": 7,
+  "topic": "Thói quen sống lành mạnh",
+  "lessonNumber": 1,
+  "title": "Đánh giá thói quen ngủ",
+  "sentences": [
+    {"id":"b1-07-01-01","vi":"Tôi ghi giờ đi ngủ và giờ thức dậy trong một tuần.","en":"I recorded my bedtimes and wake-up times for a week.","explanation":"‘Recorded’ nêu việc đã ghi lại; ‘for a week’ chỉ khoảng thời gian theo dõi."},
+    {"id":"b1-07-01-02","vi":"Vào ngày đi làm, tôi thường tắt đèn lúc mười một giờ.","en":"On workdays, I usually turn off the light at eleven.","explanation":"‘On workdays’ chỉ nhóm ngày; ‘usually’ diễn tả thói quen thường gặp."},
+    {"id":"b1-07-01-03","vi":"Tôi phải dậy lúc sáu giờ để kịp chuyến xe buýt đầu tiên.","en":"I have to get up at six to catch the first bus.","explanation":"‘Have to’ nêu việc cần làm; ‘to catch’ chỉ mục đích dậy sớm."},
+    {"id":"b1-07-01-04","vi":"Nhưng tôi không ngủ ngay sau khi tắt đèn.","en":"But I do not fall asleep as soon as I turn off the light.","explanation":"‘Fall asleep’ nghĩa là bắt đầu ngủ; ‘as soon as’ chỉ ngay khi một việc xảy ra."},
+    {"id":"b1-07-01-05","vi":"Đôi khi tôi nằm nghĩ về công việc đến tận nửa đêm.","en":"Sometimes I lie awake thinking about work until midnight.","explanation":"‘Lie awake’ là nằm mà chưa ngủ; ‘until midnight’ chỉ thời điểm kéo dài."},
+    {"id":"b1-07-01-06","vi":"Vì vậy, giờ lên giường không cho biết chính xác tôi đã ngủ bao lâu.","en":"Therefore, my bedtime does not tell me exactly how long I slept.","explanation":"‘Therefore’ dẫn kết luận; ‘how long I slept’ là câu hỏi gián tiếp về thời lượng ngủ."},
+    {"id":"b1-07-01-07","vi":"Vào cuối tuần, tôi thường ngủ muộn hơn và dậy sau tám giờ.","en":"At weekends, I usually go to bed later and get up after eight.","explanation":"‘Later’ so với ngày đi làm; hai động từ ‘go’ và ‘get’ diễn tả lịch ngủ cuối tuần."},
+    {"id":"b1-07-01-08","vi":"Lịch ngủ của tôi thay đổi khá nhiều giữa ngày thường và cuối tuần.","en":"My sleep schedule changes quite a lot between weekdays and weekends.","explanation":"‘Between ... and ...’ so sánh hai nhóm ngày; ‘sleep schedule’ là lịch ngủ."},
+    {"id":"b1-07-01-09","vi":"Sau khi đi ngủ muộn, tôi thấy khó tập trung vào sáng hôm sau.","en":"After going to bed late, I find it hard to concentrate the next morning.","explanation":"Sau ‘after’ dùng động từ thêm ‘-ing’; ‘find it hard to’ nêu khó khăn vào sáng hôm sau."},
+    {"id":"b1-07-01-10","vi":"Tôi không chắc điều đó chỉ do giấc ngủ vì sáng ấy tôi cũng bận hơn.","en":"I am not sure that sleep is the only reason, because those mornings are also busier.","explanation":"‘Am not sure that’ giữ nhận xét thận trọng; ‘because’ nêu một yếu tố khác."},
+    {"id":"b1-07-01-11","vi":"Tôi xem lại các ghi chép để tìm những điều lặp lại.","en":"I look back at my notes to find patterns.","explanation":"‘Look back at’ là xem lại; ‘to find’ nêu mục đích tìm điểm lặp."},
+    {"id":"b1-07-01-12","vi":"Những tối dùng điện thoại lâu, tôi thường lên giường muộn hơn.","en":"On evenings when I use my phone for a long time, I usually go to bed later.","explanation":"‘On evenings when’ xác định thời điểm; ‘usually’ nói đây là xu hướng, không phải lúc nào cũng vậy."},
+    {"id":"b1-07-01-13","vi":"Tuy nhiên, có một tối tôi lên giường muộn vì về nhà sau một cuộc họp.","en":"However, one evening I went to bed late because I got home after a meeting.","explanation":"‘However’ nêu trường hợp khác; ‘because’ giải thích nguyên nhân cụ thể."},
+    {"id":"b1-07-01-14","vi":"Tôi cần phân biệt một sự việc bất thường với thói quen hằng ngày.","en":"I need to distinguish an unusual event from a daily habit.","explanation":"‘Distinguish ... from ...’ nghĩa là phân biệt hai loại sự việc."},
+    {"id":"b1-07-01-15","vi":"Tôi cũng ghi lại mình cảm thấy tỉnh táo thế nào sau khi thức dậy.","en":"I also record how alert I feel after waking up.","explanation":"‘How alert I feel’ là câu hỏi gián tiếp; sau ‘after’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-07-01-16","vi":"Việc ghi cảm nhận giúp tôi xem lại cả thời gian ngủ lẫn cảm giác buổi sáng.","en":"Recording how I feel lets me review both how long I sleep and how I feel in the morning.","explanation":"‘Both ... and ...’ kết hợp thời lượng ngủ và cảm giác buổi sáng; ‘recording’ làm chủ ngữ."},
+    {"id":"b1-07-01-17","vi":"Tuần tới, tôi sẽ thử đặt giờ tắt điện thoại sớm hơn.","en":"Next week, I will try setting an earlier time to put my phone away.","explanation":"‘Will try’ nêu kế hoạch thử; ‘put my phone away’ là cất điện thoại đi."},
+    {"id":"b1-07-01-18","vi":"Tôi sẽ tiếp tục ghi chép để xem việc thay đổi đó có phù hợp không.","en":"I will keep taking notes to see whether that change works for me.","explanation":"‘Keep taking notes’ là tiếp tục ghi; ‘whether’ dẫn câu hỏi có phù hợp hay không."},
+    {"id":"b1-07-01-19","vi":"Nếu vẫn thường xuyên khó ngủ, tôi sẽ trao đổi với người có chuyên môn.","en":"If I still often have trouble sleeping, I will speak to a qualified professional.","explanation":"‘If ... will’ nêu bước dự định khi điều kiện xảy ra; ‘have trouble sleeping’ là khó ngủ."},
+    {"id":"b1-07-01-20","vi":"Đánh giá thói quen ngủ giúp tôi đưa ra lựa chọn dựa trên ghi chép của mình.","en":"Assessing my sleep habits helps me make choices based on my own notes.","explanation":"‘Assessing’ làm chủ ngữ; ‘based on’ chỉ căn cứ để đưa ra lựa chọn."}
+  ]
+}

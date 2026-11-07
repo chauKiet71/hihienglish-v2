@@ -1,0 +1,80 @@
+1
+00:00:00,084 --> 00:00:01,320
+This is my left hand.
+
+2
+00:00:01,588 --> 00:00:02,680
+This is my right hand.
+
+3
+00:00:03,027 --> 00:00:04,200
+Raise your left hand.
+
+4
+00:00:04,494 --> 00:00:05,720
+Raise your right hand.
+
+5
+00:00:05,935 --> 00:00:07,640
+I hold the pen in my right hand.
+
+6
+00:00:07,914 --> 00:00:09,480
+I hold the book in my left hand.
+
+7
+00:00:09,680 --> 00:00:10,920
+Where is your left hand?
+
+8
+00:00:11,201 --> 00:00:12,600
+My left hand is on the desk.
+
+9
+00:00:12,755 --> 00:00:14,040
+Which hand do you write with?
+
+10
+00:00:14,277 --> 00:00:15,560
+I write with my right hand.
+
+11
+00:00:15,819 --> 00:00:17,000
+I write with my left hand.
+
+12
+00:00:17,267 --> 00:00:18,680
+My right foot is in front.
+
+13
+00:00:18,947 --> 00:00:20,200
+My left foot is behind.
+
+14
+00:00:20,494 --> 00:00:21,960
+Step with your left foot first.
+
+15
+00:00:22,166 --> 00:00:23,720
+Then step with your right foot.
+
+16
+00:00:24,042 --> 00:00:25,400
+Your left eye is closed.
+
+17
+00:00:25,681 --> 00:00:26,920
+Your right eye is open.
+
+18
+00:00:27,204 --> 00:00:28,760
+I hear better with my left ear.
+
+19
+00:00:28,973 --> 00:00:30,280
+His right knee hurts.
+
+20
+00:00:30,495 --> 00:00:32,040
+Don't mix up left and right.
+

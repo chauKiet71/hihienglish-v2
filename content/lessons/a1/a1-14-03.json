@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-03",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 3,
+  "title": "Đi học hoặc đi làm",
+  "sentences": [
+    {
+      "id": "a1-14-03-01",
+      "vi": "Tôi đi học vào các ngày trong tuần.",
+      "en": "I go to school on weekdays.",
+      "explanation": "“Go to school” là đi học; “on weekdays” chỉ các ngày trong tuần."
+    },
+    {
+      "id": "a1-14-03-02",
+      "vi": "Tôi rời nhà lúc bảy giờ.",
+      "en": "I leave home at seven.",
+      "explanation": "“Leave home” là rời nhà; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-14-03-03",
+      "vi": "Bạn đi học bằng cách nào?",
+      "en": "How do you get to school?",
+      "explanation": "“How” hỏi phương tiện hoặc cách đi; “get to school” là đến trường."
+    },
+    {
+      "id": "a1-14-03-04",
+      "vi": "Tôi đi bộ đến trường.",
+      "en": "I walk to school.",
+      "explanation": "“Walk to” chỉ đi bộ đến một nơi."
+    },
+    {
+      "id": "a1-14-03-05",
+      "vi": "Em gái tôi đi xe đạp.",
+      "en": "My younger sister rides a bicycle.",
+      "explanation": "“Rides” đi với chủ ngữ số ít; “a bicycle” là xe đạp."
+    },
+    {
+      "id": "a1-14-03-06",
+      "vi": "Bố đưa em ấy đến trường khi trời mưa.",
+      "en": "My father takes her to school when it rains.",
+      "explanation": "“Takes ... to” là đưa ai đến nơi nào; “when” chỉ lúc mưa."
+    },
+    {
+      "id": "a1-14-03-07",
+      "vi": "Mẹ tôi đi làm bằng xe buýt.",
+      "en": "My mother goes to work by bus.",
+      "explanation": "“By bus” chỉ phương tiện đi lại; “goes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-14-03-08",
+      "vi": "Mẹ làm việc ở bệnh viện.",
+      "en": "She works at a hospital.",
+      "explanation": "“Works at” nêu nơi làm việc."
+    },
+    {
+      "id": "a1-14-03-09",
+      "vi": "Bố tôi lái xe đi làm.",
+      "en": "My father drives to work.",
+      "explanation": "“Drives to work” là lái xe đi làm."
+    },
+    {
+      "id": "a1-14-03-10",
+      "vi": "Bố bắt đầu làm lúc tám giờ.",
+      "en": "He starts work at eight.",
+      "explanation": "“Starts work” là bắt đầu làm việc; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a1-14-03-11",
+      "vi": "Trường tôi ở gần nhà.",
+      "en": "My school is near my home.",
+      "explanation": "“Near” nghĩa là gần."
+    },
+    {
+      "id": "a1-14-03-12",
+      "vi": "Vì thế tôi không cần đi xe buýt.",
+      "en": "So I don't need to take the bus.",
+      "explanation": "“So” chỉ kết quả; “don't need to” là không cần."
+    },
+    {
+      "id": "a1-14-03-13",
+      "vi": "Bạn có đến trường đúng giờ không?",
+      "en": "Do you get to school on time?",
+      "explanation": "“On time” nghĩa là đúng giờ; “do you” hỏi thói quen."
+    },
+    {
+      "id": "a1-14-03-14",
+      "vi": "Có, tôi thường đến sớm.",
+      "en": "Yes, I usually arrive early.",
+      "explanation": "“Usually” chỉ tần suất; “early” là sớm."
+    },
+    {
+      "id": "a1-14-03-15",
+      "vi": "Tôi gặp bạn ở cổng trường.",
+      "en": "I meet my friends at the school gate.",
+      "explanation": "“At the school gate” chỉ địa điểm gặp."
+    },
+    {
+      "id": "a1-14-03-16",
+      "vi": "Sau giờ học, tôi đi bộ về nhà.",
+      "en": "After school, I walk home.",
+      "explanation": "“Walk home” là đi bộ về nhà; không cần “to” trước “home”."
+    },
+    {
+      "id": "a1-14-03-17",
+      "vi": "Mẹ tôi về nhà lúc sáu giờ.",
+      "en": "My mother gets home at six.",
+      "explanation": "“Gets home” nghĩa là về đến nhà."
+    },
+    {
+      "id": "a1-14-03-18",
+      "vi": "Hôm nay bố đi làm muộn.",
+      "en": "My father goes to work late today.",
+      "explanation": "“Late” chỉ đi muộn; “today” là hôm nay."
+    },
+    {
+      "id": "a1-14-03-19",
+      "vi": "Ngày mai tôi sẽ đi học bằng xe đạp.",
+      "en": "I'll ride my bicycle to school tomorrow.",
+      "explanation": "“I'll” nói kế hoạch; “ride ... to” là đạp xe đến nơi."
+    },
+    {
+      "id": "a1-14-03-20",
+      "vi": "Chúng tôi luôn nhìn đường khi đi học.",
+      "en": "We always watch the road on our way to school.",
+      "explanation": "“On our way to school” là trên đường đến trường."
+    }
+  ]
+}

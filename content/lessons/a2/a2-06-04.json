@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-04",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 4,
+  "title": "Hỏi khoảng cách",
+  "sentences": [
+    {
+      "id": "a2-06-04-01",
+      "vi": "Từ đây đến bến xe bao xa?",
+      "en": "How far is it from here to the bus station?",
+      "explanation": "“How far” hỏi khoảng cách; “from ... to” chỉ hai điểm."
+    },
+    {
+      "id": "a2-06-04-02",
+      "vi": "Nó cách đây khoảng một cây số.",
+      "en": "It's about one kilometer from here.",
+      "explanation": "“About” là khoảng; “from here” lấy vị trí hiện tại làm mốc."
+    },
+    {
+      "id": "a2-06-04-03",
+      "vi": "Tôi có thể đi bộ quãng đó không?",
+      "en": "Can I walk that distance?",
+      "explanation": "“That distance” thay cho khoảng một cây số vừa nêu."
+    },
+    {
+      "id": "a2-06-04-04",
+      "vi": "Có, đường đi khá bằng phẳng.",
+      "en": "Yes, the route is quite flat.",
+      "explanation": "“Quite flat” là khá bằng phẳng; “route” là tuyến đường."
+    },
+    {
+      "id": "a2-06-04-05",
+      "vi": "Khách sạn cách bãi biển bao xa?",
+      "en": "How far is the hotel from the beach?",
+      "explanation": "“How far” hỏi khoảng cách giữa khách sạn và bãi biển."
+    },
+    {
+      "id": "a2-06-04-06",
+      "vi": "Chỉ khoảng năm trăm mét thôi.",
+      "en": "It's only about five hundred meters.",
+      "explanation": "“Only about” nhấn mạnh khoảng cách không xa."
+    },
+    {
+      "id": "a2-06-04-07",
+      "vi": "Bảo tàng ở gần hay xa ga tàu?",
+      "en": "Is the museum close to the train station or far away?",
+      "explanation": "“Close to ... or far away” đưa hai lựa chọn khoảng cách."
+    },
+    {
+      "id": "a2-06-04-08",
+      "vi": "Bảo tàng cách ga khoảng ba dãy nhà.",
+      "en": "The museum is about three blocks from the station.",
+      "explanation": "“Three blocks from” là cách ba dãy nhà."
+    },
+    {
+      "id": "a2-06-04-09",
+      "vi": "Tôi muốn biết công viên cách trường bao xa.",
+      "en": "I want to know how far the park is from the school.",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự “the park is”."
+    },
+    {
+      "id": "a2-06-04-10",
+      "vi": "Công viên nằm ngay đối diện trường.",
+      "en": "The park is right across from the school.",
+      "explanation": "“Right across from” nghĩa là ngay đối diện."
+    },
+    {
+      "id": "a2-06-04-11",
+      "vi": "Từ quán cà phê đến thư viện có xa không?",
+      "en": "Is it far from the café to the library?",
+      "explanation": "“Far from ... to” hỏi khoảng cách giữa hai nơi."
+    },
+    {
+      "id": "a2-06-04-12",
+      "vi": "Không, chúng chỉ cách nhau một con phố.",
+      "en": "No, they're only one street apart.",
+      "explanation": "“One street apart” là cách nhau một con phố."
+    },
+    {
+      "id": "a2-06-04-13",
+      "vi": "Từ nhà tôi đến chợ là hai cây số.",
+      "en": "It's two kilometers from my house to the market.",
+      "explanation": "“It's ... from ... to” nêu khoảng cách giữa hai nơi."
+    },
+    {
+      "id": "a2-06-04-14",
+      "vi": "Từ chợ đến bưu điện còn bao xa?",
+      "en": "How much farther is it from the market to the post office?",
+      "explanation": "“How much farther” hỏi còn bao xa nữa."
+    },
+    {
+      "id": "a2-06-04-15",
+      "vi": "Đi thêm khoảng ba trăm mét.",
+      "en": "It's about another three hundred meters.",
+      "explanation": "“Another” nghĩa là thêm nữa; “meters” là mét."
+    },
+    {
+      "id": "a2-06-04-16",
+      "vi": "Nhà ga có gần trung tâm thành phố không?",
+      "en": "Is the station near the city center?",
+      "explanation": "“Near” hỏi vị trí có gần không."
+    },
+    {
+      "id": "a2-06-04-17",
+      "vi": "Không, nhà ga cách trung tâm gần năm cây số.",
+      "en": "No, the station is almost five kilometers from the center.",
+      "explanation": "“Almost five kilometers” là gần năm cây số."
+    },
+    {
+      "id": "a2-06-04-18",
+      "vi": "Vậy đi xe buýt có lẽ dễ hơn.",
+      "en": "Then taking the bus may be easier.",
+      "explanation": "“Then” nêu kết luận; “may be” chỉ khả năng."
+    },
+    {
+      "id": "a2-06-04-19",
+      "vi": "Hãy kiểm tra bản đồ để biết khoảng cách chính xác.",
+      "en": "Check the map for the exact distance.",
+      "explanation": "“Exact distance” là khoảng cách chính xác."
+    },
+    {
+      "id": "a2-06-04-20",
+      "vi": "Biển chỉ đường ghi còn hai cây số.",
+      "en": "The road sign says two kilometers to go.",
+      "explanation": "“Says” dùng với nội dung trên biển; “to go” là còn phải đi."
+    }
+  ]
+}

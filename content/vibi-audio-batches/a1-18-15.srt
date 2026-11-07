@@ -1,0 +1,84 @@
+1
+00:00:00,109 --> 00:00:01,800
+Hello, I'm looking for a hat.
+
+2
+00:00:01,997 --> 00:00:03,320
+What color hat would you like?
+
+3
+00:00:03,587 --> 00:00:04,680
+I'd like a green hat.
+
+4
+00:00:04,866 --> 00:00:05,960
+Here's a green hat.
+
+5
+00:00:06,109 --> 00:00:07,000
+Can I try it on?
+
+6
+00:00:07,242 --> 00:00:08,200
+The hat fits me.
+
+7
+00:00:08,387 --> 00:00:09,240
+How much is it?
+
+8
+00:00:09,379 --> 00:00:10,440
+It's eight dollars.
+
+9
+00:00:10,660 --> 00:00:11,720
+Do you have a cheaper hat?
+
+10
+00:00:11,928 --> 00:00:14,040
+Yes, that hat is six dollars.
+
+11
+00:00:14,327 --> 00:00:15,320
+I'll take the first hat.
+
+12
+00:00:15,613 --> 00:00:16,760
+Do you need anything else?
+
+13
+00:00:16,953 --> 00:00:18,760
+Yes, I need a bottle of water.
+
+14
+00:00:18,942 --> 00:00:20,680
+The total is ten dollars.
+
+15
+00:00:20,898 --> 00:00:21,880
+I'll pay in cash.
+
+16
+00:00:22,159 --> 00:00:23,000
+Here's your receipt.
+
+17
+00:00:23,162 --> 00:00:24,840
+Thank you for helping me choose a hat.
+
+18
+00:00:24,986 --> 00:00:25,960
+I'm happy to help.
+
+19
+00:00:26,118 --> 00:00:27,240
+This hat looks great.
+
+20
+00:00:27,422 --> 00:00:27,960
+Thanks.
+
+21
+00:00:28,114 --> 00:00:28,760
+See you again.
+

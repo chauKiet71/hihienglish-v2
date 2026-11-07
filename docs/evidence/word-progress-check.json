@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "full",
+    "transition": {
+      "duration": 320,
+      "intermediate": 0.382432,
+      "origin": "0px 3px"
+    },
+    "matched": {
+      "background": "rgb(237, 247, 239)",
+      "border": "rgb(34, 141, 104)"
+    },
+    "revealed": {
+      "background": "rgb(237, 247, 239)",
+      "border": "rgb(34, 141, 104)"
+    },
+    "characterFractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "wrongAndExtraCharacters": "passed",
+    "deletion": "passed",
+    "optionalPunctuation": "passed",
+    "revisitReset": "passed",
+    "pageErrors": []
+  },
+  {
+    "mode": "reduced",
+    "transition": {
+      "duration": 180,
+      "intermediate": 0.189069,
+      "origin": "0px 3px"
+    },
+    "matched": {
+      "background": "rgb(237, 247, 239)",
+      "border": "rgb(34, 141, 104)"
+    },
+    "revealed": {
+      "background": "rgb(237, 247, 239)",
+      "border": "rgb(34, 141, 104)"
+    },
+    "characterFractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "wrongAndExtraCharacters": "passed",
+    "deletion": "passed",
+    "optionalPunctuation": "passed",
+    "revisitReset": "passed",
+    "pageErrors": []
+  }
+]

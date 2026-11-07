@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-02",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 2,
+  "title": "Nói giờ bắt đầu ngày mới",
+  "sentences": [
+    {
+      "id": "a2-01-02-01",
+      "vi": "Ngày của bạn thường bắt đầu lúc mấy giờ?",
+      "en": "What time does your day usually begin?",
+      "explanation": "“What time” hỏi giờ; “does” đi với “your day” số ít."
+    },
+    {
+      "id": "a2-01-02-02",
+      "vi": "Tôi thức dậy lúc sáu giờ vào các ngày đi học.",
+      "en": "I wake up at six on school days.",
+      "explanation": "“On school days” chỉ những ngày có lịch học."
+    },
+    {
+      "id": "a2-01-02-03",
+      "vi": "Chuông báo thức của tôi reo lúc sáu giờ kém năm.",
+      "en": "My alarm goes off at five to six.",
+      "explanation": "“Goes off” dùng cho chuông báo thức reo; “five to six” là sáu giờ kém năm."
+    },
+    {
+      "id": "a2-01-02-04",
+      "vi": "Tôi tắt chuông báo thức ngay.",
+      "en": "I turn off my alarm right away.",
+      "explanation": "“Turn off” là tắt thiết bị; “right away” nghĩa là ngay lập tức."
+    },
+    {
+      "id": "a2-01-02-05",
+      "vi": "Tôi thường nằm thêm vài phút.",
+      "en": "I usually stay in bed for a few more minutes.",
+      "explanation": "“Stay in bed” là nằm trên giường; “a few more” là thêm vài phút."
+    },
+    {
+      "id": "a2-01-02-06",
+      "vi": "Sau đó tôi mở rèm cửa.",
+      "en": "Then I open the curtains.",
+      "explanation": "“Then” báo hành động tiếp theo; “curtains” là rèm cửa."
+    },
+    {
+      "id": "a2-01-02-07",
+      "vi": "Ánh nắng buổi sáng giúp tôi tỉnh táo.",
+      "en": "The morning sunlight helps me wake up.",
+      "explanation": "“Helps me wake up” diễn tả ánh sáng giúp tỉnh ngủ."
+    },
+    {
+      "id": "a2-01-02-08",
+      "vi": "Tôi rửa mặt trước khi thay quần áo.",
+      "en": "I wash my face before I get dressed.",
+      "explanation": "“Get dressed” là thay hoặc mặc quần áo; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-02-09",
+      "vi": "Tôi mất khoảng mười phút để chuẩn bị.",
+      "en": "It takes me about ten minutes to get ready.",
+      "explanation": "Mẫu “It takes me ... to” nói thời gian cần để làm việc gì."
+    },
+    {
+      "id": "a2-01-02-10",
+      "vi": "Bạn có tập thể dục vào buổi sáng không?",
+      "en": "Do you exercise in the morning?",
+      "explanation": "“Do you” mở câu hỏi thói quen; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a2-01-02-11",
+      "vi": "Tôi tập vài động tác giãn cơ sau khi thức dậy.",
+      "en": "I do a few stretches after I wake up.",
+      "explanation": "“Do stretches” nghĩa là tập giãn cơ; “after” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-02-12",
+      "vi": "Tôi không chạy bộ trước bữa sáng.",
+      "en": "I don't go running before breakfast.",
+      "explanation": "“Don't” phủ định thói quen; “go running” là chạy bộ."
+    },
+    {
+      "id": "a2-01-02-13",
+      "vi": "Mẹ tôi dậy sớm hơn tôi nửa tiếng.",
+      "en": "My mother gets up half an hour earlier than I do.",
+      "explanation": "“Earlier than” so sánh giờ dậy; “half an hour” là nửa tiếng."
+    },
+    {
+      "id": "a2-01-02-14",
+      "vi": "Bố tôi thường pha cà phê lúc sáu giờ.",
+      "en": "My father usually makes coffee at six.",
+      "explanation": "“Makes coffee” nghĩa là pha cà phê; “at six” chỉ giờ."
+    },
+    {
+      "id": "a2-01-02-15",
+      "vi": "Nhà bếp đã sáng đèn khi tôi bước vào.",
+      "en": "The kitchen light is already on when I walk in.",
+      "explanation": "“Already on” diễn tả đèn đã bật; “when” nêu thời điểm."
+    },
+    {
+      "id": "a2-01-02-16",
+      "vi": "Tôi ăn sáng lúc sáu giờ bốn mươi lăm.",
+      "en": "I have breakfast at six forty-five.",
+      "explanation": "“Have breakfast” là ăn sáng; giờ được đọc “six forty-five”."
+    },
+    {
+      "id": "a2-01-02-17",
+      "vi": "Tôi có đủ thời gian nếu dậy đúng giờ.",
+      "en": "I have enough time if I get up on time.",
+      "explanation": "“If” nêu điều kiện; “on time” là đúng giờ."
+    },
+    {
+      "id": "a2-01-02-18",
+      "vi": "Nếu ngủ quên, tôi phải chuẩn bị vội.",
+      "en": "If I oversleep, I have to get ready quickly.",
+      "explanation": "“Oversleep” là ngủ quên; “have to” diễn tả sự cần thiết."
+    },
+    {
+      "id": "a2-01-02-19",
+      "vi": "Tôi đặt báo thức sớm hơn vào sáng thứ Hai.",
+      "en": "I set my alarm earlier on Monday mornings.",
+      "explanation": "“Set my alarm” là đặt báo thức; “earlier” nghĩa là sớm hơn."
+    },
+    {
+      "id": "a2-01-02-20",
+      "vi": "Bắt đầu ngày mới đúng giờ giúp tôi bớt căng thẳng.",
+      "en": "Starting the day on time helps me feel less stressed.",
+      "explanation": "Cụm “Starting the day” làm chủ ngữ; “less stressed” là bớt căng thẳng."
+    }
+  ]
+}

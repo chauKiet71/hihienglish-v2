@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-06",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 6,
+  "title": "Hỏi giá áo quần",
+  "sentences": [
+    {
+      "id": "a1-09-06-01",
+      "vi": "Chiếc áo này giá bao nhiêu?",
+      "en": "How much is this shirt?",
+      "explanation": "“How much” hỏi giá; “this shirt” chỉ chiếc áo ở gần."
+    },
+    {
+      "id": "a1-09-06-02",
+      "vi": "Nó giá mười đô la.",
+      "en": "It's ten dollars.",
+      "explanation": "“It's” thay cho chiếc áo; số tiền đứng sau động từ “is”."
+    },
+    {
+      "id": "a1-09-06-03",
+      "vi": "Chiếc quần jean kia giá bao nhiêu?",
+      "en": "How much are those jeans?",
+      "explanation": "“Jeans” là danh từ số nhiều nên câu hỏi dùng “are”."
+    },
+    {
+      "id": "a1-09-06-04",
+      "vi": "Chúng giá hai mươi đô la.",
+      "en": "They're twenty dollars.",
+      "explanation": "“They're” thay cho chiếc quần jean được nhắc đến."
+    },
+    {
+      "id": "a1-09-06-05",
+      "vi": "Chiếc váy đỏ có đắt không?",
+      "en": "Is the red dress expensive?",
+      "explanation": "Đảo “is” lên trước chủ ngữ để hỏi; “expensive” là đắt."
+    },
+    {
+      "id": "a1-09-06-06",
+      "vi": "Không, nó khá rẻ.",
+      "en": "No, it's quite cheap.",
+      "explanation": "“Quite” chỉ mức độ; “cheap” nghĩa là rẻ."
+    },
+    {
+      "id": "a1-09-06-07",
+      "vi": "Bạn có biết giá chiếc áo khoác này không?",
+      "en": "Do you know the price of this jacket?",
+      "explanation": "“The price of” chỉ giá của món đồ; “do you know” hỏi người nghe có biết không."
+    },
+    {
+      "id": "a1-09-06-08",
+      "vi": "Để tôi xem nhãn giá.",
+      "en": "Let me check the price tag.",
+      "explanation": "“Let me” mở đầu lời xin tự làm; “price tag” là nhãn giá."
+    },
+    {
+      "id": "a1-09-06-09",
+      "vi": "Nhãn giá ghi ba mươi đô la.",
+      "en": "The price tag says thirty dollars.",
+      "explanation": "“Says” dùng khi nói nội dung ghi trên nhãn."
+    },
+    {
+      "id": "a1-09-06-10",
+      "vi": "Đôi giày này giá bao nhiêu?",
+      "en": "How much are these shoes?",
+      "explanation": "“Shoes” số nhiều nên dùng “these” và “are”."
+    },
+    {
+      "id": "a1-09-06-11",
+      "vi": "Đôi giày đang được giảm giá.",
+      "en": "The shoes are on sale.",
+      "explanation": "“On sale” nghĩa là đang được bán với giá giảm."
+    },
+    {
+      "id": "a1-09-06-12",
+      "vi": "Giá mới là mười lăm đô la.",
+      "en": "The new price is fifteen dollars.",
+      "explanation": "“The new price” là giá sau khi thay đổi; dùng “is” vì “price” số ít."
+    },
+    {
+      "id": "a1-09-06-13",
+      "vi": "Chiếc áo len này có rẻ hơn không?",
+      "en": "Is this sweater cheaper?",
+      "explanation": "“Cheaper” là dạng so sánh hơn của “cheap”."
+    },
+    {
+      "id": "a1-09-06-14",
+      "vi": "Có, nó rẻ hơn chiếc áo kia.",
+      "en": "Yes, it's cheaper than that one.",
+      "explanation": "“Than” theo sau tính từ so sánh; “that one” thay cho chiếc áo kia."
+    },
+    {
+      "id": "a1-09-06-15",
+      "vi": "Tôi chỉ có mười đô la.",
+      "en": "I only have ten dollars.",
+      "explanation": "“Only” nhấn mạnh số tiền ít; “have” nghĩa là có."
+    },
+    {
+      "id": "a1-09-06-16",
+      "vi": "Bạn có chiếc mũ nào giá dưới mười đô la không?",
+      "en": "Do you have a hat for under ten dollars?",
+      "explanation": "“For under ten dollars” chỉ mức giá thấp hơn mười đô la."
+    },
+    {
+      "id": "a1-09-06-17",
+      "vi": "Chiếc mũ xanh giá tám đô la.",
+      "en": "The blue hat is eight dollars.",
+      "explanation": "Màu “blue” đứng trước “hat”; “is” nối món đồ với giá."
+    },
+    {
+      "id": "a1-09-06-18",
+      "vi": "Tôi sẽ lấy chiếc mũ đó.",
+      "en": "I'll take that hat.",
+      "explanation": "“I'll take” dùng khi quyết định mua hàng."
+    },
+    {
+      "id": "a1-09-06-19",
+      "vi": "Tôi có thể trả bằng thẻ không?",
+      "en": "Can I pay by card?",
+      "explanation": "“Can I” hỏi khả năng hoặc xin phép; “pay by card” là trả bằng thẻ."
+    },
+    {
+      "id": "a1-09-06-20",
+      "vi": "Được, tổng cộng là tám đô la.",
+      "en": "Yes, the total is eight dollars.",
+      "explanation": "“The total” là tổng số tiền phải trả."
+    }
+  ]
+}

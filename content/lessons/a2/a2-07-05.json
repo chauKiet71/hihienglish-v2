@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-05",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 5,
+  "title": "Hỏi giờ khởi hành",
+  "sentences": [
+    {
+      "id": "a2-07-05-01",
+      "vi": "Chuyến tàu tiếp theo khởi hành lúc mấy giờ?",
+      "en": "What time does the next train leave?",
+      "explanation": "“What time” hỏi giờ; “does ... leave” hỏi lịch khởi hành."
+    },
+    {
+      "id": "a2-07-05-02",
+      "vi": "Chuyến tiếp theo rời ga lúc chín giờ hai mươi.",
+      "en": "The next train leaves at nine twenty.",
+      "explanation": "“Leaves” diễn tả lịch cố định; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-07-05-03",
+      "vi": "Hiện giờ là mấy giờ?",
+      "en": "What time is it now?",
+      "explanation": "“Now” hỏi giờ hiện tại."
+    },
+    {
+      "id": "a2-07-05-04",
+      "vi": "Mới chín giờ kém mười thôi.",
+      "en": "It's only ten to nine.",
+      "explanation": "“Ten to nine” là chín giờ kém mười; “only” là mới."
+    },
+    {
+      "id": "a2-07-05-05",
+      "vi": "Vậy tôi còn ba mươi phút.",
+      "en": "So I have thirty minutes left.",
+      "explanation": "“So” nêu kết quả; “left” ở đây là còn lại."
+    },
+    {
+      "id": "a2-07-05-06",
+      "vi": "Tàu có khởi hành đúng giờ không?",
+      "en": "Does the train usually leave on time?",
+      "explanation": "“On time” là đúng giờ; “usually” hỏi thói quen."
+    },
+    {
+      "id": "a2-07-05-07",
+      "vi": "Theo bảng điện tử, chuyến này chưa bị chậm.",
+      "en": "According to the display, this train isn't delayed.",
+      "explanation": "“According to” nêu nguồn; “delayed” là bị chậm."
+    },
+    {
+      "id": "a2-07-05-08",
+      "vi": "Xe buýt đến sân bay chạy lúc mấy giờ?",
+      "en": "When does the airport bus depart?",
+      "explanation": "“When” hỏi giờ; “depart” là khởi hành."
+    },
+    {
+      "id": "a2-07-05-09",
+      "vi": "Nó chạy lúc sáu giờ và sáu giờ ba mươi.",
+      "en": "It leaves at six and six thirty.",
+      "explanation": "“Leaves at” nêu hai giờ khởi hành."
+    },
+    {
+      "id": "a2-07-05-10",
+      "vi": "Chuyến sáu giờ còn kịp không?",
+      "en": "Can I still catch the six o'clock bus?",
+      "explanation": "“Catch the bus” nghĩa là kịp chuyến xe."
+    },
+    {
+      "id": "a2-07-05-11",
+      "vi": "Không, xe vừa rời bến.",
+      "en": "No, it just left.",
+      "explanation": "“Just left” là vừa rời đi."
+    },
+    {
+      "id": "a2-07-05-12",
+      "vi": "Vậy tôi sẽ đợi chuyến sáu giờ ba mươi.",
+      "en": "Then I'll wait for the six thirty bus.",
+      "explanation": "“Wait for” là đợi; “then” nêu lựa chọn tiếp."
+    },
+    {
+      "id": "a2-07-05-13",
+      "vi": "Chuyến xe cuối cùng khởi hành lúc nào?",
+      "en": "When does the last bus leave?",
+      "explanation": "“Last bus” là chuyến cuối; “leave” là khởi hành."
+    },
+    {
+      "id": "a2-07-05-14",
+      "vi": "Chuyến cuối rời bến lúc mười giờ tối.",
+      "en": "The last bus leaves at ten at night.",
+      "explanation": "“At ten at night” là lúc mười giờ tối."
+    },
+    {
+      "id": "a2-07-05-15",
+      "vi": "Tôi nên có mặt trước giờ đi bao lâu?",
+      "en": "How early should I arrive before departure?",
+      "explanation": "“How early” hỏi cần đến sớm bao lâu."
+    },
+    {
+      "id": "a2-07-05-16",
+      "vi": "Hãy đến trước ít nhất mười phút.",
+      "en": "Arrive at least ten minutes early.",
+      "explanation": "“At least” nghĩa là ít nhất; “early” là sớm."
+    },
+    {
+      "id": "a2-07-05-17",
+      "vi": "Tôi sẽ đặt báo thức để không lỡ chuyến.",
+      "en": "I'll set an alarm so I don't miss the bus.",
+      "explanation": "“So” nêu mục đích; “miss the bus” là lỡ xe."
+    },
+    {
+      "id": "a2-07-05-18",
+      "vi": "Giờ khởi hành có ghi trên vé không?",
+      "en": "Is the departure time printed on the ticket?",
+      "explanation": "“Is ... printed” là được in; “departure time” là giờ đi."
+    },
+    {
+      "id": "a2-07-05-19",
+      "vi": "Có, nó ở góc trên bên phải.",
+      "en": "Yes, it's in the top right corner.",
+      "explanation": "“Top right corner” là góc trên bên phải."
+    },
+    {
+      "id": "a2-07-05-20",
+      "vi": "Tôi sẽ kiểm tra lại bảng giờ trước khi lên xe.",
+      "en": "I'll check the timetable again before boarding.",
+      "explanation": "“Timetable” là bảng giờ; “before boarding” là trước khi lên xe."
+    }
+  ]
+}

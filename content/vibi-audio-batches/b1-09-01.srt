@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:03,320
+I review last month's expenses to see where my money went.
+
+2
+00:00:03,650 --> 00:00:07,400
+First, I divide them into fixed and variable expenses.
+
+3
+00:00:07,746 --> 00:00:11,320
+Rent is a fixed expense because I pay the same amount each month.
+
+4
+00:00:11,570 --> 00:00:16,360
+My electricity bill changes with how much electricity I use, so I put it in the other group.
+
+5
+00:00:16,710 --> 00:00:19,720
+I also separate essential expenses from optional ones.
+
+6
+00:00:20,008 --> 00:00:23,240
+Basic groceries belong in the essential category on my list.
+
+7
+00:00:23,448 --> 00:00:26,200
+A restaurant meal is an expense I can reconsider.
+
+8
+00:00:26,348 --> 00:00:29,640
+Both expenses involve food, but they meet different needs.
+
+9
+00:00:29,822 --> 00:00:32,680
+My bus fare to work is a regular transport expense.
+
+10
+00:00:32,876 --> 00:00:38,280
+A taxi ride on a rainy day is also a transport expense, but it does not happen every day.
+
+11
+00:00:38,589 --> 00:00:41,880
+I make a separate category for medicine and medical appointments.
+
+12
+00:00:42,165 --> 00:00:45,960
+These costs do not occur every month, but I still need to record them.
+
+13
+00:00:46,166 --> 00:00:49,160
+Birthday gifts for friends go under the gifts category.
+
+14
+00:00:49,437 --> 00:00:54,680
+I do not combine gifts with everyday items because I want to see each category clearly.
+
+15
+00:00:54,804 --> 00:00:58,280
+I record a transfer to my savings account separately from purchases.
+
+16
+00:00:58,535 --> 00:01:03,000
+That way, I do not confuse money set aside with money spent on things.
+
+17
+00:01:03,194 --> 00:01:07,080
+If an expense is hard to classify, I add a short note beside it.
+
+18
+00:01:07,344 --> 00:01:11,560
+For example, a book could be a study resource or something I read for pleasure.
+
+19
+00:01:12,002 --> 00:01:17,480
+At the end of the month, I add up the expenses in each category to see which one I spend the most on.
+
+20
+00:01:17,768 --> 00:01:21,560
+Categorizing expenses helps me see my spending habits more clearly.
+

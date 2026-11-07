@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-04",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 4,
+  "title": "Kể hoạt động đã làm",
+  "sentences": [
+    {
+      "id": "a2-05-04-01",
+      "vi": "Trong kỳ nghỉ, gia đình tôi đến một hòn đảo nhỏ.",
+      "en": "During our holiday, my family visited a small island.",
+      "explanation": "“Visited” là đã đến thăm; “island” là hòn đảo."
+    },
+    {
+      "id": "a2-05-04-02",
+      "vi": "Buổi sáng đầu tiên, chúng tôi đi dạo dọc bãi biển.",
+      "en": "On the first morning, we walked along the beach.",
+      "explanation": "“Along” nghĩa là dọc theo; “walked” là đã đi bộ."
+    },
+    {
+      "id": "a2-05-04-03",
+      "vi": "Tôi nhặt vài vỏ sò gần mép nước.",
+      "en": "I picked up a few shells near the water.",
+      "explanation": "“Picked up” là nhặt lên; “near” là gần."
+    },
+    {
+      "id": "a2-05-04-04",
+      "vi": "Sau đó tôi chụp ảnh với em gái.",
+      "en": "Then I took photos with my younger sister.",
+      "explanation": "“Then” nối việc tiếp theo; “took photos” là chụp ảnh."
+    },
+    {
+      "id": "a2-05-04-05",
+      "vi": "Chúng tôi bơi ở chỗ nước nông.",
+      "en": "We swam in shallow water.",
+      "explanation": "“Swam” là quá khứ của “swim”; “shallow” là nông."
+    },
+    {
+      "id": "a2-05-04-06",
+      "vi": "Bố tôi ngồi đọc sách dưới bóng cây.",
+      "en": "My father sat under a tree and read a book.",
+      "explanation": "“Sat” là đã ngồi; “under a tree” là dưới cây."
+    },
+    {
+      "id": "a2-05-04-07",
+      "vi": "Buổi chiều, cả nhà đi thuyền quanh đảo.",
+      "en": "In the afternoon, we took a boat around the island.",
+      "explanation": "“Took a boat” là đi thuyền; “around” là quanh."
+    },
+    {
+      "id": "a2-05-04-08",
+      "vi": "Tôi thấy nhiều con chim bay trên biển.",
+      "en": "I saw many birds flying over the sea.",
+      "explanation": "“Saw” là đã thấy; “flying over” là bay phía trên."
+    },
+    {
+      "id": "a2-05-04-09",
+      "vi": "Người hướng dẫn trên thuyền kể về một ngọn hải đăng.",
+      "en": "Our guide on the boat told us about a lighthouse.",
+      "explanation": "“Told us about” là kể cho chúng tôi về; “guide” là người hướng dẫn."
+    },
+    {
+      "id": "a2-05-04-10",
+      "vi": "Chúng tôi dừng lại để nhìn ngọn hải đăng.",
+      "en": "We stopped to look at the lighthouse.",
+      "explanation": "“To look” nêu mục đích dừng lại."
+    },
+    {
+      "id": "a2-05-04-11",
+      "vi": "Ngày thứ hai, chúng tôi thuê xe đạp.",
+      "en": "On the second day, we rented bicycles.",
+      "explanation": "“Rented” là đã thuê; “on the second day” chỉ ngày."
+    },
+    {
+      "id": "a2-05-04-12",
+      "vi": "Con đường ven biển khá bằng phẳng.",
+      "en": "The road by the sea was quite flat.",
+      "explanation": "“Quite flat” nghĩa là khá bằng phẳng."
+    },
+    {
+      "id": "a2-05-04-13",
+      "vi": "Tôi đạp xe chậm để ngắm cảnh.",
+      "en": "I cycled slowly to enjoy the view.",
+      "explanation": "“To enjoy” nêu mục đích; “slowly” là chậm."
+    },
+    {
+      "id": "a2-05-04-14",
+      "vi": "Chúng tôi nghỉ ở một quán nhỏ.",
+      "en": "We took a break at a small café.",
+      "explanation": "“Took a break” là nghỉ; “at” chỉ nơi."
+    },
+    {
+      "id": "a2-05-04-15",
+      "vi": "Tôi uống nước dừa lạnh.",
+      "en": "I drank cold coconut water.",
+      "explanation": "“Drank” là quá khứ của “drink”; “coconut water” là nước dừa."
+    },
+    {
+      "id": "a2-05-04-16",
+      "vi": "Buổi tối, chúng tôi xem mặt trời lặn.",
+      "en": "In the evening, we watched the sunset.",
+      "explanation": "“Watched” là đã ngắm; “sunset” là hoàng hôn."
+    },
+    {
+      "id": "a2-05-04-17",
+      "vi": "Em gái tôi vẽ lại cảnh đó trong sổ.",
+      "en": "My younger sister drew the scene in her notebook.",
+      "explanation": "“Drew” là quá khứ của “draw”; “scene” là cảnh."
+    },
+    {
+      "id": "a2-05-04-18",
+      "vi": "Tôi viết vài dòng về chuyến đi.",
+      "en": "I wrote a few lines about the trip.",
+      "explanation": "“Wrote” là quá khứ của “write”; “a few lines” là vài dòng."
+    },
+    {
+      "id": "a2-05-04-19",
+      "vi": "Chuyến đi cho tôi nhiều kỷ niệm vui.",
+      "en": "The trip gave me many happy memories.",
+      "explanation": "“Gave me” nghĩa là mang lại cho tôi; “memories” là kỷ niệm."
+    },
+    {
+      "id": "a2-05-04-20",
+      "vi": "Tôi muốn trở lại hòn đảo vào một mùa hè khác.",
+      "en": "I'd like to return to the island another summer.",
+      "explanation": "“Return to” là quay lại; “another summer” là mùa hè khác."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-03",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 3,
+  "title": "Nói muốn mua gì",
+  "sentences": [
+    {
+      "id": "a1-18-03-01",
+      "vi": "Tôi muốn mua một quyển vở.",
+      "en": "I want to buy a notebook.",
+      "explanation": "“Want to buy” diễn tả món định mua; “a notebook” là một cuốn vở."
+    },
+    {
+      "id": "a1-18-03-02",
+      "vi": "Tôi cần một chiếc bút màu xanh.",
+      "en": "I need a blue pen.",
+      "explanation": "“Need” chỉ nhu cầu; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-18-03-03",
+      "vi": "Tôi đang tìm một chiếc cặp mới.",
+      "en": "I'm looking for a new schoolbag.",
+      "explanation": "“Looking for” nghĩa là đang tìm; “new” tả chiếc cặp."
+    },
+    {
+      "id": "a1-18-03-04",
+      "vi": "Bạn muốn mua gì hôm nay?",
+      "en": "What would you like to buy today?",
+      "explanation": "“Would you like to buy” hỏi ý muốn lịch sự."
+    },
+    {
+      "id": "a1-18-03-05",
+      "vi": "Tôi muốn mua hai quả táo.",
+      "en": "I'd like to buy two apples.",
+      "explanation": "“Two” đi với “apples” số nhiều; “I'd like” lịch sự."
+    },
+    {
+      "id": "a1-18-03-06",
+      "vi": "Tôi cũng muốn một chai nước.",
+      "en": "I'd also like a bottle of water.",
+      "explanation": "“Also” bổ sung món đồ; “a bottle of” chỉ một chai."
+    },
+    {
+      "id": "a1-18-03-07",
+      "vi": "Mẹ tôi muốn mua rau ở chợ.",
+      "en": "My mother wants to buy vegetables at the market.",
+      "explanation": "“Wants” đi với chủ ngữ số ít; “at the market” chỉ nơi."
+    },
+    {
+      "id": "a1-18-03-08",
+      "vi": "Bố tôi muốn mua một tờ báo.",
+      "en": "My father wants to buy a newspaper.",
+      "explanation": "“A newspaper” là một tờ báo; “wants to buy” là muốn mua."
+    },
+    {
+      "id": "a1-18-03-09",
+      "vi": "Em trai tôi muốn mua một quả bóng.",
+      "en": "My younger brother wants to buy a ball.",
+      "explanation": "“A ball” là một quả bóng; “wants” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-18-03-10",
+      "vi": "Tôi muốn mua quà cho em ấy.",
+      "en": "I want to buy a gift for him.",
+      "explanation": "“For him” chỉ người nhận quà."
+    },
+    {
+      "id": "a1-18-03-11",
+      "vi": "Tôi định mua một cuốn sách.",
+      "en": "I'm going to buy a book.",
+      "explanation": "“Be going to” diễn tả dự định mua."
+    },
+    {
+      "id": "a1-18-03-12",
+      "vi": "Cuốn sách đó ở trên kệ.",
+      "en": "That book is on the shelf.",
+      "explanation": "“That” chỉ cuốn sách cụ thể; “on” chỉ trên kệ."
+    },
+    {
+      "id": "a1-18-03-13",
+      "vi": "Tôi muốn mua chiếc áo màu trắng này.",
+      "en": "I want to buy this white shirt.",
+      "explanation": "“This white shirt” chỉ áo cụ thể ở gần."
+    },
+    {
+      "id": "a1-18-03-14",
+      "vi": "Tôi có thể thử nó không?",
+      "en": "Can I try it on?",
+      "explanation": "“Try it on” là mặc thử; “it” nằm giữa “try” và “on”."
+    },
+    {
+      "id": "a1-18-03-15",
+      "vi": "Tôi không muốn mua chiếc áo quá chật.",
+      "en": "I don't want to buy a shirt that's too tight.",
+      "explanation": "“Too tight” là quá chật; “don't want to” phủ định mong muốn."
+    },
+    {
+      "id": "a1-18-03-16",
+      "vi": "Chị tôi muốn mua hoa cho mẹ.",
+      "en": "My older sister wants to buy flowers for our mother.",
+      "explanation": "“For our mother” chỉ người nhận hoa."
+    },
+    {
+      "id": "a1-18-03-17",
+      "vi": "Chúng tôi muốn mua một chiếc bánh sinh nhật.",
+      "en": "We want to buy a birthday cake.",
+      "explanation": "“Birthday cake” là bánh sinh nhật; “want to buy” là muốn mua."
+    },
+    {
+      "id": "a1-18-03-18",
+      "vi": "Tôi chỉ cần mua một món nữa.",
+      "en": "I only need to buy one more thing.",
+      "explanation": "“One more thing” là thêm một món; “only” nhấn mạnh giới hạn."
+    },
+    {
+      "id": "a1-18-03-19",
+      "vi": "Hôm nay tôi không mua đồ chơi.",
+      "en": "I'm not buying toys today.",
+      "explanation": "“Am not buying” diễn tả quyết định không mua lúc này."
+    },
+    {
+      "id": "a1-18-03-20",
+      "vi": "Tôi đã tìm được mọi thứ cần mua.",
+      "en": "I've found everything I need to buy.",
+      "explanation": "“I've found” nói đã tìm thấy; “everything” là mọi thứ."
+    }
+  ]
+}

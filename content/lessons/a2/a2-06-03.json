@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-03",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 3,
+  "title": "Dùng mốc đường phố",
+  "sentences": [
+    {
+      "id": "a2-06-03-01",
+      "vi": "Hãy dùng các tòa nhà làm mốc khi chỉ đường.",
+      "en": "Use the buildings as landmarks when giving directions.",
+      "explanation": "“Landmarks” là các mốc dễ nhận biết; “giving directions” là chỉ đường."
+    },
+    {
+      "id": "a2-06-03-02",
+      "vi": "Hiệu thuốc nằm cạnh ngân hàng.",
+      "en": "The pharmacy is next to the bank.",
+      "explanation": "“Next to” nghĩa là sát bên."
+    },
+    {
+      "id": "a2-06-03-03",
+      "vi": "Rạp chiếu phim ở đối diện siêu thị.",
+      "en": "The cinema is opposite the supermarket.",
+      "explanation": "“Opposite” nghĩa là đối diện qua đường."
+    },
+    {
+      "id": "a2-06-03-04",
+      "vi": "Bưu điện nằm giữa quán cà phê và cửa hàng sách.",
+      "en": "The post office is between the café and the bookshop.",
+      "explanation": "“Between” chỉ vị trí ở giữa hai nơi."
+    },
+    {
+      "id": "a2-06-03-05",
+      "vi": "Bạn sẽ thấy một cây cầu nhỏ trước công viên.",
+      "en": "You'll see a small bridge before the park.",
+      "explanation": "“Before the park” nghĩa là trước khi đến công viên."
+    },
+    {
+      "id": "a2-06-03-06",
+      "vi": "Hãy rẽ trái ngay sau cây cầu.",
+      "en": "Turn left just after the bridge.",
+      "explanation": "“Just after” xác định chỗ rẽ ngay sau mốc."
+    },
+    {
+      "id": "a2-06-03-07",
+      "vi": "Trường học có cổng màu xanh.",
+      "en": "The school has a blue gate.",
+      "explanation": "“Has” nêu đặc điểm; “blue gate” là cổng xanh."
+    },
+    {
+      "id": "a2-06-03-08",
+      "vi": "Cổng đó dễ nhận ra từ xa.",
+      "en": "That gate is easy to spot from far away.",
+      "explanation": "“Easy to spot” nghĩa là dễ nhận ra."
+    },
+    {
+      "id": "a2-06-03-09",
+      "vi": "Đi qua trạm xe buýt rồi tiếp tục đi thẳng.",
+      "en": "Go past the bus stop and keep going straight.",
+      "explanation": "“Go past” là đi qua; “keep going straight” là tiếp tục thẳng."
+    },
+    {
+      "id": "a2-06-03-10",
+      "vi": "Thư viện là tòa nhà thứ hai bên phải.",
+      "en": "The library is the second building on the right.",
+      "explanation": "“Second building” là tòa nhà thứ hai; “on the right” chỉ bên phải."
+    },
+    {
+      "id": "a2-06-03-11",
+      "vi": "Nếu thấy bệnh viện, bạn đã đi quá xa.",
+      "en": "If you see the hospital, you've gone too far.",
+      "explanation": "“If” nêu dấu hiệu; “too far” là quá xa."
+    },
+    {
+      "id": "a2-06-03-12",
+      "vi": "Hãy quay lại ngã tư có đèn giao thông.",
+      "en": "Go back to the intersection with traffic lights.",
+      "explanation": "“Go back to” là quay lại; “with” nêu đặc điểm ngã tư."
+    },
+    {
+      "id": "a2-06-03-13",
+      "vi": "Ở góc đường có một tiệm bánh nhỏ.",
+      "en": "There's a small bakery on the corner.",
+      "explanation": "“There is” chỉ sự tồn tại; “on the corner” là góc đường."
+    },
+    {
+      "id": "a2-06-03-14",
+      "vi": "Rẽ phải tại tiệm bánh.",
+      "en": "Turn right at the bakery.",
+      "explanation": "“At the bakery” lấy tiệm bánh làm mốc rẽ."
+    },
+    {
+      "id": "a2-06-03-15",
+      "vi": "Đường vào bảo tàng nằm sau hàng cây.",
+      "en": "The path to the museum is behind the row of trees.",
+      "explanation": "“Behind” nghĩa là phía sau; “row of trees” là hàng cây."
+    },
+    {
+      "id": "a2-06-03-16",
+      "vi": "Bạn có thể thấy một bức tượng ở lối vào.",
+      "en": "You can see a statue at the entrance.",
+      "explanation": "“Statue” là bức tượng; “at the entrance” là ở lối vào."
+    },
+    {
+      "id": "a2-06-03-17",
+      "vi": "Lối đi bộ bắt đầu cạnh bức tượng.",
+      "en": "The walking path starts beside the statue.",
+      "explanation": "“Beside” là cạnh; “starts” chỉ điểm bắt đầu."
+    },
+    {
+      "id": "a2-06-03-18",
+      "vi": "Hãy theo các biển chỉ dẫn màu vàng.",
+      "en": "Follow the yellow signs.",
+      "explanation": "“Follow” là đi theo; “signs” là biển chỉ dẫn."
+    },
+    {
+      "id": "a2-06-03-19",
+      "vi": "Biển cuối cùng chỉ về phía nhà ga.",
+      "en": "The last sign points toward the train station.",
+      "explanation": "“Points toward” nghĩa là chỉ hướng đến."
+    },
+    {
+      "id": "a2-06-03-20",
+      "vi": "Khi thấy nhà ga, bạn đã gần đến nơi.",
+      "en": "When you see the station, you're almost there.",
+      "explanation": "“Almost there” nghĩa là sắp đến nơi."
+    }
+  ]
+}

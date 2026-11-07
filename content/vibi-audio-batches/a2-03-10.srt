@@ -1,0 +1,80 @@
+1
+00:00:00,082 --> 00:00:02,360
+I'm going to spend this weekend with my family.
+
+2
+00:00:02,618 --> 00:00:05,640
+On Saturday morning, we're going to the farmers' market.
+
+3
+00:00:05,923 --> 00:00:08,200
+My mother wants to buy fresh vegetables.
+
+4
+00:00:08,456 --> 00:00:09,720
+I'll choose fruit for lunch.
+
+5
+00:00:10,041 --> 00:00:12,040
+After that, we'll go home and cook.
+
+6
+00:00:12,429 --> 00:00:15,480
+In the afternoon, I plan to meet a friend at the library.
+
+7
+00:00:15,760 --> 00:00:17,800
+We need to prepare for our presentation.
+
+8
+00:00:18,028 --> 00:00:19,160
+I'll bring my laptop.
+
+9
+00:00:19,366 --> 00:00:21,080
+We'll work until about four o'clock.
+
+10
+00:00:21,217 --> 00:00:24,120
+On Saturday evening, I'd like to watch a movie at home.
+
+11
+00:00:24,461 --> 00:00:27,640
+I'll ask my younger sister which movie she wants to watch.
+
+12
+00:00:28,006 --> 00:00:31,560
+On Sunday, the whole family plans to visit my grandparents.
+
+13
+00:00:31,851 --> 00:00:33,960
+They live an hour's drive from my house.
+
+14
+00:00:34,262 --> 00:00:35,720
+We'll leave after breakfast.
+
+15
+00:00:36,031 --> 00:00:38,360
+I want to bring my grandmother some new photos.
+
+16
+00:00:38,720 --> 00:00:41,320
+My grandfather often tells stories when we visit.
+
+17
+00:00:41,573 --> 00:00:43,320
+We'll have lunch with my grandparents.
+
+18
+00:00:43,428 --> 00:00:45,960
+I need to get home before evening to prepare for school.
+
+19
+00:00:46,217 --> 00:00:48,600
+On Sunday evening, I'll check my schoolbag.
+
+20
+00:00:48,882 --> 00:00:51,160
+I hope to have a fun and useful weekend.
+

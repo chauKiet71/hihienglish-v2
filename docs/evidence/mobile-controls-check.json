@@ -1,0 +1,500 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 25,
+          "y": 706.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 112,
+          "y": 706.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 199,
+          "y": 706.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 25,
+          "y": 756.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 112,
+          "y": 756.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 199,
+          "y": 756.3125,
+          "width": 81,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 25,
+          "y": 706.3125,
+          "width": 94.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 125.328125,
+          "y": 706.3125,
+          "width": 94.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 225.65625,
+          "y": 706.3125,
+          "width": 94.34375,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 25,
+          "y": 756.3125,
+          "width": 94.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 125.328125,
+          "y": 756.3125,
+          "width": 94.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 225.65625,
+          "y": 756.3125,
+          "width": 94.34375,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 25,
+          "y": 706.3125,
+          "width": 104.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 135.328125,
+          "y": 706.3125,
+          "width": 104.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 245.65625,
+          "y": 706.3125,
+          "width": 104.34375,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 25,
+          "y": 756.3125,
+          "width": 104.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 135.328125,
+          "y": 756.3125,
+          "width": 104.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 245.65625,
+          "y": 756.3125,
+          "width": 104.34375,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 25,
+          "y": 706.3125,
+          "width": 117.65625,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 148.65625,
+          "y": 706.3125,
+          "width": 117.671875,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 272.328125,
+          "y": 706.3125,
+          "width": 117.65625,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 25,
+          "y": 756.3125,
+          "width": 117.65625,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 148.65625,
+          "y": 756.3125,
+          "width": 117.671875,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 272.328125,
+          "y": 756.3125,
+          "width": 117.65625,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 600,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 25,
+          "y": 700.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 205.328125,
+          "y": 700.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 385.65625,
+          "y": 700.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 25,
+          "y": 750.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 205.328125,
+          "y": 750.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 385.65625,
+          "y": 750.875,
+          "width": 174.328125,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "rows": 2,
+      "geometry": [
+        {
+          "text": "Trước",
+          "x": 38,
+          "y": 694.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe",
+          "x": 263,
+          "y": 694.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 488,
+          "y": 694.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 38,
+          "y": 744.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 263,
+          "y": 744.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        },
+        {
+          "text": "Tiếp",
+          "x": 488,
+          "y": 744.734375,
+          "width": 219,
+          "height": 44,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 761,
+      "rows": 1,
+      "geometry": [
+        {
+          "text": "Câu trước",
+          "x": 38,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe lại",
+          "x": 194,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 350,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 506,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 662,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Câu tiếp theo",
+          "x": 818,
+          "y": 694.734375,
+          "width": 144,
+          "height": 46,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "rows": 1,
+      "geometry": [
+        {
+          "text": "Câu trước",
+          "x": 38,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe lại",
+          "x": 195.5,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 353,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 510.5,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 668,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Câu tiếp theo",
+          "x": 825.5,
+          "y": 862.5,
+          "width": 145.5,
+          "height": 46,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "rows": 1,
+      "geometry": [
+        {
+          "text": "Câu trước",
+          "x": 74.796875,
+          "y": 862.5,
+          "width": 202.5625,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe lại",
+          "x": 289.359375,
+          "y": 862.5,
+          "width": 202.5625,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Nghe chậm",
+          "x": 503.921875,
+          "y": 862.5,
+          "width": 202.5625,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Đáp án",
+          "x": 718.484375,
+          "y": 862.5,
+          "width": 202.578125,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Lưu",
+          "x": 933.0625,
+          "y": 862.5,
+          "width": 202.5625,
+          "height": 46,
+          "overflow": false
+        },
+        {
+          "text": "Câu tiếp theo",
+          "x": 1147.625,
+          "y": 862.5,
+          "width": 202.5625,
+          "height": 46,
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "keyboardOrder": "passed",
+  "soundRates": [
+    0.8999999761581421,
+    0.6499999761581421
+  ],
+  "speechInvocation": "mocked browser API",
+  "saveRevealAndNavigation": "passed",
+  "resizeKeepsDraftAndState": "passed",
+  "lastSentenceLabel": "passed",
+  "pageErrors": []
+}

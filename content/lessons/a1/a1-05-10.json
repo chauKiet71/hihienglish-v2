@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-10",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 10,
+  "title": "Viết lời nhắn cho bạn",
+  "sentences": [
+    {
+      "id": "a1-05-10-01",
+      "vi": "Chào Mai, bạn khỏe không?",
+      "en": "Hi Mai, how are you?",
+      "explanation": "“Hi” là lời chào thân mật; “how are you?” hỏi thăm bạn."
+    },
+    {
+      "id": "a1-05-10-02",
+      "vi": "Hôm nay bạn có rảnh không?",
+      "en": "Are you free today?",
+      "explanation": "Câu hỏi với “be” đặt “are” trước “you”; “today” chỉ hôm nay."
+    },
+    {
+      "id": "a1-05-10-03",
+      "vi": "Mình muốn gặp bạn sau giờ học.",
+      "en": "I'd like to see you after school.",
+      "explanation": "“I'd like to” diễn tả mong muốn lịch sự; “after school” là sau giờ học."
+    },
+    {
+      "id": "a1-05-10-04",
+      "vi": "Chúng ta đi thư viện nhé.",
+      "en": "Let's go to the library.",
+      "explanation": "“Let's + động từ nguyên mẫu” là lời đề nghị cùng đi."
+    },
+    {
+      "id": "a1-05-10-05",
+      "vi": "Mình sẽ đợi bạn ở cổng trường.",
+      "en": "I'll wait for you at the school gate.",
+      "explanation": "“I'll” là “I will”; “wait for” nghĩa là đợi ai."
+    },
+    {
+      "id": "a1-05-10-06",
+      "vi": "Mình đến lúc bốn giờ.",
+      "en": "I'll be there at four o'clock.",
+      "explanation": "“I'll be there” nói sẽ có mặt; “at” dùng với giờ."
+    },
+    {
+      "id": "a1-05-10-07",
+      "vi": "Nếu bạn bận, hãy nhắn cho mình.",
+      "en": "If you're busy, text me.",
+      "explanation": "“If” nêu điều kiện; “text me” là câu mệnh lệnh nhắn tin cho tôi."
+    },
+    {
+      "id": "a1-05-10-08",
+      "vi": "Mình có một quyển sách cho bạn.",
+      "en": "I have a book for you.",
+      "explanation": "“A book” là một quyển sách; “for you” chỉ người nhận."
+    },
+    {
+      "id": "a1-05-10-09",
+      "vi": "Quyển sách đó rất hay.",
+      "en": "The book is very good.",
+      "explanation": "“The book” chỉ quyển vừa nói; “very” tăng mức độ của “good”."
+    },
+    {
+      "id": "a1-05-10-10",
+      "vi": "Cảm ơn bạn đã cho mình mượn bút.",
+      "en": "Thanks for lending me your pen.",
+      "explanation": "Sau “for” dùng “lending”; “lend me your pen” là cho tôi mượn bút."
+    },
+    {
+      "id": "a1-05-10-11",
+      "vi": "Mình sẽ trả bút vào ngày mai.",
+      "en": "I'll return the pen tomorrow.",
+      "explanation": "“I'll” là “I will”; “tomorrow” không cần giới từ."
+    },
+    {
+      "id": "a1-05-10-12",
+      "vi": "Chúc bạn may mắn với bài kiểm tra!",
+      "en": "Good luck with your test!",
+      "explanation": "“Good luck with” là lời chúc may mắn với một việc cụ thể."
+    },
+    {
+      "id": "a1-05-10-13",
+      "vi": "Bạn làm được mà!",
+      "en": "You can do it!",
+      "explanation": "“Can” diễn tả khả năng; sau “can” dùng “do” nguyên mẫu."
+    },
+    {
+      "id": "a1-05-10-14",
+      "vi": "Hôm nay mình không khỏe.",
+      "en": "I'm not feeling well today.",
+      "explanation": "“Not feeling well” là cách nói tự nhiên khi cảm thấy không khỏe."
+    },
+    {
+      "id": "a1-05-10-15",
+      "vi": "Mình sẽ nghỉ ở nhà.",
+      "en": "I'll stay home.",
+      "explanation": "“Stay home” nghĩa là ở nhà; “I'll” nói quyết định sắp tới."
+    },
+    {
+      "id": "a1-05-10-16",
+      "vi": "Bạn gửi bài tập cho mình được không?",
+      "en": "Can you send me the homework?",
+      "explanation": "Sau “can” dùng “send” nguyên mẫu; “me” là người nhận."
+    },
+    {
+      "id": "a1-05-10-17",
+      "vi": "Cảm ơn bạn đã giúp mình.",
+      "en": "Thank you for helping me.",
+      "explanation": "Sau giới từ “for”, động từ “help” dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-05-10-18",
+      "vi": "Hẹn gặp bạn vào thứ Hai.",
+      "en": "See you on Monday.",
+      "explanation": "“On” dùng trước thứ trong tuần; “see you” là lời chào khi hẹn gặp."
+    },
+    {
+      "id": "a1-05-10-19",
+      "vi": "Hãy giữ liên lạc nhé.",
+      "en": "Keep in touch.",
+      "explanation": "“Keep in touch” là cụm cố định nghĩa là tiếp tục liên lạc."
+    },
+    {
+      "id": "a1-05-10-20",
+      "vi": "Bạn của bạn, Lan.",
+      "en": "Your friend, Lan.",
+      "explanation": "“Your friend” là cách ký tên thân mật trong lời nhắn; “your” chỉ người nhận."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-07",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 7,
+  "title": "Xin đổi lịch",
+  "sentences": [
+    {
+      "id": "a2-04-07-01",
+      "vi": "Tôi cần đổi lịch hẹn ngày mai.",
+      "en": "I need to change our meeting plans for tomorrow.",
+      "explanation": "“Need to” là cần; “meeting plans” là kế hoạch cuộc hẹn."
+    },
+    {
+      "id": "a2-04-07-02",
+      "vi": "Tôi vừa biết mình phải ở lại trường lâu hơn.",
+      "en": "I just found out that I have to stay at school longer.",
+      "explanation": "“Found out” là vừa biết; “have to” là phải."
+    },
+    {
+      "id": "a2-04-07-03",
+      "vi": "Tôi xin lỗi vì báo hơi muộn.",
+      "en": "I'm sorry for telling you so late.",
+      "explanation": "Sau “sorry for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-04-07-04",
+      "vi": "Chúng ta có thể chuyển sang chiều thứ Sáu không?",
+      "en": "Could we move it to Friday afternoon?",
+      "explanation": "“Could we” hỏi lịch sự; “move it to” là dời sang."
+    },
+    {
+      "id": "a2-04-07-05",
+      "vi": "Chiều thứ Sáu tôi có lớp học đàn.",
+      "en": "I have a music lesson on Friday afternoon.",
+      "explanation": "“On Friday afternoon” chỉ thời điểm có lịch."
+    },
+    {
+      "id": "a2-04-07-06",
+      "vi": "Vậy sáng thứ Bảy có phù hợp không?",
+      "en": "Would Saturday morning work instead?",
+      "explanation": "“Would ... work?” hỏi thời gian khác có phù hợp không."
+    },
+    {
+      "id": "a2-04-07-07",
+      "vi": "Tôi rảnh sau chín giờ sáng thứ Bảy.",
+      "en": "I'm free after nine on Saturday morning.",
+      "explanation": "“After nine” chỉ thời điểm bắt đầu rảnh."
+    },
+    {
+      "id": "a2-04-07-08",
+      "vi": "Chúng ta gặp lúc mười giờ nhé?",
+      "en": "Shall we meet at ten?",
+      "explanation": "“Shall we” dùng để đề nghị giờ gặp chung."
+    },
+    {
+      "id": "a2-04-07-09",
+      "vi": "Mười giờ được, tôi sẽ cập nhật lịch.",
+      "en": "Ten works. I'll update my calendar.",
+      "explanation": "“Works” nghĩa là phù hợp; “update” là cập nhật."
+    },
+    {
+      "id": "a2-04-07-10",
+      "vi": "Địa điểm hẹn có cần đổi không?",
+      "en": "Do we need to change the meeting place too?",
+      "explanation": "“Too” hỏi có đổi thêm địa điểm không."
+    },
+    {
+      "id": "a2-04-07-11",
+      "vi": "Không, chúng ta vẫn gặp ở tiệm sách.",
+      "en": "No, we'll still meet at the bookshop.",
+      "explanation": "“Still” nhấn mạnh địa điểm không đổi."
+    },
+    {
+      "id": "a2-04-07-12",
+      "vi": "Tôi sẽ nhắn cho Lan về giờ mới.",
+      "en": "I'll message Lan about the new time.",
+      "explanation": "“Message ... about” là nhắn cho ai về điều gì."
+    },
+    {
+      "id": "a2-04-07-13",
+      "vi": "Lan có rảnh sáng thứ Bảy không?",
+      "en": "Is Lan free on Saturday morning?",
+      "explanation": "“Is ... free” hỏi thời gian rảnh của Lan."
+    },
+    {
+      "id": "a2-04-07-14",
+      "vi": "Tôi sẽ hỏi bạn ấy ngay bây giờ.",
+      "en": "I'll ask her right now.",
+      "explanation": "“Right now” là ngay bây giờ; “her” chỉ Lan."
+    },
+    {
+      "id": "a2-04-07-15",
+      "vi": "Lan trả lời rằng bạn ấy có thể đến.",
+      "en": "Lan replied that she could come.",
+      "explanation": "“Replied that” dẫn nội dung câu trả lời."
+    },
+    {
+      "id": "a2-04-07-16",
+      "vi": "Vậy cả ba người đều đi được.",
+      "en": "So all three of us can make it.",
+      "explanation": "“Can make it” là có thể đến được; “all three of us” là cả ba."
+    },
+    {
+      "id": "a2-04-07-17",
+      "vi": "Cảm ơn bạn đã linh động đổi lịch.",
+      "en": "Thank you for being flexible about the change.",
+      "explanation": "“Being flexible” nghĩa là linh động khi đổi kế hoạch."
+    },
+    {
+      "id": "a2-04-07-18",
+      "vi": "Lần sau tôi sẽ báo sớm hơn.",
+      "en": "Next time, I'll let you know earlier.",
+      "explanation": "“Earlier” so sánh thời điểm thông báo."
+    },
+    {
+      "id": "a2-04-07-19",
+      "vi": "Tôi sẽ đặt lời nhắc trên điện thoại.",
+      "en": "I'll set a reminder on my phone.",
+      "explanation": "“Set a reminder” là đặt lời nhắc."
+    },
+    {
+      "id": "a2-04-07-20",
+      "vi": "Hẹn gặp cả nhóm lúc mười giờ sáng thứ Bảy.",
+      "en": "See you all at ten on Saturday morning.",
+      "explanation": "“See you all” là hẹn gặp cả nhóm; “at” chỉ giờ."
+    }
+  ]
+}

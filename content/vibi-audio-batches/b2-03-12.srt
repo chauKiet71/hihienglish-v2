@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:04,520
+The first report praises a course because its forum has thousands of comments.
+
+2
+00:00:04,802 --> 00:00:09,480
+However, the comment count does not show who participates and who remains silent.
+
+3
+00:00:09,982 --> 00:00:12,920
+A few people may post frequently while most only read.
+
+4
+00:00:13,408 --> 00:00:18,760
+Reading may still be useful, but views alone cannot reveal how much learners understand.
+
+5
+00:00:19,139 --> 00:00:23,560
+The second report asks learners whether they can ask questions in a way that works for them.
+
+6
+00:00:23,665 --> 00:00:27,960
+Some prefer speaking live, whereas others need time to write their questions.
+
+7
+00:00:28,131 --> 00:00:32,280
+The second report is useful because it considers several forms of participation.
+
+8
+00:00:32,439 --> 00:00:37,000
+Even so, it does not say whether the survey reached learners who left the course.
+
+9
+00:00:37,274 --> 00:00:43,000
+If only continuing learners respond, the findings may look more positive than the overall experience.
+
+10
+00:00:43,121 --> 00:00:46,680
+Both reports describe the course as accessible because it is online.
+
+11
+00:00:46,852 --> 00:00:49,960
+I would check whether lectures have captions and transcripts.
+
+12
+00:00:50,234 --> 00:00:53,320
+I also need to know whether the materials work on older phones.
+
+13
+00:00:53,480 --> 00:00:57,400
+A course that runs well only on new computers may create a cost barrier.
+
+14
+00:00:57,804 --> 00:01:01,559
+Accessibility also involves class times and assignment deadlines.
+
+15
+00:01:01,769 --> 00:01:07,000
+Working learners may watch videos later yet still struggle if discussions are held only during the day.
+
+16
+00:01:07,169 --> 00:01:11,240
+Critical reading requires me to ask what the reports measured and what they overlooked.
+
+17
+00:01:11,437 --> 00:01:16,120
+Comment counts may reflect activity without necessarily showing meaningful exchange.
+
+18
+00:01:16,352 --> 00:01:20,360
+A high login rate does not prove that everyone can participate fully.
+
+19
+00:01:20,721 --> 00:01:23,960
+I would compare the figures with accounts from different groups of learners.
+
+20
+00:01:24,141 --> 00:01:29,880
+A cautious conclusion is that the course shows activity, but more evidence is needed about who can take part.
+

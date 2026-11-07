@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-07",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 7,
+  "title": "Nói vị trí công viên",
+  "sentences": [
+    {
+      "id": "a1-17-07-01",
+      "vi": "Công viên ở đâu?",
+      "en": "Where is the park?",
+      "explanation": "“Where” hỏi vị trí; “the park” chỉ công viên cụ thể."
+    },
+    {
+      "id": "a1-17-07-02",
+      "vi": "Công viên ở gần nhà tôi.",
+      "en": "The park is near my home.",
+      "explanation": "“Near” nghĩa là gần."
+    },
+    {
+      "id": "a1-17-07-03",
+      "vi": "Công viên nằm giữa thư viện và trường học.",
+      "en": "The park is between the library and the school.",
+      "explanation": "“Between” chỉ ở giữa hai nơi."
+    },
+    {
+      "id": "a1-17-07-04",
+      "vi": "Thư viện ở bên trái công viên.",
+      "en": "The library is to the left of the park.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-17-07-05",
+      "vi": "Trường học ở bên phải công viên.",
+      "en": "The school is to the right of the park.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-17-07-06",
+      "vi": "Một con đường chạy dọc công viên.",
+      "en": "A road runs along the park.",
+      "explanation": "“Along” nghĩa là dọc theo; “runs” tả hướng con đường."
+    },
+    {
+      "id": "a1-17-07-07",
+      "vi": "Cổng chính của công viên ở phía nam.",
+      "en": "The park's main gate is on the south side.",
+      "explanation": "“Park's” chỉ sở hữu; “south side” là phía nam."
+    },
+    {
+      "id": "a1-17-07-08",
+      "vi": "Trạm xe buýt ở đối diện cổng.",
+      "en": "The bus stop is opposite the gate.",
+      "explanation": "“Opposite” nghĩa là ở đối diện."
+    },
+    {
+      "id": "a1-17-07-09",
+      "vi": "Hiệu sách ở sau công viên.",
+      "en": "The bookstore is behind the park.",
+      "explanation": "“Behind” nghĩa là phía sau."
+    },
+    {
+      "id": "a1-17-07-10",
+      "vi": "Tôi đi qua hiệu sách để đến công viên.",
+      "en": "I pass the bookstore to get to the park.",
+      "explanation": "“To get to” nêu mục đích; “pass” là đi ngang qua."
+    },
+    {
+      "id": "a1-17-07-11",
+      "vi": "Công viên có ở cạnh chợ không?",
+      "en": "Is the park next to the market?",
+      "explanation": "Đảo “is” để hỏi vị trí; “next to” là cạnh."
+    },
+    {
+      "id": "a1-17-07-12",
+      "vi": "Không, chợ ở xa hơn một chút.",
+      "en": "No, the market is a little farther away.",
+      "explanation": "“A little farther away” là xa hơn một chút."
+    },
+    {
+      "id": "a1-17-07-13",
+      "vi": "Công viên cách đây một con phố.",
+      "en": "The park is one block from here.",
+      "explanation": "“One block from here” chỉ khoảng cách một dãy phố."
+    },
+    {
+      "id": "a1-17-07-14",
+      "vi": "Hãy đi thẳng đến ngã tư.",
+      "en": "Go straight to the intersection.",
+      "explanation": "“Go straight” là đi thẳng; “intersection” là ngã tư."
+    },
+    {
+      "id": "a1-17-07-15",
+      "vi": "Sau đó rẽ trái để đến công viên.",
+      "en": "Then turn left to get to the park.",
+      "explanation": "“Then” chỉ bước tiếp theo; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a1-17-07-16",
+      "vi": "Bạn sẽ thấy hàng cây ở cổng.",
+      "en": "You'll see a row of trees at the gate.",
+      "explanation": "“You'll see” nghĩa là sẽ thấy; “a row of” là một hàng."
+    },
+    {
+      "id": "a1-17-07-17",
+      "vi": "Sân chơi nằm trong công viên.",
+      "en": "The playground is inside the park.",
+      "explanation": "“Inside the park” là bên trong công viên."
+    },
+    {
+      "id": "a1-17-07-18",
+      "vi": "Hồ nhỏ ở phía đông công viên.",
+      "en": "The small lake is on the east side of the park.",
+      "explanation": "“East side” là phía đông; “of the park” xác định nơi."
+    },
+    {
+      "id": "a1-17-07-19",
+      "vi": "Chúng tôi gặp nhau ở cổng công viên.",
+      "en": "We meet at the park gate.",
+      "explanation": "“At the park gate” chỉ địa điểm gặp."
+    },
+    {
+      "id": "a1-17-07-20",
+      "vi": "Tôi rất dễ tìm thấy công viên.",
+      "en": "I can find the park easily.",
+      "explanation": "“Easily” bổ nghĩa cho “find”, nghĩa là dễ dàng."
+    }
+  ]
+}

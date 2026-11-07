@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:01,560
+What is your best friend like?
+
+2
+00:00:01,727 --> 00:00:02,920
+She is very kind.
+
+3
+00:00:03,228 --> 00:00:04,360
+Does she smile a lot?
+
+4
+00:00:04,774 --> 00:00:06,680
+Yes, she is very funny.
+
+5
+00:00:07,067 --> 00:00:08,360
+Is she a little shy?
+
+6
+00:00:08,501 --> 00:00:10,680
+No, she is very confident.
+
+7
+00:00:10,994 --> 00:00:12,200
+What does she like doing?
+
+8
+00:00:12,575 --> 00:00:14,120
+She likes reading books.
+
+9
+00:00:14,405 --> 00:00:15,640
+Does she like sports?
+
+10
+00:00:15,923 --> 00:00:17,800
+Yes, she plays badminton.
+
+11
+00:00:18,094 --> 00:00:19,160
+When does she play?
+
+12
+00:00:19,474 --> 00:00:20,680
+She plays on Sunday.
+
+13
+00:00:20,957 --> 00:00:22,120
+Does she like music?
+
+14
+00:00:22,379 --> 00:00:24,360
+Yes, she likes pop music.
+
+15
+00:00:24,607 --> 00:00:25,880
+Does she play an instrument?
+
+16
+00:00:26,192 --> 00:00:27,880
+Yes, she plays the piano.
+
+17
+00:00:28,135 --> 00:00:29,080
+Does she like cooking?
+
+18
+00:00:29,285 --> 00:00:31,000
+No, she prefers drawing.
+
+19
+00:00:31,229 --> 00:00:32,280
+Do you share a hobby?
+
+20
+00:00:32,646 --> 00:00:34,760
+Yes, we both like reading books.
+

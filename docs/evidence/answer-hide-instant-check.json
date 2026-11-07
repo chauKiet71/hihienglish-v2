@@ -1,0 +1,118 @@
+[
+  {
+    "mode": "full",
+    "empty": {
+      "scales": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "partial": {
+      "scales": [
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "values": [
+        "W",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "typing": {
+      "duration": "0.32s",
+      "active": 1
+    }
+  },
+  {
+    "mode": "reduced",
+    "empty": {
+      "scales": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "partial": {
+      "scales": [
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "values": [
+        "W",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "typing": {
+      "duration": "0.18s",
+      "active": 1
+    }
+  }
+]

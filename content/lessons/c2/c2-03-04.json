@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-04",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 4,
+  "title": "Lời chứng và độ tin cậy",
+  "sentences": [
+    {
+      "id": "c2-03-04-01",
+      "vi": "Tôi tin đường bị chặn vì ba người đi từ các hướng khác nhau đều nói vậy.",
+      "en": "I believe the road is closed because three people approaching from different directions say so.",
+      "explanation": "‘Because’ nêu cơ sở lời chứng từ nhiều hướng."
+    },
+    {
+      "id": "c2-03-04-02",
+      "vi": "Lời chứng của họ mạnh hơn nếu mỗi người trực tiếp thấy rào chắn.",
+      "en": "Their testimony is stronger if each saw the barrier firsthand.",
+      "explanation": "‘If’ xác định điều kiện lời chứng độc lập và trực tiếp."
+    },
+    {
+      "id": "c2-03-04-03",
+      "vi": "Nếu tất cả chỉ chuyển tiếp cùng một tin nhắn, số người kể không tăng số nguồn.",
+      "en": "If all merely forwarded one message, more messengers would not mean more sources.",
+      "explanation": "Câu điều kiện tách số người lặp tin khỏi số nguồn độc lập."
+    },
+    {
+      "id": "c2-03-04-04",
+      "vi": "Một nhân chứng đáng tin không nhất thiết luôn đúng.",
+      "en": "A trustworthy witness is not necessarily right every time.",
+      "explanation": "‘Not necessarily’ phân biệt độ tin cậy chung với đúng từng lần."
+    },
+    {
+      "id": "c2-03-04-05",
+      "vi": "Ta cần xem họ có cơ hội quan sát điều họ nói hay không.",
+      "en": "We need to ask whether they had a chance to observe what they report.",
+      "explanation": "‘Whether’ hỏi về điều kiện tiếp cận sự kiện."
+    },
+    {
+      "id": "c2-03-04-06",
+      "vi": "Người đứng sau cánh cửa có thể nghe tiếng va chạm mà không thấy ai gây ra.",
+      "en": "Someone behind the door may hear a crash without seeing who caused it.",
+      "explanation": "‘Without seeing’ giới hạn phạm vi lời chứng."
+    },
+    {
+      "id": "c2-03-04-07",
+      "vi": "Lời kể về âm thanh có thể đúng ngay khi suy đoán về thủ phạm sai.",
+      "en": "The account of the sound may be accurate even if the guess about its cause is wrong.",
+      "explanation": "‘Even if’ tách quan sát khỏi suy luận."
+    },
+    {
+      "id": "c2-03-04-08",
+      "vi": "Khi hỏi nhân chứng, câu hỏi gợi ý có thể làm thay đổi cách họ nhớ chi tiết.",
+      "en": "Leading questions can alter how witnesses recall details.",
+      "explanation": "‘Can alter’ nêu tác động của cách hỏi lên ký ức."
+    },
+    {
+      "id": "c2-03-04-09",
+      "vi": "Hỏi 'anh có thấy chiếc áo đỏ không' khác với hỏi 'anh thấy gì'.",
+      "en": "Asking 'Did you see the red coat?' differs from asking 'What did you see?'",
+      "explanation": "‘Differs from’ đối chiếu câu hỏi gợi ý và câu hỏi mở."
+    },
+    {
+      "id": "c2-03-04-10",
+      "vi": "Một lời chứng cũng cần được đọc trong bối cảnh người kể có thể chịu áp lực.",
+      "en": "Testimony must also be read in light of the pressure a speaker may face.",
+      "explanation": "‘In light of’ nêu bối cảnh cần cân nhắc khi đánh giá."
+    },
+    {
+      "id": "c2-03-04-11",
+      "vi": "Sợ mất việc có thể khiến người ta bỏ qua chi tiết, nhưng không chứng minh toàn bộ lời kể sai.",
+      "en": "Fear of losing a job may lead to omissions, but it does not prove the whole account false.",
+      "explanation": "‘May ... but’ cân khả năng thiếu chi tiết với độ đúng phần còn lại."
+    },
+    {
+      "id": "c2-03-04-12",
+      "vi": "Người nói có lợi ích riêng có thể vẫn cung cấp thông tin kiểm chứng được.",
+      "en": "An interested witness can still provide verifiable information.",
+      "explanation": "‘Can still’ bác việc bác bỏ nguồn chỉ vì có lợi ích."
+    },
+    {
+      "id": "c2-03-04-13",
+      "vi": "Nguồn đối lập cũng có thể có lợi ích riêng mà ta chưa nhận ra.",
+      "en": "An opposing source may have interests we have not noticed either.",
+      "explanation": "‘Either’ nhắc áp cùng tiêu chuẩn cho hai phía."
+    },
+    {
+      "id": "c2-03-04-14",
+      "vi": "Khi hai lời chứng mâu thuẫn, nên xác định điểm nào thật sự không thể cùng đúng.",
+      "en": "When accounts conflict, we should identify which claims genuinely cannot both be true.",
+      "explanation": "‘Cannot both be true’ định vị mâu thuẫn thực."
+    },
+    {
+      "id": "c2-03-04-15",
+      "vi": "Hai người có thể mô tả khác nhau vì họ đứng ở hai vị trí.",
+      "en": "Two people may describe the event differently because they stood in different places.",
+      "explanation": "‘Because’ nêu nguyên nhân không nhất thiết là dối trá."
+    },
+    {
+      "id": "c2-03-04-16",
+      "vi": "Lời chứng không thể tự thay thế hồ sơ, nhưng hồ sơ cũng có thể bỏ sót trải nghiệm sống.",
+      "en": "Testimony cannot replace records by itself, but records can omit lived experience too.",
+      "explanation": "‘But ... too’ nêu giới hạn của cả hai nguồn."
+    },
+    {
+      "id": "c2-03-04-17",
+      "vi": "Đối chiếu nhiều loại nguồn giúp ta thấy mỗi nguồn có điểm mù nào.",
+      "en": "Comparing different kinds of sources helps reveal each source's blind spots.",
+      "explanation": "‘Helps reveal’ nêu mục đích của kiểm chứng chéo."
+    },
+    {
+      "id": "c2-03-04-18",
+      "vi": "Độ tin cậy nên được đánh giá theo nội dung và điều kiện kể, không chỉ theo địa vị người kể.",
+      "en": "Credibility should be judged by content and conditions of reporting, not simply by the speaker's status.",
+      "explanation": "‘Not simply by’ tránh đồng nhất địa vị với sự thật."
+    },
+    {
+      "id": "c2-03-04-19",
+      "vi": "Tin lời người khác là phần cần thiết của đời sống hiểu biết chung.",
+      "en": "Trusting others is a necessary part of shared knowledge.",
+      "explanation": "Danh động từ ‘Trusting’ làm chủ ngữ, nêu vai trò của lời chứng."
+    },
+    {
+      "id": "c2-03-04-20",
+      "vi": "Tin có trách nhiệm nghĩa là biết khi nào cần hỏi thêm và hỏi theo cách nào.",
+      "en": "Responsible trust means knowing when to ask further questions and how to ask them.",
+      "explanation": "Hai từ hỏi gián tiếp nêu kỹ năng kiểm chứng lời chứng."
+    }
+  ]
+}

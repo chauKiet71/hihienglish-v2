@@ -1,0 +1,80 @@
+1
+00:00:00,114 --> 00:00:02,360
+Excuse me, where is the restroom?
+
+2
+00:00:02,548 --> 00:00:04,600
+The restroom is at the end of the hallway.
+
+3
+00:00:04,904 --> 00:00:06,280
+Do I need to turn left?
+
+4
+00:00:06,568 --> 00:00:08,119
+No, just go straight.
+
+5
+00:00:08,413 --> 00:00:09,960
+The restroom is on the right.
+
+6
+00:00:10,320 --> 00:00:11,720
+Is it next to the elevator?
+
+7
+00:00:12,040 --> 00:00:14,200
+Yes, it's next to the elevator.
+
+8
+00:00:14,532 --> 00:00:15,960
+Thank you for the directions.
+
+9
+00:00:16,326 --> 00:00:18,920
+Where is the restroom in the library, please?
+
+10
+00:00:19,280 --> 00:00:20,600
+It's on the second floor.
+
+11
+00:00:20,980 --> 00:00:22,200
+Can I take the stairs?
+
+12
+00:00:22,526 --> 00:00:24,520
+Yes, the stairs are over there.
+
+13
+00:00:24,711 --> 00:00:26,520
+The restroom is near the stairs.
+
+14
+00:00:26,699 --> 00:00:28,360
+The restroom sign is blue.
+
+15
+00:00:28,585 --> 00:00:31,000
+Excuse me, is there a restroom in the park?
+
+16
+00:00:31,213 --> 00:00:33,240
+Yes, it's near the north gate.
+
+17
+00:00:33,405 --> 00:00:35,400
+How long does it take to walk there from here?
+
+18
+00:00:35,558 --> 00:00:36,760
+About two minutes.
+
+19
+00:00:37,068 --> 00:00:38,040
+You'll see a sign.
+
+20
+00:00:38,277 --> 00:00:39,560
+Thanks, I found it.
+

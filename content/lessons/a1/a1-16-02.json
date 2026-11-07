@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-02",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 2,
+  "title": "Nói trời nắng hay mưa",
+  "sentences": [
+    {
+      "id": "a1-16-02-01",
+      "vi": "Hôm nay trời nắng.",
+      "en": "It's sunny today.",
+      "explanation": "“It” là chủ ngữ giả khi nói thời tiết; “sunny” là nắng."
+    },
+    {
+      "id": "a1-16-02-02",
+      "vi": "Mặt trời đang chiếu sáng.",
+      "en": "The sun is shining.",
+      "explanation": "“Is shining” chỉ ánh nắng đang chiếu lúc này."
+    },
+    {
+      "id": "a1-16-02-03",
+      "vi": "Tôi đội mũ khi trời nắng.",
+      "en": "I wear a hat when it's sunny.",
+      "explanation": "“When” chỉ lúc trời nắng; “wear a hat” là đội mũ."
+    },
+    {
+      "id": "a1-16-02-04",
+      "vi": "Hôm qua trời mưa.",
+      "en": "It rained yesterday.",
+      "explanation": "“Rained” là quá khứ của “rain”; “yesterday” là hôm qua."
+    },
+    {
+      "id": "a1-16-02-05",
+      "vi": "Bây giờ trời đang mưa.",
+      "en": "It's raining now.",
+      "explanation": "“Is raining” diễn tả mưa đang diễn ra."
+    },
+    {
+      "id": "a1-16-02-06",
+      "vi": "Bạn có mang ô không?",
+      "en": "Do you have an umbrella?",
+      "explanation": "“An” đứng trước “umbrella” vì âm đầu là nguyên âm."
+    },
+    {
+      "id": "a1-16-02-07",
+      "vi": "Tôi cần áo mưa để đi học.",
+      "en": "I need a raincoat for school.",
+      "explanation": "“Need” chỉ nhu cầu; “raincoat” là áo mưa."
+    },
+    {
+      "id": "a1-16-02-08",
+      "vi": "Sáng nay trời không mưa.",
+      "en": "It isn't raining this morning.",
+      "explanation": "“Isn't raining” phủ định việc đang mưa vào sáng nay."
+    },
+    {
+      "id": "a1-16-02-09",
+      "vi": "Buổi chiều trời có thể mưa.",
+      "en": "It may rain this afternoon.",
+      "explanation": "Sau “may” dùng động từ nguyên mẫu “rain”."
+    },
+    {
+      "id": "a1-16-02-10",
+      "vi": "Hãy nhìn những đám mây đen.",
+      "en": "Look at the dark clouds.",
+      "explanation": "“Look at” là nhìn; “dark clouds” là mây đen."
+    },
+    {
+      "id": "a1-16-02-11",
+      "vi": "Trời nhiều mây nhưng chưa mưa.",
+      "en": "It's cloudy, but it isn't raining yet.",
+      "explanation": "“But” nối hai ý; “yet” nghĩa là chưa đến lúc này."
+    },
+    {
+      "id": "a1-16-02-12",
+      "vi": "Bạn thích ngày nắng hay ngày mưa?",
+      "en": "Do you prefer sunny days or rainy days?",
+      "explanation": "“Prefer A or B” hỏi chọn giữa hai loại ngày."
+    },
+    {
+      "id": "a1-16-02-13",
+      "vi": "Tôi thích ngày nắng.",
+      "en": "I prefer sunny days.",
+      "explanation": "“Sunny days” nói chung về những ngày nắng."
+    },
+    {
+      "id": "a1-16-02-14",
+      "vi": "Em trai tôi thích ngắm mưa.",
+      "en": "My younger brother likes watching the rain.",
+      "explanation": "“Likes watching” là thích ngắm; “the rain” là cơn mưa."
+    },
+    {
+      "id": "a1-16-02-15",
+      "vi": "Chúng tôi ở trong nhà khi mưa lớn.",
+      "en": "We stay indoors when it rains heavily.",
+      "explanation": "“Heavily” bổ nghĩa cho “rains”, nghĩa là mưa lớn."
+    },
+    {
+      "id": "a1-16-02-16",
+      "vi": "Sau cơn mưa, trời lại nắng.",
+      "en": "After the rain, it's sunny again.",
+      "explanation": "“After the rain” chỉ sau cơn mưa; “again” là lại."
+    },
+    {
+      "id": "a1-16-02-17",
+      "vi": "Đường ướt vì trời mưa.",
+      "en": "The road is wet because it rained.",
+      "explanation": "“Because” nêu nguyên nhân; “rained” chỉ mưa đã xảy ra."
+    },
+    {
+      "id": "a1-16-02-18",
+      "vi": "Hãy xem thời tiết trước khi ra ngoài.",
+      "en": "Check the weather before going outside.",
+      "explanation": "“Before going outside” là trước khi ra ngoài."
+    },
+    {
+      "id": "a1-16-02-19",
+      "vi": "Ngày mai có nắng không?",
+      "en": "Will it be sunny tomorrow?",
+      "explanation": "“Will it be” hỏi thời tiết tương lai; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-16-02-20",
+      "vi": "Tôi hy vọng ngày mai trời nắng.",
+      "en": "I hope it will be sunny tomorrow.",
+      "explanation": "“Hope” diễn tả mong muốn; “will be” nói tương lai."
+    }
+  ]
+}

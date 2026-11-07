@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-06",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 6,
+  "title": "Nói bữa trưa và tối",
+  "sentences": [
+    {
+      "id": "a1-10-06-01",
+      "vi": "Tôi ăn trưa lúc mười hai giờ.",
+      "en": "I have lunch at twelve.",
+      "explanation": "“Have lunch” là ăn trưa; “at” đứng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-10-06-02",
+      "vi": "Hôm nay tôi ăn cơm và thịt gà.",
+      "en": "Today I have rice and chicken.",
+      "explanation": "“And” nối hai món ăn; “rice” và “chicken” nói chung không cần mạo từ."
+    },
+    {
+      "id": "a1-10-06-03",
+      "vi": "Mẹ tôi nấu rau cho bữa trưa.",
+      "en": "My mother cooks vegetables for lunch.",
+      "explanation": "“For lunch” cho biết món rau được nấu cho bữa trưa."
+    },
+    {
+      "id": "a1-10-06-04",
+      "vi": "Tôi uống nước sau bữa trưa.",
+      "en": "I drink water after lunch.",
+      "explanation": "“After lunch” chỉ thời điểm sau bữa ăn."
+    },
+    {
+      "id": "a1-10-06-05",
+      "vi": "Bạn ăn trưa ở đâu?",
+      "en": "Where do you have lunch?",
+      "explanation": "“Where” hỏi địa điểm; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-10-06-06",
+      "vi": "Tôi ăn trưa ở trường.",
+      "en": "I have lunch at school.",
+      "explanation": "“At school” chỉ địa điểm ăn trưa."
+    },
+    {
+      "id": "a1-10-06-07",
+      "vi": "Chúng tôi ăn tối lúc sáu giờ.",
+      "en": "We have dinner at six.",
+      "explanation": "“Have dinner” là ăn tối; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-10-06-08",
+      "vi": "Bữa tối hôm nay có cá.",
+      "en": "We're having fish for dinner tonight.",
+      "explanation": "“For dinner” nói món ăn trong bữa tối; “tonight” là tối nay."
+    },
+    {
+      "id": "a1-10-06-09",
+      "vi": "Bố tôi làm món súp nóng.",
+      "en": "My father makes hot soup.",
+      "explanation": "“Makes soup” là nấu súp; “hot” đứng trước danh từ."
+    },
+    {
+      "id": "a1-10-06-10",
+      "vi": "Tôi ăn súp với bánh mì.",
+      "en": "I eat soup with bread.",
+      "explanation": "“With” cho biết hai món ăn cùng nhau."
+    },
+    {
+      "id": "a1-10-06-11",
+      "vi": "Em tôi muốn thêm cơm.",
+      "en": "My younger sibling wants more rice.",
+      "explanation": "“Wants” thêm “s” với chủ ngữ số ít; “more” là thêm."
+    },
+    {
+      "id": "a1-10-06-12",
+      "vi": "Chúng tôi ăn tối cùng gia đình.",
+      "en": "We have dinner with our family.",
+      "explanation": "“With our family” cho biết ăn cùng ai."
+    },
+    {
+      "id": "a1-10-06-13",
+      "vi": "Bạn thích ăn gì vào bữa tối?",
+      "en": "What do you like to eat for dinner?",
+      "explanation": "“What” hỏi món ăn; “for dinner” chỉ bữa tối."
+    },
+    {
+      "id": "a1-10-06-14",
+      "vi": "Tôi thích ăn mì vào bữa tối.",
+      "en": "I like noodles for dinner.",
+      "explanation": "“For dinner” nêu bữa ăn; “noodles” là mì sợi."
+    },
+    {
+      "id": "a1-10-06-15",
+      "vi": "Tối qua tôi ăn cơm với trứng.",
+      "en": "Last night, I had rice with eggs.",
+      "explanation": "“Had” là quá khứ của “have”; “last night” chỉ tối qua."
+    },
+    {
+      "id": "a1-10-06-16",
+      "vi": "Hôm qua bạn ăn trưa món gì?",
+      "en": "What did you have for lunch yesterday?",
+      "explanation": "Sau “did” dùng động từ nguyên mẫu “have”."
+    },
+    {
+      "id": "a1-10-06-17",
+      "vi": "Tôi ăn một chiếc bánh mì kẹp.",
+      "en": "I had a sandwich.",
+      "explanation": "“Had” nói món đã ăn trong quá khứ."
+    },
+    {
+      "id": "a1-10-06-18",
+      "vi": "Sau bữa tối, tôi ăn một quả táo.",
+      "en": "After dinner, I eat an apple.",
+      "explanation": "“After dinner” chỉ thứ tự; “an” đứng trước “apple”."
+    },
+    {
+      "id": "a1-10-06-19",
+      "vi": "Tôi dọn bàn sau bữa tối.",
+      "en": "I clear the table after dinner.",
+      "explanation": "“Clear the table” nghĩa là dọn bát đĩa khỏi bàn."
+    },
+    {
+      "id": "a1-10-06-20",
+      "vi": "Bữa tối của chúng tôi kết thúc lúc bảy giờ.",
+      "en": "Our dinner ends at seven.",
+      "explanation": "“Ends” thêm “s” vì “dinner” số ít; “at seven” chỉ giờ."
+    }
+  ]
+}

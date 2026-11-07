@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-07",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 7,
+  "title": "Làm theo hướng dẫn lớp học",
+  "sentences": [
+    {
+      "id": "a1-06-07-01",
+      "vi": "Xin hãy mở sách.",
+      "en": "Please open your book.",
+      "explanation": "“Please” làm yêu cầu lịch sự; câu mệnh lệnh dùng “open” nguyên mẫu."
+    },
+    {
+      "id": "a1-06-07-02",
+      "vi": "Hãy mở trang mười.",
+      "en": "Turn to page ten.",
+      "explanation": "“Turn to” dùng khi yêu cầu mở sách đến một trang cụ thể."
+    },
+    {
+      "id": "a1-06-07-03",
+      "vi": "Hãy đóng sách lại.",
+      "en": "Close your book.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ “close”."
+    },
+    {
+      "id": "a1-06-07-04",
+      "vi": "Xin hãy lấy bút chì ra.",
+      "en": "Please take out your pencil.",
+      "explanation": "“Take out” nghĩa là lấy ra; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-06-07-05",
+      "vi": "Hãy cất bút mực vào cặp.",
+      "en": "Put your pen in your bag.",
+      "explanation": "“Put ... in ...” chỉ hành động đặt vật vào bên trong."
+    },
+    {
+      "id": "a1-06-07-06",
+      "vi": "Hãy viết tên bạn.",
+      "en": "Write your name.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Write”; “your name” là tên người nghe."
+    },
+    {
+      "id": "a1-06-07-07",
+      "vi": "Hãy đọc câu đầu tiên.",
+      "en": "Read the first sentence.",
+      "explanation": "“First” là số thứ tự; “the first sentence” là câu đầu xác định."
+    },
+    {
+      "id": "a1-06-07-08",
+      "vi": "Xin hãy nghe cẩn thận.",
+      "en": "Please listen carefully.",
+      "explanation": "“Carefully” là trạng từ bổ nghĩa cho “listen”."
+    },
+    {
+      "id": "a1-06-07-09",
+      "vi": "Hãy nói lại từ này.",
+      "en": "Repeat this word.",
+      "explanation": "“Repeat” là động từ mệnh lệnh nghĩa là nói lại."
+    },
+    {
+      "id": "a1-06-07-10",
+      "vi": "Hãy giơ tay lên.",
+      "en": "Raise your hand.",
+      "explanation": "“Raise” ở đầu câu là mệnh lệnh; “your hand” là tay người nghe."
+    },
+    {
+      "id": "a1-06-07-11",
+      "vi": "Hãy nhìn vào bảng.",
+      "en": "Look at the board.",
+      "explanation": "“Look” đi với giới từ “at” trước vật được nhìn."
+    },
+    {
+      "id": "a1-06-07-12",
+      "vi": "Hãy chỉ vào bức tranh.",
+      "en": "Point to the picture.",
+      "explanation": "“Point” đi với “to” trước vật được chỉ."
+    },
+    {
+      "id": "a1-06-07-13",
+      "vi": "Hãy đếm những cây bút.",
+      "en": "Count the pens.",
+      "explanation": "Câu mệnh lệnh dùng “Count”; “the pens” chỉ nhóm bút cụ thể."
+    },
+    {
+      "id": "a1-06-07-14",
+      "vi": "Hãy làm việc theo cặp.",
+      "en": "Work in pairs.",
+      "explanation": "“In pairs” nghĩa là theo từng cặp hai người."
+    },
+    {
+      "id": "a1-06-07-15",
+      "vi": "Hãy hỏi bạn bên cạnh.",
+      "en": "Ask the person next to you.",
+      "explanation": "“Next to you” nghĩa là ngồi hoặc đứng bên cạnh bạn."
+    },
+    {
+      "id": "a1-06-07-16",
+      "vi": "Hãy trả lời câu hỏi.",
+      "en": "Answer the question.",
+      "explanation": "“Answer” là động từ mệnh lệnh; không cần giới từ trước “the question”."
+    },
+    {
+      "id": "a1-06-07-17",
+      "vi": "Hãy kiểm tra câu trả lời.",
+      "en": "Check your answer.",
+      "explanation": "“Check” ở đầu câu yêu cầu kiểm tra; “your” chỉ câu trả lời của người nghe."
+    },
+    {
+      "id": "a1-06-07-18",
+      "vi": "Hãy viết câu vào vở.",
+      "en": "Write the sentence in your notebook.",
+      "explanation": "“In your notebook” chỉ nơi ghi câu vào."
+    },
+    {
+      "id": "a1-06-07-19",
+      "vi": "Hãy để bút xuống.",
+      "en": "Put your pen down.",
+      "explanation": "“Put ... down” nghĩa là đặt xuống hoặc ngừng viết."
+    },
+    {
+      "id": "a1-06-07-20",
+      "vi": "Cảm ơn, bây giờ hãy nghỉ một chút.",
+      "en": "Thank you. Now take a short break.",
+      "explanation": "“Take a short break” là nghỉ ngắn; “now” chỉ thời điểm hiện tại."
+    }
+  ]
+}

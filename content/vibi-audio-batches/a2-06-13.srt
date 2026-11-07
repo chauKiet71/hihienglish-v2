@@ -1,0 +1,80 @@
+1
+00:00:00,080 --> 00:00:01,480
+Do you have a map of this area?
+
+2
+00:00:01,834 --> 00:00:04,200
+Yes, I have a map open on my phone.
+
+3
+00:00:04,491 --> 00:00:05,960
+Where are we standing now?
+
+4
+00:00:06,294 --> 00:00:08,360
+We're at the blue dot near the station.
+
+5
+00:00:08,687 --> 00:00:10,120
+I'd like to walk to the market.
+
+6
+00:00:10,367 --> 00:00:12,360
+Where is the market marked on the map?
+
+7
+00:00:12,709 --> 00:00:14,280
+It's next to the bridge symbol.
+
+8
+00:00:14,591 --> 00:00:16,440
+How long does it take to walk there?
+
+9
+00:00:16,731 --> 00:00:18,600
+The app says about eighteen minutes.
+
+10
+00:00:18,912 --> 00:00:19,880
+Is there a shorter route?
+
+11
+00:00:20,043 --> 00:00:22,200
+The path through the park is two minutes shorter.
+
+12
+00:00:22,359 --> 00:00:23,720
+Where is the park on the map?
+
+13
+00:00:23,939 --> 00:00:25,720
+It's the green area in the middle.
+
+14
+00:00:25,918 --> 00:00:27,720
+Follow the yellow dotted line.
+
+15
+00:00:28,005 --> 00:00:29,960
+Which gate will we leave the park through?
+
+16
+00:00:30,443 --> 00:00:32,119
+Leave through the gate near the lake.
+
+17
+00:00:32,493 --> 00:00:34,840
+How many more minutes is it to the market from there?
+
+18
+00:00:35,252 --> 00:00:37,240
+It's only about five minutes on foot.
+
+19
+00:00:37,573 --> 00:00:39,640
+I'll save the route so I don't get lost.
+
+20
+00:00:40,014 --> 00:00:41,880
+Good, we can start walking now.
+

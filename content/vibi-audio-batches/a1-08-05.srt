@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:01,000
+Where does it hurt?
+
+2
+00:00:01,166 --> 00:00:02,120
+My head hurts.
+
+3
+00:00:02,342 --> 00:00:03,400
+Does your stomach hurt?
+
+4
+00:00:03,643 --> 00:00:05,320
+Yes, my stomach hurts.
+
+5
+00:00:05,519 --> 00:00:06,520
+Does your leg hurt?
+
+6
+00:00:06,645 --> 00:00:07,800
+My left leg hurts.
+
+7
+00:00:08,002 --> 00:00:09,000
+Does your arm hurt?
+
+8
+00:00:09,185 --> 00:00:10,360
+My right arm hurts.
+
+9
+00:00:10,645 --> 00:00:11,480
+Her back hurts.
+
+10
+00:00:11,704 --> 00:00:12,600
+Do your eyes hurt?
+
+11
+00:00:12,792 --> 00:00:13,880
+My eyes hurt a little.
+
+12
+00:00:14,089 --> 00:00:15,000
+Which ear hurts?
+
+13
+00:00:15,142 --> 00:00:16,280
+My left ear hurts.
+
+14
+00:00:16,475 --> 00:00:17,480
+Does your knee hurt?
+
+15
+00:00:17,620 --> 00:00:18,680
+My right knee hurts.
+
+16
+00:00:18,964 --> 00:00:20,040
+When did the pain start?
+
+17
+00:00:20,206 --> 00:00:21,240
+It started this morning.
+
+18
+00:00:21,402 --> 00:00:22,760
+Can you point to where it hurts?
+
+19
+00:00:22,888 --> 00:00:23,640
+It hurts here.
+
+20
+00:00:23,771 --> 00:00:24,840
+I want to tell the teacher.
+

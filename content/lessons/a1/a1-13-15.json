@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-15",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Giới thiệu một người đi làm và Nói nghề muốn làm",
+  "sentences": [
+    {
+      "id": "a1-13-15-01",
+      "vi": "Đây là cô Hoa, hàng xóm của tôi.",
+      "en": "This is Ms. Hoa, my neighbor.",
+      "explanation": "“This is” dùng để giới thiệu; “my neighbor” nói quan hệ với người giới thiệu."
+    },
+    {
+      "id": "a1-13-15-02",
+      "vi": "Cô ấy làm nghề gì?",
+      "en": "What does she do?",
+      "explanation": "“What does ... do?” là cách hỏi nghề nghiệp."
+    },
+    {
+      "id": "a1-13-15-03",
+      "vi": "Cô ấy là bác sĩ thú y.",
+      "en": "She's a veterinarian.",
+      "explanation": "“She's” là “she is”; tên nghề số ít cần mạo từ “a”."
+    },
+    {
+      "id": "a1-13-15-04",
+      "vi": "Cô ấy làm việc ở phòng khám gần nhà.",
+      "en": "She works at a clinic near our home.",
+      "explanation": "“Works at” chỉ nơi làm việc; “near” là gần."
+    },
+    {
+      "id": "a1-13-15-05",
+      "vi": "Cô ấy chăm sóc chó và mèo.",
+      "en": "She takes care of dogs and cats.",
+      "explanation": "“Takes care of” nghĩa là chăm sóc."
+    },
+    {
+      "id": "a1-13-15-06",
+      "vi": "Bạn có thích công việc của cô ấy không?",
+      "en": "Do you like her job?",
+      "explanation": "“Do you like” hỏi sở thích; “her job” là công việc của cô ấy."
+    },
+    {
+      "id": "a1-13-15-07",
+      "vi": "Có, tôi rất yêu động vật.",
+      "en": "Yes, I love animals.",
+      "explanation": "“Love” diễn tả sự yêu thích mạnh; “animals” nói chung."
+    },
+    {
+      "id": "a1-13-15-08",
+      "vi": "Tôi muốn làm bác sĩ thú y sau này.",
+      "en": "I want to be a veterinarian one day.",
+      "explanation": "“Want to be” chỉ nghề mong muốn; “one day” nói về tương lai."
+    },
+    {
+      "id": "a1-13-15-09",
+      "vi": "Còn người kia là ai?",
+      "en": "And who is that person?",
+      "explanation": "“Who” hỏi danh tính; “that person” chỉ người ở xa."
+    },
+    {
+      "id": "a1-13-15-10",
+      "vi": "Đó là chú Minh, bạn của bố tôi.",
+      "en": "That's Mr. Minh, my father's friend.",
+      "explanation": "“That's” dùng để giới thiệu người ở xa; “father's” chỉ sở hữu."
+    },
+    {
+      "id": "a1-13-15-11",
+      "vi": "Chú ấy là lính cứu hỏa.",
+      "en": "He's a firefighter.",
+      "explanation": "“He's” là “he is”; “a firefighter” nêu nghề."
+    },
+    {
+      "id": "a1-13-15-12",
+      "vi": "Chú ấy làm việc ở trạm cứu hỏa.",
+      "en": "He works at a fire station.",
+      "explanation": "“At a fire station” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-15-13",
+      "vi": "Chú ấy mặc đồ bảo hộ khi làm việc.",
+      "en": "He wears protective clothing at work.",
+      "explanation": "“Wears” đi với “he”; “at work” là khi làm việc."
+    },
+    {
+      "id": "a1-13-15-14",
+      "vi": "Chú ấy giúp mọi người khi có cháy.",
+      "en": "He helps people when there's a fire.",
+      "explanation": "“When” chỉ tình huống; “there's a fire” là có cháy."
+    },
+    {
+      "id": "a1-13-15-15",
+      "vi": "Bạn có muốn làm lính cứu hỏa không?",
+      "en": "Do you want to be a firefighter?",
+      "explanation": "“Want to be” hỏi nghề muốn làm."
+    },
+    {
+      "id": "a1-13-15-16",
+      "vi": "Không, tôi muốn làm giáo viên.",
+      "en": "No, I want to be a teacher.",
+      "explanation": "“No” phủ định lựa chọn trước; “a teacher” là nghề giáo viên."
+    },
+    {
+      "id": "a1-13-15-17",
+      "vi": "Vì sao bạn muốn làm giáo viên?",
+      "en": "Why do you want to be a teacher?",
+      "explanation": "“Why” hỏi lý do; “want to be” hỏi mong muốn."
+    },
+    {
+      "id": "a1-13-15-18",
+      "vi": "Vì tôi thích giúp trẻ em học.",
+      "en": "Because I like helping children learn.",
+      "explanation": "“Because” đưa ra lý do; “helping ... learn” là giúp ai học."
+    },
+    {
+      "id": "a1-13-15-19",
+      "vi": "Tôi sẽ học chăm chỉ để đạt ước mơ.",
+      "en": "I'll study hard to reach my dream.",
+      "explanation": "“To reach” nêu mục đích học chăm chỉ."
+    },
+    {
+      "id": "a1-13-15-20",
+      "vi": "Hai chúng ta đều muốn giúp mọi người.",
+      "en": "We both want to help people.",
+      "explanation": "“Both” chỉ cả hai chúng ta; “want to help” là muốn giúp."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,101 --> 00:00:01,160
+Go into the living room.
+
+2
+00:00:01,452 --> 00:00:02,760
+Go straight to the sofa.
+
+3
+00:00:03,145 --> 00:00:04,760
+Turn left at the small table.
+
+4
+00:00:05,126 --> 00:00:06,440
+The lamp is on the table.
+
+5
+00:00:06,784 --> 00:00:08,119
+Stand in front of the lamp.
+
+6
+00:00:08,454 --> 00:00:09,720
+Go to the door on the right.
+
+7
+00:00:10,035 --> 00:00:11,480
+The kitchen is through that door.
+
+8
+00:00:11,804 --> 00:00:13,480
+The refrigerator is on your left.
+
+9
+00:00:13,751 --> 00:00:15,160
+Walk to the refrigerator.
+
+10
+00:00:15,469 --> 00:00:17,720
+The glass of water is on the nearby shelf.
+
+11
+00:00:18,038 --> 00:00:19,320
+Go back to the living room.
+
+12
+00:00:19,628 --> 00:00:21,320
+Walk past the dining table.
+
+13
+00:00:21,614 --> 00:00:23,080
+The hallway is straight ahead.
+
+14
+00:00:23,239 --> 00:00:25,240
+My bedroom is at the end of the hallway.
+
+15
+00:00:25,547 --> 00:00:26,760
+Go into the bedroom.
+
+16
+00:00:26,964 --> 00:00:28,760
+The desk is to the right of the door.
+
+17
+00:00:29,145 --> 00:00:30,360
+The book is on the desk.
+
+18
+00:00:30,637 --> 00:00:32,439
+Put the book in the bag under the desk.
+
+19
+00:00:32,521 --> 00:00:33,560
+Now go to the door.
+
+20
+00:00:33,832 --> 00:00:35,560
+You've found your way through the rooms.
+

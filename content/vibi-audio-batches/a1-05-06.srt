@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,560
+My friend likes reading books.
+
+2
+00:00:01,884 --> 00:00:03,400
+She likes listening to music.
+
+3
+00:00:03,662 --> 00:00:04,840
+He likes playing football.
+
+4
+00:00:05,055 --> 00:00:06,520
+She likes drawing pictures.
+
+5
+00:00:06,753 --> 00:00:07,720
+He likes cooking.
+
+6
+00:00:07,989 --> 00:00:08,840
+She likes swimming.
+
+7
+00:00:09,086 --> 00:00:09,960
+He likes running.
+
+8
+00:00:10,243 --> 00:00:11,640
+She likes watching films.
+
+9
+00:00:11,944 --> 00:00:13,240
+He likes playing games.
+
+10
+00:00:13,515 --> 00:00:14,920
+She likes taking photos.
+
+11
+00:00:15,193 --> 00:00:16,440
+Her hobby is music.
+
+12
+00:00:16,648 --> 00:00:18,200
+His hobby is playing sports.
+
+13
+00:00:18,340 --> 00:00:19,880
+She often reads in the evening.
+
+14
+00:00:20,149 --> 00:00:21,880
+He plays basketball on Saturday.
+
+15
+00:00:22,087 --> 00:00:23,480
+She is learning the piano.
+
+16
+00:00:23,652 --> 00:00:24,760
+He doesn't like singing.
+
+17
+00:00:24,959 --> 00:00:26,600
+She prefers reading comics.
+
+18
+00:00:26,850 --> 00:00:28,040
+We both like swimming.
+
+19
+00:00:28,326 --> 00:00:29,800
+He wants to try badminton.
+
+20
+00:00:30,155 --> 00:00:31,800
+I like hearing about her hobbies.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-01",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 1,
+  "title": "Gọi tên nghề phổ biến",
+  "sentences": [
+    {
+      "id": "a1-13-01-01",
+      "vi": "Mẹ tôi là giáo viên.",
+      "en": "My mother is a teacher.",
+      "explanation": "“A teacher” là một nghề đếm được, cần mạo từ “a”."
+    },
+    {
+      "id": "a1-13-01-02",
+      "vi": "Giáo viên dạy học sinh.",
+      "en": "Teachers teach students.",
+      "explanation": "Danh từ số nhiều nói chung về nghề; “teach” là dạy."
+    },
+    {
+      "id": "a1-13-01-03",
+      "vi": "Bố tôi là bác sĩ.",
+      "en": "My father is a doctor.",
+      "explanation": "“A doctor” chỉ nghề bác sĩ của bố."
+    },
+    {
+      "id": "a1-13-01-04",
+      "vi": "Bác sĩ chăm sóc người bệnh.",
+      "en": "Doctors take care of sick people.",
+      "explanation": "“Take care of” nghĩa là chăm sóc."
+    },
+    {
+      "id": "a1-13-01-05",
+      "vi": "Cô tôi là y tá.",
+      "en": "My aunt is a nurse.",
+      "explanation": "“A nurse” là y tá; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-13-01-06",
+      "vi": "Y tá làm việc ở bệnh viện.",
+      "en": "Nurses work in hospitals.",
+      "explanation": "“Nurses” số nhiều nói chung; “in hospitals” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-01-07",
+      "vi": "Chú tôi là đầu bếp.",
+      "en": "My uncle is a chef.",
+      "explanation": "“A chef” là đầu bếp chuyên nghiệp."
+    },
+    {
+      "id": "a1-13-01-08",
+      "vi": "Đầu bếp nấu món ăn.",
+      "en": "Chefs cook food.",
+      "explanation": "“Chefs” số nhiều; “cook” là nấu."
+    },
+    {
+      "id": "a1-13-01-09",
+      "vi": "Anh tôi là tài xế xe buýt.",
+      "en": "My older brother is a bus driver.",
+      "explanation": "“Bus driver” là tài xế xe buýt."
+    },
+    {
+      "id": "a1-13-01-10",
+      "vi": "Tài xế xe buýt đưa mọi người đến nơi.",
+      "en": "Bus drivers take people to places.",
+      "explanation": "“Take people to” nghĩa là đưa người đến địa điểm."
+    },
+    {
+      "id": "a1-13-01-11",
+      "vi": "Chị tôi là nhân viên bán hàng.",
+      "en": "My older sister is a shop assistant.",
+      "explanation": "“Shop assistant” là nhân viên hỗ trợ bán hàng trong cửa hàng."
+    },
+    {
+      "id": "a1-13-01-12",
+      "vi": "Nhân viên bán hàng giúp khách.",
+      "en": "Shop assistants help customers.",
+      "explanation": "“Help customers” là giúp khách hàng."
+    },
+    {
+      "id": "a1-13-01-13",
+      "vi": "Bạn tôi muốn làm lính cứu hỏa.",
+      "en": "My friend wants to be a firefighter.",
+      "explanation": "“Wants to be” diễn tả nghề muốn làm; “firefighter” là lính cứu hỏa."
+    },
+    {
+      "id": "a1-13-01-14",
+      "vi": "Lính cứu hỏa dập lửa.",
+      "en": "Firefighters put out fires.",
+      "explanation": "“Put out fires” nghĩa là dập các đám cháy."
+    },
+    {
+      "id": "a1-13-01-15",
+      "vi": "Ông tôi từng là nông dân.",
+      "en": "My grandfather was a farmer.",
+      "explanation": "“Was” là quá khứ của “is”; “farmer” là nông dân."
+    },
+    {
+      "id": "a1-13-01-16",
+      "vi": "Nông dân trồng rau.",
+      "en": "Farmers grow vegetables.",
+      "explanation": "“Grow vegetables” là trồng rau; “farmers” nói chung."
+    },
+    {
+      "id": "a1-13-01-17",
+      "vi": "Cô ấy là cảnh sát.",
+      "en": "She is a police officer.",
+      "explanation": "“Police officer” là cảnh sát; cần mạo từ “a”."
+    },
+    {
+      "id": "a1-13-01-18",
+      "vi": "Cảnh sát giúp giữ an toàn cho mọi người.",
+      "en": "Police officers help keep people safe.",
+      "explanation": "“Help keep ... safe” nghĩa là giúp giữ an toàn."
+    },
+    {
+      "id": "a1-13-01-19",
+      "vi": "Anh ấy là thợ làm bánh.",
+      "en": "He is a baker.",
+      "explanation": "“Baker” là thợ làm bánh mì hoặc bánh ngọt."
+    },
+    {
+      "id": "a1-13-01-20",
+      "vi": "Thợ làm bánh làm bánh mì mỗi sáng.",
+      "en": "Bakers make bread every morning.",
+      "explanation": "“Every morning” chỉ thói quen; “bread” không đếm được."
+    }
+  ]
+}

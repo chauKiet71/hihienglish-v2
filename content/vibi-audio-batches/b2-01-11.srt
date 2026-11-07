@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:04,360
+In the interview, Huong says her team often works past six in the evening.
+
+2
+00:00:04,507 --> 00:00:08,520
+She does not think overtime hours alone prove that the team is overloaded.
+
+3
+00:00:08,677 --> 00:00:12,920
+What worries her is that people have begun making the same small mistakes repeatedly.
+
+4
+00:00:13,126 --> 00:00:16,600
+One member also said they could not relax even at the weekend.
+
+5
+00:00:16,741 --> 00:00:20,680
+As you listen, distinguish what Huong observed from what she inferred.
+
+6
+00:00:20,874 --> 00:00:25,640
+The small mistakes are observable, whereas their cause still needs to be investigated.
+
+7
+00:00:25,910 --> 00:00:28,920
+Huong compared this month's schedule with last month's.
+
+8
+00:00:29,109 --> 00:00:33,960
+The number of projects was almost unchanged, but meetings increased substantially.
+
+9
+00:00:34,184 --> 00:00:38,440
+The team also had to attend many meetings without an agenda sent beforehand.
+
+10
+00:00:38,626 --> 00:00:42,440
+As a result, report-writing time was often pushed into the evening.
+
+11
+00:00:42,667 --> 00:00:47,160
+Huong describes this as a likely cause, rather than the only explanation.
+
+12
+00:00:47,454 --> 00:00:50,600
+She also mentions requests that arrive near the end of the day.
+
+13
+00:00:50,975 --> 00:00:55,240
+No one checks whether those requests genuinely need to be completed immediately.
+
+14
+00:00:55,459 --> 00:01:00,120
+In your summary, do not merge meetings and late requests into a single cause.
+
+15
+00:01:00,390 --> 00:01:03,080
+State that both may contribute to longer working days.
+
+16
+00:01:03,356 --> 00:01:06,840
+Huong suggests sending meeting materials at least a day in advance.
+
+17
+00:01:07,052 --> 00:01:11,000
+She wants meetings that only provide updates to be replaced with short written notes.
+
+18
+00:01:11,227 --> 00:01:15,320
+For new requests, the task owner would state the deadline and priority clearly.
+
+19
+00:01:15,505 --> 00:01:19,800
+After a month, the team will check whether overtime and mistakes have decreased.
+
+20
+00:01:20,172 --> 00:01:25,240
+A fair conclusion is that Huong has evidence of a problem and a hypothesis to test.
+

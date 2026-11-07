@@ -1,0 +1,80 @@
+1
+00:00:00,103 --> 00:00:04,920
+Some argue that teachers will become unnecessary once lectures are available as videos.
+
+2
+00:00:05,201 --> 00:00:09,000
+A video can present the same material to a large number of learners.
+
+3
+00:00:09,309 --> 00:00:13,240
+Learners can also pause and replay sections they did not understand.
+
+4
+00:00:13,600 --> 00:00:18,280
+I acknowledge those advantages, especially for people who need to learn at their own pace.
+
+5
+00:00:18,559 --> 00:00:22,440
+However, delivering information is only one part of a teacher's role.
+
+6
+00:00:22,541 --> 00:00:26,520
+Teachers can notice when a whole class has misunderstood the same concept.
+
+7
+00:00:26,724 --> 00:00:30,680
+They can change the example immediately to test a different explanation.
+
+8
+00:00:30,880 --> 00:00:33,960
+An automated response may help with a familiar question.
+
+9
+00:00:34,278 --> 00:00:39,400
+But if a question reflects a particular misunderstanding, the learner may need further discussion.
+
+10
+00:00:39,846 --> 00:00:43,800
+Teachers also help groups debate without letting one person dominate.
+
+11
+00:00:43,970 --> 00:00:47,480
+That facilitation skill is hard to measure through lesson clicks alone.
+
+12
+00:00:47,743 --> 00:00:50,920
+I do not think every teaching task has to be done manually.
+
+13
+00:00:51,144 --> 00:00:55,080
+Technology can mark some practice exercises and provide quick feedback.
+
+14
+00:00:55,224 --> 00:00:58,840
+That could free teachers to spend more time with learners who are struggling.
+
+15
+00:00:59,210 --> 00:01:03,320
+Automated feedback still needs checking for accuracy and relevance.
+
+16
+00:01:03,687 --> 00:01:07,480
+A grammatically correct suggestion may still miss the purpose of an essay.
+
+17
+00:01:07,867 --> 00:01:13,320
+If a school adopts a new tool, it should ask teachers and learners what task it helps with.
+
+18
+00:01:13,528 --> 00:01:18,280
+It should also consider who might be excluded because of limited devices or digital skills.
+
+19
+00:01:18,576 --> 00:01:24,120
+The useful question is whether technology improves learning or merely cuts immediate costs.
+
+20
+00:01:24,482 --> 00:01:29,480
+I support technology that assists teachers, provided its benefits are tested in practice.
+

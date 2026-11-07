@@ -1,0 +1,12 @@
+1
+00:00:00,060 --> 00:00:00,840
+It's midnight.
+
+2
+00:00:01,077 --> 00:00:02,840
+I arrive at five past eight.
+
+3
+00:00:03,164 --> 00:00:05,000
+The train leaves at half past nine.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-05",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 5,
+  "title": "Mô tả phòng ngủ",
+  "sentences": [
+    {
+      "id": "a1-11-05-01",
+      "vi": "Đây là phòng ngủ của tôi.",
+      "en": "This is my bedroom.",
+      "explanation": "“My bedroom” là phòng ngủ của tôi; “this is” dùng giới thiệu."
+    },
+    {
+      "id": "a1-11-05-02",
+      "vi": "Phòng ngủ của tôi nhỏ nhưng sáng.",
+      "en": "My bedroom is small but bright.",
+      "explanation": "“But” nối hai đặc điểm khác nhau; “bright” là sáng."
+    },
+    {
+      "id": "a1-11-05-03",
+      "vi": "Có một chiếc giường trong phòng.",
+      "en": "There is a bed in the room.",
+      "explanation": "“There is” giới thiệu một vật hiện có."
+    },
+    {
+      "id": "a1-11-05-04",
+      "vi": "Giường của tôi ở cạnh cửa sổ.",
+      "en": "My bed is next to the window.",
+      "explanation": "“Next to” chỉ vị trí bên cạnh."
+    },
+    {
+      "id": "a1-11-05-05",
+      "vi": "Trên giường có hai chiếc gối.",
+      "en": "There are two pillows on the bed.",
+      "explanation": "“There are” đi với “two pillows” số nhiều."
+    },
+    {
+      "id": "a1-11-05-06",
+      "vi": "Chăn của tôi màu xanh.",
+      "en": "My blanket is blue.",
+      "explanation": "“Blanket” là chăn; “is blue” chỉ màu."
+    },
+    {
+      "id": "a1-11-05-07",
+      "vi": "Tôi có một chiếc bàn học nhỏ.",
+      "en": "I have a small desk.",
+      "explanation": "“Small” đứng trước “desk” để tả kích thước."
+    },
+    {
+      "id": "a1-11-05-08",
+      "vi": "Chiếc bàn học ở gần cửa.",
+      "en": "The desk is near the door.",
+      "explanation": "“Near” nghĩa là gần; “the door” là cửa cụ thể."
+    },
+    {
+      "id": "a1-11-05-09",
+      "vi": "Có một chiếc đèn trên bàn học.",
+      "en": "There is a lamp on the desk.",
+      "explanation": "“On the desk” chỉ vị trí trên mặt bàn."
+    },
+    {
+      "id": "a1-11-05-10",
+      "vi": "Sách của tôi ở trên kệ.",
+      "en": "My books are on the shelf.",
+      "explanation": "“Books” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-11-05-11",
+      "vi": "Kệ sách ở bên trái giường.",
+      "en": "The bookshelf is to the left of the bed.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-11-05-12",
+      "vi": "Tủ quần áo ở bên phải cửa.",
+      "en": "The wardrobe is to the right of the door.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-11-05-13",
+      "vi": "Tôi để quần áo trong tủ.",
+      "en": "I keep my clothes in the wardrobe.",
+      "explanation": "“Keep” là cất giữ; “in” chỉ bên trong."
+    },
+    {
+      "id": "a1-11-05-14",
+      "vi": "Có một tấm thảm trên sàn.",
+      "en": "There is a rug on the floor.",
+      "explanation": "“There is” giới thiệu một tấm thảm; “on the floor” chỉ trên sàn."
+    },
+    {
+      "id": "a1-11-05-15",
+      "vi": "Tấm thảm có màu vàng.",
+      "en": "The rug is yellow.",
+      "explanation": "“The rug” chỉ tấm thảm đã nhắc; “yellow” là màu vàng."
+    },
+    {
+      "id": "a1-11-05-16",
+      "vi": "Tôi treo một bức tranh trên tường.",
+      "en": "I hang a picture on the wall.",
+      "explanation": "“Hang” là treo; “on the wall” chỉ vị trí."
+    },
+    {
+      "id": "a1-11-05-17",
+      "vi": "Bức tranh ở phía trên giường.",
+      "en": "The picture is above the bed.",
+      "explanation": "“Above” chỉ vị trí cao hơn giường."
+    },
+    {
+      "id": "a1-11-05-18",
+      "vi": "Cửa sổ phòng tôi khá lớn.",
+      "en": "The window in my room is quite large.",
+      "explanation": "“In my room” bổ nghĩa cho “the window”; “quite” là khá."
+    },
+    {
+      "id": "a1-11-05-19",
+      "vi": "Buổi sáng, ánh nắng chiếu vào phòng.",
+      "en": "In the morning, sunlight comes into the room.",
+      "explanation": "“Comes into” chỉ ánh sáng đi từ ngoài vào trong."
+    },
+    {
+      "id": "a1-11-05-20",
+      "vi": "Tôi thích phòng ngủ của mình.",
+      "en": "I like my bedroom.",
+      "explanation": "“My” chỉ sở hữu; “like” diễn tả sự yêu thích."
+    }
+  ]
+}

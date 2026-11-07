@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-03",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 3,
+  "title": "Nói bạn sống ở đâu",
+  "sentences": [
+    {
+      "id": "a1-05-03-01",
+      "vi": "Bạn tôi sống ở Hà Nội.",
+      "en": "My friend lives in Hanoi.",
+      "explanation": "“My friend” số ít làm “live” thêm “s”; “in” dùng trước tên thành phố."
+    },
+    {
+      "id": "a1-05-03-02",
+      "vi": "Bạn ấy sống gần trường.",
+      "en": "She lives near the school.",
+      "explanation": "“Near” nghĩa là gần; chủ ngữ “she” làm “live” thêm “s”."
+    },
+    {
+      "id": "a1-05-03-03",
+      "vi": "Nhà bạn ấy ở đâu?",
+      "en": "Where does she live?",
+      "explanation": "Câu hỏi hiện tại đơn với “she” dùng “does”; sau “does” dùng “live”."
+    },
+    {
+      "id": "a1-05-03-04",
+      "vi": "Bạn ấy sống ở phố Lê Lợi.",
+      "en": "She lives on Le Loi Street.",
+      "explanation": "“On” dùng với tên đường; “Street” là một phần tên đường nên viết hoa."
+    },
+    {
+      "id": "a1-05-03-05",
+      "vi": "Bạn tôi sống cùng bố mẹ.",
+      "en": "My friend lives with his parents.",
+      "explanation": "“Live with” nghĩa là sống cùng; “his” chỉ bố mẹ của bạn nam."
+    },
+    {
+      "id": "a1-05-03-06",
+      "vi": "Bạn ấy ở trong một căn hộ.",
+      "en": "He lives in an apartment.",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “apartment”; “in” chỉ nơi ở."
+    },
+    {
+      "id": "a1-05-03-07",
+      "vi": "Bạn ấy sống ở tầng ba.",
+      "en": "He lives on the third floor.",
+      "explanation": "“On the third floor” chỉ tầng ba; “third” là số thứ tự."
+    },
+    {
+      "id": "a1-05-03-08",
+      "vi": "Bạn ấy sống cạnh công viên.",
+      "en": "She lives next to a park.",
+      "explanation": "“Next to” nghĩa là ngay bên cạnh; “a park” là một công viên."
+    },
+    {
+      "id": "a1-05-03-09",
+      "vi": "Nhà bạn ấy cách đây xa không?",
+      "en": "Does she live far from here?",
+      "explanation": "“Far from here” hỏi khoảng cách; câu hỏi với “she” dùng “does”."
+    },
+    {
+      "id": "a1-05-03-10",
+      "vi": "Không, nhà bạn ấy gần đây.",
+      "en": "No, she lives near here.",
+      "explanation": "“Near here” nghĩa là gần đây; “lives” đi với “she”."
+    },
+    {
+      "id": "a1-05-03-11",
+      "vi": "Bạn tôi sống ở một ngôi làng.",
+      "en": "My friend lives in a village.",
+      "explanation": "“In a village” chỉ nơi sống; “a” dùng trước danh từ số ít."
+    },
+    {
+      "id": "a1-05-03-12",
+      "vi": "Ngôi làng của bạn ấy rất yên tĩnh.",
+      "en": "Her village is very quiet.",
+      "explanation": "“Very” đứng trước tính từ “quiet” để tăng mức độ."
+    },
+    {
+      "id": "a1-05-03-13",
+      "vi": "Bạn ấy sống cùng anh trai.",
+      "en": "She lives with her older brother.",
+      "explanation": "“With” chỉ người sống cùng; “older brother” là anh trai."
+    },
+    {
+      "id": "a1-05-03-14",
+      "vi": "Tôi biết đường đến nhà bạn ấy.",
+      "en": "I know the way to her house.",
+      "explanation": "“The way to” nghĩa là đường đến; “her house” là nhà của bạn nữ."
+    },
+    {
+      "id": "a1-05-03-15",
+      "vi": "Nhà bạn ấy ở gần nhà tôi.",
+      "en": "His house is near my house.",
+      "explanation": "“Near” chỉ vị trí gần; “his” và “my” chỉ sở hữu khác nhau."
+    },
+    {
+      "id": "a1-05-03-16",
+      "vi": "Chúng tôi đi bộ đến trường cùng nhau.",
+      "en": "We walk to school together.",
+      "explanation": "“Walk to school” nghĩa là đi bộ đến trường; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-05-03-17",
+      "vi": "Bạn ấy mới chuyển đến đây.",
+      "en": "She moved here recently.",
+      "explanation": "“Moved” là quá khứ của “move”; “recently” nghĩa là gần đây."
+    },
+    {
+      "id": "a1-05-03-18",
+      "vi": "Trước đây bạn ấy sống ở Huế.",
+      "en": "She lived in Hue before.",
+      "explanation": "“Lived” là quá khứ của “live”; “before” chỉ thời gian trước đây."
+    },
+    {
+      "id": "a1-05-03-19",
+      "vi": "Bây giờ bạn ấy sống ở Đà Nẵng.",
+      "en": "Now she lives in Da Nang.",
+      "explanation": "“Now” chỉ hiện tại; “she” làm “live” thêm “s”."
+    },
+    {
+      "id": "a1-05-03-20",
+      "vi": "Tôi thường đến thăm nhà bạn ấy.",
+      "en": "I often visit her at home.",
+      "explanation": "“Often” chỉ tần suất; “at home” nói địa điểm ở nhà."
+    }
+  ]
+}

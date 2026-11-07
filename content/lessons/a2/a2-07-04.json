@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-04",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 4,
+  "title": "Mua vé",
+  "sentences": [
+    {
+      "id": "a2-07-04-01",
+      "vi": "Xin chào, tôi muốn mua hai vé xe buýt.",
+      "en": "Hello, I'd like to buy two bus tickets.",
+      "explanation": "“I'd like to” là yêu cầu lịch sự; “two tickets” là hai vé."
+    },
+    {
+      "id": "a2-07-04-02",
+      "vi": "Bạn muốn đi đến trạm nào?",
+      "en": "Which stop are you going to?",
+      "explanation": "“Which stop” hỏi trạm đích cụ thể."
+    },
+    {
+      "id": "a2-07-04-03",
+      "vi": "Chúng tôi muốn xuống ở trạm Bảo tàng Thành phố.",
+      "en": "We want to get off at the City Museum stop.",
+      "explanation": "“Get off at” là xuống xe ở một trạm; đây là tên trạm."
+    },
+    {
+      "id": "a2-07-04-04",
+      "vi": "Vé một lượt hay vé khứ hồi?",
+      "en": "One-way or return tickets?",
+      "explanation": "Hai loại vé được nối bằng “or” để hỏi lựa chọn."
+    },
+    {
+      "id": "a2-07-04-05",
+      "vi": "Cho tôi hai vé khứ hồi.",
+      "en": "Two return tickets, please.",
+      "explanation": "“Please” làm yêu cầu lịch sự; “return tickets” là vé khứ hồi."
+    },
+    {
+      "id": "a2-07-04-06",
+      "vi": "Mỗi vé giá hai mươi lăm nghìn đồng.",
+      "en": "Each ticket costs twenty-five thousand dong.",
+      "explanation": "“Each ticket” là mỗi vé, dùng động từ số ít “costs”."
+    },
+    {
+      "id": "a2-07-04-07",
+      "vi": "Vậy tổng cộng là năm mươi nghìn đồng.",
+      "en": "That's fifty thousand dong in total.",
+      "explanation": "“In total” nghĩa là tổng cộng; hai vé nhân giá mỗi vé."
+    },
+    {
+      "id": "a2-07-04-08",
+      "vi": "Tôi có thể trả bằng thẻ không?",
+      "en": "Can I pay by card?",
+      "explanation": "“Pay by card” là thanh toán bằng thẻ."
+    },
+    {
+      "id": "a2-07-04-09",
+      "vi": "Được, hãy đặt thẻ lên máy này.",
+      "en": "Yes, tap your card on this machine.",
+      "explanation": "“Tap your card” là chạm thẻ; “on this machine” chỉ máy."
+    },
+    {
+      "id": "a2-07-04-10",
+      "vi": "Tôi cũng có thể trả tiền mặt chứ?",
+      "en": "Can I pay cash instead?",
+      "explanation": "“Instead” nghĩa là thay vào đó; “pay cash” là trả tiền mặt."
+    },
+    {
+      "id": "a2-07-04-11",
+      "vi": "Có, cả hai cách đều được.",
+      "en": "Yes, either way is fine.",
+      "explanation": "“Either way” nghĩa là cách nào trong hai cách cũng được."
+    },
+    {
+      "id": "a2-07-04-12",
+      "vi": "Tôi sẽ trả tiền mặt.",
+      "en": "I'll pay in cash.",
+      "explanation": "“Pay in cash” là trả bằng tiền mặt."
+    },
+    {
+      "id": "a2-07-04-13",
+      "vi": "Đây là một trăm nghìn đồng.",
+      "en": "Here's one hundred thousand dong.",
+      "explanation": "“Here's” dùng khi đưa tiền cho người khác."
+    },
+    {
+      "id": "a2-07-04-14",
+      "vi": "Tiền thối lại của bạn là năm mươi nghìn đồng.",
+      "en": "Your change is fifty thousand dong.",
+      "explanation": "“Change” trong mua bán là tiền thối lại."
+    },
+    {
+      "id": "a2-07-04-15",
+      "vi": "Đây là hai tấm vé của bạn.",
+      "en": "Here are your two tickets.",
+      "explanation": "“Here are” dùng với hai tấm vé số nhiều."
+    },
+    {
+      "id": "a2-07-04-16",
+      "vi": "Tôi cần giữ vé đến lúc về phải không?",
+      "en": "Do I need to keep the tickets for the return trip?",
+      "explanation": "“Keep the tickets” là giữ vé; “return trip” là chuyến về."
+    },
+    {
+      "id": "a2-07-04-17",
+      "vi": "Đúng, hãy đưa vé khi lên xe chiều nay.",
+      "en": "Yes, show them when you get on this afternoon.",
+      "explanation": "“Them” thay cho hai vé; “get on” là lên xe."
+    },
+    {
+      "id": "a2-07-04-18",
+      "vi": "Xe khởi hành ở cửa số ba.",
+      "en": "The bus leaves from gate number three.",
+      "explanation": "“Leaves from” là khởi hành từ; “gate” là cửa lên xe."
+    },
+    {
+      "id": "a2-07-04-19",
+      "vi": "Tôi sẽ kiểm tra số cửa trên vé.",
+      "en": "I'll check the gate number on the tickets.",
+      "explanation": "“Gate number” là số cửa; “on the tickets” chỉ nơi ghi."
+    },
+    {
+      "id": "a2-07-04-20",
+      "vi": "Cảm ơn bạn, tôi đã mua xong vé.",
+      "en": "Thank you, I've got my tickets now.",
+      "explanation": "“I've got” nghĩa là đã có vé; “now” là lúc này."
+    }
+  ]
+}

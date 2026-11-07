@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-03",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 3,
+  "title": "Dùng trước và sau",
+  "sentences": [
+    {
+      "id": "a1-19-03-01",
+      "vi": "Chiếc ghế ở trước bàn.",
+      "en": "The chair is in front of the table.",
+      "explanation": "“In front of” chỉ vị trí phía trước."
+    },
+    {
+      "id": "a1-19-03-02",
+      "vi": "Chiếc bàn ở sau ghế.",
+      "en": "The table is behind the chair.",
+      "explanation": "“Behind” nghĩa là ở phía sau."
+    },
+    {
+      "id": "a1-19-03-03",
+      "vi": "Con mèo đứng trước cửa.",
+      "en": "The cat is standing in front of the door.",
+      "explanation": "“Is standing” chỉ tư thế hiện tại; “in front of” là trước."
+    },
+    {
+      "id": "a1-19-03-04",
+      "vi": "Con chó ở sau cánh cửa.",
+      "en": "The dog is behind the door.",
+      "explanation": "“Behind the door” chỉ vị trí phía sau cửa."
+    },
+    {
+      "id": "a1-19-03-05",
+      "vi": "Công viên ở trước trường học.",
+      "en": "The park is in front of the school.",
+      "explanation": "“In front of the school” là phía trước trường."
+    },
+    {
+      "id": "a1-19-03-06",
+      "vi": "Nhà để xe ở sau nhà.",
+      "en": "The garage is behind the house.",
+      "explanation": "“Behind the house” chỉ phía sau nhà."
+    },
+    {
+      "id": "a1-19-03-07",
+      "vi": "Ai đang đứng trước bạn?",
+      "en": "Who is standing in front of you?",
+      "explanation": "“Who” hỏi người; “in front of you” là trước bạn."
+    },
+    {
+      "id": "a1-19-03-08",
+      "vi": "Lan đang đứng trước tôi.",
+      "en": "Lan is standing in front of me.",
+      "explanation": "“Is standing” chỉ vị trí lúc này; “me” là tôi ở vị trí tân ngữ."
+    },
+    {
+      "id": "a1-19-03-09",
+      "vi": "Ai đang đứng sau bạn?",
+      "en": "Who is standing behind you?",
+      "explanation": "“Behind you” hỏi người ở phía sau."
+    },
+    {
+      "id": "a1-19-03-10",
+      "vi": "Bình đang đứng sau tôi.",
+      "en": "Binh is standing behind me.",
+      "explanation": "“Behind me” nghĩa là phía sau tôi."
+    },
+    {
+      "id": "a1-19-03-11",
+      "vi": "Tôi xếp hàng sau chị gái.",
+      "en": "I stand in line behind my sister.",
+      "explanation": "“Stand in line” là xếp hàng; “behind” chỉ thứ tự vị trí."
+    },
+    {
+      "id": "a1-19-03-12",
+      "vi": "Một bạn nhỏ đứng trước chị ấy.",
+      "en": "A little child stands in front of her.",
+      "explanation": "“In front of her” nghĩa là phía trước chị ấy."
+    },
+    {
+      "id": "a1-19-03-13",
+      "vi": "Xe đạp ở trước nhà.",
+      "en": "The bicycle is in front of the house.",
+      "explanation": "“In front of” chỉ xe đạp phía trước nhà."
+    },
+    {
+      "id": "a1-19-03-14",
+      "vi": "Chiếc ô tô ở sau xe đạp.",
+      "en": "The car is behind the bicycle.",
+      "explanation": "“Behind” chỉ ô tô phía sau xe đạp."
+    },
+    {
+      "id": "a1-19-03-15",
+      "vi": "Cửa hàng ở sau bưu điện.",
+      "en": "The store is behind the post office.",
+      "explanation": "“Behind the post office” xác định vị trí cửa hàng."
+    },
+    {
+      "id": "a1-19-03-16",
+      "vi": "Trạm xe buýt ở trước bưu điện.",
+      "en": "The bus stop is in front of the post office.",
+      "explanation": "“In front of” chỉ trạm ở phía trước."
+    },
+    {
+      "id": "a1-19-03-17",
+      "vi": "Hãy đặt hộp trước chiếc gương.",
+      "en": "Put the box in front of the mirror.",
+      "explanation": "“Put ... in front of” là đặt vật ở phía trước."
+    },
+    {
+      "id": "a1-19-03-18",
+      "vi": "Đừng giấu sách sau chiếc gương.",
+      "en": "Don't hide the book behind the mirror.",
+      "explanation": "“Behind the mirror” chỉ nơi giấu ở phía sau."
+    },
+    {
+      "id": "a1-19-03-19",
+      "vi": "Tôi ngồi ở phía trước lớp.",
+      "en": "I sit at the front of the classroom.",
+      "explanation": "“At the front of” chỉ vị trí ở đầu lớp."
+    },
+    {
+      "id": "a1-19-03-20",
+      "vi": "Bạn tôi ngồi ở phía sau lớp.",
+      "en": "My friend sits at the back of the classroom.",
+      "explanation": "“At the back of” chỉ vị trí ở cuối lớp."
+    }
+  ]
+}

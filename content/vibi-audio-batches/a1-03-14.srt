@@ -1,0 +1,80 @@
+1
+00:00:00,071 --> 00:00:01,160
+Write the start time.
+
+2
+00:00:01,480 --> 00:00:03,160
+The start time is 8:00.
+
+3
+00:00:03,298 --> 00:00:04,360
+Write the end time.
+
+4
+00:00:04,630 --> 00:00:06,280
+The end time is 9:30.
+
+5
+00:00:06,460 --> 00:00:08,600
+The class lasts an hour and a half.
+
+6
+00:00:08,794 --> 00:00:10,120
+The calendar says Monday.
+
+7
+00:00:10,331 --> 00:00:11,640
+I have class on Monday.
+
+8
+00:00:11,920 --> 00:00:13,080
+Write 5 June.
+
+9
+00:00:13,352 --> 00:00:14,680
+I'll put the date on the calendar.
+
+10
+00:00:14,946 --> 00:00:16,280
+The meeting is at two p.m.
+
+11
+00:00:16,388 --> 00:00:17,720
+Add the meeting to the calendar.
+
+12
+00:00:17,931 --> 00:00:18,920
+That time is wrong.
+
+13
+00:00:19,136 --> 00:00:20,840
+Change two o'clock to three o'clock.
+
+14
+00:00:20,969 --> 00:00:22,680
+Now the calendar says three o'clock.
+
+15
+00:00:22,795 --> 00:00:24,360
+I have an appointment on Wednesday.
+
+16
+00:00:24,740 --> 00:00:26,440
+The appointment starts at ten o'clock.
+
+17
+00:00:26,709 --> 00:00:27,960
+Check the date and time.
+
+18
+00:00:28,330 --> 00:00:30,760
+The date is right, but the time is wrong.
+
+19
+00:00:31,178 --> 00:00:32,920
+I changed the time on the calendar.
+
+20
+00:00:33,259 --> 00:00:34,920
+All the details are correct now.
+

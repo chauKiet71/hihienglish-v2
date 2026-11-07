@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:01,560
+This is my daily routine.
+
+2
+00:00:01,851 --> 00:00:03,400
+I usually get up at six.
+
+3
+00:00:03,739 --> 00:00:05,800
+I wash my face and brush my teeth.
+
+4
+00:00:06,133 --> 00:00:07,960
+Then I have breakfast with my family.
+
+5
+00:00:08,260 --> 00:00:09,880
+I ride my bicycle to school.
+
+6
+00:00:10,174 --> 00:00:11,960
+Classes start at seven thirty.
+
+7
+00:00:12,288 --> 00:00:14,920
+In the morning, I study math and English.
+
+8
+00:00:15,269 --> 00:00:16,440
+I have lunch at school.
+
+9
+00:00:16,727 --> 00:00:18,840
+After the break, I study science.
+
+10
+00:00:19,166 --> 00:00:20,200
+I get home at three.
+
+11
+00:00:20,615 --> 00:00:22,360
+I rest for a while when I get home.
+
+12
+00:00:22,677 --> 00:00:24,280
+I do my homework before I play.
+
+13
+00:00:24,469 --> 00:00:27,000
+In the afternoon, I play with my younger brother.
+
+14
+00:00:27,358 --> 00:00:29,480
+I help my mother set the table at six.
+
+15
+00:00:29,856 --> 00:00:31,000
+We have dinner together.
+
+16
+00:00:31,323 --> 00:00:33,080
+After dinner, I read a book.
+
+17
+00:00:33,440 --> 00:00:35,320
+I prepare my bag for the next day.
+
+18
+00:00:35,642 --> 00:00:37,800
+I take a shower and then brush my teeth.
+
+19
+00:00:38,124 --> 00:00:39,400
+I go to bed at nine.
+
+20
+00:00:39,553 --> 00:00:42,120
+On weekends, my routine is a little different.
+

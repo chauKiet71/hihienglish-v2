@@ -1,0 +1,80 @@
+1
+00:00:00,118 --> 00:00:01,800
+I'm wearing simple clothes today.
+
+2
+00:00:02,200 --> 00:00:03,240
+My shirt is blue.
+
+3
+00:00:03,611 --> 00:00:04,760
+It has short sleeves.
+
+4
+00:00:05,040 --> 00:00:06,200
+My pants are black.
+
+5
+00:00:06,476 --> 00:00:07,480
+They're a little loose.
+
+6
+00:00:07,741 --> 00:00:09,480
+I'm wearing a pair of white shoes.
+
+7
+00:00:09,810 --> 00:00:11,480
+My shoes are very comfortable.
+
+8
+00:00:11,804 --> 00:00:13,560
+My friend is wearing a striped shirt.
+
+9
+00:00:13,909 --> 00:00:15,480
+The shirt is blue and white.
+
+10
+00:00:15,777 --> 00:00:17,400
+My friend is wearing a brown belt.
+
+11
+00:00:17,784 --> 00:00:19,400
+My sister's dress is long.
+
+12
+00:00:19,831 --> 00:00:21,560
+The dress has small flowers on it.
+
+13
+00:00:21,907 --> 00:00:23,480
+My mother has a thick coat.
+
+14
+00:00:23,612 --> 00:00:25,240
+Her coat has big pockets.
+
+15
+00:00:25,424 --> 00:00:27,160
+My father's hat is gray.
+
+16
+00:00:27,425 --> 00:00:28,920
+The hat has a wide brim.
+
+17
+00:00:29,169 --> 00:00:30,600
+Your outfit looks nice.
+
+18
+00:00:30,842 --> 00:00:32,520
+Thanks, I like this color.
+
+19
+00:00:32,771 --> 00:00:34,280
+I like this soft shirt.
+
+20
+00:00:34,543 --> 00:00:36,280
+My clothes are right for today's weather.
+

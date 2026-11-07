@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:01,560
+I hear the word “reading”.
+
+2
+00:00:01,790 --> 00:00:03,720
+The speaker likes reading stories.
+
+3
+00:00:04,050 --> 00:00:05,400
+I hear the word “drawing”.
+
+4
+00:00:05,665 --> 00:00:07,800
+The speaker's younger sister likes drawing.
+
+5
+00:00:08,060 --> 00:00:10,520
+I hear the phrase “listening to music”.
+
+6
+00:00:10,638 --> 00:00:13,000
+The speaker listens to music every evening.
+
+7
+00:00:13,322 --> 00:00:14,600
+I hear the word “swimming”.
+
+8
+00:00:14,928 --> 00:00:16,600
+The person likes swimming in summer.
+
+9
+00:00:16,828 --> 00:00:18,280
+I hear the word “cycling”.
+
+10
+00:00:18,486 --> 00:00:20,200
+The speaker cycles with their father.
+
+11
+00:00:20,472 --> 00:00:22,360
+I hear the phrase “playing chess”.
+
+12
+00:00:22,436 --> 00:00:24,680
+The speaker's grandfather likes playing chess.
+
+13
+00:00:24,870 --> 00:00:26,440
+I hear the word “gardening”.
+
+14
+00:00:26,882 --> 00:00:29,160
+The speaker's mother likes growing flowers.
+
+15
+00:00:29,473 --> 00:00:30,840
+I hear the word “cooking”.
+
+16
+00:00:31,327 --> 00:00:33,160
+The speaker's father likes cooking.
+
+17
+00:00:33,646 --> 00:00:35,880
+I hear the phrase “taking photos”.
+
+18
+00:00:36,305 --> 00:00:38,760
+The speaker's sister takes photos of animals.
+
+19
+00:00:39,089 --> 00:00:40,840
+Choose the picture of someone reading.
+
+20
+00:00:41,231 --> 00:00:42,840
+Write down the speaker's hobby.
+

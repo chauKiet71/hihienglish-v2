@@ -1,0 +1,104 @@
+1
+00:00:00,087 --> 00:00:01,160
+This is Ms.
+
+2
+00:00:01,319 --> 00:00:01,800
+Mai.
+
+3
+00:00:02,129 --> 00:00:03,080
+She is a nurse.
+
+4
+00:00:03,345 --> 00:00:05,240
+She works at a hospital near my home.
+
+5
+00:00:05,569 --> 00:00:07,080
+She wears a blue uniform.
+
+6
+00:00:07,433 --> 00:00:08,039
+Ms.
+
+7
+00:00:08,243 --> 00:00:10,040
+Mai helps patients every day.
+
+8
+00:00:10,283 --> 00:00:11,720
+She starts work at seven.
+
+9
+00:00:11,974 --> 00:00:13,240
+She is very kind.
+
+10
+00:00:13,460 --> 00:00:14,360
+This is Mr.
+
+11
+00:00:14,364 --> 00:00:14,760
+Nam.
+
+12
+00:00:15,083 --> 00:00:16,200
+He is a bus driver.
+
+13
+00:00:16,458 --> 00:00:17,960
+He drives past my school.
+
+14
+00:00:18,116 --> 00:00:19,400
+He greets the passengers.
+
+15
+00:00:19,702 --> 00:00:20,280
+Mr.
+
+16
+00:00:20,485 --> 00:00:22,600
+Nam works from morning to afternoon.
+
+17
+00:00:22,767 --> 00:00:23,880
+This is Ms.
+
+18
+00:00:24,046 --> 00:00:24,520
+Hoa.
+
+19
+00:00:24,782 --> 00:00:25,640
+She is a baker.
+
+20
+00:00:25,799 --> 00:00:27,480
+She opens the bakery at six.
+
+21
+00:00:27,697 --> 00:00:29,160
+Her bread is delicious.
+
+22
+00:00:29,397 --> 00:00:30,040
+Ms.
+
+23
+00:00:30,152 --> 00:00:31,480
+Hoa works near the market.
+
+24
+00:00:31,689 --> 00:00:33,240
+I see her on my way to school.
+
+25
+00:00:33,437 --> 00:00:35,320
+These three people have different jobs.
+
+26
+00:00:35,455 --> 00:00:36,600
+They all help people.
+

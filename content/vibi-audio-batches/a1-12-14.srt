@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,320
+Write your Monday schedule.
+
+2
+00:00:01,532 --> 00:00:03,320
+I have math at eight on Monday.
+
+3
+00:00:03,546 --> 00:00:05,080
+English class starts at nine.
+
+4
+00:00:05,285 --> 00:00:07,080
+After the break, I have science.
+
+5
+00:00:07,352 --> 00:00:08,680
+The last class is art.
+
+6
+00:00:08,867 --> 00:00:10,360
+Write a question about homework.
+
+7
+00:00:10,573 --> 00:00:11,640
+Do we have homework today?
+
+8
+00:00:11,848 --> 00:00:13,720
+Yes, we have English homework.
+
+9
+00:00:13,989 --> 00:00:15,880
+How many questions did the teacher give us?
+
+10
+00:00:16,080 --> 00:00:17,720
+She gave us four questions.
+
+11
+00:00:17,915 --> 00:00:19,560
+Write down the homework page number.
+
+12
+00:00:19,756 --> 00:00:21,480
+The homework is on page sixteen.
+
+13
+00:00:21,639 --> 00:00:22,920
+Have you finished your homework?
+
+14
+00:00:23,086 --> 00:00:24,920
+I haven't finished my math homework.
+
+15
+00:00:25,090 --> 00:00:26,280
+I'll do it after dinner.
+
+16
+00:00:26,524 --> 00:00:27,320
+When is it due?
+
+17
+00:00:27,575 --> 00:00:29,240
+The homework is due on Wednesday.
+
+18
+00:00:29,420 --> 00:00:31,160
+I write the due date in my notebook.
+
+19
+00:00:31,404 --> 00:00:33,160
+Check tomorrow's timetable again.
+
+20
+00:00:33,279 --> 00:00:35,160
+I have PE and music tomorrow.
+

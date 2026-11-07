@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-10",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 10,
+  "title": "Viết bưu thiếp kỳ nghỉ",
+  "sentences": [
+    {
+      "id": "a2-05-10-01",
+      "vi": "Chào An, mình đang viết bưu thiếp từ Nha Trang.",
+      "en": "Hi An, I'm writing this postcard from Nha Trang.",
+      "explanation": "“Am writing” nói hành động lúc viết; “from” chỉ nơi gửi."
+    },
+    {
+      "id": "a2-05-10-02",
+      "vi": "Mình đến đây cùng gia đình vào thứ Hai.",
+      "en": "I arrived here with my family on Monday.",
+      "explanation": "“Arrived” là đã đến; “on” đi với ngày."
+    },
+    {
+      "id": "a2-05-10-03",
+      "vi": "Thời tiết rất ấm và có nắng.",
+      "en": "The weather is warm and sunny.",
+      "explanation": "“Is” mô tả thời tiết hiện tại nơi gửi bưu thiếp."
+    },
+    {
+      "id": "a2-05-10-04",
+      "vi": "Khách sạn của mình ở gần biển.",
+      "en": "Our hotel is near the sea.",
+      "explanation": "“Near” chỉ vị trí gần; “our hotel” là khách sạn của cả nhà."
+    },
+    {
+      "id": "a2-05-10-05",
+      "vi": "Mỗi sáng mình có thể nghe tiếng sóng.",
+      "en": "I can hear the waves every morning.",
+      "explanation": "“Can hear” là có thể nghe; “every morning” là mỗi sáng."
+    },
+    {
+      "id": "a2-05-10-06",
+      "vi": "Hôm qua mình đi dạo trên bãi biển.",
+      "en": "Yesterday I walked along the beach.",
+      "explanation": "“Walked along” là đã đi dọc theo."
+    },
+    {
+      "id": "a2-05-10-07",
+      "vi": "Mình tìm thấy một vỏ sò nhỏ.",
+      "en": "I found a small shell.",
+      "explanation": "“Found” là quá khứ của “find”; “shell” là vỏ sò."
+    },
+    {
+      "id": "a2-05-10-08",
+      "vi": "Sau đó cả nhà đi thuyền ra đảo.",
+      "en": "Then we took a boat to an island.",
+      "explanation": "“Took a boat” là đi thuyền; “to” chỉ điểm đến."
+    },
+    {
+      "id": "a2-05-10-09",
+      "vi": "Nước biển ở đó rất trong.",
+      "en": "The sea there was very clear.",
+      "explanation": "“Was” kể tình trạng đã thấy; “clear” là trong."
+    },
+    {
+      "id": "a2-05-10-10",
+      "vi": "Mình chụp nhiều ảnh để cho bạn xem.",
+      "en": "I took lots of photos to show you.",
+      "explanation": "“To show you” nêu mục đích chụp ảnh."
+    },
+    {
+      "id": "a2-05-10-11",
+      "vi": "Buổi trưa, chúng mình ăn cơm với cá.",
+      "en": "For lunch, we had rice and fish.",
+      "explanation": "“Had ... for lunch” là ăn món gì vào bữa trưa."
+    },
+    {
+      "id": "a2-05-10-12",
+      "vi": "Món cá thơm và rất ngon.",
+      "en": "The fish smelled great and tasted delicious.",
+      "explanation": "“Smelled” nói mùi; “tasted” nói vị."
+    },
+    {
+      "id": "a2-05-10-13",
+      "vi": "Chiều nay mình định đi thăm một khu chợ.",
+      "en": "This afternoon, I plan to visit a market.",
+      "explanation": "“Plan to” là dự định; “this afternoon” là chiều nay."
+    },
+    {
+      "id": "a2-05-10-14",
+      "vi": "Mình muốn mua một món quà nhỏ cho bạn.",
+      "en": "I want to buy a small gift for you.",
+      "explanation": "“Want to buy” là muốn mua; “for you” chỉ người nhận."
+    },
+    {
+      "id": "a2-05-10-15",
+      "vi": "Ngày mai mình sẽ về nhà bằng tàu.",
+      "en": "Tomorrow we're going home by train.",
+      "explanation": "“By train” chỉ phương tiện; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a2-05-10-16",
+      "vi": "Mình rất muốn kể bạn nghe về chuyến đi.",
+      "en": "I can't wait to tell you about the trip.",
+      "explanation": "“Can't wait to” diễn tả rất mong được làm gì."
+    },
+    {
+      "id": "a2-05-10-17",
+      "vi": "Mình hy vọng bạn cũng đang có tuần vui.",
+      "en": "I hope you're having a good week too.",
+      "explanation": "“Hope” là hy vọng; “too” là cũng."
+    },
+    {
+      "id": "a2-05-10-18",
+      "vi": "Hãy giữ tấm bưu thiếp này làm kỷ niệm.",
+      "en": "Please keep this postcard as a souvenir.",
+      "explanation": "“Keep ... as a souvenir” nghĩa là giữ làm kỷ niệm."
+    },
+    {
+      "id": "a2-05-10-19",
+      "vi": "Hẹn gặp bạn tuần tới nhé.",
+      "en": "See you next week.",
+      "explanation": "“See you” là lời chào hẹn gặp; “next week” là tuần sau."
+    },
+    {
+      "id": "a2-05-10-20",
+      "vi": "Mình sẽ kể bạn nghe thêm khi gặp nhau.",
+      "en": "I'll tell you more when we meet.",
+      "explanation": "“When we meet” chỉ lúc gặp; “tell you more” là kể thêm."
+    }
+  ]
+}

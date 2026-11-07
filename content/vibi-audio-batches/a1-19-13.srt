@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:01,160
+Where are your keys?
+
+2
+00:00:01,391 --> 00:00:02,680
+They're on the kitchen table.
+
+3
+00:00:03,085 --> 00:00:04,600
+Can you see my schoolbag?
+
+4
+00:00:05,031 --> 00:00:06,200
+It's under the chair.
+
+5
+00:00:06,461 --> 00:00:07,720
+Where is Lan's book?
+
+6
+00:00:08,027 --> 00:00:09,160
+It's in the drawer.
+
+7
+00:00:09,601 --> 00:00:10,680
+Where is your mother?
+
+8
+00:00:10,804 --> 00:00:12,200
+My mother is in the kitchen.
+
+9
+00:00:12,539 --> 00:00:13,800
+Is your father at home?
+
+10
+00:00:14,238 --> 00:00:15,800
+No, he's at work.
+
+11
+00:00:16,017 --> 00:00:17,320
+Where is your younger brother?
+
+12
+00:00:17,556 --> 00:00:19,320
+He's playing outside in the yard.
+
+13
+00:00:19,627 --> 00:00:20,760
+Where is your cat?
+
+14
+00:00:21,078 --> 00:00:22,440
+It's sleeping under the bed.
+
+15
+00:00:22,890 --> 00:00:24,680
+Is your best friend at the library?
+
+16
+00:00:24,880 --> 00:00:26,840
+Yes, my friend is reading there.
+
+17
+00:00:27,076 --> 00:00:28,120
+And where are you?
+
+18
+00:00:28,365 --> 00:00:29,400
+I'm in the living room.
+
+19
+00:00:29,863 --> 00:00:31,080
+Is your phone next to you?
+
+20
+00:00:31,560 --> 00:00:33,800
+Yes, it's next to my right hand.
+

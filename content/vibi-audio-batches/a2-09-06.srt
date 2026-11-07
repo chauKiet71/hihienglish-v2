@@ -1,0 +1,88 @@
+1
+00:00:00,116 --> 00:00:02,360
+Excuse me, I'd like to change my order.
+
+2
+00:00:02,723 --> 00:00:04,920
+You ordered the fish and rice, right?
+
+3
+00:00:05,317 --> 00:00:07,640
+Yes, but I'd prefer something lighter.
+
+4
+00:00:08,070 --> 00:00:09,800
+Has the kitchen started preparing it?
+
+5
+00:00:10,165 --> 00:00:11,160
+Let me check for you.
+
+6
+00:00:11,535 --> 00:00:13,240
+The chef hasn't started cooking yet.
+
+7
+00:00:13,644 --> 00:00:15,320
+Could I change it to vegetable soup?
+
+8
+00:00:15,656 --> 00:00:17,400
+Yes, I'll change your order.
+
+9
+00:00:17,867 --> 00:00:19,240
+Does the soup come with bread?
+
+10
+00:00:19,812 --> 00:00:22,120
+Yes, it comes with a slice of bread.
+
+11
+00:00:22,542 --> 00:00:24,200
+I'd like to change my drink too.
+
+12
+00:00:24,333 --> 00:00:26,760
+I ordered iced tea, but I'd like lemonade.
+
+13
+00:00:27,313 --> 00:00:28,840
+Is the iced tea ready yet?
+
+14
+00:00:29,064 --> 00:00:29,800
+Not yet.
+
+15
+00:00:30,061 --> 00:00:31,080
+We can change it.
+
+16
+00:00:31,384 --> 00:00:33,720
+Is lemonade more expensive than iced tea?
+
+17
+00:00:34,211 --> 00:00:37,160
+Yes, lemonade costs ten thousand dong more.
+
+18
+00:00:37,356 --> 00:00:38,360
+That's fine with me.
+
+19
+00:00:38,506 --> 00:00:40,440
+Could you repeat my new order, please?
+
+20
+00:00:40,709 --> 00:00:43,000
+One vegetable soup and one lemonade.
+
+21
+00:00:43,196 --> 00:00:43,800
+That's right.
+
+22
+00:00:43,959 --> 00:00:45,160
+Thanks for changing it for me.
+

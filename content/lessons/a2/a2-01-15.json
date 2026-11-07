@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-15",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 15,
+  "title": "Xử lý tình huống về: Viết nhật ký ngắn và Kể lại một ngày bận rộn",
+  "sentences": [
+    {
+      "id": "a2-01-15-01",
+      "vi": "Hôm nay tôi quên mang sổ nhật ký đến trường.",
+      "en": "Today I forgot to bring my journal to school.",
+      "explanation": "“Forgot to bring” là quên mang theo; “journal” là sổ nhật ký."
+    },
+    {
+      "id": "a2-01-15-02",
+      "vi": "Tôi muốn ghi lại những việc đã làm trong ngày.",
+      "en": "I wanted to write down what I did today.",
+      "explanation": "“Wanted to” nói mong muốn; “write down” là ghi lại."
+    },
+    {
+      "id": "a2-01-15-03",
+      "vi": "Bạn tôi cho tôi mượn một tờ giấy.",
+      "en": "My friend gave me a sheet of paper.",
+      "explanation": "“Gave me” là đã đưa cho tôi; “a sheet of paper” là một tờ giấy."
+    },
+    {
+      "id": "a2-01-15-04",
+      "vi": "Tôi viết ngày tháng ở đầu trang.",
+      "en": "I wrote the date at the top of the page.",
+      "explanation": "“Wrote” là quá khứ của “write”; “at the top” là ở đầu trang."
+    },
+    {
+      "id": "a2-01-15-05",
+      "vi": "Sáng nay tôi đến lớp sớm để tập hát.",
+      "en": "This morning, I came to class early to practice singing.",
+      "explanation": "“To practice” nêu mục đích đến sớm."
+    },
+    {
+      "id": "a2-01-15-06",
+      "vi": "Chúng tôi tập cho buổi biểu diễn tuần sau.",
+      "en": "We practiced for next week's performance.",
+      "explanation": "“Practiced for” là tập luyện để chuẩn bị cho sự kiện."
+    },
+    {
+      "id": "a2-01-15-07",
+      "vi": "Sau đó tôi làm một bài kiểm tra ngắn.",
+      "en": "After that, I took a short test.",
+      "explanation": "“After that” chỉ việc tiếp theo; “took a test” là làm bài kiểm tra."
+    },
+    {
+      "id": "a2-01-15-08",
+      "vi": "Bài kiểm tra không khó như tôi lo.",
+      "en": "The test wasn't as hard as I feared.",
+      "explanation": "“Wasn't as hard as” nghĩa là không khó như đã lo."
+    },
+    {
+      "id": "a2-01-15-09",
+      "vi": "Giờ ăn trưa, tôi giúp bạn tìm chiếc bút bị mất.",
+      "en": "At lunchtime, I helped a friend find a lost pen.",
+      "explanation": "“Helped ... find” là giúp ai tìm; “lost pen” là bút bị mất."
+    },
+    {
+      "id": "a2-01-15-10",
+      "vi": "Chúng tôi tìm thấy nó dưới bàn.",
+      "en": "We found it under a desk.",
+      "explanation": "“Found” là đã tìm thấy; “under” nghĩa là ở dưới."
+    },
+    {
+      "id": "a2-01-15-11",
+      "vi": "Buổi chiều, tôi dự buổi họp câu lạc bộ.",
+      "en": "In the afternoon, I attended a club meeting.",
+      "explanation": "“Attended” là đã tham dự; “club meeting” là buổi họp câu lạc bộ."
+    },
+    {
+      "id": "a2-01-15-12",
+      "vi": "Tôi nhận nhiệm vụ làm tấm áp phích.",
+      "en": "I agreed to make a poster.",
+      "explanation": "“Agreed to” là đồng ý nhận việc; “poster” là áp phích."
+    },
+    {
+      "id": "a2-01-15-13",
+      "vi": "Tôi về nhà muộn hơn thường lệ.",
+      "en": "I got home later than usual.",
+      "explanation": "“Later than usual” là muộn hơn thường ngày."
+    },
+    {
+      "id": "a2-01-15-14",
+      "vi": "Tôi cần nấu cơm trước khi mẹ về.",
+      "en": "I needed to cook rice before my mother got home.",
+      "explanation": "“Needed to” là cần làm; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-15-15",
+      "vi": "Tôi kiểm tra nồi cơm rồi bắt đầu làm bài tập.",
+      "en": "I checked the rice cooker and then started my homework.",
+      "explanation": "“Then” nối việc sau; “rice cooker” là nồi cơm điện."
+    },
+    {
+      "id": "a2-01-15-16",
+      "vi": "Điện thoại reo khi tôi đang học.",
+      "en": "My phone rang while I was studying.",
+      "explanation": "“While I was studying” mô tả việc đang diễn ra khi điện thoại reo."
+    },
+    {
+      "id": "a2-01-15-17",
+      "vi": "Bạn gọi để hỏi về tấm áp phích.",
+      "en": "My friend called to ask about the poster.",
+      "explanation": "“To ask” nêu mục đích gọi điện."
+    },
+    {
+      "id": "a2-01-15-18",
+      "vi": "Tôi ghi ý tưởng của bạn vào tờ giấy.",
+      "en": "I wrote my friend's idea on the paper.",
+      "explanation": "“Wrote ... on” là viết lên; “friend's” chỉ sở hữu."
+    },
+    {
+      "id": "a2-01-15-19",
+      "vi": "Buổi tối, tôi chép những ghi chú này vào nhật ký.",
+      "en": "In the evening, I copied these notes into my journal.",
+      "explanation": "“Copied ... into” là chép nội dung vào nơi khác."
+    },
+    {
+      "id": "a2-01-15-20",
+      "vi": "Dù bận, tôi vẫn vui vì đã giúp được mọi người.",
+      "en": "Although I was busy, I was happy to help others.",
+      "explanation": "“Although” nối hai ý đối lập; “happy to help” là vui khi giúp."
+    }
+  ]
+}

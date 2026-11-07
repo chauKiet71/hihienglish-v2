@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-09",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 9,
+  "title": "Nói ngày sinh",
+  "sentences": [
+    {
+      "id": "a1-03-09-01",
+      "vi": "Sinh nhật bạn là khi nào?",
+      "en": "When is your birthday?",
+      "explanation": "“When” hỏi thời gian; “your birthday” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-03-09-02",
+      "vi": "Sinh nhật tôi là ngày 8 tháng 1.",
+      "en": "My birthday is on 8 January.",
+      "explanation": "Dùng “on” trước ngày cụ thể; tên tháng “January” viết hoa."
+    },
+    {
+      "id": "a1-03-09-03",
+      "vi": "Tôi sinh vào tháng 4.",
+      "en": "I was born in April.",
+      "explanation": "“Was born” diễn tả sự ra đời; “in” dùng trước tháng."
+    },
+    {
+      "id": "a1-03-09-04",
+      "vi": "Tôi sinh ngày 12 tháng 4.",
+      "en": "I was born on 12 April.",
+      "explanation": "“On” dùng với ngày tháng cụ thể; “was born” chỉ sự kiện trong quá khứ."
+    },
+    {
+      "id": "a1-03-09-05",
+      "vi": "Hôm nay là sinh nhật tôi.",
+      "en": "Today is my birthday.",
+      "explanation": "“Today” là chủ ngữ chỉ hôm nay; “my” cho biết sinh nhật của tôi."
+    },
+    {
+      "id": "a1-03-09-06",
+      "vi": "Ngày mai là sinh nhật em trai tôi.",
+      "en": "Tomorrow is my younger brother's birthday.",
+      "explanation": "Dấu sở hữu “'s” sau “brother” diễn tả sinh nhật của em trai."
+    },
+    {
+      "id": "a1-03-09-07",
+      "vi": "Sinh nhật mẹ tôi vào tháng 7.",
+      "en": "My mother's birthday is in July.",
+      "explanation": "Dùng “in” với tháng; “mother's” là sở hữu cách."
+    },
+    {
+      "id": "a1-03-09-08",
+      "vi": "Sinh nhật bố tôi vào ngày 20 tháng 9.",
+      "en": "My father's birthday is on 20 September.",
+      "explanation": "Dùng “on” vì có ngày cụ thể; “father's” nghĩa là của bố."
+    },
+    {
+      "id": "a1-03-09-09",
+      "vi": "Tôi tròn mười tuổi vào thứ Hai.",
+      "en": "I turn ten on Monday.",
+      "explanation": "“Turn ten” nghĩa là bước sang tuổi mười; “on” dùng trước thứ trong tuần."
+    },
+    {
+      "id": "a1-03-09-10",
+      "vi": "Cô ấy tròn mười tám tuổi hôm nay.",
+      "en": "She turns eighteen today.",
+      "explanation": "Chủ ngữ “she” làm “turn” thêm “s”; “today” chỉ thời điểm."
+    },
+    {
+      "id": "a1-03-09-11",
+      "vi": "Bạn tròn bao nhiêu tuổi vào sinh nhật này?",
+      "en": "How old will you be on your birthday?",
+      "explanation": "“Will ... be” hỏi tuổi sẽ đạt tới; “on” dùng với ngày sinh nhật."
+    },
+    {
+      "id": "a1-03-09-12",
+      "vi": "Tôi sẽ tròn mười lăm tuổi.",
+      "en": "I will be fifteen.",
+      "explanation": "“Will be + số tuổi” nói tuổi trong tương lai; không cần “years old”."
+    },
+    {
+      "id": "a1-03-09-13",
+      "vi": "Tháng sinh của bạn là tháng nào?",
+      "en": "What month is your birthday in?",
+      "explanation": "“What month” hỏi tháng; “in” đi với tháng và có thể đặt cuối câu hỏi."
+    },
+    {
+      "id": "a1-03-09-14",
+      "vi": "Sinh nhật tôi vào tháng 11.",
+      "en": "My birthday is in November.",
+      "explanation": "“In” dùng trước tháng khi không nêu ngày cụ thể."
+    },
+    {
+      "id": "a1-03-09-15",
+      "vi": "Sinh nhật tôi còn ba ngày nữa.",
+      "en": "My birthday is in three days.",
+      "explanation": "“In three days” nghĩa là sau ba ngày nữa."
+    },
+    {
+      "id": "a1-03-09-16",
+      "vi": "Sinh nhật của bạn đã qua chưa?",
+      "en": "Has your birthday passed yet?",
+      "explanation": "“Has ... passed” hỏi sự kiện đã qua hay chưa; “yet” dùng trong câu hỏi."
+    },
+    {
+      "id": "a1-03-09-17",
+      "vi": "Chưa, sinh nhật tôi vào tuần tới.",
+      "en": "No, my birthday is next week.",
+      "explanation": "“Next week” tự chỉ thời gian, không cần giới từ “in”."
+    },
+    {
+      "id": "a1-03-09-18",
+      "vi": "Tôi nhớ ngày sinh của bạn.",
+      "en": "I remember your birthday.",
+      "explanation": "“Remember” là động từ nhớ; “your birthday” là điều được nhớ."
+    },
+    {
+      "id": "a1-03-09-19",
+      "vi": "Tôi đã ghi ngày sinh của bạn vào lịch.",
+      "en": "I put your birthday on my calendar.",
+      "explanation": "“Put ... on my calendar” nghĩa là ghi một sự kiện vào lịch."
+    },
+    {
+      "id": "a1-03-09-20",
+      "vi": "Chúc mừng sinh nhật!",
+      "en": "Happy birthday!",
+      "explanation": "“Happy birthday” là lời chúc cố định dùng vào ngày sinh nhật."
+    }
+  ]
+}

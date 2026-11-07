@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-03",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 3,
+  "title": "Nói về anh chị em",
+  "sentences": [
+    {
+      "id": "a1-04-03-01",
+      "vi": "Tôi có một anh trai.",
+      "en": "I have an older brother.",
+      "explanation": "“Older brother” là anh trai; “an” đứng trước âm nguyên âm đầu của “older”."
+    },
+    {
+      "id": "a1-04-03-02",
+      "vi": "Tôi có một em trai.",
+      "en": "I have a younger brother.",
+      "explanation": "“Younger brother” là em trai; danh từ số ít cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-03-03",
+      "vi": "Tôi có một chị gái.",
+      "en": "I have an older sister.",
+      "explanation": "“Older sister” là chị gái; “an” dùng trước “older”."
+    },
+    {
+      "id": "a1-04-03-04",
+      "vi": "Tôi có một em gái.",
+      "en": "I have a younger sister.",
+      "explanation": "“Younger sister” là em gái; “a” dùng với một người."
+    },
+    {
+      "id": "a1-04-03-05",
+      "vi": "Tôi có hai anh trai.",
+      "en": "I have two older brothers.",
+      "explanation": "Sau số “two”, danh từ “brother” dùng số nhiều “brothers”."
+    },
+    {
+      "id": "a1-04-03-06",
+      "vi": "Tôi có ba chị em gái.",
+      "en": "I have three sisters.",
+      "explanation": "“Sisters” là dạng số nhiều sau số “three”; tiếng Anh không nêu rõ chị hay em trong câu này."
+    },
+    {
+      "id": "a1-04-03-07",
+      "vi": "Tôi là con một.",
+      "en": "I'm an only child.",
+      "explanation": "“An only child” là cụm cố định nghĩa là con một; “an” đứng trước âm nguyên âm của “only”."
+    },
+    {
+      "id": "a1-04-03-08",
+      "vi": "Bạn có anh chị em không?",
+      "en": "Do you have any brothers or sisters?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “any” thường dùng trong câu hỏi."
+    },
+    {
+      "id": "a1-04-03-09",
+      "vi": "Có, tôi có một em gái.",
+      "en": "Yes, I have a younger sister.",
+      "explanation": "“Yes” xác nhận; “a younger sister” chỉ một em gái."
+    },
+    {
+      "id": "a1-04-03-10",
+      "vi": "Không, tôi không có anh chị em.",
+      "en": "No, I don't have any brothers or sisters.",
+      "explanation": "“Don't have any” diễn tả không có người nào trong nhóm được hỏi."
+    },
+    {
+      "id": "a1-04-03-11",
+      "vi": "Anh trai tôi tên là Huy.",
+      "en": "My older brother's name is Huy.",
+      "explanation": "Dấu sở hữu “'s” sau “brother” diễn tả tên của anh trai."
+    },
+    {
+      "id": "a1-04-03-12",
+      "vi": "Em gái tôi tên là Mi.",
+      "en": "My younger sister's name is Mi.",
+      "explanation": "“Younger sister's name” là cụm sở hữu, chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-04-03-13",
+      "vi": "Anh trai tôi thích bóng đá.",
+      "en": "My older brother likes football.",
+      "explanation": "Chủ ngữ số ít làm động từ “like” thêm “s”."
+    },
+    {
+      "id": "a1-04-03-14",
+      "vi": "Em trai tôi thích vẽ.",
+      "en": "My younger brother likes drawing.",
+      "explanation": "Sau “likes” có thể dùng dạng “-ing” để nói sở thích."
+    },
+    {
+      "id": "a1-04-03-15",
+      "vi": "Chị gái tôi học cùng trường với tôi.",
+      "en": "My older sister goes to the same school as me.",
+      "explanation": "“The same ... as” diễn tả cùng một trường; “goes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-04-03-16",
+      "vi": "Em gái tôi vẫn học tiểu học.",
+      "en": "My younger sister is still in primary school.",
+      "explanation": "“Still” diễn tả tình trạng tiếp tục; “in primary school” là học tiểu học."
+    },
+    {
+      "id": "a1-04-03-17",
+      "vi": "Chúng tôi chơi cùng nhau mỗi tối.",
+      "en": "We play together every evening.",
+      "explanation": "“Together” nghĩa là cùng nhau; “every evening” chỉ thói quen."
+    },
+    {
+      "id": "a1-04-03-18",
+      "vi": "Anh trai tôi giúp tôi học bài.",
+      "en": "My older brother helps me study.",
+      "explanation": "“Helps” đi với chủ ngữ số ít; sau “help me” có thể dùng động từ nguyên mẫu “study”."
+    },
+    {
+      "id": "a1-04-03-19",
+      "vi": "Tôi và em trai rất thân nhau.",
+      "en": "My younger brother and I are close.",
+      "explanation": "Hai người nối bằng “and” là chủ ngữ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-04-03-20",
+      "vi": "Tôi yêu các anh chị em của mình.",
+      "en": "I love my brothers and sisters.",
+      "explanation": "“Brothers and sisters” là cách nói chung về anh chị em trong gia đình."
+    }
+  ]
+}

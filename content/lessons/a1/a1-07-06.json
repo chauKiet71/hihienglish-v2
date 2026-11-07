@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-06",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 6,
+  "title": "Hỏi màu yêu thích",
+  "sentences": [
+    {
+      "id": "a1-07-06-01",
+      "vi": "Màu bạn thích nhất là màu gì?",
+      "en": "What is your favorite color?",
+      "explanation": "“What” hỏi thông tin; “your favorite color” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-06-02",
+      "vi": "Màu tôi thích nhất là màu xanh dương.",
+      "en": "My favorite color is blue.",
+      "explanation": "“My favorite color” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-07-06-03",
+      "vi": "Bạn có thích màu đỏ không?",
+      "en": "Do you like red?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”; tên màu đứng một mình sau “like”."
+    },
+    {
+      "id": "a1-07-06-04",
+      "vi": "Có, tôi rất thích màu đỏ.",
+      "en": "Yes, I like red very much.",
+      "explanation": "“Very much” đặt cuối câu để nhấn mạnh mức độ yêu thích."
+    },
+    {
+      "id": "a1-07-06-05",
+      "vi": "Bạn thích màu xanh lá hay màu vàng?",
+      "en": "Do you prefer green or yellow?",
+      "explanation": "“Or” đưa ra hai màu để chọn; “prefer” là thích hơn."
+    },
+    {
+      "id": "a1-07-06-06",
+      "vi": "Tôi thích màu xanh lá hơn.",
+      "en": "I prefer green.",
+      "explanation": "“Prefer” diễn tả lựa chọn được thích hơn khi đã có hai màu."
+    },
+    {
+      "id": "a1-07-06-07",
+      "vi": "Tại sao bạn thích màu xanh lá?",
+      "en": "Why do you like green?",
+      "explanation": "“Why” hỏi lý do; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-07-06-08",
+      "vi": "Vì màu đó làm tôi nghĩ đến cây cối.",
+      "en": "Because it makes me think of trees.",
+      "explanation": "“Because” nêu lý do; “it” chỉ màu xanh lá."
+    },
+    {
+      "id": "a1-07-06-09",
+      "vi": "Bạn thích màu sáng hay màu tối?",
+      "en": "Do you like light or dark colors?",
+      "explanation": "“Light” và “dark” đứng trước “colors” để chỉ sắc độ."
+    },
+    {
+      "id": "a1-07-06-10",
+      "vi": "Tôi thích màu sáng.",
+      "en": "I like light colors.",
+      "explanation": "“Colors” số nhiều nói các màu nói chung; “light” đứng trước danh từ."
+    },
+    {
+      "id": "a1-07-06-11",
+      "vi": "Em gái bạn thích màu gì?",
+      "en": "What color does your younger sister like?",
+      "explanation": "“Your younger sister” số ít nên câu hỏi dùng “does”."
+    },
+    {
+      "id": "a1-07-06-12",
+      "vi": "Em gái tôi thích màu hồng.",
+      "en": "My younger sister likes pink.",
+      "explanation": "Chủ ngữ số ít làm “like” thêm “s”; “pink” là màu hồng."
+    },
+    {
+      "id": "a1-07-06-13",
+      "vi": "Mẹ bạn thích màu tím không?",
+      "en": "Does your mother like purple?",
+      "explanation": "Câu hỏi hiện tại đơn với “your mother” dùng “does”."
+    },
+    {
+      "id": "a1-07-06-14",
+      "vi": "Không, mẹ tôi thích màu xanh dương.",
+      "en": "No, my mother likes blue.",
+      "explanation": "“No” bác bỏ màu được hỏi; “likes” đi với “my mother”."
+    },
+    {
+      "id": "a1-07-06-15",
+      "vi": "Bạn thường chọn quần áo màu gì?",
+      "en": "What color clothes do you usually choose?",
+      "explanation": "“Usually” hỏi thói quen; “clothes” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-07-06-16",
+      "vi": "Tôi thường chọn màu đen.",
+      "en": "I usually choose black.",
+      "explanation": "“Usually” đứng trước động từ thường “choose”."
+    },
+    {
+      "id": "a1-07-06-17",
+      "vi": "Màu nào hợp với bạn?",
+      "en": "Which color suits you?",
+      "explanation": "“Suits” đi với chủ ngữ số ít “which color”, nghĩa là hợp với bạn."
+    },
+    {
+      "id": "a1-07-06-18",
+      "vi": "Tôi nghĩ màu xanh dương hợp với tôi.",
+      "en": "I think blue suits me.",
+      "explanation": "“Suits” đi với chủ ngữ số ít “blue”; “me” là tân ngữ."
+    },
+    {
+      "id": "a1-07-06-19",
+      "vi": "Chúng ta có cùng màu yêu thích.",
+      "en": "We have the same favorite color.",
+      "explanation": "“The same” diễn tả giống nhau; “we” dùng “have”."
+    },
+    {
+      "id": "a1-07-06-20",
+      "vi": "Thật vui vì cả hai đều thích màu xanh dương.",
+      "en": "It's nice that we both like blue.",
+      "explanation": "“Both” nhấn mạnh hai người cùng thích; “we” dùng “like”."
+    }
+  ]
+}

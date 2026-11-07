@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-04",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 4,
+  "title": "Dùng bên trái và bên phải",
+  "sentences": [
+    {
+      "id": "a1-19-04-01",
+      "vi": "Chiếc cốc ở bên trái đĩa.",
+      "en": "The cup is to the left of the plate.",
+      "explanation": "“To the left of” chỉ vị trí bên trái của vật khác."
+    },
+    {
+      "id": "a1-19-04-02",
+      "vi": "Chiếc thìa ở bên phải đĩa.",
+      "en": "The spoon is to the right of the plate.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-19-04-03",
+      "vi": "Bạn ngồi bên trái tôi.",
+      "en": "You sit to my left.",
+      "explanation": "“To my left” nghĩa là ở bên trái tôi."
+    },
+    {
+      "id": "a1-19-04-04",
+      "vi": "Lan ngồi bên phải tôi.",
+      "en": "Lan sits to my right.",
+      "explanation": "“To my right” chỉ phía bên phải tôi."
+    },
+    {
+      "id": "a1-19-04-05",
+      "vi": "Cửa sổ ở bên trái cửa ra vào.",
+      "en": "The window is to the left of the door.",
+      "explanation": "“To the left of” chỉ cửa sổ phía trái cửa."
+    },
+    {
+      "id": "a1-19-04-06",
+      "vi": "Chiếc gương ở bên phải cửa.",
+      "en": "The mirror is to the right of the door.",
+      "explanation": "“To the right of” chỉ gương phía phải cửa."
+    },
+    {
+      "id": "a1-19-04-07",
+      "vi": "Hiệu sách ở bên trái đường.",
+      "en": "The bookstore is on the left side of the street.",
+      "explanation": "“On the left side of” chỉ bên trái con đường."
+    },
+    {
+      "id": "a1-19-04-08",
+      "vi": "Tiệm bánh ở bên phải đường.",
+      "en": "The bakery is on the right side of the street.",
+      "explanation": "“On the right side of” chỉ bên phải con đường."
+    },
+    {
+      "id": "a1-19-04-09",
+      "vi": "Hãy rẽ trái ở ngã tư.",
+      "en": "Turn left at the intersection.",
+      "explanation": "“Turn left” là rẽ trái; “at” chỉ mốc rẽ."
+    },
+    {
+      "id": "a1-19-04-10",
+      "vi": "Sau đó rẽ phải ở ngân hàng.",
+      "en": "Then turn right at the bank.",
+      "explanation": "“Then” chỉ bước tiếp; “turn right” là rẽ phải."
+    },
+    {
+      "id": "a1-19-04-11",
+      "vi": "Công viên ở bên phải bạn.",
+      "en": "The park is on your right.",
+      "explanation": "“On your right” chỉ phía phải theo hướng người nghe."
+    },
+    {
+      "id": "a1-19-04-12",
+      "vi": "Thư viện ở bên trái bạn.",
+      "en": "The library is on your left.",
+      "explanation": "“On your left” chỉ phía trái theo hướng người nghe."
+    },
+    {
+      "id": "a1-19-04-13",
+      "vi": "Tay trái của tôi cầm sách.",
+      "en": "My left hand holds a book.",
+      "explanation": "“Left hand” là tay trái; “holds” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-19-04-14",
+      "vi": "Tay phải của tôi cầm bút.",
+      "en": "My right hand holds a pen.",
+      "explanation": "“Right hand” là tay phải; “a pen” là một chiếc bút."
+    },
+    {
+      "id": "a1-19-04-15",
+      "vi": "Trong hình, con mèo ở bên trái.",
+      "en": "In the picture, the cat is on the left.",
+      "explanation": "“On the left” chỉ vị trí trong hình."
+    },
+    {
+      "id": "a1-19-04-16",
+      "vi": "Con chó ở bên phải con mèo.",
+      "en": "The dog is to the right of the cat.",
+      "explanation": "“To the right of” so vị trí hai con vật."
+    },
+    {
+      "id": "a1-19-04-17",
+      "vi": "Chiếc bàn học ở góc trái phòng.",
+      "en": "The desk is in the left corner of the room.",
+      "explanation": "“In the left corner” là ở góc bên trái."
+    },
+    {
+      "id": "a1-19-04-18",
+      "vi": "Kệ sách ở góc phải phòng.",
+      "en": "The bookshelf is in the right corner of the room.",
+      "explanation": "“In the right corner” là ở góc bên phải."
+    },
+    {
+      "id": "a1-19-04-19",
+      "vi": "Hãy đặt chiếc đèn bên trái máy tính.",
+      "en": "Put the lamp to the left of the computer.",
+      "explanation": "“Put ... to the left of” là đặt ở bên trái."
+    },
+    {
+      "id": "a1-19-04-20",
+      "vi": "Hãy đặt quyển vở bên phải máy tính.",
+      "en": "Put the notebook to the right of the computer.",
+      "explanation": "“To the right of” chỉ vị trí cần đặt."
+    }
+  ]
+}

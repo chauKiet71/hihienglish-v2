@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-06",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 6,
+  "title": "Yêu cầu tiện nghi",
+  "sentences": [
+    {
+      "id": "a2-08-06-01",
+      "vi": "Tôi muốn hỏi về các tiện nghi trong phòng.",
+      "en": "I'd like to ask about the room facilities.",
+      "explanation": "“I'd like to ask” là cách hỏi lịch sự; “facilities” là tiện nghi."
+    },
+    {
+      "id": "a2-08-06-02",
+      "vi": "Phòng có kết nối Wi-Fi không?",
+      "en": "Does the room have Wi-Fi?",
+      "explanation": "“Does ... have” hỏi phòng có tiện nghi nào."
+    },
+    {
+      "id": "a2-08-06-03",
+      "vi": "Có, Wi-Fi miễn phí trong mọi phòng.",
+      "en": "Yes, Wi-Fi is free in every room.",
+      "explanation": "“Free” là miễn phí; “every room” là mọi phòng."
+    },
+    {
+      "id": "a2-08-06-04",
+      "vi": "Tôi có thể xin mật khẩu ở đâu?",
+      "en": "Where can I get the password?",
+      "explanation": "“Where can I get” hỏi nơi lấy; “password” là mật khẩu."
+    },
+    {
+      "id": "a2-08-06-05",
+      "vi": "Mật khẩu được ghi trên thẻ phòng.",
+      "en": "The password is printed on the room card.",
+      "explanation": "“Is printed on” nghĩa là được in trên."
+    },
+    {
+      "id": "a2-08-06-06",
+      "vi": "Trong phòng có máy điều hòa không?",
+      "en": "Is there air conditioning in the room?",
+      "explanation": "“Is there” hỏi có; “air conditioning” là máy điều hòa."
+    },
+    {
+      "id": "a2-08-06-07",
+      "vi": "Có, bạn có thể điều chỉnh nhiệt độ.",
+      "en": "Yes, you can change the temperature.",
+      "explanation": "“Can change” là có thể điều chỉnh; “temperature” là nhiệt độ."
+    },
+    {
+      "id": "a2-08-06-08",
+      "vi": "Tôi muốn một phòng có bàn làm việc.",
+      "en": "I'd like a room with a desk.",
+      "explanation": "“With a desk” bổ nghĩa cho loại phòng cần."
+    },
+    {
+      "id": "a2-08-06-09",
+      "vi": "Chúng tôi có một phòng như vậy ở tầng hai.",
+      "en": "We have a room like that on the second floor.",
+      "explanation": "“Like that” nghĩa là như vậy; “on” đi với tầng."
+    },
+    {
+      "id": "a2-08-06-10",
+      "vi": "Phòng đó có ấm đun nước không?",
+      "en": "Does that room have a kettle?",
+      "explanation": "“Kettle” là ấm đun nước; “does ... have” hỏi tiện nghi."
+    },
+    {
+      "id": "a2-08-06-11",
+      "vi": "Có, ấm nằm cạnh những chiếc cốc.",
+      "en": "Yes, the kettle is next to the cups.",
+      "explanation": "“Next to” nghĩa là bên cạnh; “cups” là cốc."
+    },
+    {
+      "id": "a2-08-06-12",
+      "vi": "Tôi có thể xin thêm một chiếc gối không?",
+      "en": "Could I have an extra pillow?",
+      "explanation": "“Could I have” là yêu cầu lịch sự; “extra” là thêm."
+    },
+    {
+      "id": "a2-08-06-13",
+      "vi": "Được, tôi sẽ nhờ nhân viên mang lên.",
+      "en": "Of course. I'll ask a staff member to bring one up.",
+      "explanation": "“Bring one up” là mang một chiếc lên phòng."
+    },
+    {
+      "id": "a2-08-06-14",
+      "vi": "Phòng tắm có khăn sạch chứ?",
+      "en": "Are there clean towels in the bathroom?",
+      "explanation": "“Are there” hỏi sự hiện diện của nhiều khăn."
+    },
+    {
+      "id": "a2-08-06-15",
+      "vi": "Có hai khăn tắm và hai khăn mặt.",
+      "en": "There are two bath towels and two face towels.",
+      "explanation": "“There are” đi với nhiều vật; phân biệt hai loại khăn."
+    },
+    {
+      "id": "a2-08-06-16",
+      "vi": "Tôi cần ổ cắm gần giường.",
+      "en": "I need a socket near the bed.",
+      "explanation": "“Near” chỉ vị trí; “socket” là ổ cắm."
+    },
+    {
+      "id": "a2-08-06-17",
+      "vi": "Phòng bên phải có ổ cắm ở hai bên giường.",
+      "en": "The room on the right has sockets on both sides of the bed.",
+      "explanation": "“Both sides” là cả hai bên; “has” chỉ có."
+    },
+    {
+      "id": "a2-08-06-18",
+      "vi": "Khách sạn có thang máy không?",
+      "en": "Does the hotel have a lift?",
+      "explanation": "“Lift” là thang máy; “does ... have” hỏi tiện nghi chung."
+    },
+    {
+      "id": "a2-08-06-19",
+      "vi": "Có, thang máy ở cuối hành lang.",
+      "en": "Yes, the lift is at the end of the hall.",
+      "explanation": "“At the end of” nghĩa là ở cuối hành lang."
+    },
+    {
+      "id": "a2-08-06-20",
+      "vi": "Cảm ơn, phòng này có những thứ tôi cần.",
+      "en": "Thanks, this room has what I need.",
+      "explanation": "“What I need” nghĩa là những thứ tôi cần."
+    }
+  ]
+}

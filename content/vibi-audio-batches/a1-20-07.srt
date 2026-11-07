@@ -1,0 +1,84 @@
+1
+00:00:00,046 --> 00:00:01,720
+Do you prefer tea or coffee?
+
+2
+00:00:01,908 --> 00:00:02,920
+I prefer tea.
+
+3
+00:00:03,050 --> 00:00:04,760
+Do you prefer apples or bananas?
+
+4
+00:00:05,025 --> 00:00:06,040
+I prefer bananas.
+
+5
+00:00:06,243 --> 00:00:08,440
+Do you prefer reading or watching movies?
+
+6
+00:00:08,680 --> 00:00:09,720
+I prefer reading.
+
+7
+00:00:09,964 --> 00:00:11,480
+Do you prefer swimming or running?
+
+8
+00:00:11,779 --> 00:00:14,120
+I prefer swimming because the water is cool.
+
+9
+00:00:14,357 --> 00:00:16,760
+Does your younger sister prefer drawing or singing?
+
+10
+00:00:16,989 --> 00:00:18,120
+She prefers singing.
+
+11
+00:00:18,355 --> 00:00:20,360
+Does your father prefer cooking or gardening?
+
+12
+00:00:20,613 --> 00:00:22,040
+My father prefers gardening.
+
+13
+00:00:22,152 --> 00:00:24,200
+Do you prefer playing indoors or outdoors?
+
+14
+00:00:24,575 --> 00:00:26,200
+I prefer playing outdoors.
+
+15
+00:00:26,360 --> 00:00:27,880
+Do you prefer summer or winter?
+
+16
+00:00:28,210 --> 00:00:29,960
+I prefer winter because it's cool.
+
+17
+00:00:30,300 --> 00:00:32,360
+Do you want the red shirt or the blue shirt today?
+
+18
+00:00:32,672 --> 00:00:33,640
+I'll take the blue shirt.
+
+19
+00:00:33,892 --> 00:00:35,480
+We have different preferences.
+
+20
+00:00:35,669 --> 00:00:36,360
+That's okay.
+
+21
+00:00:36,683 --> 00:00:37,880
+We can still play together.
+

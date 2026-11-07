@@ -1,0 +1,76 @@
+1
+00:00:00,051 --> 00:00:03,080
+My team keeps project documents in a shared folder.
+
+2
+00:00:03,370 --> 00:00:07,800
+Recently, we have spent a lot of time finding the latest version of a file.
+
+3
+00:00:07,996 --> 00:00:11,160
+Several files have similar names but different content.
+
+4
+00:00:11,630 --> 00:00:14,600
+I want to suggest a consistent way to name our files.
+
+5
+00:00:14,829 --> 00:00:19,720
+Before the meeting, I noted two occasions when the team had opened an old version by mistake.
+
+6
+00:00:19,855 --> 00:00:23,960
+I started with the shared problem instead of blaming the people who named the files.
+
+7
+00:00:24,272 --> 00:00:33,000
+I said, 'We often have trouble finding the right version when several files have similar names.' I suggested adding the date and version number to each filename.
+
+8
+00:00:33,136 --> 00:00:37,480
+For example, a filename could begin with the date in year-month-day order.
+
+9
+00:00:37,786 --> 00:00:41,320
+After the date, we would add the project name and revision number.
+
+10
+00:00:41,529 --> 00:00:45,240
+I explained that this method would make it easier to sort files by date.
+
+11
+00:00:45,544 --> 00:00:48,600
+A coworker worried that the filenames would become too long.
+
+12
+00:00:48,963 --> 00:00:53,320
+I agreed that this was worth considering and suggested using a short project code.
+
+13
+00:00:53,415 --> 00:00:56,680
+The manager asked who would rename the existing files.
+
+14
+00:00:56,980 --> 00:01:01,720
+I suggested using the new system only for files created from the following week onward.
+
+15
+00:01:02,110 --> 00:01:06,040
+That way, the team would not have to rename hundreds of old files.
+
+16
+00:01:06,286 --> 00:01:08,920
+We agreed to try this naming system for two weeks.
+
+17
+00:01:09,246 --> 00:01:12,200
+I offered to write a short guide and put it in the shared folder.
+
+18
+00:01:12,378 --> 00:01:16,840
+After two weeks, we will ask the team whether they can find files more quickly.
+
+19
+00:01:17,351 --> 00:01:23,800
+The proposal was easier to consider because it clearly described the problem, the method, and the trial period.
+

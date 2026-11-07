@@ -1,0 +1,92 @@
+1
+00:00:00,056 --> 00:00:02,280
+What do you usually do on Tuesday evenings?
+
+2
+00:00:02,511 --> 00:00:04,360
+I usually go to a dance class.
+
+3
+00:00:04,558 --> 00:00:06,600
+When did you start taking dance classes?
+
+4
+00:00:06,880 --> 00:00:08,440
+I started just three weeks ago.
+
+5
+00:00:08,658 --> 00:00:09,880
+So is that your new hobby?
+
+6
+00:00:10,089 --> 00:00:10,520
+Yes.
+
+7
+00:00:10,735 --> 00:00:12,840
+Before that, I only played basketball.
+
+8
+00:00:12,986 --> 00:00:14,440
+Do you still play basketball?
+
+9
+00:00:14,581 --> 00:00:16,760
+Yes, I play on Sunday mornings.
+
+10
+00:00:16,915 --> 00:00:19,000
+How many times a week do you have dance class?
+
+11
+00:00:19,236 --> 00:00:21,240
+Just once, on Tuesday evenings.
+
+12
+00:00:21,399 --> 00:00:22,760
+What do you like about the class?
+
+13
+00:00:22,864 --> 00:00:24,760
+I like the music and my new friends.
+
+14
+00:00:25,062 --> 00:00:27,000
+Is it hard to learn the dance steps?
+
+15
+00:00:27,346 --> 00:00:30,120
+It was a little hard at first, but it's easier now.
+
+16
+00:00:30,428 --> 00:00:31,480
+Do you practice at home?
+
+17
+00:00:31,710 --> 00:00:34,360
+Yes, I practice for about ten minutes a day.
+
+18
+00:00:34,828 --> 00:00:36,360
+Can I come and watch your class?
+
+19
+00:00:36,532 --> 00:00:36,840
+Sure.
+
+20
+00:00:37,209 --> 00:00:39,160
+Visitors can watch next week's class.
+
+21
+00:00:39,464 --> 00:00:40,520
+I'll come and cheer you on.
+
+22
+00:00:40,685 --> 00:00:41,160
+Thanks.
+
+23
+00:00:41,495 --> 00:00:42,920
+I'll feel less nervous with you there.
+

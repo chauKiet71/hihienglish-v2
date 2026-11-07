@@ -1,0 +1,80 @@
+1
+00:00:00,061 --> 00:00:00,920
+When are you free?
+
+2
+00:00:01,103 --> 00:00:02,360
+I'm free on Friday.
+
+3
+00:00:02,616 --> 00:00:03,800
+What time shall we meet?
+
+4
+00:00:04,033 --> 00:00:05,560
+Let's meet at three o'clock.
+
+5
+00:00:05,759 --> 00:00:06,920
+Is three o'clock okay?
+
+6
+00:00:07,139 --> 00:00:08,440
+I'm busy at three o'clock.
+
+7
+00:00:08,584 --> 00:00:09,880
+How about four o'clock?
+
+8
+00:00:10,038 --> 00:00:11,320
+Four o'clock works for me.
+
+9
+00:00:11,499 --> 00:00:12,760
+Let's meet on Saturday.
+
+10
+00:00:12,909 --> 00:00:14,280
+I'm not free on Saturday.
+
+11
+00:00:14,544 --> 00:00:15,640
+Are you free on Sunday?
+
+12
+00:00:15,824 --> 00:00:16,920
+I'm free in the morning.
+
+13
+00:00:17,061 --> 00:00:18,280
+Let's meet at ten a.m.
+
+14
+00:00:18,280 --> 00:00:19,080
+Where shall we meet?
+
+15
+00:00:19,192 --> 00:00:20,680
+Let's meet in front of the library.
+
+16
+00:00:20,881 --> 00:00:23,000
+Our meeting is on Sunday at ten o'clock.
+
+17
+00:00:23,205 --> 00:00:25,000
+I'll arrive five minutes early.
+
+18
+00:00:25,189 --> 00:00:26,920
+If I'm late, I'll text you.
+
+19
+00:00:27,118 --> 00:00:28,280
+Can you confirm the time?
+
+20
+00:00:28,585 --> 00:00:30,600
+Yes, see you at ten o'clock.
+

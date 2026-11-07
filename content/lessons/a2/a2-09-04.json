@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-04",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 4,
+  "title": "Gọi món cho nhóm",
+  "sentences": [
+    {
+      "id": "a2-09-04-01",
+      "vi": "Chúng tôi có bốn người muốn gọi món.",
+      "en": "There are four of us ready to order.",
+      "explanation": "“Four of us” là bốn người trong nhóm; “order” là gọi món."
+    },
+    {
+      "id": "a2-09-04-02",
+      "vi": "Bạn có thể cho chúng tôi thêm một phút không?",
+      "en": "Could you give us one more minute?",
+      "explanation": "“Could you” nhờ lịch sự; “one more minute” là thêm một phút."
+    },
+    {
+      "id": "a2-09-04-03",
+      "vi": "Chúng tôi sẽ chọn món cùng nhau.",
+      "en": "We'll choose our dishes together.",
+      "explanation": "“Together” là cùng nhau; “dishes” là các món."
+    },
+    {
+      "id": "a2-09-04-04",
+      "vi": "Trước tiên, cả nhóm muốn hai phần súp.",
+      "en": "First, we'd like two bowls of soup.",
+      "explanation": "“We'd like” dùng để gọi món; “two bowls” là hai bát."
+    },
+    {
+      "id": "a2-09-04-05",
+      "vi": "Một bát súp rau và một bát súp gà.",
+      "en": "One bowl of vegetable soup and one of chicken soup.",
+      "explanation": "“One of” ở vế sau thay cho một bát súp."
+    },
+    {
+      "id": "a2-09-04-06",
+      "vi": "Cho chúng tôi ba phần cơm gà.",
+      "en": "We'll have three chicken rice dishes, please.",
+      "explanation": "“We'll have” là cách gọi món; “please” làm lịch sự."
+    },
+    {
+      "id": "a2-09-04-07",
+      "vi": "Người còn lại muốn mì xào nấm.",
+      "en": "The other person would like stir-fried noodles with mushrooms.",
+      "explanation": "“The other person” là người còn lại; “would like” là muốn."
+    },
+    {
+      "id": "a2-09-04-08",
+      "vi": "Một phần cơm gà không cho hành.",
+      "en": "One chicken rice dish without onions, please.",
+      "explanation": "“Without” nghĩa là không có; nêu yêu cầu riêng."
+    },
+    {
+      "id": "a2-09-04-09",
+      "vi": "Bạn có thể ghi chú yêu cầu đó không?",
+      "en": "Could you note that request, please?",
+      "explanation": "“Could you” nhờ lịch sự; “note” là ghi lại."
+    },
+    {
+      "id": "a2-09-04-10",
+      "vi": "Về đồ uống, chúng tôi muốn hai cốc trà.",
+      "en": "For drinks, we'd like two cups of tea.",
+      "explanation": "“For drinks” chuyển sang phần đồ uống."
+    },
+    {
+      "id": "a2-09-04-11",
+      "vi": "Thêm một ly nước cam và một chai nước lọc.",
+      "en": "And one orange juice and one bottle of water.",
+      "explanation": "“And” nối với đơn trước; “bottle of” là một chai."
+    },
+    {
+      "id": "a2-09-04-12",
+      "vi": "Trà nóng hay trà đá?",
+      "en": "Hot tea or iced tea?",
+      "explanation": "“Or” hỏi lựa chọn giữa hai loại trà."
+    },
+    {
+      "id": "a2-09-04-13",
+      "vi": "Xin cho cả hai cốc trà nóng.",
+      "en": "Both cups of tea hot, please.",
+      "explanation": "“Both” là cả hai; “hot” mô tả loại trà."
+    },
+    {
+      "id": "a2-09-04-14",
+      "vi": "Chúng tôi muốn gọi thêm một đĩa rau chia nhau.",
+      "en": "We'd also like a plate of vegetables to share.",
+      "explanation": "“To share” nêu mục đích gọi chung; “also” là thêm."
+    },
+    {
+      "id": "a2-09-04-15",
+      "vi": "Món đó có đủ cho bốn người không?",
+      "en": "Is that enough for four people?",
+      "explanation": "“Enough for” là đủ cho một số người."
+    },
+    {
+      "id": "a2-09-04-16",
+      "vi": "Một đĩa nhỏ có thể không đủ cho bốn người.",
+      "en": "A small plate may not be enough for four people.",
+      "explanation": "“May not be enough” nghĩa là có thể không đủ."
+    },
+    {
+      "id": "a2-09-04-17",
+      "vi": "Vậy cho chúng tôi đĩa lớn.",
+      "en": "Then we'll take the large plate.",
+      "explanation": "“Then” nêu quyết định; “large plate” là đĩa lớn."
+    },
+    {
+      "id": "a2-09-04-18",
+      "vi": "Bạn có thể đọc lại đơn gọi món không?",
+      "en": "Could you repeat our order?",
+      "explanation": "“Repeat our order” là đọc lại đơn; “could you” nhờ lịch sự."
+    },
+    {
+      "id": "a2-09-04-19",
+      "vi": "Đơn gồm bốn món chính, hai bát súp, một đĩa rau và bốn đồ uống.",
+      "en": "The order has four main dishes, two soups, one plate of vegetables, and four drinks.",
+      "explanation": "“Has” nêu đầy đủ các phần đã gọi; số món chính khớp bốn người."
+    },
+    {
+      "id": "a2-09-04-20",
+      "vi": "Đúng rồi, cảm ơn bạn.",
+      "en": "That's right, thank you.",
+      "explanation": "“That's right” xác nhận đơn đã đúng."
+    }
+  ]
+}

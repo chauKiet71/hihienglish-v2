@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:04,920
+I record my expenses each day so I do not have to remember a whole month at once.
+
+2
+00:00:05,341 --> 00:00:09,160
+I use a simple table with columns for the date, amount and purpose.
+
+3
+00:00:09,646 --> 00:00:12,920
+After buying breakfast, I enter that expense under food.
+
+4
+00:00:13,393 --> 00:00:17,560
+If I pay in cash, I enter the expense while I still remember it clearly.
+
+5
+00:00:17,810 --> 00:00:20,920
+For card payments, I check the transaction alerts in the evening.
+
+6
+00:00:21,119 --> 00:00:24,760
+I keep receipts for items that may need a warranty claim or a return.
+
+7
+00:00:25,020 --> 00:00:28,520
+Other receipts help me check the figures if an amount in my table is wrong.
+
+8
+00:00:28,951 --> 00:00:31,880
+I clearly mark any transfer between my own accounts.
+
+9
+00:00:32,222 --> 00:00:35,960
+That transfer is not a new purchase, so I do not count it twice.
+
+10
+00:00:36,276 --> 00:00:40,520
+When I split the cost of a meal with a friend, I record the amount I end up paying.
+
+11
+00:00:40,616 --> 00:00:44,120
+If my friend pays me back later, I update the related entry.
+
+12
+00:00:44,316 --> 00:00:49,240
+At the end of each week, I add up food, transport and leisure spending separately.
+
+13
+00:00:49,515 --> 00:00:53,000
+I compare those totals with the amounts I budgeted at the start of the month.
+
+14
+00:00:53,141 --> 00:00:57,400
+This week, transport costs are higher because I had to take a taxi once.
+
+15
+00:00:57,899 --> 00:01:02,360
+I note the reason so I do not mistake the extra cost for a weekly habit later.
+
+16
+00:01:02,896 --> 00:01:07,720
+One small purchase may be easy to overlook, but several similar purchases add up.
+
+17
+00:01:08,318 --> 00:01:11,000
+I review how often I buy drinks to take away.
+
+18
+00:01:11,632 --> 00:01:15,000
+I do not keep this record to blame myself for every purchase.
+
+19
+00:01:15,343 --> 00:01:19,240
+My goal is to have clear enough figures to decide which expenses to adjust.
+
+20
+00:01:19,446 --> 00:01:23,240
+Tracking my spending regularly helps me notice changes in my habits sooner.
+

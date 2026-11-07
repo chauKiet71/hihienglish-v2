@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:02,120
+What tasty food did you have on holiday?
+
+2
+00:00:02,305 --> 00:00:05,000
+I had a bowl of noodles with vegetables and meat.
+
+3
+00:00:05,417 --> 00:00:06,600
+Were the noodles spicy?
+
+4
+00:00:06,966 --> 00:00:09,400
+No, the broth had a mild flavor.
+
+5
+00:00:09,834 --> 00:00:11,320
+What did you like most about it?
+
+6
+00:00:11,557 --> 00:00:13,880
+I liked the smell of the fresh vegetables.
+
+7
+00:00:14,114 --> 00:00:16,280
+I also had a warm pastry in the morning.
+
+8
+00:00:16,819 --> 00:00:17,960
+Where did you buy it?
+
+9
+00:00:18,320 --> 00:00:20,280
+I bought it at a shop near the market.
+
+10
+00:00:20,703 --> 00:00:22,760
+What was the most interesting part of the trip?
+
+11
+00:00:22,954 --> 00:00:24,600
+I learned how to make that pastry.
+
+12
+00:00:24,972 --> 00:00:26,840
+The baker showed me how to knead the dough.
+
+13
+00:00:27,158 --> 00:00:29,000
+I tried making a small pastry.
+
+14
+00:00:29,333 --> 00:00:31,240
+Mine wasn't as pretty as the baker's.
+
+15
+00:00:31,498 --> 00:00:33,160
+But it still tasted very good.
+
+16
+00:00:33,401 --> 00:00:34,680
+Did you bring the recipe home?
+
+17
+00:00:34,996 --> 00:00:36,920
+Yes, I wrote it in my notebook.
+
+18
+00:00:37,173 --> 00:00:38,680
+Will you try making it again at home?
+
+19
+00:00:39,154 --> 00:00:41,560
+Yes, I want to make it for my family.
+
+20
+00:00:41,935 --> 00:00:43,160
+I think they'll enjoy it.
+

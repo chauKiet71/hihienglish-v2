@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-06",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 6,
+  "title": "So sánh thói quen ăn uống",
+  "sentences": [
+    {"id":"b1-05-06-01","vi":"Tôi nhận thấy thói quen ăn uống của gia đình mình khác gia đình bạn tôi.","en":"I noticed that my family's eating habits differed from those of my friend's family.","explanation":"‘Those of’ thay cho ‘eating habits’ để tránh lặp; ‘differed from’ nghĩa là khác với."},
+    {"id":"b1-05-06-02","vi":"Nhà tôi thường ăn tối lúc sáu giờ, còn nhà bạn ăn lúc tám giờ.","en":"My family usually has dinner at six, while my friend's family eats at eight.","explanation":"‘While’ đối chiếu hai giờ ăn; hiện tại đơn mô tả thói quen."},
+    {"id":"b1-05-06-03","vi":"Chúng tôi thường bắt đầu ăn ngay khi mọi người ngồi đủ.","en":"We usually start eating as soon as everyone is seated.","explanation":"‘As soon as’ nghĩa là ngay khi; ‘is seated’ nói mọi người đã ngồi vào bàn."},
+    {"id":"b1-05-06-04","vi":"Ở nhà bạn, mọi người chờ người nấu ăn ngồi xuống trước.","en":"At my friend's home, everyone waits for the cook to sit down first.","explanation":"‘Waits for ... to’ diễn tả chờ ai làm gì; ‘first’ nêu thứ tự."},
+    {"id":"b1-05-06-05","vi":"Nhà tôi đặt các món ở giữa bàn để ai cũng tự lấy.","en":"My family puts the dishes in the middle of the table so everyone can serve themselves.","explanation":"‘So’ nêu mục đích; ‘serve themselves’ là tự lấy thức ăn."},
+    {"id":"b1-05-06-06","vi":"Gia đình bạn tôi chia sẵn mỗi người một đĩa thức ăn.","en":"My friend's family prepares a plate of food for each person.","explanation":"‘For each person’ nói phần riêng cho từng người; ‘prepares a plate’ là chuẩn bị đĩa thức ăn."},
+    {"id":"b1-05-06-07","vi":"Cách chia sẵn giúp họ bảo đảm mỗi người đều có phần.","en":"Serving individual plates helps them make sure everyone gets a share.","explanation":"‘Serving individual plates’ làm chủ ngữ; ‘make sure’ nghĩa là bảo đảm."},
+    {"id":"b1-05-06-08","vi":"Ở nhà tôi, mọi người thường mời nhau ăn thêm một chút.","en":"At home, we often offer one another a little more food.","explanation":"‘One another’ diễn tả việc mời qua lại; ‘a little more food’ là thêm một ít đồ ăn."},
+    {"id":"b1-05-06-09","vi":"Bạn tôi nói nhà bạn thường hỏi trước khi gắp thêm thức ăn cho khách.","en":"My friend says her family asks before giving guests more food.","explanation":"‘Says’ thuật lại lời bạn; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-06-10","vi":"Cả hai cách đều nhằm khiến khách cảm thấy được quan tâm.","en":"Both habits are meant to make guests feel cared for.","explanation":"‘Both habits’ chỉ hai cách; ‘are meant to’ nêu mục đích của hành động."},
+    {"id":"b1-05-06-11","vi":"Trong bữa ăn nhà tôi, chuyện trò thường diễn ra liên tục.","en":"At my family's meals, the conversation usually continues throughout dinner.","explanation":"‘Usually’ chỉ tần suất; ‘throughout dinner’ là suốt bữa tối."},
+    {"id":"b1-05-06-12","vi":"Ở nhà bạn, mọi người nói chuyện nhiều hơn sau khi ăn xong.","en":"At my friend's home, people talk more after they finish eating.","explanation":"‘More’ so sánh mức độ trò chuyện theo thời điểm; ‘after’ nêu mốc sau bữa ăn."},
+    {"id":"b1-05-06-13","vi":"Nhà tôi hay uống nước lọc, còn nhà bạn thường pha trà.","en":"My family often drinks water, whereas my friend's family usually makes tea.","explanation":"‘Whereas’ đối chiếu hai thói quen; ‘usually’ chỉ việc làm thường xuyên."},
+    {"id":"b1-05-06-14","vi":"Tôi thích nghe bạn giải thích vì sao gia đình chọn những cách đó.","en":"I enjoy hearing my friend explain why her family does things that way.","explanation":"Sau ‘enjoy’ dùng động từ thêm ‘-ing’; ‘why’ dẫn lý do trong câu gián tiếp."},
+    {"id":"b1-05-06-15","vi":"Tôi cũng kể rằng nhà mình thường ăn sớm để kịp đưa trẻ đi ngủ.","en":"I also explain that my family eats early so we can put the children to bed on time.","explanation":"‘Explain that’ dẫn lý do; ‘so we can’ nêu mục đích ăn sớm."},
+    {"id":"b1-05-06-16","vi":"Những điểm khác này phản ánh lịch sinh hoạt của từng nhà.","en":"These differences reflect each family's daily routine.","explanation":"‘Reflect’ nghĩa là phản ánh; ‘each family's’ nói lịch sinh hoạt của từng gia đình."},
+    {"id":"b1-05-06-17","vi":"Tôi không thể từ hai gia đình mà kết luận cả một đất nước ăn như thế nào.","en":"I cannot draw conclusions about a whole country's eating habits from two families.","explanation":"‘Draw conclusions about’ là rút kết luận về; ‘from two families’ nêu giới hạn bằng chứng."},
+    {"id":"b1-05-06-18","vi":"Khi ăn ở nhà người khác, tôi quan sát rồi hỏi nếu không chắc điều gì.","en":"When I eat at someone else's home, I observe and ask if I am unsure about anything.","explanation":"‘When’ đặt tình huống; ‘if I am unsure’ nêu lúc cần hỏi."},
+    {"id":"b1-05-06-19","vi":"Tôi tôn trọng cách họ dùng bữa dù khác với thói quen của mình.","en":"I respect the way they eat, even when it differs from my habits.","explanation":"‘The way they eat’ là cách dùng bữa; ‘even when’ nêu sự khác biệt vẫn được tôn trọng."},
+    {"id":"b1-05-06-20","vi":"So sánh thói quen ăn uống giúp tôi hiểu người khác mà không vội đánh giá.","en":"Comparing eating habits helps me understand others without judging too quickly.","explanation":"‘Comparing eating habits’ làm chủ ngữ; sau ‘without’ dùng động từ thêm ‘-ing’."}
+  ]
+}

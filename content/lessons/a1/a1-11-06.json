@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-06",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 6,
+  "title": "Hỏi nhà có bao nhiêu phòng",
+  "sentences": [
+    {
+      "id": "a1-11-06-01",
+      "vi": "Nhà bạn có bao nhiêu phòng?",
+      "en": "How many rooms are there in your house?",
+      "explanation": "“How many” hỏi số lượng danh từ đếm được số nhiều “rooms”."
+    },
+    {
+      "id": "a1-11-06-02",
+      "vi": "Nhà tôi có năm phòng.",
+      "en": "There are five rooms in my house.",
+      "explanation": "“There are” đi với “five rooms” số nhiều."
+    },
+    {
+      "id": "a1-11-06-03",
+      "vi": "Có bao nhiêu phòng ngủ?",
+      "en": "How many bedrooms are there?",
+      "explanation": "“Bedrooms” là phòng ngủ, số nhiều sau “how many”."
+    },
+    {
+      "id": "a1-11-06-04",
+      "vi": "Có hai phòng ngủ.",
+      "en": "There are two bedrooms.",
+      "explanation": "“There are” dùng để nói có nhiều hơn một phòng."
+    },
+    {
+      "id": "a1-11-06-05",
+      "vi": "Nhà bạn có phòng khách không?",
+      "en": "Is there a living room in your house?",
+      "explanation": "“Is there” hỏi sự tồn tại của một phòng số ít."
+    },
+    {
+      "id": "a1-11-06-06",
+      "vi": "Có, nhà tôi có một phòng khách.",
+      "en": "Yes, there's one living room.",
+      "explanation": "“There's” là “there is”; “one” nhấn mạnh số lượng một."
+    },
+    {
+      "id": "a1-11-06-07",
+      "vi": "Có bao nhiêu phòng tắm?",
+      "en": "How many bathrooms are there?",
+      "explanation": "“How many” hỏi số phòng tắm đếm được."
+    },
+    {
+      "id": "a1-11-06-08",
+      "vi": "Chỉ có một phòng tắm.",
+      "en": "There's only one bathroom.",
+      "explanation": "“Only” nhấn mạnh số lượng một."
+    },
+    {
+      "id": "a1-11-06-09",
+      "vi": "Nhà bạn có phòng ăn riêng không?",
+      "en": "Does your house have a separate dining room?",
+      "explanation": "“Does” tạo câu hỏi với “your house”; “separate” nghĩa là riêng."
+    },
+    {
+      "id": "a1-11-06-10",
+      "vi": "Không, chúng tôi ăn trong bếp.",
+      "en": "No, we eat in the kitchen.",
+      "explanation": "“In the kitchen” chỉ nơi gia đình ăn."
+    },
+    {
+      "id": "a1-11-06-11",
+      "vi": "Nhà bà tôi có sáu phòng.",
+      "en": "My grandmother's house has six rooms.",
+      "explanation": "“Grandmother's” chỉ sở hữu; “has” đi với “house”."
+    },
+    {
+      "id": "a1-11-06-12",
+      "vi": "Nhà bà có ba phòng ngủ.",
+      "en": "Her house has three bedrooms.",
+      "explanation": "“Three” đứng trước danh từ số nhiều “bedrooms”."
+    },
+    {
+      "id": "a1-11-06-13",
+      "vi": "Căn hộ của bạn có bao nhiêu phòng?",
+      "en": "How many rooms does your apartment have?",
+      "explanation": "Sau “does”, động từ chính giữ dạng “have”."
+    },
+    {
+      "id": "a1-11-06-14",
+      "vi": "Căn hộ của tôi có ba phòng.",
+      "en": "My apartment has three rooms.",
+      "explanation": "“Has” đi với chủ ngữ số ít “my apartment”."
+    },
+    {
+      "id": "a1-11-06-15",
+      "vi": "Có một phòng khách và hai phòng ngủ.",
+      "en": "There's a living room and two bedrooms.",
+      "explanation": "“There's” giới thiệu phòng đầu tiên trong danh sách."
+    },
+    {
+      "id": "a1-11-06-16",
+      "vi": "Nhà này có bếp không?",
+      "en": "Does this house have a kitchen?",
+      "explanation": "“Does this house have” hỏi nhà có phòng bếp hay không."
+    },
+    {
+      "id": "a1-11-06-17",
+      "vi": "Có, bếp nằm cạnh phòng khách.",
+      "en": "Yes, the kitchen is next to the living room.",
+      "explanation": "“Next to” chỉ vị trí bên cạnh."
+    },
+    {
+      "id": "a1-11-06-18",
+      "vi": "Có bao nhiêu phòng ở tầng trên?",
+      "en": "How many rooms are upstairs?",
+      "explanation": "“Upstairs” chỉ ở tầng trên; “how many” hỏi số lượng."
+    },
+    {
+      "id": "a1-11-06-19",
+      "vi": "Có hai phòng ở tầng trên.",
+      "en": "There are two rooms upstairs.",
+      "explanation": "“There are” đi với hai phòng; “upstairs” chỉ vị trí."
+    },
+    {
+      "id": "a1-11-06-20",
+      "vi": "Tầng dưới có ba phòng.",
+      "en": "There are three rooms downstairs.",
+      "explanation": "“Downstairs” chỉ tầng dưới; “three rooms” là số nhiều."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-12",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói món mình thích và Hỏi món người khác thích",
+  "sentences": [
+    {
+      "id": "a1-10-12-01",
+      "vi": "Hãy đọc đoạn văn về Mai.",
+      "en": "Read the passage about Mai.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu nhân vật."
+    },
+    {
+      "id": "a1-10-12-02",
+      "vi": "Mai thích ăn cá.",
+      "en": "Mai likes fish.",
+      "explanation": "“Likes” đi với chủ ngữ số ít “Mai”."
+    },
+    {
+      "id": "a1-10-12-03",
+      "vi": "Mai có thích thịt gà không?",
+      "en": "Does Mai like chicken?",
+      "explanation": "Sau trợ động từ “does”, động từ chính giữ dạng “like”."
+    },
+    {
+      "id": "a1-10-12-04",
+      "vi": "Không, Mai không thích thịt gà.",
+      "en": "No, Mai doesn't like chicken.",
+      "explanation": "“Doesn't like” phủ định sở thích của chủ ngữ số ít."
+    },
+    {
+      "id": "a1-10-12-05",
+      "vi": "Hãy chọn món Mai thích.",
+      "en": "Choose the food Mai likes.",
+      "explanation": "“Mai likes” bổ nghĩa cho “the food”; “choose” là chọn."
+    },
+    {
+      "id": "a1-10-12-06",
+      "vi": "Món Mai thích là cá.",
+      "en": "The food Mai likes is fish.",
+      "explanation": "“The food Mai likes” chỉ món ăn được chọn từ đoạn văn."
+    },
+    {
+      "id": "a1-10-12-07",
+      "vi": "Đọc tấm thẻ của Nam.",
+      "en": "Read Nam's card.",
+      "explanation": "Dấu sở hữu trong “Nam's” cho biết tấm thẻ thuộc Nam."
+    },
+    {
+      "id": "a1-10-12-08",
+      "vi": "Tấm thẻ ghi: “Tôi thích mì.”",
+      "en": "The card says, “I like noodles.”",
+      "explanation": "“Says” dẫn nội dung viết trên thẻ."
+    },
+    {
+      "id": "a1-10-12-09",
+      "vi": "Nam thích ăn gì?",
+      "en": "What does Nam like to eat?",
+      "explanation": "“What” hỏi món; “does” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-10-12-10",
+      "vi": "Nam thích ăn mì.",
+      "en": "Nam likes to eat noodles.",
+      "explanation": "“Likes to eat” nói sở thích ăn món gì."
+    },
+    {
+      "id": "a1-10-12-11",
+      "vi": "Hãy đọc câu về Linh.",
+      "en": "Read the sentence about Linh.",
+      "explanation": "“About Linh” cho biết câu nói về ai."
+    },
+    {
+      "id": "a1-10-12-12",
+      "vi": "Linh thích nước cam hơn sữa.",
+      "en": "Linh prefers orange juice to milk.",
+      "explanation": "“Prefer A to B” nghĩa là thích A hơn B."
+    },
+    {
+      "id": "a1-10-12-13",
+      "vi": "Linh thích đồ uống nào hơn?",
+      "en": "Which drink does Linh prefer?",
+      "explanation": "“Which drink” hỏi chọn một đồ uống; “prefer” đứng sau “does”."
+    },
+    {
+      "id": "a1-10-12-14",
+      "vi": "Linh thích nước cam hơn.",
+      "en": "Linh prefers orange juice.",
+      "explanation": "“Prefers” đi với chủ ngữ số ít; ngữ cảnh đã nêu đồ uống được so sánh."
+    },
+    {
+      "id": "a1-10-12-15",
+      "vi": "Đọc dòng cuối của đoạn văn.",
+      "en": "Read the last line of the passage.",
+      "explanation": "“Last line” là dòng cuối; “of the passage” chỉ thuộc đoạn văn."
+    },
+    {
+      "id": "a1-10-12-16",
+      "vi": "Dòng đó ghi: “Tôi không thích hành tây.”",
+      "en": "It says, “I don't like onions.”",
+      "explanation": "“It says” dẫn lời văn bản; “don't like” là không thích."
+    },
+    {
+      "id": "a1-10-12-17",
+      "vi": "Người viết có thích hành tây không?",
+      "en": "Does the writer like onions?",
+      "explanation": "“Does” dùng để hỏi về sở thích của “the writer” số ít."
+    },
+    {
+      "id": "a1-10-12-18",
+      "vi": "Không, người viết không thích hành tây.",
+      "en": "No, the writer doesn't like onions.",
+      "explanation": "“Doesn't like” là dạng phủ định hiện tại đơn."
+    },
+    {
+      "id": "a1-10-12-19",
+      "vi": "Hãy tìm tên món ăn yêu thích trong bài.",
+      "en": "Find the favorite food in the text.",
+      "explanation": "“Find” là tìm; “in the text” chỉ nơi chứa thông tin."
+    },
+    {
+      "id": "a1-10-12-20",
+      "vi": "Món ăn yêu thích được ghi là bánh kếp.",
+      "en": "The favorite food listed is pancakes.",
+      "explanation": "“Listed” nghĩa là được ghi trong danh sách hoặc văn bản."
+    }
+  ]
+}

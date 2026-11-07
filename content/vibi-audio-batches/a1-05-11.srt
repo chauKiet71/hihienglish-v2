@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,720
+Who is the speaker introducing?
+
+2
+00:00:01,968 --> 00:00:03,880
+The speaker is introducing her friend.
+
+3
+00:00:04,126 --> 00:00:05,480
+What is her friend's name?
+
+4
+00:00:05,661 --> 00:00:06,760
+Her name is Linh.
+
+5
+00:00:07,086 --> 00:00:09,400
+The speaker says Linh is very friendly.
+
+6
+00:00:09,604 --> 00:00:10,760
+Where does Linh live?
+
+7
+00:00:10,962 --> 00:00:12,440
+Linh lives near the school.
+
+8
+00:00:12,615 --> 00:00:14,120
+Does Linh like reading books?
+
+9
+00:00:14,271 --> 00:00:16,120
+Yes, she likes reading books.
+
+10
+00:00:16,272 --> 00:00:17,160
+Where did they meet?
+
+11
+00:00:17,405 --> 00:00:18,520
+They met in class.
+
+12
+00:00:18,663 --> 00:00:20,120
+What is the new friend's name?
+
+13
+00:00:20,332 --> 00:00:21,320
+His name is Ben.
+
+14
+00:00:21,524 --> 00:00:22,760
+How do you spell Ben?
+
+15
+00:00:22,943 --> 00:00:24,760
+Ben is spelled B-E-N.
+
+16
+00:00:24,943 --> 00:00:26,520
+Does the new friend have a nickname?
+
+17
+00:00:27,011 --> 00:00:29,000
+Yes, people call him Benny.
+
+18
+00:00:29,317 --> 00:00:31,080
+Did the speaker hear the name clearly?
+
+19
+00:00:31,533 --> 00:00:33,480
+No, the speaker asked again.
+
+20
+00:00:33,780 --> 00:00:35,000
+Choose the name you heard.
+

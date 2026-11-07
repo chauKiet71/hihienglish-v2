@@ -1,0 +1,84 @@
+1
+00:00:00,077 --> 00:00:03,800
+In the recording, Mai says that the team cannot find this week's report.
+
+2
+00:00:04,055 --> 00:00:06,760
+They can still see last week's report in the shared folder.
+
+3
+00:00:07,085 --> 00:00:09,800
+Mai says she saved the new file on Monday afternoon.
+
+4
+00:00:10,196 --> 00:00:13,800
+On Tuesday morning, the old link said that the file did not exist.
+
+5
+00:00:14,104 --> 00:00:17,560
+Listeners need to distinguish the error message from the actual cause.
+
+6
+00:00:17,863 --> 00:00:20,920
+Mai checked the recycle bin, but the file was not there.
+
+7
+00:00:21,114 --> 00:00:24,440
+She also asked two colleagues whether they had deleted the file.
+
+8
+00:00:24,804 --> 00:00:27,640
+Both said they had not deleted anything from the folder.
+
+9
+00:00:27,948 --> 00:00:31,960
+A colleague suggested searching for the file by name instead of using the link.
+
+10
+00:00:32,268 --> 00:00:35,560
+The search results showed that the report was in last month's folder.
+
+11
+00:00:35,902 --> 00:00:39,560
+Mai remembered that she had chosen the wrong folder when uploading the file.
+
+12
+00:00:39,792 --> 00:00:41,960
+Therefore, the file was not deleted;
+
+13
+00:00:42,173 --> 00:00:44,360
+it was simply saved in the wrong place.
+
+14
+00:00:44,598 --> 00:00:47,720
+The old link failed because it pointed to a different folder.
+
+15
+00:00:48,232 --> 00:00:51,960
+In your summary, state the problem before explaining its cause.
+
+16
+00:00:52,120 --> 00:00:55,480
+A good summary does not need to repeat every step Mai tried.
+
+17
+00:00:55,720 --> 00:00:59,400
+However, you should mention that a search helped locate the file.
+
+18
+00:00:59,717 --> 00:01:03,160
+Mai moved the report to the correct folder and created a new link.
+
+19
+00:01:03,453 --> 00:01:05,720
+She asked a colleague to test the new link.
+
+20
+00:01:05,968 --> 00:01:09,320
+The colleague confirmed that the whole team could now view the report.
+
+21
+00:01:09,678 --> 00:01:13,800
+The summary concludes that the problem came from uploading the file to the wrong folder.
+

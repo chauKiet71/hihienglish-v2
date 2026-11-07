@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-01",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 1,
+  "title": "Nói điểm đến",
+  "sentences": [
+    {
+      "id": "a2-05-01-01",
+      "vi": "Kỳ nghỉ vừa rồi bạn đã đi đâu?",
+      "en": "Where did you go on your last holiday?",
+      "explanation": "“Where did you go” hỏi điểm đến trong quá khứ."
+    },
+    {
+      "id": "a2-05-01-02",
+      "vi": "Tôi đã đến Đà Lạt cùng gia đình.",
+      "en": "I went to Da Lat with my family.",
+      "explanation": "“Went” là quá khứ của “go”; “to” chỉ nơi đến."
+    },
+    {
+      "id": "a2-05-01-03",
+      "vi": "Đà Lạt nằm trên cao nguyên.",
+      "en": "Da Lat is in the highlands.",
+      "explanation": "“Is” nói vị trí hiện tại; “in the highlands” là trên vùng cao."
+    },
+    {
+      "id": "a2-05-01-04",
+      "vi": "Chúng tôi ở đó ba ngày.",
+      "en": "We stayed there for three days.",
+      "explanation": "“For three days” chỉ thời gian ở lại."
+    },
+    {
+      "id": "a2-05-01-05",
+      "vi": "Thời tiết mát hơn ở quê tôi.",
+      "en": "The weather was cooler than in my hometown.",
+      "explanation": "“Cooler than” so sánh thời tiết hai nơi."
+    },
+    {
+      "id": "a2-05-01-06",
+      "vi": "Tôi thích những con đường có nhiều cây.",
+      "en": "I liked the tree-lined streets.",
+      "explanation": "“Tree-lined” mô tả đường có nhiều cây."
+    },
+    {
+      "id": "a2-05-01-07",
+      "vi": "Ngày đầu tiên, chúng tôi đi quanh hồ.",
+      "en": "On the first day, we walked around the lake.",
+      "explanation": "“On the first day” chỉ ngày đầu; “around” là quanh."
+    },
+    {
+      "id": "a2-05-01-08",
+      "vi": "Tôi chụp ảnh những bông hoa gần bờ hồ.",
+      "en": "I took photos of flowers near the lakeside.",
+      "explanation": "“Took photos of” là chụp ảnh; “near” là gần."
+    },
+    {
+      "id": "a2-05-01-09",
+      "vi": "Buổi chiều, chúng tôi thăm một khu vườn.",
+      "en": "In the afternoon, we visited a garden.",
+      "explanation": "“Visited” là đã thăm; “in the afternoon” chỉ buổi chiều."
+    },
+    {
+      "id": "a2-05-01-10",
+      "vi": "Khu vườn có nhiều loại hoa khác nhau.",
+      "en": "The garden had many different kinds of flowers.",
+      "explanation": "“Had” là đã có; “different kinds of” là nhiều loại."
+    },
+    {
+      "id": "a2-05-01-11",
+      "vi": "Ngày thứ hai, tôi đến một khu chợ.",
+      "en": "On the second day, I went to a market.",
+      "explanation": "“Second day” là ngày thứ hai; “went to” là đã đến."
+    },
+    {
+      "id": "a2-05-01-12",
+      "vi": "Tôi mua dâu tây cho ông bà.",
+      "en": "I bought strawberries for my grandparents.",
+      "explanation": "“Bought” là quá khứ của “buy”; “for” chỉ người nhận."
+    },
+    {
+      "id": "a2-05-01-13",
+      "vi": "Mẹ tôi chọn một ít trà địa phương.",
+      "en": "My mother chose some local tea.",
+      "explanation": "“Chose” là quá khứ của “choose”; “local” là địa phương."
+    },
+    {
+      "id": "a2-05-01-14",
+      "vi": "Chúng tôi ăn tối tại một quán nhỏ.",
+      "en": "We had dinner at a small restaurant.",
+      "explanation": "“Had dinner” là đã ăn tối; “at” chỉ quán."
+    },
+    {
+      "id": "a2-05-01-15",
+      "vi": "Tôi thử một món súp nóng.",
+      "en": "I tried a bowl of hot soup.",
+      "explanation": "“Tried” là đã thử; “a bowl of” chỉ một bát."
+    },
+    {
+      "id": "a2-05-01-16",
+      "vi": "Ngày cuối, chúng tôi đi dạo trước khi về.",
+      "en": "On the last day, we took a walk before leaving.",
+      "explanation": "“On the last day” là ngày cuối; “before leaving” chỉ thứ tự."
+    },
+    {
+      "id": "a2-05-01-17",
+      "vi": "Tôi muốn ở lại lâu hơn một chút.",
+      "en": "I wanted to stay a little longer.",
+      "explanation": "“Wanted to” nói mong muốn khi ấy; “a little longer” là lâu hơn một chút."
+    },
+    {
+      "id": "a2-05-01-18",
+      "vi": "Tôi gửi bưu thiếp cho bạn thân.",
+      "en": "I sent a postcard to my best friend.",
+      "explanation": "“Sent ... to” là gửi cho; “postcard” là bưu thiếp."
+    },
+    {
+      "id": "a2-05-01-19",
+      "vi": "Đà Lạt là điểm đến tôi nhớ nhất trong kỳ nghỉ.",
+      "en": "Da Lat was the most memorable place on my holiday.",
+      "explanation": "“Most memorable” là đáng nhớ nhất; “on my holiday” chỉ kỳ nghỉ."
+    },
+    {
+      "id": "a2-05-01-20",
+      "vi": "Tôi hy vọng có thể quay lại vào năm sau.",
+      "en": "I hope I can go back next year.",
+      "explanation": "“Hope” diễn tả mong muốn; “go back” là quay lại."
+    }
+  ]
+}

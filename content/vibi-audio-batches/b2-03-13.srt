@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:05,720
+In the debate, Minh argues that independent learners only need multiple-choice quizzes to check their progress.
+
+2
+00:00:06,003 --> 00:00:09,720
+He says such quizzes provide quick results and can easily be repeated.
+
+3
+00:00:10,129 --> 00:00:13,160
+I agree that they are useful for checking basic terms.
+
+4
+00:00:13,498 --> 00:00:18,360
+However, a correct answer does not always show that the learner can explain why it is correct.
+
+5
+00:00:18,516 --> 00:00:23,480
+I suggest adding tasks that require learners to apply an idea to a new situation.
+
+6
+00:00:23,721 --> 00:00:28,520
+Minh responds that open-ended tasks are hard to mark consistently without a teacher.
+
+7
+00:00:28,777 --> 00:00:33,320
+That is a real limitation, so the assessment criteria need to be clearly written.
+
+8
+00:00:33,624 --> 00:00:37,320
+Learners can use the criteria to identify gaps in their own reasoning.
+
+9
+00:00:37,525 --> 00:00:42,200
+Even so, self-assessment may miss a misunderstanding that learners have not noticed.
+
+10
+00:00:42,479 --> 00:00:46,680
+Lan suggests having learners exchange work in pairs to gain another perspective.
+
+11
+00:00:46,874 --> 00:00:51,000
+I support that idea provided reviewers are shown how to give specific comments.
+
+12
+00:00:51,138 --> 00:00:54,920
+A comment such as ‘Good work’ does not tell the writer which strengths to keep.
+
+13
+00:00:55,149 --> 00:01:00,280
+Useful feedback should identify one clear strength and one point needing further explanation.
+
+14
+00:01:00,525 --> 00:01:05,240
+Minh asks whether peer review is fair when learners have different levels of experience.
+
+15
+00:01:05,651 --> 00:01:10,280
+I think peer feedback should supplement, rather than determine, the final grade.
+
+16
+00:01:10,724 --> 00:01:15,480
+In a fully independent course, learners need to know where expert feedback is available.
+
+17
+00:01:15,692 --> 00:01:20,440
+If no such channel exists, the course should state the limits of its assessment clearly.
+
+18
+00:01:20,905 --> 00:01:25,720
+We agree to use short quizzes for knowledge checks and open tasks to assess application.
+
+19
+00:01:26,131 --> 00:01:30,040
+Results should be accompanied by feedback so learners know what to improve next.
+
+20
+00:01:30,400 --> 00:01:34,520
+The debate ends with a distinction between marking speed and assessment quality.
+

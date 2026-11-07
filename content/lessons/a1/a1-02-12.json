@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-12",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Phát âm phụ âm và Đánh vần tên",
+  "sentences": [
+    {
+      "id": "a1-02-12-01",
+      "vi": "Tên của tôi là Ben.",
+      "en": "My name is Ben.",
+      "explanation": "“My name” là chủ ngữ số ít nên dùng “is”; “Ben” là tên riêng viết hoa."
+    },
+    {
+      "id": "a1-02-12-02",
+      "vi": "Ben được đánh vần là B-E-N.",
+      "en": "Ben is spelled B-E-N.",
+      "explanation": "“Is spelled” nêu cách viết tên theo từng chữ cái."
+    },
+    {
+      "id": "a1-02-12-03",
+      "vi": "Chữ đầu tiên của Ben là B.",
+      "en": "The first letter of Ben is B.",
+      "explanation": "“The first letter” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-02-12-04",
+      "vi": "Chữ cuối cùng của Ben là N.",
+      "en": "The last letter of Ben is N.",
+      "explanation": "“Last” chỉ vị trí cuối; “of Ben” xác định tên đang nói đến."
+    },
+    {
+      "id": "a1-02-12-05",
+      "vi": "Tên của cô ấy là Mai.",
+      "en": "Her name is Mai.",
+      "explanation": "“Her” chỉ người nữ; “her name” đi với “is”."
+    },
+    {
+      "id": "a1-02-12-06",
+      "vi": "Mai có ba chữ cái.",
+      "en": "Mai has three letters.",
+      "explanation": "Tên riêng là chủ ngữ số ít nên dùng “has”; sau “three” là “letters”."
+    },
+    {
+      "id": "a1-02-12-07",
+      "vi": "Chữ M là chữ đầu tiên của Mai.",
+      "en": "M is the first letter of Mai.",
+      "explanation": "“The first letter” chỉ một vị trí duy nhất trong tên Mai."
+    },
+    {
+      "id": "a1-02-12-08",
+      "vi": "Chữ I là chữ cuối cùng của Mai.",
+      "en": "The letter I is the last letter of Mai.",
+      "explanation": "“The letter I” tránh nhầm chữ I với đại từ “I”."
+    },
+    {
+      "id": "a1-02-12-09",
+      "vi": "Tên của bạn ấy là Paul.",
+      "en": "His name is Paul.",
+      "explanation": "“His” chỉ người nam; “his name” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-12-10",
+      "vi": "Paul được đánh vần là P-A-U-L.",
+      "en": "Paul is spelled P-A-U-L.",
+      "explanation": "Các chữ cái được tách để thể hiện cách đánh vần tên Paul."
+    },
+    {
+      "id": "a1-02-12-11",
+      "vi": "Chữ P là một phụ âm.",
+      "en": "P is a consonant.",
+      "explanation": "“A consonant” là danh từ số ít, cần mạo từ “a”."
+    },
+    {
+      "id": "a1-02-12-12",
+      "vi": "Chữ A là một nguyên âm.",
+      "en": "A is a vowel.",
+      "explanation": "“A vowel” dùng mạo từ “a” vì “vowel” bắt đầu bằng âm /v/."
+    },
+    {
+      "id": "a1-02-12-13",
+      "vi": "Chữ L đứng cuối tên Paul.",
+      "en": "L is at the end of the name Paul.",
+      "explanation": "“At the end of” chỉ vị trí cuối của một chuỗi chữ."
+    },
+    {
+      "id": "a1-02-12-14",
+      "vi": "Tên của tôi là Kim.",
+      "en": "My name is Kim.",
+      "explanation": "“My” chỉ sở hữu; “name” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-12-15",
+      "vi": "Kim được đánh vần là K-I-M.",
+      "en": "Kim is spelled K-I-M.",
+      "explanation": "“Is spelled” dùng để mô tả cách viết tên."
+    },
+    {
+      "id": "a1-02-12-16",
+      "vi": "Chữ K đứng trước chữ I.",
+      "en": "K comes before I.",
+      "explanation": "“Comes before” diễn tả thứ tự; chữ K là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-12-17",
+      "vi": "Chữ M đứng sau chữ I.",
+      "en": "M comes after I.",
+      "explanation": "“Comes after” nói chữ M theo sau chữ I trong tên Kim."
+    },
+    {
+      "id": "a1-02-12-18",
+      "vi": "Tên nào bắt đầu bằng chữ B?",
+      "en": "Which name starts with B?",
+      "explanation": "“Which name” hỏi chọn một tên; chủ ngữ số ít làm “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-12-19",
+      "vi": "Tên Ben bắt đầu bằng chữ B.",
+      "en": "The name Ben starts with B.",
+      "explanation": "“Starts with” nêu chữ đầu tiên trong tên Ben."
+    },
+    {
+      "id": "a1-02-12-20",
+      "vi": "Tên nào có chữ K?",
+      "en": "Which name has the letter K?",
+      "explanation": "“Which name” là chủ ngữ số ít nên dùng “has”."
+    }
+  ]
+}

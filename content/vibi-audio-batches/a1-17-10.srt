@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,720
+I live in a quiet neighborhood.
+
+2
+00:00:02,040 --> 00:00:03,720
+My house is on a small street.
+
+3
+00:00:04,050 --> 00:00:05,880
+There is a park opposite my house.
+
+4
+00:00:06,129 --> 00:00:07,960
+I walk in the park every morning.
+
+5
+00:00:08,301 --> 00:00:10,120
+The library is next to the park.
+
+6
+00:00:10,291 --> 00:00:12,280
+I borrow stories from the library.
+
+7
+00:00:12,483 --> 00:00:14,360
+A bakery is at the end of the street.
+
+8
+00:00:14,622 --> 00:00:16,680
+The bakery opens early in the morning.
+
+9
+00:00:17,018 --> 00:00:18,680
+The bus stop is near the bakery.
+
+10
+00:00:18,890 --> 00:00:20,600
+My mother takes the bus from there.
+
+11
+00:00:20,881 --> 00:00:23,160
+The supermarket is one block from my house.
+
+12
+00:00:23,360 --> 00:00:25,000
+We buy food at the supermarket.
+
+13
+00:00:25,410 --> 00:00:27,480
+The pharmacy is beside the supermarket.
+
+14
+00:00:27,925 --> 00:00:29,800
+The school is at the back of the neighborhood.
+
+15
+00:00:30,133 --> 00:00:31,960
+I walk to school in ten minutes.
+
+16
+00:00:32,148 --> 00:00:34,600
+The streets in my neighborhood have many trees.
+
+17
+00:00:34,889 --> 00:00:37,240
+In the afternoon, children play in the yard.
+
+18
+00:00:37,677 --> 00:00:39,400
+My neighbors are very friendly.
+
+19
+00:00:39,704 --> 00:00:41,800
+I know the way to all the places near my home.
+
+20
+00:00:42,094 --> 00:00:43,160
+I like my neighborhood.
+

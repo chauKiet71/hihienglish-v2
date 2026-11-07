@@ -1,0 +1,80 @@
+1
+00:00:00,101 --> 00:00:01,480
+How did you travel to Hue?
+
+2
+00:00:01,875 --> 00:00:03,720
+I went by train with my parents.
+
+3
+00:00:04,156 --> 00:00:06,040
+The train left at seven in the evening.
+
+4
+00:00:06,347 --> 00:00:08,680
+We arrived at the station half an hour early.
+
+5
+00:00:09,072 --> 00:00:10,760
+I carried a small bag with me.
+
+6
+00:00:11,081 --> 00:00:13,560
+My father checked the carriage number on the tickets.
+
+7
+00:00:13,876 --> 00:00:15,560
+We found seats near the window.
+
+8
+00:00:15,972 --> 00:00:18,520
+I watched the houses as the train left the city.
+
+9
+00:00:18,920 --> 00:00:20,840
+I slept for a while during the journey.
+
+10
+00:00:21,279 --> 00:00:23,640
+The next morning, we arrived in Hue.
+
+11
+00:00:23,840 --> 00:00:26,600
+From the station, we took a taxi to the hotel.
+
+12
+00:00:26,950 --> 00:00:29,400
+The taxi ride took about fifteen minutes.
+
+13
+00:00:29,702 --> 00:00:32,439
+We chose a taxi because we had a lot of luggage.
+
+14
+00:00:32,921 --> 00:00:35,560
+The following day, we rented bicycles.
+
+15
+00:00:35,924 --> 00:00:38,440
+Cycling let me see the city at a slower pace.
+
+16
+00:00:38,839 --> 00:00:40,360
+We stopped at a roadside café.
+
+17
+00:00:40,924 --> 00:00:43,240
+It was hot, so I had a cold drink.
+
+18
+00:00:43,703 --> 00:00:45,560
+We took the train again on the way home.
+
+19
+00:00:45,934 --> 00:00:48,200
+I like trains because I can enjoy the view.
+
+20
+00:00:48,541 --> 00:00:50,520
+Next time, I'd like to try flying.
+

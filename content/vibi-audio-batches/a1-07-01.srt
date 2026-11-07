@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,240
+This color is red.
+
+2
+00:00:01,429 --> 00:00:02,440
+The apple is red.
+
+3
+00:00:02,636 --> 00:00:03,800
+That color is blue.
+
+4
+00:00:03,931 --> 00:00:05,080
+The sky is blue.
+
+5
+00:00:05,310 --> 00:00:06,520
+The leaves are green.
+
+6
+00:00:06,769 --> 00:00:08,200
+This banana is yellow.
+
+7
+00:00:08,393 --> 00:00:09,720
+My bag is black.
+
+8
+00:00:09,904 --> 00:00:11,000
+Your shirt is white.
+
+9
+00:00:11,195 --> 00:00:12,360
+That cat is grey.
+
+10
+00:00:12,563 --> 00:00:13,720
+The table is brown.
+
+11
+00:00:14,018 --> 00:00:15,240
+The flower is pink.
+
+12
+00:00:15,516 --> 00:00:16,920
+The purple pen is here.
+
+13
+00:00:17,190 --> 00:00:18,520
+The orange is orange.
+
+14
+00:00:18,763 --> 00:00:19,640
+I like green.
+
+15
+00:00:19,980 --> 00:00:21,080
+What color do you like?
+
+16
+00:00:21,180 --> 00:00:22,680
+My favorite color is red.
+
+17
+00:00:22,896 --> 00:00:24,760
+Do you want the blue pen or the black pen?
+
+18
+00:00:25,031 --> 00:00:26,120
+I want the black pen.
+
+19
+00:00:26,424 --> 00:00:28,120
+These two cups are the same color.
+
+20
+00:00:28,415 --> 00:00:30,440
+The colors in the picture are beautiful.
+

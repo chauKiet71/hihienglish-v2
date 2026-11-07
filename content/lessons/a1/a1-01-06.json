@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-06",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 6,
+  "title": "Hỏi quốc tịch",
+  "sentences": [
+    {
+      "id": "a1-01-06-01",
+      "vi": "Bạn là người nước nào?",
+      "en": "What nationality are you?",
+      "explanation": "“What nationality” hỏi quốc tịch; động từ “are” đứng trước chủ ngữ “you”."
+    },
+    {
+      "id": "a1-01-06-02",
+      "vi": "Bạn đến từ nước nào?",
+      "en": "Which country are you from?",
+      "explanation": "“Which country” hỏi tên quốc gia; “from” chỉ xuất xứ."
+    },
+    {
+      "id": "a1-01-06-03",
+      "vi": "Bạn có phải người Việt Nam không?",
+      "en": "Are you Vietnamese?",
+      "explanation": "Với động từ “to be”, đảo “are” lên trước “you” để tạo câu hỏi có hoặc không."
+    },
+    {
+      "id": "a1-01-06-04",
+      "vi": "Vâng, tôi là người Việt Nam.",
+      "en": "Yes, I'm Vietnamese.",
+      "explanation": "“I'm” là “I am”; tính từ quốc tịch “Vietnamese” viết hoa."
+    },
+    {
+      "id": "a1-01-06-05",
+      "vi": "Không, tôi không phải người Việt Nam.",
+      "en": "No, I'm not Vietnamese.",
+      "explanation": "Đặt “not” sau “am” để phủ định; “Vietnamese” viết hoa vì là tên quốc tịch."
+    },
+    {
+      "id": "a1-01-06-06",
+      "vi": "Tôi là người Thái Lan.",
+      "en": "I'm Thai.",
+      "explanation": "Sau “I'm” dùng tính từ quốc tịch “Thai”; không cần mạo từ “a”."
+    },
+    {
+      "id": "a1-01-06-07",
+      "vi": "Anh ấy là người Nhật Bản.",
+      "en": "He is Japanese.",
+      "explanation": "“He” là ngôi thứ ba số ít nên đi với “is”; “Japanese” viết hoa."
+    },
+    {
+      "id": "a1-01-06-08",
+      "vi": "Cô ấy là người Hàn Quốc.",
+      "en": "She is Korean.",
+      "explanation": "“She” đi với “is”; “Korean” là tính từ quốc tịch viết hoa."
+    },
+    {
+      "id": "a1-01-06-09",
+      "vi": "Họ là người Úc.",
+      "en": "They are Australian.",
+      "explanation": "“They” là số nhiều nên dùng “are”; “Australian” có thể dùng sau “be”."
+    },
+    {
+      "id": "a1-01-06-10",
+      "vi": "Bạn tôi là người Pháp.",
+      "en": "My friend is French.",
+      "explanation": "“My friend” là chủ ngữ số ít nên dùng “is”; “French” chỉ quốc tịch."
+    },
+    {
+      "id": "a1-01-06-11",
+      "vi": "Mẹ tôi là người Singapore.",
+      "en": "My mother is Singaporean.",
+      "explanation": "“Singaporean” là tính từ quốc tịch; sau “is” không cần thêm “a”."
+    },
+    {
+      "id": "a1-01-06-12",
+      "vi": "Chúng tôi là người Canada.",
+      "en": "We are Canadian.",
+      "explanation": "“We” là chủ ngữ số nhiều nên đi với “are”; “Canadian” viết hoa."
+    },
+    {
+      "id": "a1-01-06-13",
+      "vi": "Bạn có phải người Trung Quốc không?",
+      "en": "Are you Chinese?",
+      "explanation": "Câu hỏi với “are” đặt động từ trước chủ ngữ; “Chinese” là quốc tịch viết hoa."
+    },
+    {
+      "id": "a1-01-06-14",
+      "vi": "Không, tôi là người Malaysia.",
+      "en": "No, I'm Malaysian.",
+      "explanation": "Dấu phẩy tách lời đáp “No”; “Malaysian” chỉ quốc tịch."
+    },
+    {
+      "id": "a1-01-06-15",
+      "vi": "Quốc tịch của bạn là gì?",
+      "en": "What is your nationality?",
+      "explanation": "“Your nationality” là chủ ngữ số ít, vì vậy câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-01-06-16",
+      "vi": "Quốc tịch của tôi là Việt Nam.",
+      "en": "My nationality is Vietnamese.",
+      "explanation": "Sau “is” dùng tính từ quốc tịch “Vietnamese”, không dùng tên nước “Vietnam”."
+    },
+    {
+      "id": "a1-01-06-17",
+      "vi": "Anh ấy đến từ Anh.",
+      "en": "He is from England.",
+      "explanation": "“England” là tên nước; “from” chỉ nơi xuất thân, khác với tính từ “English”."
+    },
+    {
+      "id": "a1-01-06-18",
+      "vi": "Anh ấy là người Anh.",
+      "en": "He is English.",
+      "explanation": "“English” là tính từ quốc tịch dùng sau “is”; không thêm mạo từ."
+    },
+    {
+      "id": "a1-01-06-19",
+      "vi": "Chúng tôi đến từ hai nước khác nhau.",
+      "en": "We are from two different countries.",
+      "explanation": "“Countries” là dạng số nhiều của “country” sau số “two”; “different” đứng trước danh từ."
+    },
+    {
+      "id": "a1-01-06-20",
+      "vi": "Tôi muốn biết quốc tịch của bạn.",
+      "en": "I'd like to know your nationality.",
+      "explanation": "“I'd like to” là cách nói lịch sự về mong muốn; sau “to” dùng động từ nguyên mẫu “know”."
+    }
+  ]
+}

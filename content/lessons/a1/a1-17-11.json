@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-11",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên địa điểm công cộng và Hỏi nơi mua đồ",
+  "sentences": [
+    {
+      "id": "a1-17-11-01",
+      "vi": "Tôi nghe thấy từ “park”.",
+      "en": "I hear the word “park”.",
+      "explanation": "“Park” là công viên; “the word” giới thiệu từ nghe được."
+    },
+    {
+      "id": "a1-17-11-02",
+      "vi": "Người nói đi bộ trong công viên.",
+      "en": "The speaker walks in the park.",
+      "explanation": "“Walks” đi với chủ ngữ số ít; “in the park” chỉ nơi."
+    },
+    {
+      "id": "a1-17-11-03",
+      "vi": "Tôi nghe thấy từ “library”.",
+      "en": "I hear the word “library”.",
+      "explanation": "“Library” nghĩa là thư viện."
+    },
+    {
+      "id": "a1-17-11-04",
+      "vi": "Người nói mượn sách ở thư viện.",
+      "en": "The speaker borrows books from the library.",
+      "explanation": "“Borrows ... from” là mượn từ một nơi."
+    },
+    {
+      "id": "a1-17-11-05",
+      "vi": "Tôi nghe thấy từ “hospital”.",
+      "en": "I hear the word “hospital”.",
+      "explanation": "“Hospital” là bệnh viện."
+    },
+    {
+      "id": "a1-17-11-06",
+      "vi": "Bác sĩ làm việc ở bệnh viện.",
+      "en": "Doctors work at the hospital.",
+      "explanation": "“Doctors” số nhiều đi với “work”."
+    },
+    {
+      "id": "a1-17-11-07",
+      "vi": "Tôi nghe thấy từ “supermarket”.",
+      "en": "I hear the word “supermarket”.",
+      "explanation": "“Supermarket” là siêu thị."
+    },
+    {
+      "id": "a1-17-11-08",
+      "vi": "Người nói mua sữa ở siêu thị.",
+      "en": "The speaker buys milk at the supermarket.",
+      "explanation": "“Buys” đi với chủ ngữ số ít; “at” chỉ nơi."
+    },
+    {
+      "id": "a1-17-11-09",
+      "vi": "Tôi nghe thấy cụm từ “post office”.",
+      "en": "I hear the phrase “post office”.",
+      "explanation": "“Post office” là bưu điện; “phrase” là cụm từ."
+    },
+    {
+      "id": "a1-17-11-10",
+      "vi": "Người nói gửi thư ở bưu điện.",
+      "en": "The speaker sends a letter at the post office.",
+      "explanation": "“Sends” đi với chủ ngữ số ít; “at” chỉ nơi."
+    },
+    {
+      "id": "a1-17-11-11",
+      "vi": "Tôi nghe thấy từ “bakery”.",
+      "en": "I hear the word “bakery”.",
+      "explanation": "“Bakery” là tiệm bánh."
+    },
+    {
+      "id": "a1-17-11-12",
+      "vi": "Tôi có thể mua bánh mì ở đâu?",
+      "en": "Where can I buy bread?",
+      "explanation": "“Where” hỏi nơi mua; sau “can” dùng “buy”."
+    },
+    {
+      "id": "a1-17-11-13",
+      "vi": "Bạn có thể mua bánh mì ở tiệm bánh.",
+      "en": "You can buy bread at the bakery.",
+      "explanation": "“At the bakery” chỉ nơi mua bánh."
+    },
+    {
+      "id": "a1-17-11-14",
+      "vi": "Tôi nghe thấy từ “pharmacy”.",
+      "en": "I hear the word “pharmacy”.",
+      "explanation": "“Pharmacy” là hiệu thuốc."
+    },
+    {
+      "id": "a1-17-11-15",
+      "vi": "Tôi có thể mua thuốc ở đâu?",
+      "en": "Where can I buy medicine?",
+      "explanation": "“Medicine” là thuốc, thường không đếm được."
+    },
+    {
+      "id": "a1-17-11-16",
+      "vi": "Bạn có thể mua thuốc ở hiệu thuốc.",
+      "en": "You can buy medicine at the pharmacy.",
+      "explanation": "“At the pharmacy” chỉ nơi mua thuốc."
+    },
+    {
+      "id": "a1-17-11-17",
+      "vi": "Tôi nghe thấy từ “bookstore”.",
+      "en": "I hear the word “bookstore”.",
+      "explanation": "“Bookstore” là hiệu sách."
+    },
+    {
+      "id": "a1-17-11-18",
+      "vi": "Người nói mua một quyển vở ở hiệu sách.",
+      "en": "The speaker buys a notebook at the bookstore.",
+      "explanation": "“A notebook” là một cuốn vở; “at” chỉ nơi."
+    },
+    {
+      "id": "a1-17-11-19",
+      "vi": "Hãy chọn hình địa điểm bạn nghe thấy.",
+      "en": "Choose the picture of the place you hear.",
+      "explanation": "“The place you hear” xác định địa điểm cần chọn."
+    },
+    {
+      "id": "a1-17-11-20",
+      "vi": "Hãy viết nơi có thể mua sữa.",
+      "en": "Write down where you can buy milk.",
+      "explanation": "“Write down” là ghi lại; “where” hỏi nơi mua."
+    }
+  ]
+}

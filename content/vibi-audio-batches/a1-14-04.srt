@@ -1,0 +1,80 @@
+1
+00:00:00,084 --> 00:00:01,480
+I wake up early in the morning.
+
+2
+00:00:01,874 --> 00:00:03,480
+I get out of bed at six.
+
+3
+00:00:03,738 --> 00:00:05,160
+I open my bedroom window.
+
+4
+00:00:05,391 --> 00:00:06,680
+Then I go into the bathroom.
+
+5
+00:00:06,991 --> 00:00:08,920
+I wash my face with cool water.
+
+6
+00:00:09,093 --> 00:00:11,320
+I brush my teeth after washing my face.
+
+7
+00:00:11,519 --> 00:00:13,320
+I comb my hair in front of the mirror.
+
+8
+00:00:13,667 --> 00:00:15,080
+I put on my school uniform.
+
+9
+00:00:15,272 --> 00:00:16,760
+I fold my blanket on the bed.
+
+10
+00:00:16,978 --> 00:00:18,920
+My mother calls me down for breakfast.
+
+11
+00:00:19,200 --> 00:00:20,520
+I have bread and eggs.
+
+12
+00:00:20,748 --> 00:00:21,880
+I drink a glass of milk.
+
+13
+00:00:22,089 --> 00:00:24,360
+After breakfast, I wash my glass.
+
+14
+00:00:24,767 --> 00:00:26,120
+I check my schoolbag.
+
+15
+00:00:26,565 --> 00:00:28,280
+I put my math book in my bag.
+
+16
+00:00:28,651 --> 00:00:29,720
+I look at the clock.
+
+17
+00:00:30,031 --> 00:00:31,480
+It's ten to seven now.
+
+18
+00:00:31,902 --> 00:00:34,200
+I say goodbye to my parents before I leave.
+
+19
+00:00:34,702 --> 00:00:36,440
+I walk to school with my friend.
+
+20
+00:00:36,872 --> 00:00:38,360
+That's how my morning begins.
+

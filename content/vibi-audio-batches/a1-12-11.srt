@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,560
+I hear the word “math”.
+
+2
+00:00:01,854 --> 00:00:03,480
+The speaker has math today.
+
+3
+00:00:03,892 --> 00:00:05,560
+I hear the word “English”.
+
+4
+00:00:05,852 --> 00:00:07,400
+The speaker likes English.
+
+5
+00:00:07,815 --> 00:00:09,320
+I hear the word “science”.
+
+6
+00:00:09,690 --> 00:00:11,400
+Science class starts at nine.
+
+7
+00:00:11,706 --> 00:00:13,080
+I hear the word “history”.
+
+8
+00:00:13,513 --> 00:00:15,560
+The speaker studies history on Tuesday.
+
+9
+00:00:15,905 --> 00:00:17,560
+I hear the word “geography”.
+
+10
+00:00:18,123 --> 00:00:20,520
+The speaker uses a map in geography class.
+
+11
+00:00:20,958 --> 00:00:23,160
+I hear the phrase “Hoa Sen School”.
+
+12
+00:00:23,522 --> 00:00:25,400
+The speaker's school is called Hoa Sen.
+
+13
+00:00:25,602 --> 00:00:27,800
+I hear the name “Binh Minh School”.
+
+14
+00:00:28,093 --> 00:00:30,040
+The student goes to Binh Minh School.
+
+15
+00:00:30,462 --> 00:00:32,040
+The speaker mentions music.
+
+16
+00:00:32,416 --> 00:00:34,600
+Music is the student's favorite subject.
+
+17
+00:00:34,834 --> 00:00:36,840
+I hear the name “Hoa Binh School”.
+
+18
+00:00:37,178 --> 00:00:38,840
+Hoa Binh School is near the house.
+
+19
+00:00:39,042 --> 00:00:40,440
+Choose the subject you hear.
+
+20
+00:00:40,707 --> 00:00:42,280
+Write the name of the speaker's school.
+

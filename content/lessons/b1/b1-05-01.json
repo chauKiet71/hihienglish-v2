@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-01",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 1,
+  "title": "Chuẩn bị trước chuyến đi",
+  "sentences": [
+    {"id":"b1-05-01-01","vi":"Tháng tới, tôi sẽ đến một thành phố ven biển ở nước ngoài.","en":"Next month, I am going to visit a coastal city abroad.","explanation":"‘Am going to’ diễn tả kế hoạch đã định; ‘abroad’ nghĩa là ở nước ngoài."},
+    {"id":"b1-05-01-02","vi":"Tôi bắt đầu chuẩn bị sớm để tránh vội vàng vào phút cuối.","en":"I start preparing early to avoid rushing at the last minute.","explanation":"‘To avoid’ nêu mục đích; sau ‘avoid’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-01-03","vi":"Trước tiên, tôi kiểm tra thời hạn hộ chiếu của mình.","en":"First, I check when my passport expires.","explanation":"‘First’ sắp xếp bước đầu; ‘when my passport expires’ là câu hỏi gián tiếp về thời hạn."},
+    {"id":"b1-05-01-04","vi":"Tôi cũng tìm hiểu những giấy tờ cần có cho chuyến đi này.","en":"I also find out which documents I need for this trip.","explanation":"‘Find out’ là tìm hiểu thông tin; ‘which documents I need’ có trật tự câu hỏi gián tiếp."},
+    {"id":"b1-05-01-05","vi":"Sau đó, tôi đặt chỗ ở gần các tuyến giao thông công cộng.","en":"Then I book accommodation near public transport routes.","explanation":"‘Then’ chỉ bước tiếp theo; ‘near’ nêu vị trí chỗ ở."},
+    {"id":"b1-05-01-06","vi":"Ở vị trí thuận tiện giúp tôi đi lại dễ hơn mà không cần thuê xe.","en":"Staying in a convenient location makes it easier to get around without renting a car.","explanation":"‘Staying’ làm chủ ngữ; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-01-07","vi":"Tôi đọc dự báo thời tiết trước khi chọn quần áo mang theo.","en":"I check the weather forecast before choosing what clothes to pack.","explanation":"‘Before choosing’ chỉ thứ tự hành động; ‘what clothes to pack’ là quần áo cần mang."},
+    {"id":"b1-05-01-08","vi":"Nếu trời có thể mưa, tôi sẽ mang một áo khoác nhẹ.","en":"If rain is likely, I will pack a light jacket.","explanation":"Mệnh đề ‘if’ nêu khả năng thời tiết; ‘will pack’ nói cách chuẩn bị."},
+    {"id":"b1-05-01-09","vi":"Tôi lập danh sách những nơi muốn đến nhưng để trống vài buổi chiều.","en":"I make a list of places I want to visit, but I leave a few afternoons free.","explanation":"‘Places I want to visit’ xác định địa điểm; ‘but’ đối chiếu kế hoạch với thời gian linh hoạt."},
+    {"id":"b1-05-01-10","vi":"Nhờ vậy, tôi có thể thay đổi lịch nếu gặp điều thú vị bất ngờ.","en":"That way, I can change my schedule if I discover something interesting unexpectedly.","explanation":"‘That way’ nêu lợi ích của lịch linh hoạt; ‘if’ đặt tình huống có thể xảy ra."},
+    {"id":"b1-05-01-11","vi":"Tôi lưu địa chỉ khách sạn bằng cả tiếng Anh lẫn ngôn ngữ địa phương.","en":"I save the hotel's address in both English and the local language.","explanation":"‘Both ... and ...’ nối hai ngôn ngữ; sở hữu cách ‘hotel's’ chỉ địa chỉ của khách sạn."},
+    {"id":"b1-05-01-12","vi":"Tôi học vài câu cơ bản để chào hỏi và cảm ơn người dân.","en":"I learn a few basic phrases to greet and thank local people.","explanation":"‘To greet and thank’ nêu mục đích học câu; hai động từ được nối song song."},
+    {"id":"b1-05-01-13","vi":"Tôi đọc thêm về cách ứng xử lịch sự ở nơi mình sắp đến.","en":"I also read about polite behaviour in the place I am going to visit.","explanation":"‘Read about’ là đọc về chủ đề; ‘the place I am going to visit’ xác định nơi đến."},
+    {"id":"b1-05-01-14","vi":"Tôi không muốn vô ý làm ai đó khó chịu vì chưa biết phong tục địa phương.","en":"I do not want to offend anyone unintentionally because I do not know the local customs.","explanation":"‘Do not want to offend’ nêu điều muốn tránh; ‘because’ giải thích nguyên nhân có thể gây hiểu lầm."},
+    {"id":"b1-05-01-15","vi":"Tôi tải bản đồ để dùng khi không có mạng.","en":"I download a map to use when I have no internet connection.","explanation":"‘To use’ nêu mục đích tải bản đồ; ‘when’ chỉ tình huống không có mạng."},
+    {"id":"b1-05-01-16","vi":"Tôi gửi lịch trình cơ bản cho gia đình trước ngày khởi hành.","en":"I send my basic itinerary to my family before departure.","explanation":"‘Itinerary’ là lịch trình; ‘before departure’ chỉ thời điểm trước khi đi."},
+    {"id":"b1-05-01-17","vi":"Tôi để bản sao giấy tờ quan trọng ở một nơi riêng.","en":"I keep copies of important documents in a separate place.","explanation":"‘Copies of’ là bản sao của; ‘in a separate place’ chỉ nơi cất riêng."},
+    {"id":"b1-05-01-18","vi":"Tôi kiểm tra cách đi từ sân bay đến chỗ ở.","en":"I check how to get from the airport to my accommodation.","explanation":"‘How to get from ... to ...’ nói cách di chuyển giữa hai nơi."},
+    {"id":"b1-05-01-19","vi":"Tôi để dành một khoản nhỏ cho những chi phí ngoài dự tính.","en":"I set aside a small amount for unexpected expenses.","explanation":"‘Set aside’ nghĩa là để dành; ‘unexpected expenses’ là chi phí không dự tính trước."},
+    {"id":"b1-05-01-20","vi":"Chuẩn bị kỹ giúp tôi yên tâm hơn và có thời gian tìm hiểu văn hóa địa phương.","en":"Preparing carefully helps me feel more at ease and gives me time to learn about the local culture.","explanation":"‘Preparing carefully’ làm chủ ngữ; ‘helps’ và ‘gives’ nêu hai lợi ích của chuẩn bị."}
+  ]
+}

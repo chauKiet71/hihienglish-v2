@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-12",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: So sánh chi phí sinh hoạt và So sánh cơ hội việc làm",
+  "sentences": [
+    {"id":"b1-06-12-01","vi":"Tôi đọc hai bài phỏng vấn về công việc và chi phí sống ở hai nơi.","en":"I read two interviews about jobs and living costs in different places.","explanation":"‘Two interviews about’ nêu nguồn thông tin; ‘living costs’ là chi phí sinh hoạt."},
+    {"id":"b1-06-12-02","vi":"Bài thứ nhất kể về Linh, người quản lý một quán ăn ở thành phố.","en":"The first interview is with Linh, who manages a restaurant in the city.","explanation":"‘Who manages’ bổ nghĩa cho Linh; ‘the first interview’ chỉ bài đầu."},
+    {"id":"b1-06-12-03","vi":"Linh thuê một phòng nhỏ gần chỗ làm để giảm thời gian đi lại.","en":"Linh rents a small room near work to reduce her travel time.","explanation":"‘To reduce’ nêu mục đích thuê phòng gần; ‘travel time’ là thời gian đi lại."},
+    {"id":"b1-06-12-04","vi":"Tiền thuê phòng chiếm phần lớn ngân sách hằng tháng của cô ấy.","en":"Rent takes up a large part of her monthly budget.","explanation":"‘Takes up’ nghĩa là chiếm; ‘monthly budget’ là ngân sách mỗi tháng."},
+    {"id":"b1-06-12-05","vi":"Bù lại, Linh không cần trả nhiều tiền để đi làm.","en":"In return, Linh does not need to spend much on commuting.","explanation":"‘In return’ nêu mặt bù lại; ‘spend ... on commuting’ là chi cho đi làm."},
+    {"id":"b1-06-12-06","vi":"Cô ấy nói trong khu vực có vài quán khác đang tuyển người quản lý.","en":"She says several other restaurants in the area are hiring managers.","explanation":"‘Are hiring’ diễn tả việc đang tuyển; ‘in the area’ giới hạn khu vực."},
+    {"id":"b1-06-12-07","vi":"Vì vậy, nếu muốn đổi việc, Linh có thể tìm cơ hội ở gần nhà.","en":"Therefore, if Linh wants to change jobs, she can look for opportunities nearby.","explanation":"‘Therefore’ dẫn hệ quả; ‘if’ nêu điều kiện có thể xảy ra."},
+    {"id":"b1-06-12-08","vi":"Bài thứ hai phỏng vấn Quang, người sống ở một làng nhỏ.","en":"The second interview is with Quang, who lives in a small village.","explanation":"‘The second interview’ chuyển nguồn thứ hai; ‘who lives’ bổ nghĩa cho Quang."},
+    {"id":"b1-06-12-09","vi":"Quang làm việc tại một xưởng sửa xe gia đình.","en":"Quang works at a family-run vehicle repair shop.","explanation":"‘Family-run’ nghĩa là do gia đình vận hành; ‘works at’ nêu nơi làm."},
+    {"id":"b1-06-12-10","vi":"Anh ấy trả ít tiền nhà hơn Linh vì đang ở cùng người thân.","en":"He spends less on housing than Linh because he lives with relatives.","explanation":"‘Less ... than’ so sánh chi phí; ‘because’ nêu lý do."},
+    {"id":"b1-06-12-11","vi":"Tuy nhiên, Quang phải dùng xe máy khi đi mua phụ tùng ở thị trấn.","en":"However, Quang needs a motorbike to buy parts in town.","explanation":"‘However’ nêu khoản đi lại; ‘to buy’ nêu mục đích dùng xe."},
+    {"id":"b1-06-12-12","vi":"Tiền xăng thay đổi theo số lần anh ấy phải đi xa.","en":"His fuel costs vary with how often he has to travel far.","explanation":"‘Vary with’ nghĩa là thay đổi theo; ‘how often’ hỏi tần suất."},
+    {"id":"b1-06-12-13","vi":"Quang nói trong làng có rất ít xưởng cùng nghề mà anh ấy có thể xin vào làm.","en":"Quang says there are very few similar workshops in the village where he could work.","explanation":"‘Very few’ nhấn mạnh số lượng ít; ‘where he could work’ chỉ nơi anh ấy có thể xin việc."},
+    {"id":"b1-06-12-14","vi":"Nhưng anh ấy có thể nhận thêm việc từ khách hàng ở làng bên.","en":"But he can take on extra work from customers in nearby villages.","explanation":"‘Take on extra work’ là nhận thêm việc; ‘but’ nêu cơ hội khác."},
+    {"id":"b1-06-12-15","vi":"Linh và Quang có cơ cấu chi tiêu khác nhau.","en":"Linh and Quang have different spending patterns.","explanation":"‘Different spending patterns’ diễn đạt sự khác nhau trong cách phân bổ các khoản chi."},
+    {"id":"b1-06-12-16","vi":"Linh tốn nhiều tiền thuê hơn, còn Quang phải trả tiền xăng để đi xa.","en":"Linh pays more rent, while Quang pays for fuel when he travels farther.","explanation":"‘While’ đối chiếu hai khoản chi; ‘farther’ so sánh quãng đường."},
+    {"id":"b1-06-12-17","vi":"Linh có nhiều nơi tuyển cùng nghề hơn, còn Quang có thể nhận việc từ khách hàng ở làng khác.","en":"Linh has more nearby employers in her field, whereas Quang can get work from customers in other villages.","explanation":"‘Whereas’ đối chiếu hai nguồn cơ hội; ‘get work from customers’ là nhận việc từ khách hàng."},
+    {"id":"b1-06-12-18","vi":"Tôi không thể kết luận ai tiết kiệm hơn vì bài viết không nêu thu nhập của họ.","en":"I cannot tell who saves more because the interviews do not state their incomes.","explanation":"‘Cannot tell who’ nêu giới hạn thông tin; ‘because’ giải thích lý do."},
+    {"id":"b1-06-12-19","vi":"Khi so sánh, tôi phải đọc cả chi phí lẫn khả năng kiếm việc.","en":"When comparing the two, I need to consider both costs and job opportunities.","explanation":"‘Both ... and ...’ nêu hai tiêu chí; ‘when comparing’ đặt bối cảnh."},
+    {"id":"b1-06-12-20","vi":"Hai bài phỏng vấn cho thấy hoàn cảnh cá nhân quan trọng hơn một nhận xét chung về nơi sống.","en":"The two interviews show that personal circumstances matter more than a general claim about where to live.","explanation":"‘Show that’ dẫn kết luận; ‘more than’ so sánh mức quan trọng."}
+  ]
+}

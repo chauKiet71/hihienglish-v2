@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-01",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 1,
+  "title": "Nhắc lại lịch sinh hoạt",
+  "sentences": [
+    {
+      "id": "a2-01-01-01",
+      "vi": "Tôi thường thức dậy lúc sáu giờ rưỡi.",
+      "en": "I usually wake up at half past six.",
+      "explanation": "“Usually” chỉ thói quen; “at” đứng trước giờ cụ thể."
+    },
+    {
+      "id": "a2-01-01-02",
+      "vi": "Sau khi thức dậy, tôi uống một cốc nước.",
+      "en": "After I wake up, I drink a glass of water.",
+      "explanation": "“After” nối hai hành động theo thứ tự thời gian."
+    },
+    {
+      "id": "a2-01-01-03",
+      "vi": "Tôi đánh răng trước khi ăn sáng.",
+      "en": "I brush my teeth before breakfast.",
+      "explanation": "“Before breakfast” cho biết việc đánh răng xảy ra trước bữa sáng."
+    },
+    {
+      "id": "a2-01-01-04",
+      "vi": "Tôi ăn sáng cùng gia đình vào các ngày trong tuần.",
+      "en": "I have breakfast with my family on weekdays.",
+      "explanation": "“On weekdays” nghĩa là vào những ngày trong tuần."
+    },
+    {
+      "id": "a2-01-01-05",
+      "vi": "Em gái tôi thường ăn sáng muộn hơn tôi.",
+      "en": "My younger sister usually has breakfast later than I do.",
+      "explanation": "“Later than” so sánh thời điểm; “has breakfast” là ăn sáng."
+    },
+    {
+      "id": "a2-01-01-06",
+      "vi": "Chúng tôi rời nhà lúc bảy giờ mười lăm.",
+      "en": "We leave home at seven fifteen.",
+      "explanation": "“Leave home” là rời nhà; “at” đi với giờ cụ thể."
+    },
+    {
+      "id": "a2-01-01-07",
+      "vi": "Tôi đi bộ đến trạm xe buýt gần nhà.",
+      "en": "I walk to the bus stop near my house.",
+      "explanation": "“Walk to” chỉ đi bộ đến nơi; “near” là gần."
+    },
+    {
+      "id": "a2-01-01-08",
+      "vi": "Xe buýt đến đúng giờ vào hầu hết các buổi sáng.",
+      "en": "The bus arrives on time most mornings.",
+      "explanation": "“On time” là đúng giờ; “most mornings” chỉ phần lớn các buổi sáng."
+    },
+    {
+      "id": "a2-01-01-09",
+      "vi": "Tôi bắt đầu học lúc tám giờ.",
+      "en": "I start studying at eight o'clock.",
+      "explanation": "“Start studying” là bắt đầu học; “at” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-01-10",
+      "vi": "Tôi nghỉ ngắn sau hai tiết học.",
+      "en": "I take a short break after two classes.",
+      "explanation": "“Take a break” là nghỉ giải lao; “after” nêu thời điểm."
+    },
+    {
+      "id": "a2-01-01-11",
+      "vi": "Buổi trưa, tôi ăn ở căng tin trường.",
+      "en": "At noon, I eat in the school cafeteria.",
+      "explanation": "“At noon” nghĩa là vào buổi trưa; “cafeteria” là căng tin."
+    },
+    {
+      "id": "a2-01-01-12",
+      "vi": "Các lớp học kết thúc lúc bốn giờ chiều.",
+      "en": "Classes finish at four in the afternoon.",
+      "explanation": "“Finish” nghĩa là kết thúc; “in the afternoon” làm rõ buổi chiều."
+    },
+    {
+      "id": "a2-01-01-13",
+      "vi": "Tôi đôi khi ghé thư viện trên đường về.",
+      "en": "I sometimes stop by the library on my way home.",
+      "explanation": "“Sometimes” chỉ đôi khi; “stop by” là ghé qua."
+    },
+    {
+      "id": "a2-01-01-14",
+      "vi": "Về đến nhà, tôi làm bài tập trước bữa tối.",
+      "en": "When I get home, I do my homework before dinner.",
+      "explanation": "“When I get home” chỉ lúc về nhà; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-01-15",
+      "vi": "Gia đình tôi thường ăn tối lúc bảy giờ.",
+      "en": "My family usually has dinner at seven.",
+      "explanation": "“Has dinner” là ăn tối; “usually” chỉ thói quen."
+    },
+    {
+      "id": "a2-01-01-16",
+      "vi": "Sau bữa tối, chúng tôi nói chuyện một lúc.",
+      "en": "After dinner, we talk for a while.",
+      "explanation": "“For a while” nghĩa là trong một lúc ngắn."
+    },
+    {
+      "id": "a2-01-01-17",
+      "vi": "Tôi chuẩn bị cặp sách cho ngày hôm sau.",
+      "en": "I prepare my schoolbag for the next day.",
+      "explanation": "“For the next day” nêu mục đích chuẩn bị cặp."
+    },
+    {
+      "id": "a2-01-01-18",
+      "vi": "Tôi đọc vài trang sách trước khi ngủ.",
+      "en": "I read a few pages before I go to sleep.",
+      "explanation": "“A few pages” là vài trang; “before” chỉ hành động trước lúc ngủ."
+    },
+    {
+      "id": "a2-01-01-19",
+      "vi": "Tôi thường đi ngủ lúc mười giờ.",
+      "en": "I usually go to bed at ten o'clock.",
+      "explanation": "“Go to bed” nghĩa là đi ngủ; “at” đứng trước giờ."
+    },
+    {
+      "id": "a2-01-01-20",
+      "vi": "Vào cuối tuần, lịch sinh hoạt của tôi thoải mái hơn.",
+      "en": "On weekends, my routine is more relaxed.",
+      "explanation": "“More relaxed” so sánh mức độ thoải mái; “routine” là lịch sinh hoạt."
+    }
+  ]
+}

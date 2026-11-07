@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-13",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Hỏi cách viết một từ và Đánh vần địa chỉ email",
+  "sentences": [
+    {
+      "id": "a1-02-13-01",
+      "vi": "Bạn có thể đánh vần từ này không?",
+      "en": "Can you spell this word?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “spell”."
+    },
+    {
+      "id": "a1-02-13-02",
+      "vi": "Được, từ đó là “sun”.",
+      "en": "Yes, the word is “sun”.",
+      "explanation": "“The word” là chủ ngữ số ít nên dùng “is”; dấu ngoặc kép đánh dấu từ được nói tới."
+    },
+    {
+      "id": "a1-02-13-03",
+      "vi": "“Sun” được viết là S-U-N.",
+      "en": "“Sun” is spelled S-U-N.",
+      "explanation": "“Is spelled” diễn tả cách viết theo thứ tự chữ cái."
+    },
+    {
+      "id": "a1-02-13-04",
+      "vi": "Chữ đầu tiên là gì?",
+      "en": "What is the first letter?",
+      "explanation": "“First” là số thứ tự; “the first letter” xác định vị trí đầu."
+    },
+    {
+      "id": "a1-02-13-05",
+      "vi": "Chữ đầu tiên là S.",
+      "en": "The first letter is S.",
+      "explanation": "Chủ ngữ “the first letter” số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-02-13-06",
+      "vi": "Bạn có thể nhắc lại chữ cuối không?",
+      "en": "Can you repeat the last letter?",
+      "explanation": "Sau “can” dùng “repeat” nguyên mẫu; “last” là cuối cùng."
+    },
+    {
+      "id": "a1-02-13-07",
+      "vi": "Chữ cuối là N.",
+      "en": "The last letter is N.",
+      "explanation": "“The last letter” xác định chữ ở vị trí cuối."
+    },
+    {
+      "id": "a1-02-13-08",
+      "vi": "Bạn có email không?",
+      "en": "Do you have an email address?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “an” đứng trước “email”."
+    },
+    {
+      "id": "a1-02-13-09",
+      "vi": "Có, tôi có email.",
+      "en": "Yes, I have an email address.",
+      "explanation": "“Have” ở hiện tại đơn với “I” không thêm “s”."
+    },
+    {
+      "id": "a1-02-13-10",
+      "vi": "Bạn đọc email của mình được không?",
+      "en": "Can you say your email address?",
+      "explanation": "“Can you” hỏi khả năng hoặc nhờ ai đó nói; sau “can” dùng “say”."
+    },
+    {
+      "id": "a1-02-13-11",
+      "vi": "Phần đầu là “lan”.",
+      "en": "The first part is “lan”.",
+      "explanation": "“The first part” là phần đầu của địa chỉ và đi với “is”."
+    },
+    {
+      "id": "a1-02-13-12",
+      "vi": "Sau đó là dấu @.",
+      "en": "Then comes the @ sign.",
+      "explanation": "“Then” nêu thứ tự tiếp theo; “comes” đi với chủ ngữ số ít “the @ sign”."
+    },
+    {
+      "id": "a1-02-13-13",
+      "vi": "Dấu @ đọc là “at”.",
+      "en": "The @ sign is read as “at”.",
+      "explanation": "“Is read as” diễn tả cách đọc ký hiệu trong email."
+    },
+    {
+      "id": "a1-02-13-14",
+      "vi": "Phần cuối là “example.com”.",
+      "en": "The last part is “example.com”.",
+      "explanation": "“The last part” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-13-15",
+      "vi": "Xin hãy nói chữ sau dấu chấm.",
+      "en": "Please say the letters after the dot.",
+      "explanation": "“After” chỉ vị trí đứng sau; “letters” là số nhiều vì “com” có nhiều chữ."
+    },
+    {
+      "id": "a1-02-13-16",
+      "vi": "Đó là C-O-M.",
+      "en": "They are C-O-M.",
+      "explanation": "“They” chỉ các chữ cái nên đi với “are”."
+    },
+    {
+      "id": "a1-02-13-17",
+      "vi": "Tôi nghe đúng chưa?",
+      "en": "Did I hear that correctly?",
+      "explanation": "“Did” tạo câu hỏi quá khứ về điều vừa nghe; “correctly” bổ nghĩa cho “hear”."
+    },
+    {
+      "id": "a1-02-13-18",
+      "vi": "Vâng, bạn nghe đúng.",
+      "en": "Yes, you heard it correctly.",
+      "explanation": "“Heard” là quá khứ của “hear”; “it” chỉ địa chỉ vừa đọc."
+    },
+    {
+      "id": "a1-02-13-19",
+      "vi": "Tôi sẽ ghi lại địa chỉ này.",
+      "en": "I'll write this address down.",
+      "explanation": "“I'll” là “I will”; “write down” nghĩa là ghi lại."
+    },
+    {
+      "id": "a1-02-13-20",
+      "vi": "Cảm ơn bạn đã đọc chậm.",
+      "en": "Thank you for speaking slowly.",
+      "explanation": "Sau giới từ “for”, động từ “speak” dùng dạng “-ing”; “slowly” là trạng từ."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:01,960
+I always brush my teeth in the morning.
+
+2
+00:00:02,273 --> 00:00:04,120
+I usually have breakfast at home.
+
+3
+00:00:04,499 --> 00:00:05,880
+I often walk to school.
+
+4
+00:00:06,295 --> 00:00:07,720
+I sometimes take the bus.
+
+5
+00:00:08,216 --> 00:00:09,960
+I rarely arrive at school late.
+
+6
+00:00:10,357 --> 00:00:11,880
+I never skip breakfast.
+
+7
+00:00:12,290 --> 00:00:14,760
+My younger sibling always brings a water bottle.
+
+8
+00:00:15,114 --> 00:00:17,000
+My mother usually reads in the evening.
+
+9
+00:00:17,343 --> 00:00:19,160
+My father sometimes cooks dinner.
+
+10
+00:00:19,486 --> 00:00:20,840
+We rarely have dinner late.
+
+11
+00:00:21,207 --> 00:00:22,360
+Do you often play ball?
+
+12
+00:00:22,747 --> 00:00:25,240
+Yes, I play ball three times a week.
+
+13
+00:00:25,372 --> 00:00:27,160
+How often do you go to the library?
+
+14
+00:00:27,430 --> 00:00:29,400
+I go to the library every Friday.
+
+15
+00:00:29,647 --> 00:00:31,640
+I call my grandparents twice a week.
+
+16
+00:00:31,970 --> 00:00:33,960
+My sister studies English every day.
+
+17
+00:00:34,279 --> 00:00:36,040
+We sometimes watch movies together.
+
+18
+00:00:36,418 --> 00:00:38,360
+I always check my homework before bed.
+
+19
+00:00:38,732 --> 00:00:41,000
+On weekends, I usually get up later.
+
+20
+00:00:41,362 --> 00:00:42,840
+I never go to bed at midnight.
+

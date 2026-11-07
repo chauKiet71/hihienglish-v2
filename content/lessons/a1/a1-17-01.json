@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-01",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 1,
+  "title": "Gọi tên địa điểm công cộng",
+  "sentences": [
+    {
+      "id": "a1-17-01-01",
+      "vi": "Đây là một công viên.",
+      "en": "This is a park.",
+      "explanation": "“A park” là một công viên; “this is” giới thiệu nơi gần."
+    },
+    {
+      "id": "a1-17-01-02",
+      "vi": "Mọi người đi bộ trong công viên.",
+      "en": "People walk in the park.",
+      "explanation": "“In the park” chỉ địa điểm bên trong công viên."
+    },
+    {
+      "id": "a1-17-01-03",
+      "vi": "Đây là một thư viện.",
+      "en": "This is a library.",
+      "explanation": "“Library” là thư viện; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-17-01-04",
+      "vi": "Tôi mượn sách ở thư viện.",
+      "en": "I borrow books from the library.",
+      "explanation": "“Borrow ... from” là mượn từ một nơi."
+    },
+    {
+      "id": "a1-17-01-05",
+      "vi": "Đây là một bệnh viện.",
+      "en": "This is a hospital.",
+      "explanation": "“Hospital” là bệnh viện; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-17-01-06",
+      "vi": "Bác sĩ làm việc ở bệnh viện.",
+      "en": "Doctors work at the hospital.",
+      "explanation": "“Doctors” số nhiều đi với “work”; “at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-17-01-07",
+      "vi": "Đây là một trường học.",
+      "en": "This is a school.",
+      "explanation": "“School” là trường học; “this” chỉ nơi đang nói đến."
+    },
+    {
+      "id": "a1-17-01-08",
+      "vi": "Trẻ em học ở trường.",
+      "en": "Children learn at school.",
+      "explanation": "“Children” là số nhiều của “child”; “at school” chỉ nơi."
+    },
+    {
+      "id": "a1-17-01-09",
+      "vi": "Đây là một bưu điện.",
+      "en": "This is a post office.",
+      "explanation": "“Post office” là bưu điện."
+    },
+    {
+      "id": "a1-17-01-10",
+      "vi": "Tôi gửi thư ở bưu điện.",
+      "en": "I send a letter at the post office.",
+      "explanation": "“At the post office” chỉ nơi gửi thư."
+    },
+    {
+      "id": "a1-17-01-11",
+      "vi": "Đây là một ngân hàng.",
+      "en": "This is a bank.",
+      "explanation": "“Bank” là ngân hàng; “a” chỉ một địa điểm."
+    },
+    {
+      "id": "a1-17-01-12",
+      "vi": "Mẹ tôi đến ngân hàng vào thứ Hai.",
+      "en": "My mother goes to the bank on Monday.",
+      "explanation": "“Goes to” chỉ đến nơi; “on Monday” chỉ ngày."
+    },
+    {
+      "id": "a1-17-01-13",
+      "vi": "Đây là một siêu thị.",
+      "en": "This is a supermarket.",
+      "explanation": "“Supermarket” là siêu thị."
+    },
+    {
+      "id": "a1-17-01-14",
+      "vi": "Chúng tôi mua đồ ăn ở siêu thị.",
+      "en": "We buy food at the supermarket.",
+      "explanation": "“Buy food” là mua đồ ăn; “at” chỉ nơi mua."
+    },
+    {
+      "id": "a1-17-01-15",
+      "vi": "Đây là một nhà ga.",
+      "en": "This is a train station.",
+      "explanation": "“Train station” là nhà ga tàu hỏa."
+    },
+    {
+      "id": "a1-17-01-16",
+      "vi": "Tàu dừng ở nhà ga.",
+      "en": "Trains stop at the station.",
+      "explanation": "“Trains” số nhiều đi với “stop”; “at” chỉ địa điểm."
+    },
+    {
+      "id": "a1-17-01-17",
+      "vi": "Đây là một trạm xe buýt.",
+      "en": "This is a bus stop.",
+      "explanation": "“Bus stop” là trạm dừng xe buýt."
+    },
+    {
+      "id": "a1-17-01-18",
+      "vi": "Tôi chờ xe buýt ở trạm.",
+      "en": "I wait for the bus at the stop.",
+      "explanation": "“Wait for” là chờ; “at the stop” chỉ nơi."
+    },
+    {
+      "id": "a1-17-01-19",
+      "vi": "Đây là một bảo tàng.",
+      "en": "This is a museum.",
+      "explanation": "“Museum” là bảo tàng; “a” chỉ một nơi."
+    },
+    {
+      "id": "a1-17-01-20",
+      "vi": "Tôi xem tranh ở bảo tàng.",
+      "en": "I look at paintings in the museum.",
+      "explanation": "“Look at” là xem; “in the museum” chỉ bên trong bảo tàng."
+    }
+  ]
+}

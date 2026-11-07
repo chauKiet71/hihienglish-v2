@@ -1,0 +1,80 @@
+1
+00:00:00,072 --> 00:00:01,000
+What do you like to eat?
+
+2
+00:00:01,301 --> 00:00:02,600
+I like to eat noodles.
+
+3
+00:00:03,039 --> 00:00:04,280
+What do you like to drink?
+
+4
+00:00:04,470 --> 00:00:06,120
+I like to drink orange juice.
+
+5
+00:00:06,592 --> 00:00:07,720
+Do you like fish?
+
+6
+00:00:08,136 --> 00:00:09,720
+Yes, I like fish.
+
+7
+00:00:10,074 --> 00:00:11,160
+Do you like this soup?
+
+8
+00:00:11,527 --> 00:00:13,160
+No, it's too salty.
+
+9
+00:00:13,665 --> 00:00:15,240
+What food does your sister like?
+
+10
+00:00:15,418 --> 00:00:16,440
+She likes chicken.
+
+11
+00:00:16,945 --> 00:00:18,280
+Does your father like tea?
+
+12
+00:00:18,661 --> 00:00:20,440
+No, he prefers coffee.
+
+13
+00:00:20,733 --> 00:00:22,120
+Which fruit do you two like?
+
+14
+00:00:22,334 --> 00:00:23,960
+We like apples and bananas.
+
+15
+00:00:24,315 --> 00:00:25,720
+What does your mother like with bread?
+
+16
+00:00:25,926 --> 00:00:27,480
+She likes bread with eggs.
+
+17
+00:00:27,712 --> 00:00:29,400
+Do you prefer rice or noodles?
+
+18
+00:00:29,637 --> 00:00:30,760
+I prefer rice.
+
+19
+00:00:30,947 --> 00:00:32,680
+Does your friend like spicy food?
+
+20
+00:00:32,898 --> 00:00:35,560
+Yes, my friend really likes spicy food.
+

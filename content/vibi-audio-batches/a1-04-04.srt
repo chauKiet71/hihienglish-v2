@@ -1,0 +1,80 @@
+1
+00:00:00,097 --> 00:00:01,880
+How many people are in your family?
+
+2
+00:00:02,179 --> 00:00:04,040
+There are four people in my family.
+
+3
+00:00:04,440 --> 00:00:06,040
+How many people do you live with?
+
+4
+00:00:06,348 --> 00:00:07,800
+I live with three people.
+
+5
+00:00:08,090 --> 00:00:09,960
+How many brothers and sisters do you have?
+
+6
+00:00:10,296 --> 00:00:11,640
+I have two siblings.
+
+7
+00:00:11,939 --> 00:00:13,720
+How many children are in your family?
+
+8
+00:00:13,913 --> 00:00:15,800
+There are two children in my family.
+
+9
+00:00:16,073 --> 00:00:17,800
+How many older brothers do you have?
+
+10
+00:00:18,110 --> 00:00:19,560
+I have one older brother.
+
+11
+00:00:19,859 --> 00:00:21,800
+How many younger sisters do you have?
+
+12
+00:00:21,952 --> 00:00:23,720
+I don't have any younger sisters.
+
+13
+00:00:24,089 --> 00:00:25,240
+Is your family big?
+
+14
+00:00:25,734 --> 00:00:27,480
+My family is quite big.
+
+15
+00:00:27,841 --> 00:00:29,160
+My family is small.
+
+16
+00:00:29,572 --> 00:00:31,240
+How many people are in the photo?
+
+17
+00:00:31,649 --> 00:00:33,480
+There are five people in the photo.
+
+18
+00:00:33,854 --> 00:00:35,880
+There are three adults and two children.
+
+19
+00:00:36,127 --> 00:00:37,720
+Did you count your grandparents too?
+
+20
+00:00:38,147 --> 00:00:39,800
+Yes, I counted everyone.
+

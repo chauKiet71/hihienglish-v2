@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-13",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 13,
+  "title": "Thảo luận theo nhóm về: Lập mục tiêu tiết kiệm và Cân nhắc mua hàng lớn",
+  "sentences": [
+    {"id":"b1-09-13-01","vi":"Trong buổi thảo luận, Lan kể rằng cô ấy muốn mua máy tính để học thiết kế.","en":"During our discussion, Lan says she wants to buy a computer for a design course.","explanation":"‘During our discussion’ đặt bối cảnh; ‘wants to buy’ nêu mục tiêu của Lan."},
+    {"id":"b1-09-13-02","vi":"Minh hỏi liệu máy tính cô ấy đang dùng còn đáp ứng được việc học không.","en":"Minh asks whether her current computer can still handle her coursework.","explanation":"‘Asks whether’ dẫn câu hỏi có hoặc không; ‘handle her coursework’ là đáp ứng việc học."},
+    {"id":"b1-09-13-03","vi":"Lan nói máy hiện tại chạy chậm, nhưng cô ấy vẫn dùng được để học các bài cơ bản.","en":"Lan says her current computer is slow, but she can still use it for basic lessons.","explanation":"‘But ... still’ đối chiếu hạn chế với khả năng tiếp tục dùng tạm."},
+    {"id":"b1-09-13-04","vi":"Tôi đề nghị cả nhóm phân biệt nhu cầu mua ngay với mục tiêu mua sau.","en":"I suggest separating an immediate need from a longer-term purchase goal.","explanation":"Sau ‘suggest’ dùng động từ thêm ‘-ing’; ‘from’ nối hai loại nhu cầu cần phân biệt."},
+    {"id":"b1-09-13-05","vi":"Lan đồng ý rằng cô ấy có thời gian để so sánh các lựa chọn.","en":"Lan agrees that she has time to compare her options.","explanation":"‘Agrees that’ dẫn ý được đồng tình; ‘to compare’ nêu việc có thời gian làm."},
+    {"id":"b1-09-13-06","vi":"Minh hỏi cô ấy cần những chức năng nào cho khóa học.","en":"Minh asks which features she needs for the course.","explanation":"‘Which features she needs’ là câu hỏi gián tiếp; ‘features’ là các chức năng."},
+    {"id":"b1-09-13-07","vi":"Lan sẽ hỏi giáo viên về yêu cầu phần mềm trước khi chọn mẫu máy.","en":"Lan will ask her teacher about the software requirements before choosing a model.","explanation":"‘Software requirements’ là yêu cầu phần mềm; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-13-08","vi":"Tôi nhắc nhóm tính cả chi phí sửa chữa hoặc phụ kiện có thể cần sau này.","en":"I remind the group to consider possible repair or accessory costs as well.","explanation":"‘Remind ... to’ là nhắc ai làm gì; ‘as well’ bổ sung chi phí đi kèm."},
+    {"id":"b1-09-13-09","vi":"Lan nói cô ấy đã để dành được một triệu hai trăm nghìn đồng.","en":"Lan says she has already saved one million two hundred thousand dong.","explanation":"‘Has already saved’ nêu số tiền tích lũy đến nay; ‘already’ nhấn mạnh đã có sẵn."},
+    {"id":"b1-09-13-10","vi":"Sau khi xem vài mức giá, cô ấy tạm đặt mục tiêu sáu triệu đồng.","en":"After looking at several prices, she sets a tentative target of six million dong.","explanation":"Sau ‘after’ dùng động từ thêm ‘-ing’; ‘tentative target’ là mục tiêu còn có thể sửa."},
+    {"id":"b1-09-13-11","vi":"Như vậy, cô ấy còn cần để dành bốn triệu tám trăm nghìn đồng.","en":"That leaves her with four million eight hundred thousand dong still to save.","explanation":"‘That leaves her with’ dẫn số tiền còn thiếu; ‘still to save’ là chưa tích lũy được."},
+    {"id":"b1-09-13-12","vi":"Nếu muốn mua sau tám tháng, Lan cần để dành sáu trăm nghìn đồng mỗi tháng.","en":"If she wants to buy it in eight months, Lan needs to save six hundred thousand dong each month.","explanation":"‘If’ đặt mốc thời gian; số tiền mỗi tháng là phần còn thiếu chia cho tám."},
+    {"id":"b1-09-13-13","vi":"Minh hỏi cô ấy có thể để dành mức đó sau khi trả các khoản thiết yếu không.","en":"Minh asks whether she can save that amount after paying for essentials.","explanation":"‘Asks whether’ dẫn điều cần kiểm tra; ‘after paying for essentials’ xác định khoản cần trả trước."},
+    {"id":"b1-09-13-14","vi":"Lan nói cô ấy cần xem ngân sách tháng trước khi trả lời chắc chắn.","en":"Lan says she needs to review her monthly budget before giving a definite answer.","explanation":"‘Needs to review’ nêu bước cần làm; ‘definite answer’ là câu trả lời chắc chắn."},
+    {"id":"b1-09-13-15","vi":"Tôi gợi ý cô ấy so sánh máy mới với máy đã qua sử dụng có bảo hành.","en":"I suggest comparing new computers with used ones that come with a warranty.","explanation":"Sau ‘suggest’ dùng động từ thêm ‘-ing’; ‘come with a warranty’ là có kèm bảo hành."},
+    {"id":"b1-09-13-16","vi":"Chúng tôi thống nhất rằng giá thấp hơn chưa đủ để kết luận một lựa chọn tốt hơn.","en":"We agree that a lower price alone does not make one option better.","explanation":"‘Agree that’ dẫn kết luận chung; ‘alone’ nhấn mạnh giá không phải tiêu chí duy nhất."},
+    {"id":"b1-09-13-17","vi":"Lan sẽ kiểm tra tình trạng máy và điều kiện bảo hành trước khi quyết định.","en":"Lan will check the computer's condition and warranty terms before deciding.","explanation":"‘Condition’ là tình trạng máy; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-13-18","vi":"Nếu chưa tìm được mẫu phù hợp, cô ấy có thể giữ tiền và đợi thêm.","en":"If she cannot find a suitable model, she can keep saving and wait longer.","explanation":"‘If’ nêu trường hợp chưa mua; ‘keep saving’ là tiếp tục để dành tiền."},
+    {"id":"b1-09-13-19","vi":"Tôi ghi lại hai việc cần làm: hỏi giáo viên và xem lại ngân sách.","en":"I write down two next steps: asking the teacher and reviewing the budget.","explanation":"‘Two next steps’ nêu hành động cụ thể; hai cụm ‘-ing’ đứng song song sau dấu hai chấm."},
+    {"id":"b1-09-13-20","vi":"Buổi thảo luận giúp Lan biến ý muốn mua máy thành một mục tiêu có thể kiểm tra.","en":"The discussion helps Lan turn her wish to buy a computer into a goal she can review.","explanation":"‘Turn ... into ...’ diễn tả sự chuyển đổi; ‘can review’ cho thấy mục tiêu được đánh giá lại."}
+  ]
+}

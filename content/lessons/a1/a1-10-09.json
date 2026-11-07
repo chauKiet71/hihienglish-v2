@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-09",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 9,
+  "title": "Nói mình đói hoặc khát",
+  "sentences": [
+    {
+      "id": "a1-10-09-01",
+      "vi": "Tôi đói.",
+      "en": "I'm hungry.",
+      "explanation": "“I'm” là “I am”; “hungry” diễn tả cảm giác đói."
+    },
+    {
+      "id": "a1-10-09-02",
+      "vi": "Bạn có đói không?",
+      "en": "Are you hungry?",
+      "explanation": "Đảo “are” lên trước “you” để hỏi tình trạng."
+    },
+    {
+      "id": "a1-10-09-03",
+      "vi": "Có, tôi rất đói.",
+      "en": "Yes, I'm very hungry.",
+      "explanation": "“Very” tăng mức độ của “hungry”."
+    },
+    {
+      "id": "a1-10-09-04",
+      "vi": "Tôi muốn ăn một chiếc bánh mì kẹp.",
+      "en": "I want to eat a sandwich.",
+      "explanation": "“Want to eat” diễn tả mong muốn ăn; “a sandwich” là một chiếc bánh mì kẹp."
+    },
+    {
+      "id": "a1-10-09-05",
+      "vi": "Tôi khát.",
+      "en": "I'm thirsty.",
+      "explanation": "“Thirsty” nghĩa là khát nước."
+    },
+    {
+      "id": "a1-10-09-06",
+      "vi": "Bạn muốn uống gì?",
+      "en": "What would you like to drink?",
+      "explanation": "“Would you like” hỏi mong muốn một cách lịch sự."
+    },
+    {
+      "id": "a1-10-09-07",
+      "vi": "Tôi muốn một cốc nước.",
+      "en": "I'd like a glass of water.",
+      "explanation": "“A glass of” chỉ một cốc nước; “I'd like” là muốn lịch sự."
+    },
+    {
+      "id": "a1-10-09-08",
+      "vi": "Tôi hơi đói.",
+      "en": "I'm a little hungry.",
+      "explanation": "“A little” chỉ mức độ đói nhẹ."
+    },
+    {
+      "id": "a1-10-09-09",
+      "vi": "Tôi chưa đói.",
+      "en": "I'm not hungry yet.",
+      "explanation": "“Not ... yet” nghĩa là vẫn chưa trong tình huống này."
+    },
+    {
+      "id": "a1-10-09-10",
+      "vi": "Em tôi đói sau khi chơi bóng.",
+      "en": "My younger sibling is hungry after playing soccer.",
+      "explanation": "“After playing” chỉ thời điểm sau khi chơi."
+    },
+    {
+      "id": "a1-10-09-11",
+      "vi": "Em ấy muốn ăn một quả chuối.",
+      "en": "My younger sibling wants a banana.",
+      "explanation": "“Wants” đi với chủ ngữ số ít; “a banana” là một quả chuối."
+    },
+    {
+      "id": "a1-10-09-12",
+      "vi": "Chúng tôi khát sau khi chạy.",
+      "en": "We're thirsty after running.",
+      "explanation": "“We're” là “we are”; “after running” chỉ thời điểm sau khi chạy."
+    },
+    {
+      "id": "a1-10-09-13",
+      "vi": "Hãy uống một ít nước.",
+      "en": "Drink some water.",
+      "explanation": "“Some water” chỉ một lượng nước không xác định."
+    },
+    {
+      "id": "a1-10-09-14",
+      "vi": "Bạn đã ăn trưa chưa?",
+      "en": "Have you had lunch yet?",
+      "explanation": "“Have you had” hỏi đã ăn chưa; “yet” dùng trong câu hỏi."
+    },
+    {
+      "id": "a1-10-09-15",
+      "vi": "Chưa, vì thế tôi đói.",
+      "en": "No, not yet. That's why I'm hungry.",
+      "explanation": "“That's why” chỉ kết quả của việc chưa ăn."
+    },
+    {
+      "id": "a1-10-09-16",
+      "vi": "Tôi không khát, cảm ơn.",
+      "en": "I'm not thirsty, thank you.",
+      "explanation": "“Not thirsty” phủ định cảm giác khát; “thank you” lịch sự."
+    },
+    {
+      "id": "a1-10-09-17",
+      "vi": "Bạn có cần đồ ăn không?",
+      "en": "Do you need some food?",
+      "explanation": "“Do you need” hỏi nhu cầu; “some food” là một ít thức ăn."
+    },
+    {
+      "id": "a1-10-09-18",
+      "vi": "Có, tôi muốn một bát súp.",
+      "en": "Yes, I'd like a bowl of soup.",
+      "explanation": "“A bowl of” đếm một bát súp."
+    },
+    {
+      "id": "a1-10-09-19",
+      "vi": "Sau bữa tối, tôi không còn đói.",
+      "en": "After dinner, I'm not hungry anymore.",
+      "explanation": "“Anymore” nghĩa là không còn nữa trong câu phủ định."
+    },
+    {
+      "id": "a1-10-09-20",
+      "vi": "Tôi vẫn hơi khát.",
+      "en": "I'm still a little thirsty.",
+      "explanation": "“Still” nghĩa là vẫn; “a little” giảm mức độ khát."
+    }
+  ]
+}

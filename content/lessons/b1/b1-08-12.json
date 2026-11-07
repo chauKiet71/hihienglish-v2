@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-12",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: Lập lịch tuần và Ước lượng thời gian nhiệm vụ",
+  "sentences": [
+    {"id":"b1-08-12-01","vi":"Tôi đọc hai tài liệu về việc chuẩn bị một buổi hướng dẫn ở thư viện.","en":"I read two documents about preparing a workshop at the library.","explanation":"‘Two documents about’ giới thiệu hai tài liệu cùng chủ đề; ‘workshop’ là buổi hướng dẫn thực hành."},
+    {"id":"b1-08-12-02","vi":"Tài liệu đầu là lịch tuần của người tổ chức, còn tài liệu thứ hai là bảng ước lượng thời gian.","en":"The first document is the organizer's weekly schedule, while the second is a time estimate.","explanation":"‘While’ đối chiếu hai tài liệu; ‘time estimate’ là bảng dự tính thời gian."},
+    {"id":"b1-08-12-03","vi":"Lịch cho thấy buổi hướng dẫn sẽ diễn ra vào sáng thứ Bảy.","en":"The schedule shows that the workshop will take place on Saturday morning.","explanation":"‘Shows that’ dẫn thông tin từ lịch; ‘will take place’ nghĩa là sẽ diễn ra."},
+    {"id":"b1-08-12-04","vi":"Người tổ chức đã đặt một giờ chuẩn bị vào chiều thứ Hai.","en":"The organizer has set aside one hour for preparation on Monday afternoon.","explanation":"‘Has set aside’ nghĩa là đã dành riêng; ‘on Monday afternoon’ chỉ khung giờ trong lịch."},
+    {"id":"b1-08-12-05","vi":"Chiều thứ Tư có thêm một giờ để in tài liệu cho người tham dự.","en":"There is another hour on Wednesday afternoon to print materials for participants.","explanation":"‘There is another hour’ nêu khung giờ bổ sung; ‘to print’ chỉ mục đích sử dụng."},
+    {"id":"b1-08-12-06","vi":"Thứ Sáu được để trống để xử lý các việc phát sinh trước sự kiện.","en":"Friday is left open to deal with unexpected tasks before the event.","explanation":"‘Is left open’ nghĩa là được để trống; ‘to deal with’ nêu mục đích dự phòng."},
+    {"id":"b1-08-12-07","vi":"Bảng thứ hai chia việc chuẩn bị thành ba bước riêng.","en":"The second document divides the preparation into three separate steps.","explanation":"‘Divides ... into’ là chia việc thành các phần; ‘three separate steps’ nêu số bước."},
+    {"id":"b1-08-12-08","vi":"Việc soạn nội dung được ước lượng mất chín mươi phút.","en":"Drafting the content is estimated to take ninety minutes.","explanation":"‘Is estimated to take’ là được ước lượng mất; ‘drafting’ gọi tên bước soạn nội dung."},
+    {"id":"b1-08-12-09","vi":"Việc kiểm tra thiết bị cần khoảng ba mươi phút.","en":"Checking the equipment is expected to take about thirty minutes.","explanation":"‘Is expected to take’ nêu thời lượng dự kiến; ‘about’ cho biết số gần đúng."},
+    {"id":"b1-08-12-10","vi":"Việc in tài liệu dự kiến mất thêm bốn mươi lăm phút nếu máy in hoạt động bình thường.","en":"Printing the materials is expected to take another forty-five minutes if the printer works properly.","explanation":"‘Is expected to take’ nêu thời lượng dự kiến; ‘if’ nêu điều kiện về máy in."},
+    {"id":"b1-08-12-11","vi":"Tổng thời gian ước lượng là hai giờ bốn mươi lăm phút.","en":"The estimated total is two hours and forty-five minutes.","explanation":"‘The estimated total’ là tổng dự tính; con số cộng từ ba bước trong bảng."},
+    {"id":"b1-08-12-12","vi":"Như vậy, hai giờ trong lịch chưa đủ cho cả ba bước.","en":"Therefore, the two hours on the schedule are not enough for all three steps.","explanation":"‘Therefore’ dẫn kết luận khi đối chiếu; ‘not enough for’ là không đủ cho."},
+    {"id":"b1-08-12-13","vi":"Tôi gạch dưới hai con số để thấy sự chênh lệch rõ hơn.","en":"I underline the two figures to make the difference easier to see.","explanation":"‘Underline’ là gạch dưới; ‘to make ... easier to see’ nêu mục đích thao tác đọc."},
+    {"id":"b1-08-12-14","vi":"Ngoài ra, lịch không ghi thời gian kiểm tra thiết bị.","en":"In addition, the schedule does not include time to check the equipment.","explanation":"‘In addition’ bổ sung điểm khác biệt; ‘include time to’ là tính thời gian để làm việc."},
+    {"id":"b1-08-12-15","vi":"Bảng ước lượng lại không cho biết các bước sẽ được làm vào ngày nào.","en":"The estimate, on the other hand, does not say which day each step will be done.","explanation":"‘On the other hand’ chuyển sang hạn chế của tài liệu thứ hai; ‘which day’ hỏi ngày thực hiện."},
+    {"id":"b1-08-12-16","vi":"Hai tài liệu bổ sung cho nhau vì một tài liệu cho biết thời điểm, tài liệu kia cho biết thời lượng.","en":"The two documents complement each other because one shows when the work happens and the other shows how long it takes.","explanation":"‘Complement each other’ là bổ sung cho nhau; ‘because’ giải thích hai loại thông tin khác nhau."},
+    {"id":"b1-08-12-17","vi":"Tôi đề nghị thêm một giờ vào chiều thứ Năm để lịch phù hợp hơn với ước lượng.","en":"I suggest adding an hour on Thursday afternoon so the schedule better matches the estimate.","explanation":"Sau ‘suggest’ dùng động từ thêm ‘-ing’; ‘so’ nêu mục đích điều chỉnh."},
+    {"id":"b1-08-12-18","vi":"Thêm giờ đó cũng tạo khoảng trống nếu một bước mất lâu hơn dự kiến.","en":"That extra hour also leaves some room if one step takes longer than expected.","explanation":"‘Leaves some room’ nghĩa là tạo dư địa; ‘if’ nêu rủi ro thời lượng kéo dài."},
+    {"id":"b1-08-12-19","vi":"Tôi vẫn muốn hỏi người tổ chức liệu chiều thứ Năm có rảnh không.","en":"I still want to ask the organizer whether Thursday afternoon is free.","explanation":"‘Want to ask ... whether’ dẫn câu hỏi gián tiếp; ‘free’ nghĩa là còn trống lịch."},
+    {"id":"b1-08-12-20","vi":"Đọc cả lịch và bảng ước lượng giúp tôi phát hiện thiếu thời gian trước khi sự kiện bắt đầu.","en":"Reading both the schedule and the estimate helps me spot a time shortage before the event begins.","explanation":"‘Reading both’ làm chủ ngữ; ‘spot a time shortage’ nghĩa là nhận ra lịch thiếu thời gian."}
+  ]
+}

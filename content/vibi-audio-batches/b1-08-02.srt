@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:04,600
+I look at my to-do list and ask which tasks are important and which are urgent.
+
+2
+00:00:04,870 --> 00:00:09,000
+An important task helps me reach a goal or keep a promise to someone else.
+
+3
+00:00:09,334 --> 00:00:13,560
+An urgent task needs attention soon, even if its effect may be small.
+
+4
+00:00:13,841 --> 00:00:17,960
+Our group presentation is due tomorrow morning and counts towards our course grade.
+
+5
+00:00:18,254 --> 00:00:21,960
+Therefore, finishing my part is both important and urgent.
+
+6
+00:00:22,153 --> 00:00:25,640
+I set aside the first part of the afternoon to review the slides.
+
+7
+00:00:25,848 --> 00:00:29,240
+Next month's English exam is also important to my study plans.
+
+8
+00:00:29,513 --> 00:00:32,920
+But exam revision is not as urgent as tomorrow's presentation.
+
+9
+00:00:33,249 --> 00:00:37,160
+I still schedule two study sessions this week so I do not forget the exam.
+
+10
+00:00:37,642 --> 00:00:41,000
+A friend needs my answer to a dinner invitation before six o'clock.
+
+11
+00:00:41,226 --> 00:00:46,120
+Replying is fairly urgent, but it takes only a minute and does not affect my coursework.
+
+12
+00:00:46,493 --> 00:00:49,640
+I send a brief reply and then return to the presentation.
+
+13
+00:00:50,015 --> 00:00:53,240
+A sale notification also says the offer ends today.
+
+14
+00:00:53,623 --> 00:00:56,360
+That deadline does not make the purchase important to me.
+
+15
+00:00:56,440 --> 00:00:59,880
+I put the notification aside because I do not plan to buy anything.
+
+16
+00:01:00,161 --> 00:01:02,360
+I could also tidy my desk at the weekend.
+
+17
+00:01:02,661 --> 00:01:06,920
+That would be useful, but it does not need to come before tasks that are due soon.
+
+18
+00:01:07,214 --> 00:01:10,760
+Importance can vary with each person's goals and responsibilities.
+
+19
+00:01:11,075 --> 00:01:16,440
+Before changing the order of my tasks, I check both the deadline and what happens if I delay a task.
+
+20
+00:01:16,784 --> 00:01:21,800
+Separating importance from urgency helps me spend time first on the tasks that matter most.
+

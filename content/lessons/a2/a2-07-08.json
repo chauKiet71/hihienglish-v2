@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-08",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 8,
+  "title": "Nhận biết thông báo trễ",
+  "sentences": [
+    {
+      "id": "a2-07-08-01",
+      "vi": "Bảng điện tử hiện chữ “Chậm mười phút”.",
+      "en": "The display says, “Delayed by ten minutes.”",
+      "explanation": "“Delayed by” nói khoảng thời gian chuyến bị trễ."
+    },
+    {
+      "id": "a2-07-08-02",
+      "vi": "Điều đó có nghĩa là tàu chưa khởi hành đúng giờ.",
+      "en": "That means the train isn't leaving on time.",
+      "explanation": "“That means” giải thích thông báo; “on time” là đúng giờ."
+    },
+    {
+      "id": "a2-07-08-03",
+      "vi": "Giờ khởi hành cũ là chín giờ.",
+      "en": "The original departure time was nine.",
+      "explanation": "“Original” là ban đầu; “departure time” là giờ khởi hành."
+    },
+    {
+      "id": "a2-07-08-04",
+      "vi": "Giờ dự kiến mới là chín giờ mười.",
+      "en": "The new expected time is nine ten.",
+      "explanation": "“Expected time” là giờ dự kiến; “nine ten” là chín giờ mười."
+    },
+    {
+      "id": "a2-07-08-05",
+      "vi": "Loa thông báo chuyến xe bị chậm vì mưa.",
+      "en": "The announcement says the bus is delayed because of rain.",
+      "explanation": "“Because of” đứng trước danh từ “rain” để nêu lý do."
+    },
+    {
+      "id": "a2-07-08-06",
+      "vi": "Tôi nghe thấy cụm “khởi hành muộn”.",
+      "en": "I heard the phrase “late departure.”",
+      "explanation": "“Phrase” là cụm từ; “late departure” là khởi hành muộn."
+    },
+    {
+      "id": "a2-07-08-07",
+      "vi": "Chúng ta nên kiểm tra lại số chuyến.",
+      "en": "We should check the service number again.",
+      "explanation": "“Should” đưa lời khuyên; “service number” là số chuyến."
+    },
+    {
+      "id": "a2-07-08-08",
+      "vi": "Thông báo này dành cho chuyến số mười bảy.",
+      "en": "This notice is for service number seventeen.",
+      "explanation": "“For” xác định chuyến bị ảnh hưởng."
+    },
+    {
+      "id": "a2-07-08-09",
+      "vi": "Vé của tôi là chuyến số mười chín.",
+      "en": "My ticket is for service number nineteen.",
+      "explanation": "“Is for” nối vé với số chuyến."
+    },
+    {
+      "id": "a2-07-08-10",
+      "vi": "Vậy chuyến của tôi chưa có thông báo trễ.",
+      "en": "So there is no delay notice for my service.",
+      "explanation": "“So” rút kết luận; “delay notice” là thông báo trễ."
+    },
+    {
+      "id": "a2-07-08-11",
+      "vi": "Nếu màn hình hiện “Đúng giờ”, xe vẫn chạy theo lịch.",
+      "en": "If the screen says “On time,” the bus is running as scheduled.",
+      "explanation": "“If” nêu điều kiện; “as scheduled” là theo lịch."
+    },
+    {
+      "id": "a2-07-08-12",
+      "vi": "Màn hình vừa đổi sang “Chậm hai mươi phút”.",
+      "en": "The screen just changed to “Delayed by twenty minutes.”",
+      "explanation": "“Just changed” là vừa đổi; “by” chỉ thời lượng trễ."
+    },
+    {
+      "id": "a2-07-08-13",
+      "vi": "Tôi sẽ báo cho người đang chờ tôi.",
+      "en": "I'll tell the person waiting for me.",
+      "explanation": "“Waiting for me” bổ nghĩa cho người đang đợi."
+    },
+    {
+      "id": "a2-07-08-14",
+      "vi": "Tôi nhắn: “Xe của tôi sẽ đến muộn.”",
+      "en": "I text, “My bus will arrive late.”",
+      "explanation": "“Will arrive late” báo việc sẽ đến muộn."
+    },
+    {
+      "id": "a2-07-08-15",
+      "vi": "Nhân viên nói có thể có cập nhật mới.",
+      "en": "The staff say there may be another update.",
+      "explanation": "“May be” chỉ khả năng; “another update” là thông tin mới."
+    },
+    {
+      "id": "a2-07-08-16",
+      "vi": "Tôi sẽ nhìn bảng sau mười phút nữa.",
+      "en": "I'll check the display again in ten minutes.",
+      "explanation": "“In ten minutes” nghĩa là mười phút nữa."
+    },
+    {
+      "id": "a2-07-08-17",
+      "vi": "Thông báo “Đổi sân ga” khác với “Chậm chuyến”.",
+      "en": "“Platform change” is different from “delay.”",
+      "explanation": "“Different from” dùng để phân biệt hai thông báo."
+    },
+    {
+      "id": "a2-07-08-18",
+      "vi": "Nếu đổi sân ga, tôi phải đi đến sân ga mới.",
+      "en": "If the platform changes, I have to go to the new one.",
+      "explanation": "“If” nêu điều kiện; “the new one” thay cho sân ga mới."
+    },
+    {
+      "id": "a2-07-08-19",
+      "vi": "Tôi hỏi nhân viên để chắc mình hiểu đúng.",
+      "en": "I ask the staff to make sure I understand.",
+      "explanation": "“To make sure” nêu mục đích hỏi; “understand” là hiểu."
+    },
+    {
+      "id": "a2-07-08-20",
+      "vi": "Biết đọc thông báo giúp tôi không lỡ chuyến.",
+      "en": "Understanding announcements helps me avoid missing my ride.",
+      "explanation": "Cụm “Understanding announcements” làm chủ ngữ; “avoid missing” là tránh lỡ."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:01,800
+How many apples do you need to buy?
+
+2
+00:00:02,191 --> 00:00:03,480
+I need three apples.
+
+3
+00:00:03,729 --> 00:00:05,960
+Do you prefer red apples or green apples?
+
+4
+00:00:06,157 --> 00:00:07,320
+I'll take the red apples.
+
+5
+00:00:07,522 --> 00:00:08,840
+How many notebooks do you need?
+
+6
+00:00:09,140 --> 00:00:10,520
+I need two notebooks.
+
+7
+00:00:10,675 --> 00:00:12,840
+Would you like small or large notebooks?
+
+8
+00:00:13,047 --> 00:00:14,680
+I'd like two large notebooks.
+
+9
+00:00:14,819 --> 00:00:16,600
+How many bottles of water do you need?
+
+10
+00:00:16,936 --> 00:00:18,440
+I only need one bottle.
+
+11
+00:00:18,583 --> 00:00:21,080
+Would you like cold water or room-temperature water?
+
+12
+00:00:21,328 --> 00:00:22,440
+I'll take the cold water.
+
+13
+00:00:22,608 --> 00:00:23,960
+How many pens do you need?
+
+14
+00:00:24,150 --> 00:00:25,800
+I need four blue pens.
+
+15
+00:00:26,015 --> 00:00:27,560
+Do you want this pen or that one?
+
+16
+00:00:27,913 --> 00:00:28,920
+I prefer this one.
+
+17
+00:00:29,099 --> 00:00:31,000
+Do we have enough money to buy everything?
+
+18
+00:00:31,210 --> 00:00:33,560
+Yes, the total is ten dollars.
+
+19
+00:00:33,746 --> 00:00:35,400
+Check the quantities before paying.
+
+20
+00:00:35,704 --> 00:00:39,320
+We have three apples, two notebooks, and four pens.
+

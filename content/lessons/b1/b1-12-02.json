@@ -1,0 +1,30 @@
+{
+  "id": "b1-12-02",
+  "level": "B1",
+  "topicNumber": 12,
+  "topic": "Giải quyết vấn đề thường gặp",
+  "lessonNumber": 2,
+  "title": "Xác định nguyên nhân",
+  "sentences": [
+    {"id":"b1-12-02-01","vi":"Tuần này, tôi đến lớp muộn ba lần dù vẫn rời nhà như thường lệ.","en":"This week, I arrived late for class three times even though I left home at my usual time.","explanation":"‘Even though’ nối sự việc trái kỳ vọng; ‘my usual time’ là giờ thường lệ."},
+    {"id":"b1-12-02-02","vi":"Lúc đầu, tôi nghĩ đường đang sửa nên xe buýt chạy chậm.","en":"At first, I thought roadworks were making the bus slower.","explanation":"‘At first’ nêu giả thiết ban đầu; ‘were making’ diễn tả tác động được cho là đang xảy ra."},
+    {"id":"b1-12-02-03","vi":"Tôi không vội kết luận vì chưa kiểm tra thời gian chờ xe.","en":"I did not jump to a conclusion because I had not checked how long I waited for the bus.","explanation":"‘Jump to a conclusion’ là kết luận vội; ‘had not checked’ nêu dữ liệu còn thiếu."},
+    {"id":"b1-12-02-04","vi":"Tôi ghi giờ rời nhà, giờ đến bến và giờ xe đến trong ba ngày.","en":"For three days, I recorded when I left home, when I reached the stop, and when the bus arrived.","explanation":"‘For three days’ nêu thời gian theo dõi; ba mệnh đề ‘when’ ghi ba mốc trên hành trình."},
+    {"id":"b1-12-02-05","vi":"Tôi thấy mình vẫn đến bến lúc bảy giờ mười phút.","en":"I found that I still reached the stop at 7:10 a.m.","explanation":"‘Still reached’ nhấn mạnh giờ đến bến không đổi; ‘at 7:10 a.m.’ nêu giờ cụ thể."},
+    {"id":"b1-12-02-06","vi":"Nhưng xe buýt đầu tiên tôi đi được lại đến lúc bảy giờ ba mươi.","en":"But the first bus I could catch arrived at 7:30 a.m.","explanation":"‘But’ đối chiếu giờ đến bến với giờ lên xe; ‘could catch’ là có thể đón được."},
+    {"id":"b1-12-02-07","vi":"Trước đây, tôi thường đi chuyến xe lúc bảy giờ mười lăm.","en":"I used to take a bus at 7:15 a.m.","explanation":"‘Used to’ diễn tả thói quen trước đây; ‘at’ đứng trước giờ."},
+    {"id":"b1-12-02-08","vi":"Tôi xem bảng giờ mới trên trang của hãng xe buýt.","en":"I checked the new timetable on the bus company's website.","explanation":"‘Timetable’ là bảng giờ chạy; ‘company's website’ là trang của hãng xe."},
+    {"id":"b1-12-02-09","vi":"Bảng cho biết chuyến cũ nay rời bến lúc bảy giờ năm phút.","en":"It showed that my old bus now left the stop at 7:05 a.m.","explanation":"‘Showed that’ dẫn thông tin từ bảng; ‘now’ nhấn mạnh giờ mới."},
+    {"id":"b1-12-02-10","vi":"Vì tôi đến lúc bảy giờ mười, tôi đã lỡ chuyến đó năm phút.","en":"Because I arrived at 7:10, I missed that bus by five minutes.","explanation":"‘Because’ nêu nguyên nhân; ‘missed ... by five minutes’ là lỡ xe năm phút."},
+    {"id":"b1-12-02-11","vi":"Chuyến tiếp theo đến sau đó hai mươi lăm phút.","en":"The next bus arrived twenty-five minutes later.","explanation":"‘The next bus’ là chuyến kế; ‘twenty-five minutes later’ nêu khoảng chờ."},
+    {"id":"b1-12-02-12","vi":"Tôi so sánh thời gian xe chạy và thấy hành trình không chậm hơn trước.","en":"I compared the travel times and found that the journey was no slower than before.","explanation":"‘Compared’ nêu thao tác kiểm tra; ‘no slower than before’ loại giả thiết xe chạy chậm."},
+    {"id":"b1-12-02-13","vi":"Như vậy, việc lỡ chuyến xe mới là nguyên nhân chính khiến tôi đến muộn.","en":"So missing the earlier bus was the main reason I was late.","explanation":"‘So’ dẫn kết luận; ‘the main reason’ nêu nguyên nhân quan trọng nhất."},
+    {"id":"b1-12-02-14","vi":"Việc sửa đường có thật, nhưng nó không làm chuyến xe của tôi kéo dài hơn.","en":"The roadworks were real, but they had not made my bus journey longer.","explanation":"‘But’ phân biệt điều có thật với nguyên nhân; ‘had not made ... longer’ phủ nhận tác động."},
+    {"id":"b1-12-02-15","vi":"Tôi kiểm tra lại ngày áp dụng bảng giờ để chắc đây là thay đổi gần đây.","en":"I checked when the timetable took effect to make sure the change was recent.","explanation":"‘Took effect’ là bắt đầu áp dụng; ‘to make sure’ nêu mục đích kiểm tra."},
+    {"id":"b1-12-02-16","vi":"Bảng giờ mới bắt đầu áp dụng đúng từ đầu tuần này.","en":"The new timetable had come into effect at the start of this week.","explanation":"‘Had come into effect’ là đã bắt đầu có hiệu lực; ‘at the start’ nêu mốc."},
+    {"id":"b1-12-02-17","vi":"Tôi quyết định đến bến trước bảy giờ năm phút vào sáng hôm sau.","en":"I decided to reach the stop before 7:05 a.m. the next morning.","explanation":"‘Decided to’ nêu cách thử giải pháp; ‘before 7:05 a.m.’ là giờ cần đến."},
+    {"id":"b1-12-02-18","vi":"Hôm đó, tôi đón được chuyến sớm và đến lớp đúng giờ.","en":"That day, I caught the earlier bus and arrived at class on time.","explanation":"‘Caught the earlier bus’ là đón được chuyến sớm; ‘on time’ là đúng giờ."},
+    {"id":"b1-12-02-19","vi":"Kết quả đó giúp tôi tin hơn rằng thay đổi lịch xe là nguyên nhân.","en":"That result gave me more confidence that the timetable change was the cause.","explanation":"‘Gave me more confidence that’ nêu bằng chứng củng cố nhận định; ‘cause’ là nguyên nhân."},
+    {"id":"b1-12-02-20","vi":"Ghi lại thời gian và kiểm tra nguồn chính thức giúp tôi phân biệt phỏng đoán với nguyên nhân thật.","en":"Recording the times and checking an official source helped me separate a guess from the real cause.","explanation":"Hai hành động đầu câu là cách kiểm chứng; ‘separate ... from’ là phân biệt hai điều."}
+  ]
+}

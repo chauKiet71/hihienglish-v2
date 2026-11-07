@@ -1,0 +1,84 @@
+1
+00:00:00,089 --> 00:00:01,640
+It's cold today, isn't it?
+
+2
+00:00:01,978 --> 00:00:03,480
+Yes, I'll wear a coat.
+
+3
+00:00:03,662 --> 00:00:04,680
+Do you need a scarf?
+
+4
+00:00:05,074 --> 00:00:07,320
+Yes, it's very cold in the morning.
+
+5
+00:00:07,446 --> 00:00:09,160
+It may be warmer in the afternoon.
+
+6
+00:00:09,398 --> 00:00:10,520
+I'll bring a light jacket.
+
+7
+00:00:10,658 --> 00:00:11,880
+It'll be sunny tomorrow.
+
+8
+00:00:12,223 --> 00:00:13,160
+What will you wear?
+
+9
+00:00:13,410 --> 00:00:14,840
+I'll wear a T-shirt and a hat.
+
+10
+00:00:15,142 --> 00:00:16,760
+Which season do you like best?
+
+11
+00:00:17,017 --> 00:00:18,200
+I like spring best.
+
+12
+00:00:18,449 --> 00:00:19,640
+Why do you like spring?
+
+13
+00:00:19,812 --> 00:00:21,960
+Because it's warm and the flowers bloom.
+
+14
+00:00:22,209 --> 00:00:23,160
+I prefer summer.
+
+15
+00:00:23,323 --> 00:00:24,520
+What do you do in summer?
+
+16
+00:00:24,722 --> 00:00:26,200
+I go swimming when it's hot.
+
+17
+00:00:26,451 --> 00:00:28,120
+What do you wear when you go swimming?
+
+18
+00:00:28,481 --> 00:00:29,720
+I wear a swimsuit.
+
+19
+00:00:30,084 --> 00:00:31,640
+Do you need a sweater in autumn?
+
+20
+00:00:31,964 --> 00:00:33,640
+Sometimes I need a light sweater.
+
+21
+00:00:33,889 --> 00:00:36,280
+We choose clothes for each season's weather.
+

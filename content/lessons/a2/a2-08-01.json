@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-01",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 1,
+  "title": "Tìm loại phòng",
+  "sentences": [
+    {
+      "id": "a2-08-01-01",
+      "vi": "Tôi muốn tìm một phòng cho hai người.",
+      "en": "I'm looking for a room for two people.",
+      "explanation": "“Looking for” là đang tìm; “for two people” chỉ số khách."
+    },
+    {
+      "id": "a2-08-01-02",
+      "vi": "Khách sạn có phòng hai giường đơn không?",
+      "en": "Do you have a room with two single beds?",
+      "explanation": "“With” mô tả phòng có gì; “single beds” là giường đơn."
+    },
+    {
+      "id": "a2-08-01-03",
+      "vi": "Có, chúng tôi còn một phòng loại đó.",
+      "en": "Yes, we have one room like that available.",
+      "explanation": "“Available” nghĩa là còn phòng để đặt."
+    },
+    {
+      "id": "a2-08-01-04",
+      "vi": "Tôi muốn một giường lớn thay vì hai giường nhỏ.",
+      "en": "I'd prefer one large bed instead of two small ones.",
+      "explanation": "“Instead of” là thay vì; “ones” thay cho giường."
+    },
+    {
+      "id": "a2-08-01-05",
+      "vi": "Vậy bạn cần phòng giường đôi.",
+      "en": "Then you need a room with a double bed.",
+      "explanation": "“Double bed” là giường đôi; “then” rút kết luận."
+    },
+    {
+      "id": "a2-08-01-06",
+      "vi": "Phòng giường đôi có cửa sổ không?",
+      "en": "Does the double room have a window?",
+      "explanation": "“Does ... have” hỏi đặc điểm của phòng."
+    },
+    {
+      "id": "a2-08-01-07",
+      "vi": "Có, cửa sổ nhìn ra sân trong.",
+      "en": "Yes, its window faces the courtyard.",
+      "explanation": "“Faces” nghĩa là hướng ra; “courtyard” là sân trong."
+    },
+    {
+      "id": "a2-08-01-08",
+      "vi": "Chúng tôi đi cùng một em bé.",
+      "en": "We're traveling with a baby.",
+      "explanation": "“Traveling with” là đi cùng; “baby” là em bé."
+    },
+    {
+      "id": "a2-08-01-09",
+      "vi": "Khách sạn có thể đặt thêm nôi không?",
+      "en": "Can the hotel add a baby cot?",
+      "explanation": "“Can” hỏi khả năng; “baby cot” là nôi em bé."
+    },
+    {
+      "id": "a2-08-01-10",
+      "vi": "Có, hãy báo trước khi nhận phòng.",
+      "en": "Yes, please tell us before check-in.",
+      "explanation": "“Before check-in” là trước lúc nhận phòng."
+    },
+    {
+      "id": "a2-08-01-11",
+      "vi": "Tôi cần một phòng yên tĩnh để ngủ.",
+      "en": "I need a quiet room to sleep in.",
+      "explanation": "“To sleep in” nêu mục đích cần phòng."
+    },
+    {
+      "id": "a2-08-01-12",
+      "vi": "Phòng phía sau thường yên tĩnh hơn.",
+      "en": "The rooms at the back are usually quieter.",
+      "explanation": "“Quieter” là yên tĩnh hơn; “usually” chỉ thường lệ."
+    },
+    {
+      "id": "a2-08-01-13",
+      "vi": "Tôi có thể chọn phòng ở tầng trệt không?",
+      "en": "Can I choose a room on the ground floor?",
+      "explanation": "“Ground floor” là tầng trệt; “on” đi với tầng."
+    },
+    {
+      "id": "a2-08-01-14",
+      "vi": "Hiện còn một phòng ở tầng trệt.",
+      "en": "There is one room left on the ground floor.",
+      "explanation": "“One room left” nghĩa là còn một phòng."
+    },
+    {
+      "id": "a2-08-01-15",
+      "vi": "Phòng đó có phòng tắm riêng chứ?",
+      "en": "Does that room have a private bathroom?",
+      "explanation": "“Private bathroom” là phòng tắm riêng."
+    },
+    {
+      "id": "a2-08-01-16",
+      "vi": "Có, mọi phòng ở đây đều có phòng tắm riêng.",
+      "en": "Yes, every room here has its own bathroom.",
+      "explanation": "“Every room” đi với “has”; “its own” là riêng của nó."
+    },
+    {
+      "id": "a2-08-01-17",
+      "vi": "Tôi muốn phòng gần thang máy.",
+      "en": "I'd like a room near the lift.",
+      "explanation": "“Near” chỉ vị trí; “lift” là thang máy."
+    },
+    {
+      "id": "a2-08-01-18",
+      "vi": "Phòng gần thang máy có thể hơi ồn.",
+      "en": "A room near the lift may be a little noisy.",
+      "explanation": "“May be” chỉ khả năng; “a little noisy” là hơi ồn."
+    },
+    {
+      "id": "a2-08-01-19",
+      "vi": "Vậy tôi chọn phòng yên tĩnh ở phía sau.",
+      "en": "Then I'll choose a quiet room at the back.",
+      "explanation": "“I'll choose” chốt lựa chọn; “at the back” là phía sau."
+    },
+    {
+      "id": "a2-08-01-20",
+      "vi": "Bạn có thể cho tôi xem ảnh phòng không?",
+      "en": "Could you show me a photo of the room?",
+      "explanation": "“Could you” nhờ lịch sự; “a photo of” là ảnh của."
+    }
+  ]
+}

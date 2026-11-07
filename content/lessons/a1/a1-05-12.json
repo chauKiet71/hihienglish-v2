@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-12",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói bạn sống ở đâu và Mô tả ngoại hình đơn giản",
+  "sentences": [
+    {
+      "id": "a1-05-12-01",
+      "vi": "Đây là bạn tôi, An.",
+      "en": "This is my friend An.",
+      "explanation": "“This is” dùng để giới thiệu người; “my friend” nêu mối quan hệ."
+    },
+    {
+      "id": "a1-05-12-02",
+      "vi": "An sống ở Hà Nội.",
+      "en": "An lives in Hanoi.",
+      "explanation": "Tên riêng số ít làm “live” thêm “s”; “in” dùng với thành phố."
+    },
+    {
+      "id": "a1-05-12-03",
+      "vi": "Bạn ấy sống gần một công viên.",
+      "en": "He lives near a park.",
+      "explanation": "“Near” nghĩa là gần; “a park” là một công viên chưa xác định."
+    },
+    {
+      "id": "a1-05-12-04",
+      "vi": "Nhà An ở đường Trần Phú.",
+      "en": "An's house is on Tran Phu Street.",
+      "explanation": "“An's” là sở hữu cách; “on” dùng với tên đường."
+    },
+    {
+      "id": "a1-05-12-05",
+      "vi": "An cao và có tóc ngắn.",
+      "en": "An is tall and has short hair.",
+      "explanation": "“Is” nối với tính từ “tall”; “has” diễn tả đặc điểm tóc."
+    },
+    {
+      "id": "a1-05-12-06",
+      "vi": "An đeo kính.",
+      "en": "An wears glasses.",
+      "explanation": "Chủ ngữ số ít làm “wear” thêm “s”; “glasses” là kính đeo mắt."
+    },
+    {
+      "id": "a1-05-12-07",
+      "vi": "Trong ảnh, An mặc áo xanh.",
+      "en": "In the photo, An is wearing a blue shirt.",
+      "explanation": "“Is wearing” mô tả trang phục trong ảnh; “blue” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-05-12-08",
+      "vi": "Bạn nào trong ảnh là An?",
+      "en": "Which person in the photo is An?",
+      "explanation": "“Which person” hỏi chọn một người; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-05-12-09",
+      "vi": "An là người đứng bên trái.",
+      "en": "An is the person on the left.",
+      "explanation": "“On the left” chỉ vị trí bên trái trong ảnh."
+    },
+    {
+      "id": "a1-05-12-10",
+      "vi": "Đây là bạn tôi, Mai.",
+      "en": "This is my friend Mai.",
+      "explanation": "“This is” giới thiệu người đang nói tới; tên riêng viết hoa."
+    },
+    {
+      "id": "a1-05-12-11",
+      "vi": "Mai sống ở Đà Nẵng.",
+      "en": "Mai lives in Da Nang.",
+      "explanation": "“Lives” đi với chủ ngữ số ít; “in” dùng trước thành phố."
+    },
+    {
+      "id": "a1-05-12-12",
+      "vi": "Nhà Mai ở gần biển.",
+      "en": "Mai's house is near the sea.",
+      "explanation": "“Mai's” chỉ sở hữu; “near the sea” là gần biển."
+    },
+    {
+      "id": "a1-05-12-13",
+      "vi": "Mai không cao lắm.",
+      "en": "Mai isn't very tall.",
+      "explanation": "“Isn't” là “is not”; “very” đứng trước tính từ “tall”."
+    },
+    {
+      "id": "a1-05-12-14",
+      "vi": "Mai có tóc dài.",
+      "en": "Mai has long hair.",
+      "explanation": "“Has” đi với chủ ngữ số ít; “hair” nói chung không dùng số nhiều."
+    },
+    {
+      "id": "a1-05-12-15",
+      "vi": "Mai có mắt nâu.",
+      "en": "Mai has brown eyes.",
+      "explanation": "“Eyes” số nhiều; tính từ “brown” đứng trước danh từ."
+    },
+    {
+      "id": "a1-05-12-16",
+      "vi": "Trong ảnh, Mai mặc áo đỏ.",
+      "en": "In the photo, Mai is wearing a red shirt.",
+      "explanation": "“Is wearing” nói trang phục lúc chụp ảnh; “red” mô tả áo."
+    },
+    {
+      "id": "a1-05-12-17",
+      "vi": "Bạn nào trong ảnh là Mai?",
+      "en": "Which person in the photo is Mai?",
+      "explanation": "“Which person” yêu cầu chọn người phù hợp trong ảnh."
+    },
+    {
+      "id": "a1-05-12-18",
+      "vi": "Mai là người đứng bên phải.",
+      "en": "Mai is the person on the right.",
+      "explanation": "“On the right” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-05-12-19",
+      "vi": "An và Mai có sống cùng thành phố không?",
+      "en": "Do An and Mai live in the same city?",
+      "explanation": "Hai người tạo chủ ngữ số nhiều nên câu hỏi hiện tại đơn dùng “do”."
+    },
+    {
+      "id": "a1-05-12-20",
+      "vi": "Không, họ sống ở hai thành phố khác nhau.",
+      "en": "No, they live in different cities.",
+      "explanation": "“They” số nhiều dùng “live”; “cities” là số nhiều của “city”."
+    }
+  ]
+}

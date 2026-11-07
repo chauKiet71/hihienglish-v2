@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-03",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 3,
+  "title": "Chọn việc phù hợp",
+  "sentences": [
+    {"id":"b1-10-03-01","vi":"Tôi tìm được hai công việc có vẻ phù hợp với kinh nghiệm của mình.","en":"I found two jobs that seemed to suit my experience.","explanation":"‘That seemed to suit’ bổ nghĩa cho ‘jobs’; ‘suit my experience’ nghĩa là phù hợp với kinh nghiệm."},
+    {"id":"b1-10-03-02","vi":"Một vị trí ở công ty lớn, còn vị trí kia ở một nhóm nhỏ.","en":"One position was at a large company, while the other was on a small team.","explanation":"‘While’ đối chiếu hai nơi làm việc; ‘the other’ chỉ vị trí còn lại trong hai vị trí."},
+    {"id":"b1-10-03-03","vi":"Tôi lập một bảng để so sánh những điều quan trọng với mình.","en":"I made a table to compare the things that mattered to me.","explanation":"‘To compare’ nêu mục đích lập bảng; ‘mattered to me’ là có ý nghĩa đối với tôi."},
+    {"id":"b1-10-03-04","vi":"Tôi xem mức lương, giờ làm, quãng đường đi lại và cơ hội học hỏi.","en":"I looked at the salary, working hours, commute, and chances to learn.","explanation":"Bốn cụm danh từ liệt kê tiêu chí; ‘commute’ là quãng đường hoặc việc đi làm hằng ngày."},
+    {"id":"b1-10-03-05","vi":"Công ty lớn trả lương cao hơn, nhưng văn phòng cách nhà tôi khá xa.","en":"The large company offered a higher salary, but its office was quite far from my home.","explanation":"‘Offered a higher salary’ nêu điểm lợi; ‘but’ chuyển sang bất lợi về khoảng cách."},
+    {"id":"b1-10-03-06","vi":"Tôi sẽ mất khoảng một tiếng rưỡi để đến đó vào giờ cao điểm.","en":"It would take me about an hour and a half to get there during rush hour.","explanation":"‘It would take me’ ước lượng thời gian đi lại; ‘rush hour’ là giờ cao điểm."},
+    {"id":"b1-10-03-07","vi":"Nhóm nhỏ ở gần hơn và cho phép tôi làm việc tại nhà một ngày mỗi tuần.","en":"The small team was closer and allowed me to work from home one day a week.","explanation":"‘Allowed me to’ nói điều được phép làm; ‘one day a week’ chỉ tần suất."},
+    {"id":"b1-10-03-08","vi":"Tuy nhiên, lương ở đó thấp hơn một chút so với mức tôi mong muốn.","en":"However, the salary there was a little lower than I had hoped.","explanation":"‘However’ nêu điểm hạn chế; ‘lower than’ dùng để so sánh mức lương."},
+    {"id":"b1-10-03-09","vi":"Tôi tính chi phí đi lại trước khi so sánh số tiền mình sẽ còn lại.","en":"I calculated travel costs before comparing how much money I would have left.","explanation":"‘Before comparing’ nêu thứ tự; ‘would have left’ chỉ số tiền còn lại sau chi phí đi lại."},
+    {"id":"b1-10-03-10","vi":"Khoản lương cao hơn sẽ không có nhiều ý nghĩa nếu tôi phải chi quá nhiều cho việc đi lại.","en":"The higher salary would mean less if I had to spend too much on travel.","explanation":"‘Would mean less if’ nêu điều kiện làm giảm lợi ích; ‘spend ... on’ là chi tiền cho."},
+    {"id":"b1-10-03-11","vi":"Tôi cũng xem mỗi nơi có người hướng dẫn nhân viên mới hay không.","en":"I also checked whether each workplace offered guidance to new employees.","explanation":"‘Checked whether’ diễn tả việc tìm hiểu; ‘each workplace’ chỉ từng nơi trong hai nơi."},
+    {"id":"b1-10-03-12","vi":"Nhóm nhỏ có người hướng dẫn trong ba tháng đầu.","en":"The small team provided a mentor for the first three months.","explanation":"‘Provided a mentor’ là bố trí người hướng dẫn; ‘for the first three months’ nêu thời gian."},
+    {"id":"b1-10-03-13","vi":"Điều đó quan trọng vì tôi vẫn đang phát triển kỹ năng thiết kế.","en":"That mattered because I was still developing my design skills.","explanation":"‘That mattered because’ nối lợi ích với lý do; ‘was still developing’ chỉ quá trình đang tiếp diễn."},
+    {"id":"b1-10-03-14","vi":"Tôi hỏi một người bạn về văn hóa làm việc tại công ty lớn.","en":"I asked a friend about the work culture at the large company.","explanation":"‘Asked ... about’ là hỏi về một chủ đề; ‘work culture’ là cách mọi người làm việc cùng nhau."},
+    {"id":"b1-10-03-15","vi":"Bạn tôi nói nhóm ở đó thường phải hoàn thành dự án vào cuối tuần.","en":"My friend said that the team there often had to finish projects over the weekend.","explanation":"‘Said that’ dẫn thông tin được kể; ‘had to’ diễn tả điều thường phải làm."},
+    {"id":"b1-10-03-16","vi":"Tôi muốn giữ thời gian cuối tuần cho gia đình và nghỉ ngơi.","en":"I wanted to keep my weekends for family and rest.","explanation":"‘Wanted to keep’ nêu mong muốn giữ thời gian; ‘for family and rest’ chỉ mục đích."},
+    {"id":"b1-10-03-17","vi":"Sau khi cân nhắc, tôi xếp nhóm nhỏ lên đầu danh sách.","en":"After weighing the options, I put the small team at the top of my list.","explanation":"‘After weighing the options’ là sau khi cân nhắc lựa chọn; ‘at the top of my list’ là ưu tiên cao nhất."},
+    {"id":"b1-10-03-18","vi":"Tôi biết mình sẽ cần hỏi thêm về lương trong buổi phỏng vấn.","en":"I knew I would need to ask more about the salary during the interview.","explanation":"‘Would need to’ nói việc cần làm tiếp theo; ‘during the interview’ nêu thời điểm hỏi."},
+    {"id":"b1-10-03-19","vi":"Tôi vẫn lưu tin của công ty lớn phòng khi lựa chọn đầu tiên không thành.","en":"I kept the large company's listing in case my first choice did not work out.","explanation":"‘In case’ nêu tình huống dự phòng; ‘did not work out’ nghĩa là không có kết quả như mong muốn."},
+    {"id":"b1-10-03-20","vi":"Với tôi, công việc phù hợp cần đáp ứng cả nhu cầu hiện tại lẫn mục tiêu học hỏi.","en":"For me, a suitable job needs to meet both my current needs and my learning goals.","explanation":"‘For me’ nêu quan điểm; cấu trúc ‘both ... and ...’ kết hợp hai tiêu chí cần đáp ứng."}
+  ]
+}

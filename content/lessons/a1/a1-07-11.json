@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-11",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên màu cơ bản và Nhận biết màu sáng và tối",
+  "sentences": [
+    {
+      "id": "a1-07-11-01",
+      "vi": "Tôi nghe thấy từ “red”.",
+      "en": "I hear the word “red”.",
+      "explanation": "“Hear” nói từ được nghe; “red” là màu đỏ."
+    },
+    {
+      "id": "a1-07-11-02",
+      "vi": "Hãy chọn màu đỏ.",
+      "en": "Choose red.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Choose”; tên màu có thể đứng một mình."
+    },
+    {
+      "id": "a1-07-11-03",
+      "vi": "Người nói vừa nhắc đến màu xanh dương.",
+      "en": "The speaker mentioned blue.",
+      "explanation": "“Mentioned” là quá khứ của “mention”; “blue” là màu được nhắc."
+    },
+    {
+      "id": "a1-07-11-04",
+      "vi": "Tôi chọn cây bút xanh dương.",
+      "en": "I choose the blue pen.",
+      "explanation": "“Blue” đứng trước “pen” để xác định cây bút."
+    },
+    {
+      "id": "a1-07-11-05",
+      "vi": "Màu đó là xanh lá hay xanh dương?",
+      "en": "Is that color green or blue?",
+      "explanation": "“Or” đưa ra hai lựa chọn; câu hỏi với “be” bắt đầu bằng “is”."
+    },
+    {
+      "id": "a1-07-11-06",
+      "vi": "Đó là màu xanh lá.",
+      "en": "That color is green.",
+      "explanation": "“That color” số ít đi với “is”; “green” là xanh lá."
+    },
+    {
+      "id": "a1-07-11-07",
+      "vi": "Tôi nghe thấy từ “light”.",
+      "en": "I hear the word “light”.",
+      "explanation": "“Light” có thể chỉ màu nhạt khi đứng trước tên màu."
+    },
+    {
+      "id": "a1-07-11-08",
+      "vi": "Người nói muốn màu hồng nhạt.",
+      "en": "The speaker wants light pink.",
+      "explanation": "“Wants” đi với chủ ngữ số ít; “light pink” là hồng nhạt."
+    },
+    {
+      "id": "a1-07-11-09",
+      "vi": "Tôi nghe thấy từ “dark”.",
+      "en": "I hear the word “dark”.",
+      "explanation": "“Dark” đứng trước tên màu để chỉ sắc đậm hoặc tối."
+    },
+    {
+      "id": "a1-07-11-10",
+      "vi": "Người nói muốn màu xanh đậm.",
+      "en": "The speaker wants dark blue.",
+      "explanation": "“Dark blue” chỉ xanh dương đậm; “wants” đi với “the speaker”."
+    },
+    {
+      "id": "a1-07-11-11",
+      "vi": "Hai màu đó có giống nhau không?",
+      "en": "Are those two colors the same?",
+      "explanation": "“Those two colors” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-07-11-12",
+      "vi": "Không, màu thứ hai đậm hơn.",
+      "en": "No, the second color is darker.",
+      "explanation": "“Second” là số thứ tự; “darker” là so sánh hơn."
+    },
+    {
+      "id": "a1-07-11-13",
+      "vi": "Tôi nghe thấy “white”, không phải “yellow”.",
+      "en": "I heard “white”, not “yellow”.",
+      "explanation": "“Heard” là quá khứ của “hear”; “not” sửa màu bị nghe nhầm."
+    },
+    {
+      "id": "a1-07-11-14",
+      "vi": "Xin hãy nói lại màu cuối.",
+      "en": "Please say the last color again.",
+      "explanation": "“Again” yêu cầu lặp lại; “please” làm lời nhờ lịch sự."
+    },
+    {
+      "id": "a1-07-11-15",
+      "vi": "Màu cuối là màu tím.",
+      "en": "The last color is purple.",
+      "explanation": "“The last color” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-07-11-16",
+      "vi": "Hãy nhìn vào hai chiếc áo.",
+      "en": "Look at the two shirts.",
+      "explanation": "“Look” đi với giới từ “at”; “two shirts” là số nhiều."
+    },
+    {
+      "id": "a1-07-11-17",
+      "vi": "Chiếc áo bên trái sáng màu hơn.",
+      "en": "The shirt on the left is lighter.",
+      "explanation": "“Lighter” là so sánh hơn về sắc độ; “on the left” xác định áo."
+    },
+    {
+      "id": "a1-07-11-18",
+      "vi": "Chiếc áo bên phải đậm màu hơn.",
+      "en": "The shirt on the right is darker.",
+      "explanation": "“Darker” diễn tả sắc độ đậm hơn; “on the right” xác định áo."
+    },
+    {
+      "id": "a1-07-11-19",
+      "vi": "Tôi chọn hình tròn màu vàng nhạt.",
+      "en": "I choose the light yellow circle.",
+      "explanation": "“Light yellow” đứng trước “circle” để xác định hình."
+    },
+    {
+      "id": "a1-07-11-20",
+      "vi": "Tôi đã nghe đúng màu.",
+      "en": "I heard the correct color.",
+      "explanation": "“Heard” là quá khứ của “hear”; “correct” đứng trước “color”."
+    }
+  ]
+}

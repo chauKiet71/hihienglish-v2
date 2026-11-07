@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:02,040
+What do you like doing most on weekends?
+
+2
+00:00:02,262 --> 00:00:04,520
+I like playing badminton with my friends.
+
+3
+00:00:04,736 --> 00:00:05,560
+Where do you play?
+
+4
+00:00:05,923 --> 00:00:07,720
+We play at the sports hall near school.
+
+5
+00:00:07,872 --> 00:00:09,080
+What day do you play?
+
+6
+00:00:09,397 --> 00:00:11,080
+We play on Saturday mornings.
+
+7
+00:00:11,390 --> 00:00:13,160
+I also like reading on Sundays.
+
+8
+00:00:13,494 --> 00:00:14,600
+Are you in the reading club?
+
+9
+00:00:14,805 --> 00:00:16,920
+Yes, I go to the club every Wednesday.
+
+10
+00:00:17,162 --> 00:00:18,520
+What does everyone do there?
+
+11
+00:00:18,837 --> 00:00:21,080
+We choose books and talk about the stories.
+
+12
+00:00:21,285 --> 00:00:22,840
+Are there many members in the club?
+
+13
+00:00:23,149 --> 00:00:25,640
+Yes, the club has ten members.
+
+14
+00:00:25,954 --> 00:00:27,000
+Would you like to join?
+
+15
+00:00:27,431 --> 00:00:30,040
+Yes, I like reading adventure stories.
+
+16
+00:00:30,352 --> 00:00:31,560
+When is the next meeting?
+
+17
+00:00:31,934 --> 00:00:33,800
+On Wednesday afternoon at four.
+
+18
+00:00:34,029 --> 00:00:35,320
+Can I bring my own book?
+
+19
+00:00:35,646 --> 00:00:37,560
+Yes, bring your favorite one.
+
+20
+00:00:37,824 --> 00:00:40,360
+This weekend, I'll tell you more about the club.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-03",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 3,
+  "title": "Nói đường đến trường",
+  "sentences": [
+    {
+      "id": "a1-17-03-01",
+      "vi": "Trường tôi ở gần nhà.",
+      "en": "My school is near my home.",
+      "explanation": "“Near” nghĩa là gần; “my home” chỉ nhà của tôi."
+    },
+    {
+      "id": "a1-17-03-02",
+      "vi": "Tôi đi bộ đến trường mỗi sáng.",
+      "en": "I walk to school every morning.",
+      "explanation": "“Walk to” là đi bộ đến; “every morning” chỉ thói quen."
+    },
+    {
+      "id": "a1-17-03-03",
+      "vi": "Tôi rời nhà lúc bảy giờ.",
+      "en": "I leave home at seven.",
+      "explanation": "“Leave home” nghĩa là rời nhà; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a1-17-03-04",
+      "vi": "Đầu tiên, tôi rẽ trái ở cổng.",
+      "en": "First, I turn left at the gate.",
+      "explanation": "“First” chỉ bước đầu; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a1-17-03-05",
+      "vi": "Tôi đi thẳng qua công viên.",
+      "en": "I go straight past the park.",
+      "explanation": "“Go straight” là đi thẳng; “past” là đi ngang qua."
+    },
+    {
+      "id": "a1-17-03-06",
+      "vi": "Trạm xe buýt ở bên phải tôi.",
+      "en": "The bus stop is on my right.",
+      "explanation": "“On my right” chỉ phía bên phải người đi."
+    },
+    {
+      "id": "a1-17-03-07",
+      "vi": "Tôi qua đường ở vạch sang đường.",
+      "en": "I cross at the crosswalk.",
+      "explanation": "“Cross at the crosswalk” là sang đường tại vạch dành cho người đi bộ."
+    },
+    {
+      "id": "a1-17-03-08",
+      "vi": "Tôi luôn nhìn hai bên trước khi qua.",
+      "en": "I always look both ways before crossing.",
+      "explanation": "“Before crossing” chỉ nhìn trước khi sang đường."
+    },
+    {
+      "id": "a1-17-03-09",
+      "vi": "Sau đó tôi rẽ phải ở hiệu sách.",
+      "en": "Then I turn right at the bookstore.",
+      "explanation": "“Then” chỉ bước kế tiếp; “turn right” là rẽ phải."
+    },
+    {
+      "id": "a1-17-03-10",
+      "vi": "Trường ở đối diện thư viện.",
+      "en": "The school is opposite the library.",
+      "explanation": "“Opposite” nghĩa là ở phía đối diện."
+    },
+    {
+      "id": "a1-17-03-11",
+      "vi": "Tôi đến trường trong mười phút.",
+      "en": "I get to school in ten minutes.",
+      "explanation": "“In ten minutes” chỉ thời gian cần để đi đến trường."
+    },
+    {
+      "id": "a1-17-03-12",
+      "vi": "Bạn đi đường nào đến trường?",
+      "en": "Which way do you go to school?",
+      "explanation": "“Which way” hỏi đường đi; “go to school” là đi học."
+    },
+    {
+      "id": "a1-17-03-13",
+      "vi": "Tôi đi theo đường lớn.",
+      "en": "I take the main road.",
+      "explanation": "“Take the main road” là đi theo đường chính."
+    },
+    {
+      "id": "a1-17-03-14",
+      "vi": "Tôi đi qua một tiệm bánh.",
+      "en": "I pass a bakery.",
+      "explanation": "“Pass” nghĩa là đi ngang qua; “a bakery” là tiệm bánh."
+    },
+    {
+      "id": "a1-17-03-15",
+      "vi": "Sau tiệm bánh là bưu điện.",
+      "en": "The post office is after the bakery.",
+      "explanation": "“After” chỉ thứ tự các nơi trên đường đi."
+    },
+    {
+      "id": "a1-17-03-16",
+      "vi": "Tôi rẽ trái ở bưu điện.",
+      "en": "I turn left at the post office.",
+      "explanation": "“At the post office” chỉ mốc rẽ."
+    },
+    {
+      "id": "a1-17-03-17",
+      "vi": "Trường nằm cuối con phố.",
+      "en": "The school is at the end of the street.",
+      "explanation": "“At the end of” là ở cuối; “street” là con phố."
+    },
+    {
+      "id": "a1-17-03-18",
+      "vi": "Hôm nay mẹ đưa tôi đến trường.",
+      "en": "Today my mother takes me to school.",
+      "explanation": "“Takes me to” là đưa tôi đến; “today” chỉ hôm nay."
+    },
+    {
+      "id": "a1-17-03-19",
+      "vi": "Chúng tôi đi xe đạp theo cùng con đường.",
+      "en": "We cycle along the same road.",
+      "explanation": "“Along” là dọc theo; “the same road” là cùng con đường."
+    },
+    {
+      "id": "a1-17-03-20",
+      "vi": "Tôi biết rõ đường đến trường.",
+      "en": "I know the way to school well.",
+      "explanation": "“The way to school” là đường đến trường; “well” là rõ."
+    }
+  ]
+}

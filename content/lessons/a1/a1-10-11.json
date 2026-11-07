@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-11",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên món ăn cơ bản và Gọi tên đồ uống",
+  "sentences": [
+    {
+      "id": "a1-10-11-01",
+      "vi": "Tôi nghe thấy từ “rice”.",
+      "en": "I hear the word “rice”.",
+      "explanation": "“The word” giới thiệu từ nghe được; “rice” là cơm hoặc gạo."
+    },
+    {
+      "id": "a1-10-11-02",
+      "vi": "Người nói muốn ăn cơm.",
+      "en": "The speaker wants to eat rice.",
+      "explanation": "“Wants to eat” đi với chủ ngữ số ít “the speaker”."
+    },
+    {
+      "id": "a1-10-11-03",
+      "vi": "Tôi nghe thấy từ “bread”.",
+      "en": "I hear the word “bread”.",
+      "explanation": "“Bread” là bánh mì, danh từ không đếm được."
+    },
+    {
+      "id": "a1-10-11-04",
+      "vi": "Người nói mua một ổ bánh mì.",
+      "en": "The speaker buys a loaf of bread.",
+      "explanation": "“A loaf of” chỉ một ổ bánh mì."
+    },
+    {
+      "id": "a1-10-11-05",
+      "vi": "Tôi nghe thấy từ “egg”.",
+      "en": "I hear the word “egg”.",
+      "explanation": "“Egg” là trứng; một quả trứng dùng “an egg”."
+    },
+    {
+      "id": "a1-10-11-06",
+      "vi": "Người nói ăn một quả trứng.",
+      "en": "The speaker eats an egg.",
+      "explanation": "“An” đứng trước “egg”; “eats” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-10-11-07",
+      "vi": "Tôi nghe thấy từ “soup”.",
+      "en": "I hear the word “soup”.",
+      "explanation": "“Soup” nghĩa là súp; khi nói chung không cần mạo từ."
+    },
+    {
+      "id": "a1-10-11-08",
+      "vi": "Món súp được nhắc đến là súp gà.",
+      "en": "The soup mentioned is chicken soup.",
+      "explanation": "“Mentioned” nghĩa là được nhắc đến; “chicken soup” là súp gà."
+    },
+    {
+      "id": "a1-10-11-09",
+      "vi": "Tôi nghe thấy từ “water”.",
+      "en": "I hear the word “water”.",
+      "explanation": "“Water” là nước và không đếm được."
+    },
+    {
+      "id": "a1-10-11-10",
+      "vi": "Người nói muốn một cốc nước.",
+      "en": "The speaker wants a glass of water.",
+      "explanation": "“A glass of” chỉ một cốc nước."
+    },
+    {
+      "id": "a1-10-11-11",
+      "vi": "Tôi nghe thấy từ “milk”.",
+      "en": "I hear the word “milk”.",
+      "explanation": "“Milk” nghĩa là sữa, danh từ không đếm được."
+    },
+    {
+      "id": "a1-10-11-12",
+      "vi": "Sữa trong câu này lạnh.",
+      "en": "The milk in this sentence is cold.",
+      "explanation": "“The milk” chỉ sữa trong câu cụ thể; “cold” là lạnh."
+    },
+    {
+      "id": "a1-10-11-13",
+      "vi": "Tôi nghe thấy cụm từ “orange juice”.",
+      "en": "I hear the phrase “orange juice”.",
+      "explanation": "“Phrase” là cụm từ; “orange juice” là nước cam."
+    },
+    {
+      "id": "a1-10-11-14",
+      "vi": "Người nói uống nước cam vào buổi sáng.",
+      "en": "The speaker drinks orange juice in the morning.",
+      "explanation": "“Drinks” đi với chủ ngữ số ít; “in the morning” chỉ thời gian."
+    },
+    {
+      "id": "a1-10-11-15",
+      "vi": "Tôi nghe thấy từ “tea”.",
+      "en": "I hear the word “tea”.",
+      "explanation": "“Tea” nghĩa là trà; khi nói chung không cần “a”."
+    },
+    {
+      "id": "a1-10-11-16",
+      "vi": "Trà của người nói còn nóng.",
+      "en": "The speaker's tea is still hot.",
+      "explanation": "“Speaker's” chỉ sở hữu; “still” nghĩa là vẫn còn."
+    },
+    {
+      "id": "a1-10-11-17",
+      "vi": "Tôi nghe thấy từ “coffee”.",
+      "en": "I hear the word “coffee”.",
+      "explanation": "“Coffee” là cà phê, không đếm được khi nói chung."
+    },
+    {
+      "id": "a1-10-11-18",
+      "vi": "Người nói không thích cà phê.",
+      "en": "The speaker doesn't like coffee.",
+      "explanation": "“Doesn't” đi với chủ ngữ số ít; động từ chính là “like”."
+    },
+    {
+      "id": "a1-10-11-19",
+      "vi": "Tôi nghe thấy hai món: cá và rau.",
+      "en": "I hear two foods: fish and vegetables.",
+      "explanation": "Dấu hai chấm giới thiệu hai món được nghe."
+    },
+    {
+      "id": "a1-10-11-20",
+      "vi": "Hãy chọn hình có cá và rau.",
+      "en": "Choose the picture with fish and vegetables.",
+      "explanation": "“With” chỉ các món xuất hiện trong hình; “choose” là chọn."
+    }
+  ]
+}

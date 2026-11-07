@@ -1,0 +1,126 @@
+[
+  {
+    "url": "http://localhost:5173/",
+    "mode": "snapshot",
+    "scores": [
+      {
+        "title": "Accessibility",
+        "score": 1
+      },
+      {
+        "title": "Best Practices",
+        "score": 1
+      },
+      {
+        "title": "SEO",
+        "score": 1
+      },
+      {
+        "title": "Agentic Browsing",
+        "score": 0.5
+      }
+    ],
+    "remainingFailures": [
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "llms-txt",
+        "title": "llms.txt does not follow recommendations"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:5173/",
+    "mode": "snapshot",
+    "scores": [
+      {
+        "title": "Accessibility",
+        "score": 1
+      },
+      {
+        "title": "Best Practices",
+        "score": 1
+      },
+      {
+        "title": "SEO",
+        "score": 1
+      },
+      {
+        "title": "Agentic Browsing",
+        "score": 0.5
+      }
+    ],
+    "remainingFailures": [
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "llms-txt",
+        "title": "llms.txt does not follow recommendations"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:5173/",
+    "mode": "snapshot",
+    "scores": [
+      {
+        "title": "Accessibility",
+        "score": 1
+      },
+      {
+        "title": "Best Practices",
+        "score": 1
+      },
+      {
+        "title": "SEO",
+        "score": 1
+      },
+      {
+        "title": "Agentic Browsing",
+        "score": 0.5
+      }
+    ],
+    "remainingFailures": [
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "llms-txt",
+        "title": "llms.txt does not follow recommendations"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:5173/",
+    "mode": "snapshot",
+    "scores": [
+      {
+        "title": "Accessibility",
+        "score": 1
+      },
+      {
+        "title": "Best Practices",
+        "score": 1
+      },
+      {
+        "title": "SEO",
+        "score": 1
+      },
+      {
+        "title": "Agentic Browsing",
+        "score": 0.5
+      }
+    ],
+    "remainingFailures": [
+      {
+        "id": "llms-txt",
+        "title": "llms.txt does not follow recommendations"
+      }
+    ]
+  }
+]

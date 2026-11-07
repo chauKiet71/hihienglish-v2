@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-12",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Kể việc đã làm buổi sáng và Kể việc đã làm buổi chiều",
+  "sentences": [
+    {
+      "id": "a2-01-12-01",
+      "vi": "Hãy đọc câu chuyện về một ngày của Nam.",
+      "en": "Read the story about Nam's day.",
+      "explanation": "“About” chỉ chủ đề câu chuyện; “Nam's” chỉ sở hữu."
+    },
+    {
+      "id": "a2-01-12-02",
+      "vi": "Sáng qua Nam dậy lúc sáu giờ rưỡi.",
+      "en": "Yesterday morning, Nam got up at half past six.",
+      "explanation": "“Got up” là đã dậy; “half past six” là sáu giờ rưỡi."
+    },
+    {
+      "id": "a2-01-12-03",
+      "vi": "Cậu ấy ăn sáng trước khi đến trường.",
+      "en": "He had breakfast before going to school.",
+      "explanation": "“Before going” chỉ việc ăn diễn ra trước khi đi học."
+    },
+    {
+      "id": "a2-01-12-04",
+      "vi": "Nam mang theo một quyển sách mới.",
+      "en": "Nam took a new book with him.",
+      "explanation": "“Took ... with him” là mang theo bên mình."
+    },
+    {
+      "id": "a2-01-12-05",
+      "vi": "Trên xe buýt, cậu ấy đọc được mười trang.",
+      "en": "On the bus, he read ten pages.",
+      "explanation": "“Read” ở quá khứ viết giống hiện tại; “on the bus” là trên xe."
+    },
+    {
+      "id": "a2-01-12-06",
+      "vi": "Nam gặp cô giáo ở cổng trường.",
+      "en": "Nam met his teacher at the school gate.",
+      "explanation": "“Met” là quá khứ của “meet”; “at” chỉ địa điểm."
+    },
+    {
+      "id": "a2-01-12-07",
+      "vi": "Cô giáo hỏi cậu ấy có thích sách không.",
+      "en": "His teacher asked if he liked the book.",
+      "explanation": "“Asked if” thuật lại câu hỏi có hoặc không."
+    },
+    {
+      "id": "a2-01-12-08",
+      "vi": "Nam nói câu chuyện rất thú vị.",
+      "en": "Nam said the story was very interesting.",
+      "explanation": "“Said” là đã nói; “interesting” mô tả câu chuyện."
+    },
+    {
+      "id": "a2-01-12-09",
+      "vi": "Tiết học đầu tiên bắt đầu lúc tám giờ.",
+      "en": "The first class began at eight.",
+      "explanation": "“Began” là quá khứ của “begin”; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a2-01-12-10",
+      "vi": "Nam học khoa học vào buổi sáng.",
+      "en": "Nam studied science in the morning.",
+      "explanation": "“Studied” kể môn đã học; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a2-01-12-11",
+      "vi": "Buổi trưa, cậu ấy ăn cơm với bạn.",
+      "en": "At noon, he had lunch with his friends.",
+      "explanation": "“At noon” là buổi trưa; “with” chỉ người cùng ăn."
+    },
+    {
+      "id": "a2-01-12-12",
+      "vi": "Buổi chiều, lớp của Nam trồng cây trong sân.",
+      "en": "In the afternoon, Nam's class planted trees in the yard.",
+      "explanation": "“Planted” là đã trồng; “in the yard” chỉ vị trí."
+    },
+    {
+      "id": "a2-01-12-13",
+      "vi": "Nam đào một hố nhỏ cho cây.",
+      "en": "Nam dug a small hole for a tree.",
+      "explanation": "“Dug” là quá khứ của “dig”; “for” nêu mục đích."
+    },
+    {
+      "id": "a2-01-12-14",
+      "vi": "Bạn của cậu ấy tưới cây sau khi trồng.",
+      "en": "His friend watered the tree after planting it.",
+      "explanation": "“After planting it” là sau khi trồng cây."
+    },
+    {
+      "id": "a2-01-12-15",
+      "vi": "Trời nắng nhưng không quá nóng.",
+      "en": "It was sunny but not too hot.",
+      "explanation": "“But” nối hai ý; “not too hot” là không quá nóng."
+    },
+    {
+      "id": "a2-01-12-16",
+      "vi": "Nam rửa tay trước khi trở lại lớp.",
+      "en": "Nam washed his hands before going back to class.",
+      "explanation": "“Before going back” là trước khi quay lại lớp."
+    },
+    {
+      "id": "a2-01-12-17",
+      "vi": "Sau giờ học, cậu ấy đến thư viện.",
+      "en": "After school, he went to the library.",
+      "explanation": "“Went” là quá khứ của “go”; “after school” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-12-18",
+      "vi": "Cậu ấy mượn thêm một cuốn sách về cây.",
+      "en": "He borrowed another book about trees.",
+      "explanation": "“Another” là thêm một cuốn khác; “about trees” chỉ nội dung."
+    },
+    {
+      "id": "a2-01-12-19",
+      "vi": "Nam về đến nhà lúc năm giờ.",
+      "en": "Nam got home at five.",
+      "explanation": "“Got home” là về tới nhà; “at five” chỉ giờ."
+    },
+    {
+      "id": "a2-01-12-20",
+      "vi": "Cậu ấy kể cho mẹ nghe về cái cây mình trồng.",
+      "en": "He told his mother about the tree he planted.",
+      "explanation": "“Told ... about” là kể cho ai về việc gì."
+    }
+  ]
+}

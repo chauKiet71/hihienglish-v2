@@ -1,0 +1,88 @@
+1
+00:00:00,085 --> 00:00:01,080
+This is Ms.
+
+2
+00:00:01,306 --> 00:00:02,600
+Hoa, my neighbor.
+
+3
+00:00:02,899 --> 00:00:03,880
+What does she do?
+
+4
+00:00:04,122 --> 00:00:05,400
+She's a veterinarian.
+
+5
+00:00:05,592 --> 00:00:07,400
+She works at a clinic near our home.
+
+6
+00:00:07,649 --> 00:00:09,480
+She takes care of dogs and cats.
+
+7
+00:00:09,744 --> 00:00:10,600
+Do you like her job?
+
+8
+00:00:11,027 --> 00:00:12,760
+Yes, I love animals.
+
+9
+00:00:13,125 --> 00:00:15,000
+I want to be a veterinarian one day.
+
+10
+00:00:15,264 --> 00:00:16,440
+And who is that person?
+
+11
+00:00:16,681 --> 00:00:17,560
+That's Mr.
+
+12
+00:00:17,763 --> 00:00:19,480
+Minh, my father's friend.
+
+13
+00:00:19,733 --> 00:00:20,920
+He's a firefighter.
+
+14
+00:00:21,154 --> 00:00:22,760
+He works at a fire station.
+
+15
+00:00:23,000 --> 00:00:24,920
+He wears protective clothing at work.
+
+16
+00:00:25,026 --> 00:00:26,680
+He helps people when there's a fire.
+
+17
+00:00:26,975 --> 00:00:28,360
+Do you want to be a firefighter?
+
+18
+00:00:28,632 --> 00:00:30,440
+No, I want to be a teacher.
+
+19
+00:00:30,681 --> 00:00:32,119
+Why do you want to be a teacher?
+
+20
+00:00:32,412 --> 00:00:34,280
+Because I like helping children learn.
+
+21
+00:00:34,467 --> 00:00:36,280
+I'll study hard to reach my dream.
+
+22
+00:00:36,564 --> 00:00:37,880
+We both want to help people.
+

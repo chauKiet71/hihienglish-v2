@@ -1,0 +1,96 @@
+1
+00:00:00,091 --> 00:00:01,240
+This is my teacher.
+
+2
+00:00:01,511 --> 00:00:03,080
+Her name is Ms.
+
+3
+00:00:03,348 --> 00:00:03,960
+Lan.
+
+4
+00:00:04,247 --> 00:00:04,920
+Ms.
+
+5
+00:00:05,133 --> 00:00:06,520
+Lan teaches English.
+
+6
+00:00:06,698 --> 00:00:07,960
+She is very kind.
+
+7
+00:00:08,171 --> 00:00:09,880
+She speaks slowly in class.
+
+8
+00:00:10,075 --> 00:00:11,640
+We understand her lessons.
+
+9
+00:00:11,837 --> 00:00:13,320
+My math teacher is Mr.
+
+10
+00:00:13,325 --> 00:00:13,720
+Minh.
+
+11
+00:00:14,015 --> 00:00:15,640
+He likes asking questions.
+
+12
+00:00:15,833 --> 00:00:16,920
+He writes on the board.
+
+13
+00:00:17,141 --> 00:00:18,520
+We answer his questions.
+
+14
+00:00:18,795 --> 00:00:20,520
+Our art teacher draws very well.
+
+15
+00:00:20,705 --> 00:00:21,960
+She shows us pictures.
+
+16
+00:00:22,174 --> 00:00:23,720
+My PE teacher is cheerful.
+
+17
+00:00:23,997 --> 00:00:25,720
+He teaches us to play ball games.
+
+18
+00:00:25,895 --> 00:00:27,240
+Who is your homeroom teacher?
+
+19
+00:00:27,400 --> 00:00:29,080
+My homeroom teacher is Ms.
+
+20
+00:00:29,285 --> 00:00:29,800
+Huong.
+
+21
+00:00:30,003 --> 00:00:31,480
+She teaches class 5A.
+
+22
+00:00:31,672 --> 00:00:33,000
+She helps us when we need it.
+
+23
+00:00:33,272 --> 00:00:35,000
+I greet my teachers every morning.
+
+24
+00:00:35,214 --> 00:00:36,680
+I like my teachers very much.
+

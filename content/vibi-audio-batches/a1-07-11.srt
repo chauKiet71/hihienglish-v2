@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,400
+I hear the word “red”.
+
+2
+00:00:01,705 --> 00:00:02,680
+Choose red.
+
+3
+00:00:02,978 --> 00:00:04,520
+The speaker mentioned blue.
+
+4
+00:00:04,906 --> 00:00:06,280
+I choose the blue pen.
+
+5
+00:00:06,750 --> 00:00:08,520
+Is that color green or blue?
+
+6
+00:00:08,851 --> 00:00:10,120
+That color is green.
+
+7
+00:00:10,490 --> 00:00:11,800
+I hear the word “light”.
+
+8
+00:00:12,177 --> 00:00:13,640
+The speaker wants light pink.
+
+9
+00:00:13,952 --> 00:00:15,320
+I hear the word “dark”.
+
+10
+00:00:15,713 --> 00:00:17,240
+The speaker wants dark blue.
+
+11
+00:00:17,588 --> 00:00:19,000
+Are those two colors the same?
+
+12
+00:00:19,398 --> 00:00:21,640
+No, the second color is darker.
+
+13
+00:00:22,068 --> 00:00:23,800
+I heard “white”, not “yellow”.
+
+14
+00:00:24,154 --> 00:00:25,880
+Please say the last color again.
+
+15
+00:00:26,243 --> 00:00:27,640
+The last color is purple.
+
+16
+00:00:27,827 --> 00:00:29,080
+Look at the two shirts.
+
+17
+00:00:29,256 --> 00:00:31,160
+The shirt on the left is lighter.
+
+18
+00:00:31,368 --> 00:00:33,160
+The shirt on the right is darker.
+
+19
+00:00:33,384 --> 00:00:35,320
+I choose the light yellow circle.
+
+20
+00:00:35,609 --> 00:00:37,080
+I heard the correct color.
+

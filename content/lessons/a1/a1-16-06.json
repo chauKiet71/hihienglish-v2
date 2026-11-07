@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-06",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 6,
+  "title": "Nói mùa yêu thích",
+  "sentences": [
+    {
+      "id": "a1-16-06-01",
+      "vi": "Bạn thích mùa nào nhất?",
+      "en": "Which season do you like best?",
+      "explanation": "“Which season” hỏi chọn một mùa; “best” nhấn mạnh thích nhất."
+    },
+    {
+      "id": "a1-16-06-02",
+      "vi": "Tôi thích mùa xuân nhất.",
+      "en": "I like spring best.",
+      "explanation": "“Best” đứng sau mùa để chỉ thích nhất."
+    },
+    {
+      "id": "a1-16-06-03",
+      "vi": "Vì sao bạn thích mùa xuân?",
+      "en": "Why do you like spring?",
+      "explanation": "“Why” hỏi lý do; “spring” là mùa xuân."
+    },
+    {
+      "id": "a1-16-06-04",
+      "vi": "Vì hoa nở vào mùa xuân.",
+      "en": "Because flowers bloom in spring.",
+      "explanation": "“Because” nêu lý do; “in spring” chỉ mùa."
+    },
+    {
+      "id": "a1-16-06-05",
+      "vi": "Mùa hè là mùa yêu thích của em trai tôi.",
+      "en": "Summer is my younger brother's favorite season.",
+      "explanation": "“Brother's” chỉ sở hữu; “favorite season” là mùa yêu thích."
+    },
+    {
+      "id": "a1-16-06-06",
+      "vi": "Em ấy thích bơi khi trời nóng.",
+      "en": "He likes swimming when it's hot.",
+      "explanation": "“When” chỉ lúc trời nóng; “likes swimming” là thích bơi."
+    },
+    {
+      "id": "a1-16-06-07",
+      "vi": "Chị tôi thích mùa thu.",
+      "en": "My older sister likes autumn.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “autumn” là mùa thu."
+    },
+    {
+      "id": "a1-16-06-08",
+      "vi": "Chị thích không khí mát mẻ.",
+      "en": "She likes the cool air.",
+      "explanation": "“Cool air” là không khí mát; “the” chỉ không khí trong mùa vừa nói."
+    },
+    {
+      "id": "a1-16-06-09",
+      "vi": "Bố tôi thích mùa đông.",
+      "en": "My father likes winter.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “winter” là mùa đông."
+    },
+    {
+      "id": "a1-16-06-10",
+      "vi": "Bố thích uống trà nóng khi trời lạnh.",
+      "en": "He likes drinking hot tea when it's cold.",
+      "explanation": "“When” chỉ lúc trời lạnh; “hot tea” là trà nóng."
+    },
+    {
+      "id": "a1-16-06-11",
+      "vi": "Mẹ tôi thích mùa xuân và mùa thu.",
+      "en": "My mother likes spring and autumn.",
+      "explanation": "“And” nối hai mùa mẹ thích."
+    },
+    {
+      "id": "a1-16-06-12",
+      "vi": "Mẹ không thích ngày quá nóng.",
+      "en": "She doesn't like very hot days.",
+      "explanation": "Sau “doesn't” dùng động từ nguyên mẫu “like”."
+    },
+    {
+      "id": "a1-16-06-13",
+      "vi": "Tôi thích nhìn cây xanh vào mùa xuân.",
+      "en": "I like seeing green trees in spring.",
+      "explanation": "“Like seeing” nói sở thích ngắm; “in spring” chỉ mùa."
+    },
+    {
+      "id": "a1-16-06-14",
+      "vi": "Tôi thích ăn kem vào mùa hè.",
+      "en": "I like eating ice cream in summer.",
+      "explanation": "“In summer” chỉ mùa; “ice cream” là kem."
+    },
+    {
+      "id": "a1-16-06-15",
+      "vi": "Mùa thu tôi thích đi bộ trong công viên.",
+      "en": "In autumn, I like walking in the park.",
+      "explanation": "“In autumn” chỉ mùa; “like walking” là thích đi bộ."
+    },
+    {
+      "id": "a1-16-06-16",
+      "vi": "Mùa đông tôi thích ở nhà đọc sách.",
+      "en": "In winter, I like reading at home.",
+      "explanation": "“At home” là ở nhà; “in winter” chỉ mùa."
+    },
+    {
+      "id": "a1-16-06-17",
+      "vi": "Ở nơi tôi sống, mùa hè thường có mưa.",
+      "en": "Where I live, it often rains in summer.",
+      "explanation": "“Where I live” giới hạn địa điểm; “often” chỉ thường xảy ra."
+    },
+    {
+      "id": "a1-16-06-18",
+      "vi": "Tôi vẫn thích mùa hè vì được nghỉ học.",
+      "en": "I still like summer because I have a school break.",
+      "explanation": "“Because” nêu lý do; “still” là vẫn."
+    },
+    {
+      "id": "a1-16-06-19",
+      "vi": "Mỗi người có một mùa yêu thích khác nhau.",
+      "en": "Everyone has a different favorite season.",
+      "explanation": "“Everyone” dùng như số ít nên đi với “has”."
+    },
+    {
+      "id": "a1-16-06-20",
+      "vi": "Mùa nào cũng có điều thú vị.",
+      "en": "Every season has something interesting.",
+      "explanation": "“Every season” số ít đi với “has”; “something interesting” là điều thú vị."
+    }
+  ]
+}

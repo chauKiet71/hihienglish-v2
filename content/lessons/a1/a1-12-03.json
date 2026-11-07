@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-03",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 3,
+  "title": "Nói lớp đang học",
+  "sentences": [
+    {
+      "id": "a1-12-03-01",
+      "vi": "Bạn đang học lớp mấy?",
+      "en": "What grade are you in?",
+      "explanation": "“What grade” hỏi khối lớp; “are you in” là đang học ở."
+    },
+    {
+      "id": "a1-12-03-02",
+      "vi": "Tôi đang học lớp Năm.",
+      "en": "I'm in fifth grade.",
+      "explanation": "“In fifth grade” diễn tả đang học khối lớp Năm."
+    },
+    {
+      "id": "a1-12-03-03",
+      "vi": "Bạn học lớp nào trong khối Năm?",
+      "en": "Which fifth-grade class are you in?",
+      "explanation": "“Which ... class” hỏi lớp cụ thể trong cùng một khối."
+    },
+    {
+      "id": "a1-12-03-04",
+      "vi": "Tôi học lớp 5A.",
+      "en": "I'm in class 5A.",
+      "explanation": "“In class 5A” nêu tên lớp cụ thể."
+    },
+    {
+      "id": "a1-12-03-05",
+      "vi": "Em gái tôi học lớp Ba.",
+      "en": "My younger sister is in third grade.",
+      "explanation": "“Third grade” là lớp Ba; chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-12-03-06",
+      "vi": "Anh trai tôi học lớp Bảy.",
+      "en": "My older brother is in seventh grade.",
+      "explanation": "“Seventh grade” là lớp Bảy."
+    },
+    {
+      "id": "a1-12-03-07",
+      "vi": "Chúng tôi học cùng lớp.",
+      "en": "We're in the same class.",
+      "explanation": "“The same class” nghĩa là cùng một lớp."
+    },
+    {
+      "id": "a1-12-03-08",
+      "vi": "Bạn tôi học lớp 5B.",
+      "en": "My friend is in class 5B.",
+      "explanation": "“In class 5B” chỉ lớp của bạn tôi."
+    },
+    {
+      "id": "a1-12-03-09",
+      "vi": "Lớp tôi có hai mươi học sinh.",
+      "en": "My class has twenty students.",
+      "explanation": "“Has” đi với “my class” số ít; “students” là số nhiều."
+    },
+    {
+      "id": "a1-12-03-10",
+      "vi": "Lớp học của tôi ở tầng hai.",
+      "en": "My classroom is on the second floor.",
+      "explanation": "“On the second floor” chỉ tầng hai của tòa nhà."
+    },
+    {
+      "id": "a1-12-03-11",
+      "vi": "Lớp học của chúng tôi khá rộng.",
+      "en": "Our classroom is quite large.",
+      "explanation": "“Our” chỉ sở hữu chung; “quite” là khá."
+    },
+    {
+      "id": "a1-12-03-12",
+      "vi": "Thầy Minh dạy lớp tôi.",
+      "en": "Mr. Minh teaches my class.",
+      "explanation": "“Teaches” đi với chủ ngữ số ít; “my class” là lớp tôi."
+    },
+    {
+      "id": "a1-12-03-13",
+      "vi": "Bạn có học cùng lớp với Lan không?",
+      "en": "Are you in the same class as Lan?",
+      "explanation": "“The same ... as” nghĩa là cùng lớp với Lan."
+    },
+    {
+      "id": "a1-12-03-14",
+      "vi": "Có, Lan ngồi cạnh tôi.",
+      "en": "Yes, Lan sits next to me.",
+      "explanation": "“Sits” đi với Lan số ít; “next to” là bên cạnh."
+    },
+    {
+      "id": "a1-12-03-15",
+      "vi": "Không, Lan học lớp khác.",
+      "en": "No, Lan is in a different class.",
+      "explanation": "“A different class” là một lớp khác."
+    },
+    {
+      "id": "a1-12-03-16",
+      "vi": "Lớp 5A ở đâu?",
+      "en": "Where is class 5A?",
+      "explanation": "“Where” hỏi vị trí của lớp 5A."
+    },
+    {
+      "id": "a1-12-03-17",
+      "vi": "Lớp 5A ở cuối hành lang.",
+      "en": "Class 5A is at the end of the hallway.",
+      "explanation": "“At the end of” nghĩa là ở cuối; “hallway” là hành lang."
+    },
+    {
+      "id": "a1-12-03-18",
+      "vi": "Ngày mai lớp tôi có tiết Mĩ thuật.",
+      "en": "My class has art tomorrow.",
+      "explanation": "“Has art” nói lớp có môn Mĩ thuật; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-12-03-19",
+      "vi": "Tôi thích học cùng các bạn trong lớp.",
+      "en": "I like learning with my classmates.",
+      "explanation": "“Classmates” là bạn cùng lớp; “like learning” nêu sở thích."
+    },
+    {
+      "id": "a1-12-03-20",
+      "vi": "Năm tới tôi sẽ lên lớp Sáu.",
+      "en": "Next year, I'll be in sixth grade.",
+      "explanation": "“I'll be” nói tình trạng trong tương lai; “sixth grade” là lớp Sáu."
+    }
+  ]
+}

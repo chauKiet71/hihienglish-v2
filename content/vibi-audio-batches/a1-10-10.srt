@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:01,560
+I eat three meals a day.
+
+2
+00:00:01,821 --> 00:00:04,360
+For breakfast, I have bread and eggs.
+
+3
+00:00:04,544 --> 00:00:05,880
+I drink a glass of milk.
+
+4
+00:00:06,078 --> 00:00:07,400
+Sometimes I eat a banana.
+
+5
+00:00:07,607 --> 00:00:09,720
+For lunch, I usually have rice.
+
+6
+00:00:09,861 --> 00:00:11,960
+I have rice with chicken and vegetables.
+
+7
+00:00:12,211 --> 00:00:13,480
+I drink water with lunch.
+
+8
+00:00:13,684 --> 00:00:15,560
+In the afternoon, I eat an apple.
+
+9
+00:00:15,834 --> 00:00:16,600
+That's my snack.
+
+10
+00:00:16,747 --> 00:00:18,680
+For dinner, my family eats together.
+
+11
+00:00:18,886 --> 00:00:20,600
+We usually have fish or chicken.
+
+12
+00:00:20,795 --> 00:00:22,600
+My mother makes a small pot of soup.
+
+13
+00:00:22,781 --> 00:00:24,280
+I eat vegetables every day.
+
+14
+00:00:24,481 --> 00:00:26,200
+I don't drink coffee in the evening.
+
+15
+00:00:26,517 --> 00:00:27,960
+I drink tea after dinner.
+
+16
+00:00:28,307 --> 00:00:30,440
+On Saturdays, we have noodles.
+
+17
+00:00:30,700 --> 00:00:32,280
+I like noodles with eggs.
+
+18
+00:00:32,530 --> 00:00:35,240
+On Sundays, my father makes pancakes.
+
+19
+00:00:35,441 --> 00:00:37,080
+We eat pancakes with fruit.
+
+20
+00:00:37,447 --> 00:00:39,400
+My daily menu is quite simple.
+

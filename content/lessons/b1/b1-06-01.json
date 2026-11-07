@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-01",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 1,
+  "title": "Mô tả nhịp sống đô thị",
+  "sentences": [
+    {"id":"b1-06-01-01","vi":"Tôi sống trong một khu phố đông người ở thành phố.","en":"I live in a busy neighbourhood in the city.","explanation":"‘Live in’ nói nơi ở; ‘busy neighbourhood’ mô tả khu phố nhộn nhịp."},
+    {"id":"b1-06-01-02","vi":"Buổi sáng, đường phố bắt đầu đông từ trước bảy giờ.","en":"In the morning, the streets become crowded before seven.","explanation":"‘Become crowded’ diễn tả đường dần đông; ‘before seven’ nêu thời điểm."},
+    {"id":"b1-06-01-03","vi":"Nhiều người đi làm bằng xe buýt, xe máy hoặc tàu điện.","en":"Many people go to work by bus, motorbike, or train.","explanation":"Giới từ ‘by’ đi với phương tiện giao thông; ba lựa chọn được liệt kê."},
+    {"id":"b1-06-01-04","vi":"Tôi thường ra khỏi nhà sớm để tránh giờ cao điểm.","en":"I usually leave home early to avoid rush hour.","explanation":"‘Usually’ nêu thói quen; ‘to avoid’ nêu mục đích ra khỏi nhà sớm."},
+    {"id":"b1-06-01-05","vi":"Nếu xe buýt đến muộn, lịch làm việc của tôi có thể bị ảnh hưởng.","en":"If the bus is late, my work schedule can be affected.","explanation":"‘If’ nêu tình huống; ‘can be affected’ là bị động chỉ khả năng bị ảnh hưởng."},
+    {"id":"b1-06-01-06","vi":"Trên đường đi, tôi thấy các cửa hàng mở cửa vào những giờ khác nhau.","en":"On my way to work, I see shops opening at different times.","explanation":"‘On my way to work’ đặt bối cảnh; ‘opening’ mô tả các cửa hàng khi người kể nhìn thấy."},
+    {"id":"b1-06-01-07","vi":"Quán cà phê gần ga thường đã có khách trước khi tôi tới.","en":"The café near the station usually has customers before I arrive.","explanation":"‘Usually’ chỉ việc thường xảy ra; ‘before I arrive’ nêu thời điểm so sánh."},
+    {"id":"b1-06-01-08","vi":"Trong ngày, tôi có thể giải quyết nhiều việc trong cùng một khu vực.","en":"During the day, I can do several errands in the same area.","explanation":"‘Can’ nêu khả năng; ‘errands’ là những việc cần đi làm như mua sắm, gửi đồ."},
+    {"id":"b1-06-01-09","vi":"Bưu điện, hiệu thuốc và siêu thị đều cách văn phòng không xa.","en":"The post office, pharmacy, and supermarket are all close to my office.","explanation":"‘Are all close to’ nói khoảng cách gần; ba địa điểm cùng làm chủ ngữ."},
+    {"id":"b1-06-01-10","vi":"Sự tiện lợi ấy giúp tôi tiết kiệm thời gian đi lại.","en":"That convenience helps me save travel time.","explanation":"‘That convenience’ nhắc lại ý trước; ‘helps me save’ nói lợi ích."},
+    {"id":"b1-06-01-11","vi":"Tuy nhiên, tiếng xe cộ khiến tôi khó thư giãn trong giờ nghỉ trưa.","en":"However, traffic noise makes it hard for me to relax during lunch.","explanation":"‘However’ chuyển sang bất tiện; ‘makes it hard for me to’ nêu tác động."},
+    {"id":"b1-06-01-12","vi":"Khi cần yên tĩnh, tôi đi bộ đến một công viên nhỏ.","en":"When I need some quiet, I walk to a small park.","explanation":"‘When’ nêu tình huống; ‘some quiet’ là khoảng yên tĩnh."},
+    {"id":"b1-06-01-13","vi":"Chiều tối, các con đường lại đông khi mọi người trở về nhà.","en":"In the early evening, the roads get busy again as people head home.","explanation":"‘Again’ nói sự đông đúc lặp lại; ‘as’ nối với lúc mọi người về nhà."},
+    {"id":"b1-06-01-14","vi":"Tôi đôi khi mua bữa tối trên đường về vì không muốn nấu quá muộn.","en":"I sometimes buy dinner on the way home because I do not want to cook too late.","explanation":"‘Sometimes’ chỉ tần suất; ‘because’ nêu lý do mua bữa tối."},
+    {"id":"b1-06-01-15","vi":"Các hàng ăn gần nhà thường mở đến sau chín giờ.","en":"The food stalls near my home often stay open past nine.","explanation":"‘Stay open’ là tiếp tục mở cửa; ‘past nine’ nghĩa là sau chín giờ."},
+    {"id":"b1-06-01-16","vi":"Tôi thích việc có nhiều lựa chọn khi làm về muộn.","en":"I like having several options when I get home from work late.","explanation":"Sau ‘like’ có thể dùng động từ thêm ‘-ing’; ‘when’ nêu tình huống."},
+    {"id":"b1-06-01-17","vi":"Dù thành phố bận rộn, hàng xóm tôi vẫn dành thời gian chào nhau.","en":"Although the city is busy, my neighbours still make time to greet one another.","explanation":"‘Although’ nhượng bộ; ‘make time to’ nghĩa là dành thời gian làm gì."},
+    {"id":"b1-06-01-18","vi":"Cuối tuần, khu phố chậm lại đôi chút vào buổi sáng.","en":"At weekends, the neighbourhood slows down a little in the morning.","explanation":"‘At weekends’ nói thời gian lặp; ‘slows down’ nghĩa là bớt vội vã."},
+    {"id":"b1-06-01-19","vi":"Tôi tận dụng lúc đó để đi chợ và gặp bạn bè.","en":"I use that time to shop at the market and meet friends.","explanation":"‘That time’ chỉ buổi sáng cuối tuần; ‘to shop ... and meet’ nêu hai mục đích."},
+    {"id":"b1-06-01-20","vi":"Nhịp sống đô thị của tôi nhanh, nhưng vẫn có những khoảng dừng dễ chịu.","en":"My city life moves quickly, but it still has pleasant moments of calm.","explanation":"‘But’ cân bằng nhịp nhanh với lúc yên tĩnh; ‘moments of calm’ là những khoảng dừng."}
+  ]
+}

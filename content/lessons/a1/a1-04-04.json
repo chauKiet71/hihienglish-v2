@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-04",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 4,
+  "title": "Hỏi số người trong gia đình",
+  "sentences": [
+    {
+      "id": "a1-04-04-01",
+      "vi": "Gia đình bạn có bao nhiêu người?",
+      "en": "How many people are in your family?",
+      "explanation": "“How many” hỏi số lượng; “people” là danh từ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-04-04-02",
+      "vi": "Gia đình tôi có bốn người.",
+      "en": "There are four people in my family.",
+      "explanation": "“There are” giới thiệu số lượng người; “people” là số nhiều."
+    },
+    {
+      "id": "a1-04-04-03",
+      "vi": "Bạn sống cùng mấy người?",
+      "en": "How many people do you live with?",
+      "explanation": "“How many people” hỏi số người; câu hỏi với “you” dùng trợ động từ “do”."
+    },
+    {
+      "id": "a1-04-04-04",
+      "vi": "Tôi sống cùng ba người.",
+      "en": "I live with three people.",
+      "explanation": "“Live with” nghĩa là sống cùng; “people” dùng sau số lớn hơn một."
+    },
+    {
+      "id": "a1-04-04-05",
+      "vi": "Bạn có mấy anh chị em?",
+      "en": "How many brothers and sisters do you have?",
+      "explanation": "“How many” đứng trước danh từ số nhiều; “do” tạo câu hỏi."
+    },
+    {
+      "id": "a1-04-04-06",
+      "vi": "Tôi có hai anh chị em.",
+      "en": "I have two siblings.",
+      "explanation": "“Siblings” là từ chung cho anh chị em; sau “two” dùng số nhiều."
+    },
+    {
+      "id": "a1-04-04-07",
+      "vi": "Nhà bạn có bao nhiêu trẻ em?",
+      "en": "How many children are in your family?",
+      "explanation": "“Children” là dạng số nhiều bất quy tắc của “child”."
+    },
+    {
+      "id": "a1-04-04-08",
+      "vi": "Gia đình tôi có hai trẻ em.",
+      "en": "There are two children in my family.",
+      "explanation": "“There are” đi với “two children” số nhiều."
+    },
+    {
+      "id": "a1-04-04-09",
+      "vi": "Bạn có bao nhiêu anh trai?",
+      "en": "How many older brothers do you have?",
+      "explanation": "“Older brothers” là anh trai ở dạng số nhiều trong câu hỏi số lượng."
+    },
+    {
+      "id": "a1-04-04-10",
+      "vi": "Tôi có một anh trai.",
+      "en": "I have one older brother.",
+      "explanation": "Sau “one”, danh từ “brother” dùng số ít."
+    },
+    {
+      "id": "a1-04-04-11",
+      "vi": "Bạn có bao nhiêu em gái?",
+      "en": "How many younger sisters do you have?",
+      "explanation": "“How many” hỏi số lượng em gái; “sisters” dùng số nhiều trong câu hỏi."
+    },
+    {
+      "id": "a1-04-04-12",
+      "vi": "Tôi không có em gái nào.",
+      "en": "I don't have any younger sisters.",
+      "explanation": "“Don't have any” diễn tả không có; “sisters” dùng số nhiều."
+    },
+    {
+      "id": "a1-04-04-13",
+      "vi": "Gia đình bạn có đông không?",
+      "en": "Is your family big?",
+      "explanation": "“Your family” được xem là một nhóm nên câu hỏi với “be” dùng “is”."
+    },
+    {
+      "id": "a1-04-04-14",
+      "vi": "Gia đình tôi khá đông.",
+      "en": "My family is quite big.",
+      "explanation": "“Quite” đứng trước tính từ “big” để chỉ mức độ khá."
+    },
+    {
+      "id": "a1-04-04-15",
+      "vi": "Gia đình tôi nhỏ thôi.",
+      "en": "My family is small.",
+      "explanation": "“My family” là chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-04-04-16",
+      "vi": "Trong ảnh có bao nhiêu người?",
+      "en": "How many people are in the photo?",
+      "explanation": "“In the photo” chỉ người xuất hiện trong ảnh; “people” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-04-04-17",
+      "vi": "Trong ảnh có năm người.",
+      "en": "There are five people in the photo.",
+      "explanation": "“There are” đi với số lượng nhiều hơn một."
+    },
+    {
+      "id": "a1-04-04-18",
+      "vi": "Có ba người lớn và hai trẻ em.",
+      "en": "There are three adults and two children.",
+      "explanation": "“Adults” và “children” đều là danh từ số nhiều."
+    },
+    {
+      "id": "a1-04-04-19",
+      "vi": "Bạn đã đếm cả ông bà chưa?",
+      "en": "Did you count your grandparents too?",
+      "explanation": "“Did” tạo câu hỏi về việc vừa đếm; sau “did” dùng “count”."
+    },
+    {
+      "id": "a1-04-04-20",
+      "vi": "Có, tôi đã đếm tất cả mọi người.",
+      "en": "Yes, I counted everyone.",
+      "explanation": "“Counted” là quá khứ của “count”; “everyone” nghĩa là tất cả mọi người."
+    }
+  ]
+}

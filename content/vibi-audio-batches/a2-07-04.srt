@@ -1,0 +1,80 @@
+1
+00:00:00,082 --> 00:00:02,440
+Hello, I'd like to buy two bus tickets.
+
+2
+00:00:02,705 --> 00:00:04,200
+Which stop are you going to?
+
+3
+00:00:04,502 --> 00:00:06,440
+We want to get off at the City Museum stop.
+
+4
+00:00:06,675 --> 00:00:08,360
+One-way or return tickets?
+
+5
+00:00:08,616 --> 00:00:10,600
+Two return tickets, please.
+
+6
+00:00:10,811 --> 00:00:13,080
+Each ticket costs twenty-five thousand dong.
+
+7
+00:00:13,225 --> 00:00:15,080
+That's fifty thousand dong in total.
+
+8
+00:00:15,288 --> 00:00:16,200
+Can I pay by card?
+
+9
+00:00:16,452 --> 00:00:18,360
+Yes, tap your card on this machine.
+
+10
+00:00:18,597 --> 00:00:19,720
+Can I pay cash instead?
+
+11
+00:00:20,063 --> 00:00:21,560
+Yes, either way is fine.
+
+12
+00:00:21,830 --> 00:00:22,760
+I'll pay in cash.
+
+13
+00:00:22,955 --> 00:00:24,840
+Here's one hundred thousand dong.
+
+14
+00:00:25,033 --> 00:00:27,160
+Your change is fifty thousand dong.
+
+15
+00:00:27,483 --> 00:00:28,680
+Here are your two tickets.
+
+16
+00:00:28,961 --> 00:00:31,080
+Do I need to keep the tickets for the return trip?
+
+17
+00:00:31,320 --> 00:00:33,720
+Yes, show them when you get on this afternoon.
+
+18
+00:00:34,030 --> 00:00:35,960
+The bus leaves from gate number three.
+
+19
+00:00:36,254 --> 00:00:37,960
+I'll check the gate number on the tickets.
+
+20
+00:00:38,237 --> 00:00:40,200
+Thank you, I've got my tickets now.
+

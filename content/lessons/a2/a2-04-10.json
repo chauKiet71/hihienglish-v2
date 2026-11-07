@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-10",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 10,
+  "title": "Viết lời mời ngắn",
+  "sentences": [
+    {
+      "id": "a2-04-10-01",
+      "vi": "Chào Hương, tôi muốn mời bạn đến bữa tiệc nhỏ.",
+      "en": "Hi Huong, I'd like to invite you to a small party.",
+      "explanation": "“I'd like to invite” là mở lời mời lịch sự."
+    },
+    {
+      "id": "a2-04-10-02",
+      "vi": "Tiệc sẽ diễn ra tại nhà tôi tối thứ Sáu.",
+      "en": "The party will be at my house on Friday evening.",
+      "explanation": "“Will be” nói thời gian và địa điểm sắp tới."
+    },
+    {
+      "id": "a2-04-10-03",
+      "vi": "Chúng tôi sẽ bắt đầu lúc bảy giờ.",
+      "en": "We'll start at seven.",
+      "explanation": "“We'll start” nói giờ bắt đầu; “at” đứng trước giờ."
+    },
+    {
+      "id": "a2-04-10-04",
+      "vi": "Bạn có thể đến cùng em gái.",
+      "en": "You can bring your younger sister.",
+      "explanation": "“Can bring” cho biết người được mời thêm."
+    },
+    {
+      "id": "a2-04-10-05",
+      "vi": "Hãy cho tôi biết nếu bạn đến được nhé.",
+      "en": "Please let me know if you can come.",
+      "explanation": "“Let me know” là báo cho tôi; “if” nêu điều kiện."
+    },
+    {
+      "id": "a2-04-10-06",
+      "vi": "Chào Quân, bạn có muốn đi xem tranh với tôi không?",
+      "en": "Hi Quan, would you like to see an art exhibition with me?",
+      "explanation": "“Would you like to” là mẫu mời lịch sự."
+    },
+    {
+      "id": "a2-04-10-07",
+      "vi": "Triển lãm mở cửa vào sáng Chủ nhật.",
+      "en": "The exhibition opens on Sunday morning.",
+      "explanation": "Thì hiện tại diễn tả giờ mở cửa theo lịch."
+    },
+    {
+      "id": "a2-04-10-08",
+      "vi": "Chúng ta có thể gặp lúc mười giờ.",
+      "en": "We could meet at ten o'clock.",
+      "explanation": "“Could” gợi ý giờ; “at” chỉ thời điểm."
+    },
+    {
+      "id": "a2-04-10-09",
+      "vi": "Vé vào cửa miễn phí.",
+      "en": "Admission is free.",
+      "explanation": "“Admission” là việc vào cửa; “is free” là miễn phí."
+    },
+    {
+      "id": "a2-04-10-10",
+      "vi": "Nếu bạn thích, hãy nhắn lại cho tôi.",
+      "en": "If you're interested, please text me back.",
+      "explanation": "“Text me back” là nhắn tin trả lời; “if” nêu điều kiện."
+    },
+    {
+      "id": "a2-04-10-11",
+      "vi": "Chào cô Lan, em muốn mời cô dự buổi diễn của lớp.",
+      "en": "Hello Ms. Lan, I'd like to invite you to our class performance.",
+      "explanation": "“I'd like to invite” thể hiện lời mời kính trọng."
+    },
+    {
+      "id": "a2-04-10-12",
+      "vi": "Buổi diễn sẽ bắt đầu lúc năm giờ chiều thứ Tư.",
+      "en": "The performance will start at five on Wednesday afternoon.",
+      "explanation": "“Will start” nói giờ bắt đầu trong tương lai."
+    },
+    {
+      "id": "a2-04-10-13",
+      "vi": "Nó sẽ diễn ra trong hội trường của trường.",
+      "en": "It will take place in the school hall.",
+      "explanation": "“Take place” nghĩa là diễn ra; “in” chỉ trong hội trường."
+    },
+    {
+      "id": "a2-04-10-14",
+      "vi": "Chúng em rất vui nếu cô có thể đến.",
+      "en": "We'd be very happy if you could come.",
+      "explanation": "“If you could come” là cách mời lịch sự."
+    },
+    {
+      "id": "a2-04-10-15",
+      "vi": "Em cảm ơn cô đã dành thời gian đọc tin nhắn.",
+      "en": "Thank you for taking the time to read this message.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-04-10-16",
+      "vi": "Chào bạn, chúng tôi mời bạn chơi bóng chiều thứ Bảy.",
+      "en": "Hi, we'd like to invite you to play football on Saturday afternoon.",
+      "explanation": "“We'd like to invite” là lời mời từ nhiều người."
+    },
+    {
+      "id": "a2-04-10-17",
+      "vi": "Chúng tôi gặp ở sân gần thư viện lúc ba giờ.",
+      "en": "We're meeting at the field near the library at three.",
+      "explanation": "“Are meeting” chỉ kế hoạch đã sắp xếp."
+    },
+    {
+      "id": "a2-04-10-18",
+      "vi": "Bạn không cần mang bóng vì chúng tôi đã có.",
+      "en": "You don't need to bring a ball because we have one.",
+      "explanation": "“Don't need to” là không cần; “because” nêu lý do."
+    },
+    {
+      "id": "a2-04-10-19",
+      "vi": "Nếu có thể tham gia, hãy nhắn trước tối thứ Sáu.",
+      "en": "If you can join us, please reply by Friday evening.",
+      "explanation": "“By Friday evening” là hạn cuối để trả lời."
+    },
+    {
+      "id": "a2-04-10-20",
+      "vi": "Hy vọng sẽ gặp bạn trên sân.",
+      "en": "I hope to see you on the field.",
+      "explanation": "“Hope to see” là mong gặp; “on the field” là trên sân."
+    }
+  ]
+}

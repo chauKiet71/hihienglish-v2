@@ -1,0 +1,80 @@
+1
+00:00:00,109 --> 00:00:03,000
+Yesterday afternoon, I finished class at four.
+
+2
+00:00:03,281 --> 00:00:05,320
+I put my books in my bag before leaving.
+
+3
+00:00:05,495 --> 00:00:07,400
+A friend invited me to the library.
+
+4
+00:00:07,654 --> 00:00:09,320
+We looked for a book about nature.
+
+5
+00:00:09,605 --> 00:00:11,400
+I borrowed a book with my library card.
+
+6
+00:00:11,657 --> 00:00:13,640
+My friend returned two old books.
+
+7
+00:00:13,828 --> 00:00:16,600
+After that, we bought drinks at a small shop.
+
+8
+00:00:16,854 --> 00:00:19,320
+It was quite hot, so I chose a cold drink.
+
+9
+00:00:19,571 --> 00:00:21,080
+I took the bus home at five.
+
+10
+00:00:21,290 --> 00:00:23,720
+The bus was crowded, but I still found a seat.
+
+11
+00:00:23,917 --> 00:00:26,920
+When I got home, I watered the plants on the balcony.
+
+12
+00:00:27,121 --> 00:00:28,920
+I saw a new flower in bloom.
+
+13
+00:00:29,283 --> 00:00:31,560
+My younger sister helped me feed the cat.
+
+14
+00:00:31,870 --> 00:00:34,280
+The cat ate all its food very quickly.
+
+15
+00:00:34,570 --> 00:00:36,440
+I did my math homework before dinner.
+
+16
+00:00:36,817 --> 00:00:40,040
+One question was difficult, so I asked my father.
+
+17
+00:00:40,389 --> 00:00:42,840
+My father explained it to me step by step.
+
+18
+00:00:43,170 --> 00:00:45,480
+In the end, I solved it by myself.
+
+19
+00:00:45,810 --> 00:00:48,440
+I rested for a while after finishing my homework.
+
+20
+00:00:48,688 --> 00:00:51,160
+That afternoon was busy but enjoyable.
+

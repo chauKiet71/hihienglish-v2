@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-03",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 3,
+  "title": "Kể lần gặp khác biệt văn hóa",
+  "sentences": [
+    {"id":"b1-05-03-01","vi":"Năm ngoái, tôi ở nhà một người bạn trong chuyến đi nước ngoài.","en":"Last year, I stayed with a friend during a trip abroad.","explanation":"‘Last year’ đặt mốc quá khứ; ‘stayed with a friend’ là ở cùng bạn."},
+    {"id":"b1-05-03-02","vi":"Gia đình bạn ấy mời tôi ăn tối cùng vào ngày đầu tiên.","en":"Her family invited me to dinner on my first day there.","explanation":"‘Invited me to dinner’ diễn tả lời mời ăn tối; ‘on my first day’ chỉ thời điểm."},
+    {"id":"b1-05-03-03","vi":"Tôi nghĩ bữa tối sẽ bắt đầu lúc sáu giờ như ở nhà mình.","en":"I thought dinner would start at six, as it usually does at my home.","explanation":"‘Would start’ là tương lai nhìn từ quá khứ; ‘as it usually does’ so với thói quen ở nhà."},
+    {"id":"b1-05-03-04","vi":"Đến bảy giờ, mọi người vẫn đang trò chuyện trong phòng khách.","en":"By seven, everyone was still chatting in the living room.","explanation":"‘By seven’ đặt mốc; quá khứ tiếp diễn ‘was still chatting’ diễn tả việc đang diễn ra."},
+    {"id":"b1-05-03-05","vi":"Tôi bắt đầu đói nhưng ngại hỏi khi nào ăn.","en":"I was getting hungry, but I felt too shy to ask when we would eat.","explanation":"‘Was getting hungry’ nói trạng thái tăng dần; ‘too shy to ask’ nghĩa là quá ngại để hỏi."},
+    {"id":"b1-05-03-06","vi":"Bạn tôi nhận ra điều đó và mang cho tôi ít trái cây.","en":"My friend noticed and brought me some fruit.","explanation":"‘Noticed’ diễn tả việc nhận ra; ‘brought me some fruit’ là mang trái cây cho tôi."},
+    {"id":"b1-05-03-07","vi":"Bạn giải thích rằng gia đình thường ăn lúc chín giờ vì bố mẹ đóng cửa hàng muộn.","en":"She explained that her family usually ate at nine because her parents closed their shop late.","explanation":"‘Explained that’ dẫn lời giải thích; ‘because’ nêu lý do ăn tối muộn."},
+    {"id":"b1-05-03-08","vi":"Ở nhà tôi, cả nhà ăn sớm hơn vì mọi người đi làm về trước sáu giờ.","en":"At my home, we eat earlier because everyone gets back from work before six.","explanation":"Hiện tại đơn mô tả thói quen ở nhà; ‘because’ giải thích giờ ăn sớm."},
+    {"id":"b1-05-03-09","vi":"Tôi hiểu giờ ăn của mỗi gia đình phụ thuộc vào nhịp sinh hoạt của họ.","en":"I realized that each family's meal times depend on its daily routine.","explanation":"‘Realized that’ dẫn điều nhận ra; ‘depend on’ nghĩa là phụ thuộc vào."},
+    {"id":"b1-05-03-10","vi":"Tôi không nên xem giờ ăn quen thuộc của mình là quy tắc chung.","en":"I should not treat my usual dinner time as a rule for everyone.","explanation":"‘Should not’ nêu điều rút kinh nghiệm; ‘treat ... as’ nghĩa là xem điều gì như điều gì."},
+    {"id":"b1-05-03-11","vi":"Sau đó, tôi hỏi bạn xem có thể giúp chuẩn bị bàn ăn không.","en":"Then I asked my friend whether I could help set the table.","explanation":"‘Asked ... whether’ dẫn câu hỏi gián tiếp; ‘set the table’ nghĩa là bày bàn ăn."},
+    {"id":"b1-05-03-12","vi":"Bạn đưa tôi bát và bảo đặt chúng ở mỗi chỗ ngồi.","en":"She handed me the bowls and told me to put one at each place.","explanation":"‘Handed me’ là đưa tận tay; ‘told me to’ diễn tả lời hướng dẫn."},
+    {"id":"b1-05-03-13","vi":"Trong lúc chuẩn bị, chúng tôi kể nhau nghe về bữa tối ở hai nhà.","en":"While setting the table, we talked about dinner in each of our homes.","explanation":"‘While setting’ chỉ hai việc diễn ra cùng lúc; ‘each of our homes’ nói về cả hai gia đình."},
+    {"id":"b1-05-03-14","vi":"Bạn tôi ngạc nhiên khi biết nhà tôi thường ăn trước khi trời tối.","en":"My friend was surprised to learn that my family often eats before dark.","explanation":"‘Was surprised to learn’ mô tả phản ứng; ‘before dark’ là trước khi trời tối."},
+    {"id":"b1-05-03-15","vi":"Đến chín giờ, cả nhà ngồi xuống ăn và trò chuyện rất lâu.","en":"At nine, the family sat down to eat and talked for a long time.","explanation":"‘Sat down to eat’ diễn tả bắt đầu bữa ăn; hai động từ quá khứ kể việc đã xảy ra."},
+    {"id":"b1-05-03-16","vi":"Bữa ăn muộn hơn tôi tưởng, nhưng không khí rất thoải mái.","en":"The meal was later than I expected, but the atmosphere was very relaxed.","explanation":"‘Later than’ so sánh với dự đoán; ‘but’ nối với cảm nhận tích cực."},
+    {"id":"b1-05-03-17","vi":"Hôm sau, tôi ăn nhẹ vào buổi chiều để chờ bữa tối.","en":"The next day, I had a small snack in the afternoon while waiting for dinner.","explanation":"‘The next day’ đặt ngày tiếp theo; ‘while waiting’ nêu việc đang chờ."},
+    {"id":"b1-05-03-18","vi":"Tôi cũng hỏi trước giờ ăn tối để sắp xếp buổi chiều của mình.","en":"I also asked about dinner time in advance so I could plan my afternoon.","explanation":"‘In advance’ nghĩa là hỏi trước; ‘so I could’ nêu mục đích trong quá khứ."},
+    {"id":"b1-05-03-19","vi":"Trải nghiệm ấy dạy tôi hỏi với sự tò mò thay vì vội đánh giá.","en":"That experience taught me to ask questions with curiosity instead of judging too quickly.","explanation":"‘Taught me to’ dẫn bài học; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-03-20","vi":"Một khác biệt nhỏ về giờ ăn đã giúp tôi hiểu gia đình bạn hơn.","en":"A small difference in meal times helped me understand my friend's family better.","explanation":"‘A difference in’ chỉ khác biệt về điều gì; ‘helped me understand’ nêu kết quả."}
+  ]
+}

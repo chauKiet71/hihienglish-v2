@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,880
+When did you first travel on your own?
+
+2
+00:00:02,248 --> 00:00:04,360
+What made you decide to take that trip?
+
+3
+00:00:04,673 --> 00:00:06,840
+What did you do to prepare before you left?
+
+4
+00:00:07,153 --> 00:00:08,840
+How did you feel when you arrived?
+
+5
+00:00:09,102 --> 00:00:11,480
+Did anything happen that was different from your plan?
+
+6
+00:00:11,809 --> 00:00:13,640
+Who was the first person you met there?
+
+7
+00:00:13,955 --> 00:00:16,920
+What did you do when you realized you had taken the wrong road?
+
+8
+00:00:17,200 --> 00:00:19,320
+Did you ask anyone for help at the time?
+
+9
+00:00:19,538 --> 00:00:22,040
+How did that person react when they heard the story?
+
+10
+00:00:22,326 --> 00:00:24,280
+What surprised you most that day?
+
+11
+00:00:24,635 --> 00:00:26,920
+Do you remember what the weather was like that day?
+
+12
+00:00:27,396 --> 00:00:30,200
+What were you thinking just before everything changed?
+
+13
+00:00:30,427 --> 00:00:32,360
+How did everything turn out in the end?
+
+14
+00:00:32,790 --> 00:00:35,640
+If you could do it again, would you change anything?
+
+15
+00:00:36,021 --> 00:00:38,840
+How did that experience change the way you see yourself?
+
+16
+00:00:39,255 --> 00:00:41,400
+What did you learn from the person who helped you?
+
+17
+00:00:41,603 --> 00:00:43,880
+Why is this memory still so clear to you?
+
+18
+00:00:44,056 --> 00:00:45,880
+Who did you tell this story to first?
+
+19
+00:00:46,146 --> 00:00:48,280
+Which part of the story do you most want to share?
+
+20
+00:00:48,442 --> 00:00:51,560
+What advice would you give someone about to have a similar experience?
+

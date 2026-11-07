@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,720
+Write a sentence about the kitchen.
+
+2
+00:00:01,912 --> 00:00:03,240
+My kitchen is small.
+
+3
+00:00:03,434 --> 00:00:05,000
+There is a table in the kitchen.
+
+4
+00:00:05,216 --> 00:00:07,560
+The refrigerator is to the left of the table.
+
+5
+00:00:07,829 --> 00:00:09,800
+There is a bowl of fruit on the table.
+
+6
+00:00:10,004 --> 00:00:11,960
+I help my mother cook in the kitchen.
+
+7
+00:00:12,208 --> 00:00:13,400
+Write about the living room.
+
+8
+00:00:13,694 --> 00:00:15,000
+My living room is bright.
+
+9
+00:00:15,237 --> 00:00:16,920
+There are two large windows.
+
+10
+00:00:17,114 --> 00:00:18,920
+The sofa is in the middle of the room.
+
+11
+00:00:19,125 --> 00:00:21,080
+The television is opposite the sofa.
+
+12
+00:00:21,268 --> 00:00:23,000
+We watch movies in the living room.
+
+13
+00:00:23,187 --> 00:00:25,000
+The kitchen is next to the living room.
+
+14
+00:00:25,199 --> 00:00:27,240
+There is a door between the two rooms.
+
+15
+00:00:27,471 --> 00:00:30,360
+My younger sibling runs from the living room into the kitchen.
+
+16
+00:00:30,694 --> 00:00:31,960
+My mother is in the kitchen.
+
+17
+00:00:32,261 --> 00:00:34,120
+My father is sitting on the sofa.
+
+18
+00:00:34,361 --> 00:00:36,280
+The living room has a soft rug.
+
+19
+00:00:36,519 --> 00:00:38,680
+The kitchen smells of delicious food.
+
+20
+00:00:38,872 --> 00:00:40,120
+I like both rooms.
+

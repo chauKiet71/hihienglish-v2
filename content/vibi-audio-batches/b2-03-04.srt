@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:04,440
+A course being available online does not necessarily make it accessible to everyone.
+
+2
+00:00:04,750 --> 00:00:08,760
+Learners also need suitable devices and a sufficiently stable connection.
+
+3
+00:00:09,004 --> 00:00:14,280
+If videos work only at high resolution, learners with weak connections may be left behind.
+
+4
+00:00:14,566 --> 00:00:18,280
+Downloadable audio or text materials could offer additional options.
+
+5
+00:00:18,453 --> 00:00:21,960
+Captions help some learners follow a lecture when the audio is hard to hear.
+
+6
+00:00:22,190 --> 00:00:26,200
+However, automatic captions still need checking for incorrect terms.
+
+7
+00:00:26,492 --> 00:00:30,520
+A transcript can also help learners who want to reread a difficult section.
+
+8
+00:00:30,819 --> 00:00:35,880
+In a physical classroom, entrances and seating arrangements also affect participation.
+
+9
+00:00:36,196 --> 00:00:42,040
+If materials are provided only on paper, anyone needing a digital copy has to request one separately.
+
+10
+00:00:42,145 --> 00:00:46,520
+It is better to ask learners in advance which format helps them follow the course.
+
+11
+00:00:46,716 --> 00:00:51,640
+That question should be asked without requiring anyone to disclose personal details publicly.
+
+12
+00:00:51,869 --> 00:00:54,440
+Timing is another aspect of accessibility.
+
+13
+00:00:54,575 --> 00:00:58,680
+A class held during working hours may not suit full-time employees.
+
+14
+00:00:58,918 --> 00:01:02,920
+Recorded lectures may help them if the rules allow later viewing and submission.
+
+15
+00:01:03,128 --> 00:01:06,760
+I also want to know whether device and data costs have been considered.
+
+16
+00:01:06,902 --> 00:01:10,920
+A tuition-free option can still be costly if it requires a new computer.
+
+17
+00:01:11,178 --> 00:01:15,400
+Accessibility includes not only entering a course but also participating fully.
+
+18
+00:01:15,555 --> 00:01:20,680
+Therefore, teachers should test materials using different devices and access methods.
+
+19
+00:01:21,055 --> 00:01:24,520
+Learner feedback can reveal barriers that were not anticipated.
+
+20
+00:01:24,830 --> 00:01:28,920
+An accessible course needs ongoing revision in response to that feedback.
+

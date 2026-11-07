@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-12",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói màu đồ vật và Nói số lượng đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-12-01",
+      "vi": "Trên bàn có ba cây bút.",
+      "en": "There are three pens on the desk.",
+      "explanation": "“There are” dùng với danh từ số nhiều “pens”; “on” chỉ vị trí."
+    },
+    {
+      "id": "a1-06-12-02",
+      "vi": "Hai cây bút màu xanh dương.",
+      "en": "Two pens are blue.",
+      "explanation": "“Two pens” số nhiều nên dùng “are”; “blue” là tính từ màu sắc."
+    },
+    {
+      "id": "a1-06-12-03",
+      "vi": "Cây bút còn lại màu đỏ.",
+      "en": "The other pen is red.",
+      "explanation": "“The other pen” chỉ cây bút còn lại; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-06-12-04",
+      "vi": "Có bao nhiêu cây bút màu xanh?",
+      "en": "How many blue pens are there?",
+      "explanation": "“How many” hỏi số lượng; “blue” đứng trước danh từ số nhiều “pens”."
+    },
+    {
+      "id": "a1-06-12-05",
+      "vi": "Có hai cây bút màu xanh.",
+      "en": "There are two blue pens.",
+      "explanation": "“There are” đi với “two blue pens”; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-06-12-06",
+      "vi": "Trong cặp có bốn quyển vở.",
+      "en": "There are four notebooks in the bag.",
+      "explanation": "“In the bag” chỉ vị trí bên trong; “notebooks” số nhiều."
+    },
+    {
+      "id": "a1-06-12-07",
+      "vi": "Một quyển vở màu vàng.",
+      "en": "One notebook is yellow.",
+      "explanation": "Sau “one”, danh từ “notebook” dùng số ít và đi với “is”."
+    },
+    {
+      "id": "a1-06-12-08",
+      "vi": "Ba quyển vở màu trắng.",
+      "en": "Three notebooks are white.",
+      "explanation": "“Notebooks” số nhiều đi với “are”; “white” đứng sau động từ."
+    },
+    {
+      "id": "a1-06-12-09",
+      "vi": "Có bao nhiêu quyển vở màu trắng?",
+      "en": "How many white notebooks are there?",
+      "explanation": "“How many” hỏi số lượng đồ vật đếm được; “notebooks” số nhiều."
+    },
+    {
+      "id": "a1-06-12-10",
+      "vi": "Có ba quyển vở màu trắng.",
+      "en": "There are three white notebooks.",
+      "explanation": "“White” đứng trước danh từ “notebooks”; “there are” dùng với số nhiều."
+    },
+    {
+      "id": "a1-06-12-11",
+      "vi": "Trên kệ có năm quyển sách.",
+      "en": "There are five books on the shelf.",
+      "explanation": "“There are” giới thiệu số lượng; “on the shelf” chỉ vị trí."
+    },
+    {
+      "id": "a1-06-12-12",
+      "vi": "Hai quyển sách có bìa màu xanh lá.",
+      "en": "Two books have green covers.",
+      "explanation": "“Two books” số nhiều dùng “have”; “covers” cũng số nhiều."
+    },
+    {
+      "id": "a1-06-12-13",
+      "vi": "Ba quyển sách có bìa màu đen.",
+      "en": "Three books have black covers.",
+      "explanation": "“Black” đứng trước “covers”; chủ ngữ số nhiều dùng “have”."
+    },
+    {
+      "id": "a1-06-12-14",
+      "vi": "Quyển sách nào có bìa màu xanh lá?",
+      "en": "Which book has a green cover?",
+      "explanation": "“Which book” hỏi chọn một cuốn; chủ ngữ số ít dùng “has”."
+    },
+    {
+      "id": "a1-06-12-15",
+      "vi": "Có một quyển sách màu cam trên bàn.",
+      "en": "There is an orange book on the desk.",
+      "explanation": "“There is” dùng với một cuốn; “an” đứng trước âm nguyên âm của “orange”."
+    },
+    {
+      "id": "a1-06-12-16",
+      "vi": "Trong hộp có hai cục tẩy màu hồng.",
+      "en": "There are two pink erasers in the box.",
+      "explanation": "“There are” dùng với số nhiều; “pink” đứng trước “erasers”."
+    },
+    {
+      "id": "a1-06-12-17",
+      "vi": "Hộp đó có cục tẩy màu xanh không?",
+      "en": "Are there any blue erasers in that box?",
+      "explanation": "“Any” thường dùng trong câu hỏi số lượng không xác định."
+    },
+    {
+      "id": "a1-06-12-18",
+      "vi": "Không, trong hộp không có cục tẩy màu xanh.",
+      "en": "No, there are no blue erasers in the box.",
+      "explanation": "“No” đứng trước danh từ số nhiều “erasers” để nói không có."
+    },
+    {
+      "id": "a1-06-12-19",
+      "vi": "Tổng cộng có mười lăm đồ vật.",
+      "en": "There are fifteen objects in total.",
+      "explanation": "“In total” nghĩa là tổng cộng; “objects” số nhiều sau “fifteen”."
+    },
+    {
+      "id": "a1-06-12-20",
+      "vi": "Hãy đếm lại các đồ vật màu đỏ.",
+      "en": "Count the red objects again.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Count”; “again” yêu cầu đếm lại."
+    }
+  ]
+}

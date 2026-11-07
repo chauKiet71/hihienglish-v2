@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,720
+This is a map of my neighborhood.
+
+2
+00:00:01,985 --> 00:00:03,480
+Where is your house on the map?
+
+3
+00:00:03,770 --> 00:00:05,480
+My house is next to the park.
+
+4
+00:00:05,662 --> 00:00:06,680
+Is the park big?
+
+5
+00:00:06,938 --> 00:00:09,080
+Yes, the park has a playground.
+
+6
+00:00:09,306 --> 00:00:10,520
+Where is the library?
+
+7
+00:00:10,740 --> 00:00:12,120
+It's opposite the park gate.
+
+8
+00:00:12,543 --> 00:00:13,960
+Can you show me the way from here?
+
+9
+00:00:14,244 --> 00:00:16,520
+First, go straight for one block.
+
+10
+00:00:16,821 --> 00:00:18,440
+Then turn right at the bookstore.
+
+11
+00:00:18,677 --> 00:00:20,280
+The library will be on the left.
+
+12
+00:00:20,652 --> 00:00:22,440
+Is there a supermarket in your neighborhood?
+
+13
+00:00:22,653 --> 00:00:25,480
+Yes, the supermarket is near the train station.
+
+14
+00:00:25,742 --> 00:00:27,400
+Where is the bakery on the map?
+
+15
+00:00:27,690 --> 00:00:30,760
+The bakery is between the supermarket and the post office.
+
+16
+00:00:31,004 --> 00:00:32,439
+Do you often go to the bakery?
+
+17
+00:00:32,872 --> 00:00:35,400
+Yes, I buy bread there every morning.
+
+18
+00:00:35,761 --> 00:00:37,080
+Where is the bus stop?
+
+19
+00:00:37,485 --> 00:00:38,920
+It's in front of my house.
+
+20
+00:00:39,220 --> 00:00:41,160
+Your neighborhood is very convenient.
+

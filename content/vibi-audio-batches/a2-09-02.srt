@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:01,560
+Do you have any specials today?
+
+2
+00:00:01,829 --> 00:00:04,200
+Today we have grilled fish with vegetables.
+
+3
+00:00:04,483 --> 00:00:06,600
+How is it different from the fish on the menu?
+
+4
+00:00:07,079 --> 00:00:09,800
+Today's fish is grilled with lemon and herbs.
+
+5
+00:00:10,247 --> 00:00:11,800
+Does the special come with rice?
+
+6
+00:00:12,107 --> 00:00:14,840
+Yes, it comes with a small bowl of rice.
+
+7
+00:00:15,140 --> 00:00:16,440
+How much is that special?
+
+8
+00:00:16,783 --> 00:00:19,160
+It's one hundred and twenty thousand dong.
+
+9
+00:00:19,530 --> 00:00:21,000
+Is there a meat-free special?
+
+10
+00:00:21,319 --> 00:00:24,200
+Yes, we have stir-fried noodles with mushrooms.
+
+11
+00:00:24,399 --> 00:00:26,040
+Are the mushroom noodles spicy?
+
+12
+00:00:26,339 --> 00:00:28,280
+No, but you can add chili.
+
+13
+00:00:28,576 --> 00:00:30,280
+Is that dish available for dinner?
+
+14
+00:00:30,525 --> 00:00:32,280
+Yes, we serve it all day.
+
+15
+00:00:32,552 --> 00:00:34,360
+How long is the special available?
+
+16
+00:00:34,652 --> 00:00:36,200
+Only until the end of today.
+
+17
+00:00:36,548 --> 00:00:38,440
+Would you like the fish or the noodles?
+
+18
+00:00:38,821 --> 00:00:40,120
+I'll have the mushroom noodles.
+
+19
+00:00:40,426 --> 00:00:41,640
+Would you like a drink with that?
+
+20
+00:00:41,988 --> 00:00:43,800
+A glass of water, please.
+

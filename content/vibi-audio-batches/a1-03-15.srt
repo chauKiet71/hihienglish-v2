@@ -1,0 +1,88 @@
+1
+00:00:00,075 --> 00:00:01,160
+When is your birthday?
+
+2
+00:00:01,476 --> 00:00:03,640
+My birthday is on 18 June.
+
+3
+00:00:03,993 --> 00:00:05,000
+What day is that?
+
+4
+00:00:05,278 --> 00:00:06,200
+It's Saturday.
+
+5
+00:00:06,575 --> 00:00:07,880
+Do you want to meet that day?
+
+6
+00:00:08,160 --> 00:00:09,480
+Yes, let's meet.
+
+7
+00:00:09,828 --> 00:00:11,000
+What time are you free?
+
+8
+00:00:11,401 --> 00:00:12,840
+I'm free after two p.m.
+
+9
+00:00:12,920 --> 00:00:13,640
+Is three p.m.
+
+10
+00:00:13,644 --> 00:00:14,120
+okay?
+
+11
+00:00:14,496 --> 00:00:15,240
+Three p.m.
+
+12
+00:00:15,240 --> 00:00:15,960
+works for me.
+
+13
+00:00:16,186 --> 00:00:17,160
+Where shall we meet?
+
+14
+00:00:17,535 --> 00:00:18,520
+Let's meet at the café.
+
+15
+00:00:19,022 --> 00:00:20,840
+What time does the café open?
+
+16
+00:00:21,248 --> 00:00:22,440
+It opens at eight a.m.
+
+17
+00:00:22,519 --> 00:00:23,240
+I'll bring a cake.
+
+18
+00:00:23,467 --> 00:00:25,000
+I'll arrive ten minutes early.
+
+19
+00:00:25,142 --> 00:00:26,120
+Can I invite Mai?
+
+20
+00:00:26,324 --> 00:00:27,960
+Of course, invite Mai.
+
+21
+00:00:28,262 --> 00:00:29,960
+I'll text Mai the date and time.
+
+22
+00:00:30,168 --> 00:00:32,200
+See you on Saturday at three o'clock.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-02-08",
+  "level": "C2",
+  "topicNumber": 2,
+  "topic": "Quyền lực của ngôn ngữ và cách diễn đạt",
+  "lessonNumber": 8,
+  "title": "Dịch thuật và mất sắc thái",
+  "sentences": [
+    {
+      "id": "c2-02-08-01",
+      "vi": "Câu gốc dùng một từ vừa gợi sự kính trọng vừa gợi khoảng cách, nhưng bản dịch chỉ giữ được một sắc thái.",
+      "en": "The original uses a word that conveys both respect and distance, whereas the translation preserves only one shade of meaning.",
+      "explanation": "‘Both ... and’ nêu hai sắc thái; ‘whereas’ so bản gốc với bản dịch."
+    },
+    {
+      "id": "c2-02-08-02",
+      "vi": "Người dịch không thể lúc nào cũng tìm được một từ tương ứng hoàn toàn.",
+      "en": "A translator cannot always find a word with a perfect counterpart.",
+      "explanation": "‘Cannot always’ tránh kỳ vọng tương đương tuyệt đối."
+    },
+    {
+      "id": "c2-02-08-03",
+      "vi": "Đôi khi phải chọn giữ nhịp câu thay vì giữ một hình ảnh ẩn dụ khó hiểu ở ngôn ngữ đích.",
+      "en": "Sometimes they must preserve the sentence's rhythm rather than an image that would puzzle the target reader.",
+      "explanation": "‘Rather than’ nêu đánh đổi giữa nhịp và ẩn dụ."
+    },
+    {
+      "id": "c2-02-08-04",
+      "vi": "Lựa chọn đó nên dựa trên chức năng của câu trong toàn văn bản.",
+      "en": "That choice should depend on the sentence's role in the text as a whole.",
+      "explanation": "‘Should depend on’ đặt quyết định dịch trong ngữ cảnh tổng thể."
+    },
+    {
+      "id": "c2-02-08-05",
+      "vi": "Một lời chào thân mật có thể nghe lạnh lùng nếu dịch theo nghĩa đen.",
+      "en": "A friendly greeting may sound cold when translated literally.",
+      "explanation": "‘When translated literally’ nêu điều kiện làm mất sắc thái quan hệ."
+    },
+    {
+      "id": "c2-02-08-06",
+      "vi": "Ngược lại, làm lời chào quá ấm có thể thay đổi khoảng cách giữa hai nhân vật.",
+      "en": "Conversely, making the greeting too warm can alter the distance between the characters.",
+      "explanation": "‘Conversely’ chỉ rủi ro của điều chỉnh quá mức."
+    },
+    {
+      "id": "c2-02-08-07",
+      "vi": "Trong bản dịch lời chứng, mức chắc chắn của người nói cần được giữ cẩn thận.",
+      "en": "In translating testimony, the speaker's degree of certainty must be preserved carefully.",
+      "explanation": "‘Degree of certainty’ là sắc thái chứng cứ cần giữ."
+    },
+    {
+      "id": "c2-02-08-08",
+      "vi": "'Tôi nghĩ mình thấy' không nên biến thành 'tôi đã thấy'.",
+      "en": "'I think I saw' should not become 'I saw'.",
+      "explanation": "So sánh hai câu cho thấy việc bỏ ‘think’ làm lời chứng chắc chắn hơn."
+    },
+    {
+      "id": "c2-02-08-09",
+      "vi": "Một trạng từ nhỏ có thể quyết định liệu câu nghe như giả thuyết hay khẳng định.",
+      "en": "A small adverb can determine whether a sentence sounds like a hypothesis or a claim.",
+      "explanation": "‘Whether ... or’ tách hai mức cam kết trong lời nói."
+    },
+    {
+      "id": "c2-02-08-10",
+      "vi": "Khi không có cách dịch tương đương, chú thích ngắn có thể giữ lại thông tin văn hóa quan trọng.",
+      "en": "When no close equivalent exists, a brief note can preserve important cultural context.",
+      "explanation": "‘When’ nêu điều kiện dùng chú thích để bù sắc thái."
+    },
+    {
+      "id": "c2-02-08-11",
+      "vi": "Nhưng quá nhiều chú thích có thể phá vỡ nhịp đọc và khiến tiếng nói nhân vật bị lấn át.",
+      "en": "Too many notes, however, can interrupt the reading and drown out a character's voice.",
+      "explanation": "‘However’ giới hạn công cụ chú thích."
+    },
+    {
+      "id": "c2-02-08-12",
+      "vi": "Người dịch nên hỏi mất mát nào ảnh hưởng trực tiếp đến lập luận hoặc quan hệ giữa nhân vật.",
+      "en": "The translator should ask which loss directly affects the argument or the relationship between characters.",
+      "explanation": "‘Which’ mở tiêu chí ưu tiên sắc thái cần cứu."
+    },
+    {
+      "id": "c2-02-08-13",
+      "vi": "Dịch một câu châm biếm thành lời khẳng định nghiêm túc sẽ đảo chiều thái độ của người nói.",
+      "en": "Rendering an ironic remark as an earnest claim reverses the speaker's stance.",
+      "explanation": "‘Rendering ... as’ chỉ lỗi chuyển sai giọng."
+    },
+    {
+      "id": "c2-02-08-14",
+      "vi": "Sự châm biếm đôi khi nằm ở dấu nhấn mà chữ viết khó ghi lại.",
+      "en": "Irony sometimes lies in an emphasis that writing cannot easily capture.",
+      "explanation": "‘Lies in’ xác định nguồn sắc thái khó chuyển."
+    },
+    {
+      "id": "c2-02-08-15",
+      "vi": "Bản dịch có thể dùng cấu trúc khác để tái tạo tác động, miễn là không thêm ý mới.",
+      "en": "A translation may use a different structure to recreate the effect, provided it adds no new claim.",
+      "explanation": "‘Provided’ đặt giới hạn cho sự linh hoạt của người dịch."
+    },
+    {
+      "id": "c2-02-08-16",
+      "vi": "Với thơ, âm thanh và nghĩa thường cạnh tranh, nên không có lựa chọn nào hoàn toàn vô giá.",
+      "en": "In poetry, sound and meaning often compete, so no choice comes without a cost.",
+      "explanation": "‘So’ nêu hệ quả của đánh đổi giữa âm và nghĩa."
+    },
+    {
+      "id": "c2-02-08-17",
+      "vi": "Người đọc có lợi khi biết bản dịch đã ưu tiên yếu tố nào.",
+      "en": "Readers benefit from knowing which feature a translation has prioritised.",
+      "explanation": "‘Which’ mở câu hỏi gián tiếp về ưu tiên dịch thuật."
+    },
+    {
+      "id": "c2-02-08-18",
+      "vi": "Minh bạch về đánh đổi không làm bản dịch kém giá trị.",
+      "en": "Being transparent about trade-offs does not diminish a translation's value.",
+      "explanation": "‘Does not diminish’ bác lo ngại khi thừa nhận giới hạn."
+    },
+    {
+      "id": "c2-02-08-19",
+      "vi": "Nó giúp ta xem bản dịch như một cách diễn giải có lý lẽ, không phải bản sao trong suốt.",
+      "en": "It helps us see translation as a reasoned interpretation rather than a transparent copy.",
+      "explanation": "‘As ... rather than’ định vị bản dịch như hành vi diễn giải."
+    },
+    {
+      "id": "c2-02-08-20",
+      "vi": "Dịch tốt giữ trung thành với điều câu muốn làm, đồng thời nói thật về phần không thể mang nguyên vẹn sang.",
+      "en": "Good translation remains faithful to what a sentence does while being honest about what cannot cross intact.",
+      "explanation": "‘While’ kết hợp chức năng giao tiếp với minh bạch về mất mát."
+    }
+  ]
+}

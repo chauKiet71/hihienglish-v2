@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:01,400
+I hear the word “mother”.
+
+2
+00:00:01,794 --> 00:00:04,440
+The word “mother” means a female parent.
+
+3
+00:00:04,718 --> 00:00:06,200
+I hear the word “father”.
+
+4
+00:00:06,572 --> 00:00:08,920
+The word “father” means a male parent.
+
+5
+00:00:09,228 --> 00:00:10,920
+The speaker mentioned the parents.
+
+6
+00:00:11,192 --> 00:00:12,600
+I hear the word “brother”.
+
+7
+00:00:12,962 --> 00:00:14,360
+I hear the word “sister”.
+
+8
+00:00:14,747 --> 00:00:16,360
+They have a son and a daughter.
+
+9
+00:00:16,693 --> 00:00:18,280
+This woman is the grandmother.
+
+10
+00:00:18,628 --> 00:00:20,200
+This man is the grandfather.
+
+11
+00:00:20,526 --> 00:00:21,640
+I hear two names.
+
+12
+00:00:21,897 --> 00:00:23,400
+The first name is Mai.
+
+13
+00:00:23,717 --> 00:00:25,160
+The second name is Nam.
+
+14
+00:00:25,487 --> 00:00:26,600
+Is Mai the mother?
+
+15
+00:00:26,823 --> 00:00:28,440
+Yes, Mai is the mother.
+
+16
+00:00:28,742 --> 00:00:29,960
+Is Nam the father?
+
+17
+00:00:30,459 --> 00:00:32,840
+Yes, Nam is the father.
+
+18
+00:00:33,193 --> 00:00:35,080
+How many people are in this family?
+
+19
+00:00:35,377 --> 00:00:37,640
+There are four people in this family.
+
+20
+00:00:37,852 --> 00:00:39,320
+Choose the correct picture.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,400
+This is my timetable.
+
+2
+00:00:01,650 --> 00:00:03,480
+I have five classes on Monday.
+
+3
+00:00:03,730 --> 00:00:05,080
+The first class is math.
+
+4
+00:00:05,389 --> 00:00:06,600
+Then we have English.
+
+5
+00:00:06,823 --> 00:00:08,119
+Science starts at nine.
+
+6
+00:00:08,313 --> 00:00:09,560
+We have a break at ten.
+
+7
+00:00:09,831 --> 00:00:11,720
+After the break, we have history.
+
+8
+00:00:11,967 --> 00:00:13,320
+The last class is art.
+
+9
+00:00:13,552 --> 00:00:15,080
+I have PE on Tuesday.
+
+10
+00:00:15,330 --> 00:00:16,680
+I wear sneakers that day.
+
+11
+00:00:16,886 --> 00:00:18,360
+We have music on Wednesday.
+
+12
+00:00:18,560 --> 00:00:20,280
+My class sings in music class.
+
+13
+00:00:20,575 --> 00:00:22,360
+I have computer science on Thursday.
+
+14
+00:00:22,638 --> 00:00:24,280
+We use computers in that class.
+
+15
+00:00:24,398 --> 00:00:26,520
+There are two English classes on Friday.
+
+16
+00:00:26,731 --> 00:00:28,120
+I like my Friday schedule.
+
+17
+00:00:28,348 --> 00:00:29,960
+What subjects do you have tomorrow?
+
+18
+00:00:30,353 --> 00:00:32,600
+Tomorrow I have math and geography.
+
+19
+00:00:32,911 --> 00:00:34,920
+I check my timetable every evening.
+
+20
+00:00:35,106 --> 00:00:37,080
+That way, I know which books to bring.
+

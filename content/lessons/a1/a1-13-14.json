@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-14",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Hỏi nơi làm việc và Nhận biết đồng phục nghề nghiệp",
+  "sentences": [
+    {
+      "id": "a1-13-14-01",
+      "vi": "Hãy viết câu hỏi về nơi làm việc của bác sĩ.",
+      "en": "Write a question about where a doctor works.",
+      "explanation": "“Where a doctor works” là mệnh đề chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-14-02",
+      "vi": "Bác sĩ làm việc ở đâu?",
+      "en": "Where does a doctor work?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “work”."
+    },
+    {
+      "id": "a1-13-14-03",
+      "vi": "Bác sĩ làm việc ở bệnh viện.",
+      "en": "A doctor works at a hospital.",
+      "explanation": "“Works at” chỉ nơi làm việc; “a hospital” là một bệnh viện."
+    },
+    {
+      "id": "a1-13-14-04",
+      "vi": "Hãy viết câu hỏi về nơi làm việc của đầu bếp.",
+      "en": "Write a question about where a chef works.",
+      "explanation": "“A chef” là một đầu bếp; “where” hỏi địa điểm."
+    },
+    {
+      "id": "a1-13-14-05",
+      "vi": "Đầu bếp làm việc ở đâu?",
+      "en": "Where does a chef work?",
+      "explanation": "“Does” đi với “a chef” số ít; “work” không thêm “s”."
+    },
+    {
+      "id": "a1-13-14-06",
+      "vi": "Đầu bếp làm việc trong nhà hàng.",
+      "en": "A chef works in a restaurant.",
+      "explanation": "“In a restaurant” chỉ bên trong nhà hàng."
+    },
+    {
+      "id": "a1-13-14-07",
+      "vi": "Hãy mô tả đồng phục của bác sĩ.",
+      "en": "Describe a doctor's uniform.",
+      "explanation": "“Doctor's” chỉ sở hữu; “describe” là mô tả."
+    },
+    {
+      "id": "a1-13-14-08",
+      "vi": "Bác sĩ mặc áo choàng trắng.",
+      "en": "The doctor wears a white coat.",
+      "explanation": "“Wears” đi với chủ ngữ số ít; màu đứng trước “coat”."
+    },
+    {
+      "id": "a1-13-14-09",
+      "vi": "Y tá thường đeo thẻ tên.",
+      "en": "A nurse often wears a name badge.",
+      "explanation": "“Often” chỉ tần suất; “name badge” là thẻ tên."
+    },
+    {
+      "id": "a1-13-14-10",
+      "vi": "Lính cứu hỏa mặc đồ bảo hộ.",
+      "en": "A firefighter wears protective clothing.",
+      "explanation": "“Protective clothing” là quần áo bảo hộ."
+    },
+    {
+      "id": "a1-13-14-11",
+      "vi": "Mũ của lính cứu hỏa có màu vàng.",
+      "en": "The firefighter's helmet is yellow.",
+      "explanation": "“Firefighter's” là sở hữu; “is yellow” chỉ màu mũ."
+    },
+    {
+      "id": "a1-13-14-12",
+      "vi": "Cảnh sát mặc đồng phục màu xanh đậm.",
+      "en": "A police officer wears a dark blue uniform.",
+      "explanation": "“Dark blue” là xanh đậm, đứng trước danh từ."
+    },
+    {
+      "id": "a1-13-14-13",
+      "vi": "Thợ làm bánh đeo tạp dề.",
+      "en": "A baker wears an apron.",
+      "explanation": "“An apron” là một chiếc tạp dề; “an” đứng trước nguyên âm."
+    },
+    {
+      "id": "a1-13-14-14",
+      "vi": "Đầu bếp đội mũ trắng.",
+      "en": "The chef wears a white hat.",
+      "explanation": "Tiếng Anh dùng “wear a hat” để nói đội mũ."
+    },
+    {
+      "id": "a1-13-14-15",
+      "vi": "Hãy viết nơi làm việc của lính cứu hỏa.",
+      "en": "Write the firefighter's workplace.",
+      "explanation": "“Workplace” là nơi làm việc; “firefighter's” chỉ của lính cứu hỏa."
+    },
+    {
+      "id": "a1-13-14-16",
+      "vi": "Lính cứu hỏa làm việc ở trạm cứu hỏa.",
+      "en": "A firefighter works at a fire station.",
+      "explanation": "“At a fire station” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-14-17",
+      "vi": "Nông dân đi ủng trên trang trại.",
+      "en": "The farmer wears boots on the farm.",
+      "explanation": "“Boots” là ủng, số nhiều; “on the farm” chỉ nơi."
+    },
+    {
+      "id": "a1-13-14-18",
+      "vi": "Tài xế xe buýt có thể mặc áo đồng phục.",
+      "en": "A bus driver may wear a uniform shirt.",
+      "explanation": "“May” chỉ khả năng; sau “may” dùng “wear” nguyên mẫu."
+    },
+    {
+      "id": "a1-13-14-19",
+      "vi": "Hãy chọn người mặc tạp dề trong hình.",
+      "en": "Choose the person wearing an apron in the picture.",
+      "explanation": "“Wearing an apron” bổ nghĩa cho người cần chọn."
+    },
+    {
+      "id": "a1-13-14-20",
+      "vi": "Người đó là thợ làm bánh.",
+      "en": "That person is a baker.",
+      "explanation": "“That person” chỉ người trong hình; “a baker” nêu nghề."
+    }
+  ]
+}

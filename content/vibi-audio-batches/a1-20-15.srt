@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,560
+Write three things you like.
+
+2
+00:00:01,792 --> 00:00:04,600
+I like apples, music, and football.
+
+3
+00:00:04,821 --> 00:00:06,360
+Write two things you don't like.
+
+4
+00:00:06,556 --> 00:00:08,039
+I don't like rain or noise.
+
+5
+00:00:08,244 --> 00:00:09,560
+What is your first hobby?
+
+6
+00:00:09,688 --> 00:00:11,160
+My first hobby is drawing.
+
+7
+00:00:11,293 --> 00:00:12,440
+Do you like reading too?
+
+8
+00:00:12,748 --> 00:00:14,600
+Yes, I read every evening.
+
+9
+00:00:14,793 --> 00:00:15,800
+Which books do you like?
+
+10
+00:00:16,043 --> 00:00:17,480
+I like books about animals.
+
+11
+00:00:17,667 --> 00:00:18,840
+Do you like playing chess?
+
+12
+00:00:19,027 --> 00:00:21,000
+No, I prefer playing cards.
+
+13
+00:00:21,198 --> 00:00:22,680
+Ask your partner about their hobbies.
+
+14
+00:00:22,850 --> 00:00:24,280
+What do you do on weekends?
+
+15
+00:00:24,597 --> 00:00:26,520
+I usually go swimming with my brother.
+
+16
+00:00:26,915 --> 00:00:28,600
+Does your brother like swimming too?
+
+17
+00:00:29,028 --> 00:00:30,760
+Yes, he loves the water.
+
+18
+00:00:31,130 --> 00:00:32,439
+We both like swimming.
+
+19
+00:00:32,742 --> 00:00:34,200
+Add swimming to our list.
+
+20
+00:00:34,444 --> 00:00:36,280
+Our list has four activities.
+

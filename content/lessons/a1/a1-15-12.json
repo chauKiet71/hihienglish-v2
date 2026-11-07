@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-12",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Hỏi sở thích của bạn và Gọi tên môn thể thao",
+  "sentences": [
+    {
+      "id": "a1-15-12-01",
+      "vi": "Hãy đọc tấm thẻ của Mai.",
+      "en": "Read Mai's card.",
+      "explanation": "“Mai's” chỉ thẻ của Mai; “read” là đọc."
+    },
+    {
+      "id": "a1-15-12-02",
+      "vi": "Thẻ ghi: “Tôi thích bơi.”",
+      "en": "The card says, “I like swimming.”",
+      "explanation": "“Says” dẫn nội dung thẻ; “like swimming” nói sở thích."
+    },
+    {
+      "id": "a1-15-12-03",
+      "vi": "Mai thích môn thể thao nào?",
+      "en": "Which sport does Mai like?",
+      "explanation": "“Which sport” hỏi chọn môn; sau “does” dùng “like”."
+    },
+    {
+      "id": "a1-15-12-04",
+      "vi": "Mai thích bơi.",
+      "en": "Mai likes swimming.",
+      "explanation": "“Likes” đi với Mai số ít; “swimming” là bơi."
+    },
+    {
+      "id": "a1-15-12-05",
+      "vi": "Hãy xem hình hồ bơi.",
+      "en": "Look at the picture of the pool.",
+      "explanation": "“Picture of” chỉ hình về hồ bơi."
+    },
+    {
+      "id": "a1-15-12-06",
+      "vi": "Đó là nơi Mai tập bơi.",
+      "en": "That's where Mai practices swimming.",
+      "explanation": "“Where” chỉ địa điểm; “practices swimming” là tập bơi."
+    },
+    {
+      "id": "a1-15-12-07",
+      "vi": "Đọc thẻ thứ hai của Bình.",
+      "en": "Read Binh's second card.",
+      "explanation": "“Second” là thứ hai; “Binh's” chỉ sở hữu."
+    },
+    {
+      "id": "a1-15-12-08",
+      "vi": "Bình thích chơi bóng rổ.",
+      "en": "Binh likes playing basketball.",
+      "explanation": "“Likes playing” diễn tả sở thích chơi môn thể thao."
+    },
+    {
+      "id": "a1-15-12-09",
+      "vi": "Bình có thích bóng đá không?",
+      "en": "Does Binh like soccer?",
+      "explanation": "“Does” hỏi sở thích của chủ ngữ số ít."
+    },
+    {
+      "id": "a1-15-12-10",
+      "vi": "Không, thẻ không ghi bóng đá.",
+      "en": "No, the card doesn't mention soccer.",
+      "explanation": "“Doesn't mention” nghĩa là không nhắc đến."
+    },
+    {
+      "id": "a1-15-12-11",
+      "vi": "Hãy chọn hình có quả bóng rổ.",
+      "en": "Choose the picture with the basketball.",
+      "explanation": "“With” chỉ hình có vật được nhắc đến."
+    },
+    {
+      "id": "a1-15-12-12",
+      "vi": "Quả bóng rổ ở cạnh rổ.",
+      "en": "The basketball is next to the hoop.",
+      "explanation": "“Next to” nghĩa là bên cạnh; “hoop” là rổ bóng."
+    },
+    {
+      "id": "a1-15-12-13",
+      "vi": "Hãy đọc đoạn văn về An.",
+      "en": "Read the passage about An.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu người được nói đến."
+    },
+    {
+      "id": "a1-15-12-14",
+      "vi": "Sở thích của An là đạp xe.",
+      "en": "An's hobby is cycling.",
+      "explanation": "“An's” chỉ sở hữu; “cycling” là đạp xe."
+    },
+    {
+      "id": "a1-15-12-15",
+      "vi": "An đội gì khi đạp xe?",
+      "en": "What does An wear when cycling?",
+      "explanation": "“What” hỏi đồ dùng; sau “does” dùng “wear”."
+    },
+    {
+      "id": "a1-15-12-16",
+      "vi": "An đội mũ bảo hiểm.",
+      "en": "An wears a helmet.",
+      "explanation": "“Wears” đi với chủ ngữ số ít; “helmet” là mũ bảo hiểm."
+    },
+    {
+      "id": "a1-15-12-17",
+      "vi": "Hãy tìm tên hai môn thể thao trong bài.",
+      "en": "Find the names of two sports in the text.",
+      "explanation": "“Names of” chỉ tên của các môn; “in the text” nêu nơi tìm."
+    },
+    {
+      "id": "a1-15-12-18",
+      "vi": "Hai môn đó là bơi và bóng rổ.",
+      "en": "The two sports are swimming and basketball.",
+      "explanation": "“Two sports” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-15-12-19",
+      "vi": "Ai thích đạp xe?",
+      "en": "Who likes cycling?",
+      "explanation": "“Who” hỏi người; “likes cycling” hỏi sở thích."
+    },
+    {
+      "id": "a1-15-12-20",
+      "vi": "An là người thích đạp xe.",
+      "en": "An is the one who likes cycling.",
+      "explanation": "“The one who” xác định người có sở thích được hỏi."
+    }
+  ]
+}

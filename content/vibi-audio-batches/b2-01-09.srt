@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:03,480
+I want to build a balance plan around my actual work schedule.
+
+2
+00:00:03,778 --> 00:00:07,080
+First, I list the commitments I must meet each week.
+
+3
+00:00:07,413 --> 00:00:11,560
+I divide them into fixed-time tasks and tasks I can schedule flexibly.
+
+4
+00:00:11,873 --> 00:00:15,160
+Some meetings could be shorter if the materials were sent in advance.
+
+5
+00:00:15,531 --> 00:00:19,000
+I will speak with my manager before changing the shared schedule on my own.
+
+6
+00:00:19,196 --> 00:00:23,000
+The plan should leave room for unexpected work rather than fill every minute.
+
+7
+00:00:23,392 --> 00:00:27,720
+I reserve two periods each week for work that requires deep concentration.
+
+8
+00:00:28,034 --> 00:00:31,720
+During those periods, I turn off non-urgent notifications.
+
+9
+00:00:32,109 --> 00:00:35,880
+I put my lunch break in the calendar so colleagues know when I will return.
+
+10
+00:00:36,271 --> 00:00:40,280
+After work, I want at least three evenings a week without checking email.
+
+11
+00:00:40,490 --> 00:00:43,880
+A colleague will cover urgent matters on the evenings assigned to them.
+
+12
+00:00:44,253 --> 00:00:48,600
+If it is my turn to be on call, I will move one evening off to another day.
+
+13
+00:00:48,999 --> 00:00:53,160
+The plan will be sustainable only if it can adapt when circumstances change.
+
+14
+00:00:53,578 --> 00:00:55,880
+I am not aiming for a perfect first week.
+
+15
+00:00:56,102 --> 00:01:00,680
+Instead, I track late-working evenings and how I feel at the start of each day.
+
+16
+00:01:01,078 --> 00:01:05,080
+After two weeks, I will review which obstacles appeared most often.
+
+17
+00:01:05,633 --> 00:01:09,560
+If late meetings are the main cause, I will suggest moving them earlier.
+
+18
+00:01:10,074 --> 00:01:15,080
+If the workload exceeds the team's capacity, a better personal schedule will not be enough.
+
+19
+00:01:15,464 --> 00:01:19,560
+In that case, I need to review priorities and resources with my manager.
+
+20
+00:01:19,802 --> 00:01:25,160
+A useful balance plan should have measurable results and be open to revision in response to feedback.
+

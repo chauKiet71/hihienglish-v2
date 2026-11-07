@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-04",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 4,
+  "title": "Hỏi và nói ngày tháng",
+  "sentences": [
+    {
+      "id": "a1-03-04-01",
+      "vi": "Hôm nay là ngày mấy?",
+      "en": "What is today's date?",
+      "explanation": "“Today's” là dạng sở hữu, nghĩa là của hôm nay; “date” là ngày tháng."
+    },
+    {
+      "id": "a1-03-04-02",
+      "vi": "Hôm nay là ngày 3 tháng 11.",
+      "en": "Today is 3 November.",
+      "explanation": "Trong cách ghi Anh-Anh, ngày đứng trước tháng; “today” là chủ ngữ đi với “is”."
+    },
+    {
+      "id": "a1-03-04-03",
+      "vi": "Ngày mai là ngày 4 tháng 11.",
+      "en": "Tomorrow is 4 November.",
+      "explanation": "“Tomorrow” chỉ ngày mai; tên tháng “November” viết hoa."
+    },
+    {
+      "id": "a1-03-04-04",
+      "vi": "Hôm qua là ngày 2 tháng 11.",
+      "en": "Yesterday was 2 November.",
+      "explanation": "“Yesterday” chỉ hôm qua nên dùng động từ quá khứ “was”."
+    },
+    {
+      "id": "a1-03-04-05",
+      "vi": "Tháng này là tháng 11.",
+      "en": "This month is November.",
+      "explanation": "“This month” là chủ ngữ số ít nên dùng “is”; tên tháng viết hoa."
+    },
+    {
+      "id": "a1-03-04-06",
+      "vi": "Sinh nhật bạn là ngày nào?",
+      "en": "When is your birthday?",
+      "explanation": "“When” hỏi thời gian; “your birthday” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-03-04-07",
+      "vi": "Sinh nhật tôi là ngày 15 tháng 5.",
+      "en": "My birthday is on 15 May.",
+      "explanation": "Giới từ “on” dùng trước ngày cụ thể; “May” viết hoa."
+    },
+    {
+      "id": "a1-03-04-08",
+      "vi": "Sinh nhật mẹ tôi là ngày 1 tháng 6.",
+      "en": "My mother's birthday is on 1 June.",
+      "explanation": "“Mother's” là sở hữu cách; “on” đứng trước ngày cụ thể."
+    },
+    {
+      "id": "a1-03-04-09",
+      "vi": "Lớp học bắt đầu vào ngày 10 tháng 9.",
+      "en": "The class starts on 10 September.",
+      "explanation": "“On” dùng với ngày tháng cụ thể; “class” số ít nên “start” thêm “s”."
+    },
+    {
+      "id": "a1-03-04-10",
+      "vi": "Cuộc họp diễn ra vào ngày 20 tháng 3.",
+      "en": "The meeting is on 20 March.",
+      "explanation": "“Is on” nêu ngày diễn ra; tên tháng “March” viết hoa."
+    },
+    {
+      "id": "a1-03-04-11",
+      "vi": "Hôm nay là ngày đầu tiên của tháng.",
+      "en": "Today is the first day of the month.",
+      "explanation": "“First” là số thứ tự; “the” dùng trước vị trí đầu tiên xác định."
+    },
+    {
+      "id": "a1-03-04-12",
+      "vi": "Ngày mai là ngày cuối cùng của tháng.",
+      "en": "Tomorrow is the last day of the month.",
+      "explanation": "“The last day” chỉ ngày cuối cùng xác định của tháng."
+    },
+    {
+      "id": "a1-03-04-13",
+      "vi": "Tháng 1 là tháng đầu tiên của năm.",
+      "en": "January is the first month of the year.",
+      "explanation": "“January” viết hoa; “first” là số thứ tự."
+    },
+    {
+      "id": "a1-03-04-14",
+      "vi": "Tháng 12 là tháng cuối cùng của năm.",
+      "en": "December is the last month of the year.",
+      "explanation": "“Last month” chỉ tháng cuối; “December” là tên riêng viết hoa."
+    },
+    {
+      "id": "a1-03-04-15",
+      "vi": "Một năm có mười hai tháng.",
+      "en": "A year has twelve months.",
+      "explanation": "“A year” số ít nên dùng “has”; “months” số nhiều sau “twelve”."
+    },
+    {
+      "id": "a1-03-04-16",
+      "vi": "Tháng 2 đến sau tháng 1.",
+      "en": "February comes after January.",
+      "explanation": "“Comes after” nói thứ tự; tên các tháng đều viết hoa."
+    },
+    {
+      "id": "a1-03-04-17",
+      "vi": "Tháng 7 đến trước tháng 8.",
+      "en": "July comes before August.",
+      "explanation": "“Comes before” diễn tả tháng đứng trước."
+    },
+    {
+      "id": "a1-03-04-18",
+      "vi": "Ngày trên thiệp là ngày 12 tháng 4.",
+      "en": "The date on the card is 12 April.",
+      "explanation": "“On the card” chỉ nơi ghi ngày; “the date” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-04-19",
+      "vi": "Xin hãy viết ngày hôm nay.",
+      "en": "Please write today's date.",
+      "explanation": "“Please” làm câu yêu cầu lịch sự; “today's date” là ngày hôm nay."
+    },
+    {
+      "id": "a1-03-04-20",
+      "vi": "Bạn có thể đọc ngày này không?",
+      "en": "Can you read this date?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “read”; “this date” chỉ ngày đang xem."
+    }
+  ]
+}

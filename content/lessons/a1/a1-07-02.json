@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-02",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 2,
+  "title": "Nhận biết màu sáng và tối",
+  "sentences": [
+    {
+      "id": "a1-07-02-01",
+      "vi": "Đây là màu xanh dương nhạt.",
+      "en": "This is light blue.",
+      "explanation": "“Light” đứng trước tên màu để chỉ sắc độ nhạt."
+    },
+    {
+      "id": "a1-07-02-02",
+      "vi": "Kia là màu xanh dương đậm.",
+      "en": "That is dark blue.",
+      "explanation": "“Dark” đứng trước tên màu để chỉ sắc độ đậm hoặc tối."
+    },
+    {
+      "id": "a1-07-02-03",
+      "vi": "Áo của tôi màu xanh nhạt.",
+      "en": "My shirt is light blue.",
+      "explanation": "“Light blue” là cụm màu đứng sau “is”."
+    },
+    {
+      "id": "a1-07-02-04",
+      "vi": "Áo của bạn màu xanh đậm.",
+      "en": "Your shirt is dark blue.",
+      "explanation": "“Dark blue” mô tả sắc xanh đậm của áo."
+    },
+    {
+      "id": "a1-07-02-05",
+      "vi": "Chiếc cốc này màu hồng nhạt.",
+      "en": "This cup is light pink.",
+      "explanation": "“Light pink” là màu hồng nhạt; “this cup” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-02-06",
+      "vi": "Chiếc cốc kia màu hồng đậm.",
+      "en": "That cup is dark pink.",
+      "explanation": "“That” chỉ chiếc cốc ở xa hơn; “dark pink” là hồng đậm."
+    },
+    {
+      "id": "a1-07-02-07",
+      "vi": "Tường phòng tôi màu vàng nhạt.",
+      "en": "My room's walls are light yellow.",
+      "explanation": "“Walls” số nhiều nên dùng “are”; “light yellow” là vàng nhạt."
+    },
+    {
+      "id": "a1-07-02-08",
+      "vi": "Cánh cửa màu nâu đậm.",
+      "en": "The door is dark brown.",
+      "explanation": "“Dark” bổ nghĩa cho màu “brown”, không phải danh từ “door”."
+    },
+    {
+      "id": "a1-07-02-09",
+      "vi": "Bầu trời hôm nay xanh nhạt.",
+      "en": "The sky is light blue today.",
+      "explanation": "“Today” chỉ thời điểm hiện tại; “light blue” nêu sắc độ."
+    },
+    {
+      "id": "a1-07-02-10",
+      "vi": "Bầu trời buổi tối xanh đậm.",
+      "en": "The evening sky is dark blue.",
+      "explanation": "“Evening” bổ nghĩa cho “sky”; “dark blue” là xanh đậm."
+    },
+    {
+      "id": "a1-07-02-11",
+      "vi": "Cái nào có màu nhạt hơn?",
+      "en": "Which one is lighter?",
+      "explanation": "“Lighter” là so sánh hơn của “light” khi nói về màu sắc."
+    },
+    {
+      "id": "a1-07-02-12",
+      "vi": "Cái này nhạt hơn.",
+      "en": "This one is lighter.",
+      "explanation": "“One” thay cho vật đã nhắc; “lighter” diễn tả sắc độ nhạt hơn."
+    },
+    {
+      "id": "a1-07-02-13",
+      "vi": "Cái nào có màu đậm hơn?",
+      "en": "Which one is darker?",
+      "explanation": "“Darker” là so sánh hơn của “dark”."
+    },
+    {
+      "id": "a1-07-02-14",
+      "vi": "Cái kia đậm hơn.",
+      "en": "That one is darker.",
+      "explanation": "“That one” chỉ vật ở xa hơn; “darker” là đậm hơn."
+    },
+    {
+      "id": "a1-07-02-15",
+      "vi": "Tôi thích màu xanh lá nhạt.",
+      "en": "I like light green.",
+      "explanation": "“Light” đứng trước “green” để tạo tên sắc xanh lá nhạt."
+    },
+    {
+      "id": "a1-07-02-16",
+      "vi": "Bạn ấy thích màu xanh lá đậm.",
+      "en": "She likes dark green.",
+      "explanation": "“She” làm “like” thêm “s”; “dark green” là xanh lá đậm."
+    },
+    {
+      "id": "a1-07-02-17",
+      "vi": "Hai chiếc áo cùng màu xanh nhưng khác sắc độ.",
+      "en": "The two shirts are both blue, but in different shades.",
+      "explanation": "“Both” chỉ cả hai; “but” nối ý giống màu và khác sắc độ."
+    },
+    {
+      "id": "a1-07-02-18",
+      "vi": "Chiếc áo bên trái nhạt hơn.",
+      "en": "The shirt on the left is lighter.",
+      "explanation": "“On the left” xác định áo; “lighter” chỉ sắc độ nhạt hơn."
+    },
+    {
+      "id": "a1-07-02-19",
+      "vi": "Chiếc áo bên phải đậm hơn.",
+      "en": "The shirt on the right is darker.",
+      "explanation": "“On the right” xác định áo; “darker” là sắc độ đậm hơn."
+    },
+    {
+      "id": "a1-07-02-20",
+      "vi": "Hãy chọn màu nhạt cho bức tường.",
+      "en": "Choose a light color for the wall.",
+      "explanation": "“Light” đứng trước danh từ “color”; câu mệnh lệnh bắt đầu bằng “Choose”."
+    }
+  ]
+}

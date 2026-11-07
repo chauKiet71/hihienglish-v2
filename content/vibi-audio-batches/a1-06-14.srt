@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,400
+Please open your notebook.
+
+2
+00:00:01,599 --> 00:00:03,480
+Write your name at the top of the page.
+
+3
+00:00:03,753 --> 00:00:04,600
+This is my pen.
+
+4
+00:00:04,861 --> 00:00:06,280
+That pen is Mai's.
+
+5
+00:00:06,548 --> 00:00:07,720
+Give Mai her pen.
+
+6
+00:00:07,936 --> 00:00:09,560
+Please put the ruler on the desk.
+
+7
+00:00:09,758 --> 00:00:10,920
+Whose ruler is this?
+
+8
+00:00:11,134 --> 00:00:12,280
+That ruler is mine.
+
+9
+00:00:12,494 --> 00:00:13,720
+Put your bag under the chair.
+
+10
+00:00:13,916 --> 00:00:14,920
+Is this book yours?
+
+11
+00:00:15,074 --> 00:00:16,520
+Yes, that is my book.
+
+12
+00:00:16,752 --> 00:00:18,280
+Please read the first page.
+
+13
+00:00:18,461 --> 00:00:19,640
+Point to An's picture.
+
+14
+00:00:19,927 --> 00:00:21,000
+This is An's picture.
+
+15
+00:00:21,227 --> 00:00:22,040
+Check your answer.
+
+16
+00:00:22,245 --> 00:00:23,720
+My answer is on page two.
+
+17
+00:00:23,926 --> 00:00:25,480
+Please give your notebook to the teacher.
+
+18
+00:00:25,719 --> 00:00:26,840
+That notebook is Lan's.
+
+19
+00:00:26,976 --> 00:00:27,960
+Take your things back.
+
+20
+00:00:28,174 --> 00:00:29,720
+Thanks, I have my pen back.
+

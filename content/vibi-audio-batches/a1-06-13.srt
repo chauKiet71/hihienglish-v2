@@ -1,0 +1,80 @@
+1
+00:00:00,047 --> 00:00:01,080
+Can I borrow a pen?
+
+2
+00:00:01,392 --> 00:00:03,400
+Sure, the pen is on the desk.
+
+3
+00:00:03,594 --> 00:00:04,200
+Which pen?
+
+4
+00:00:04,397 --> 00:00:05,160
+The blue pen.
+
+5
+00:00:05,359 --> 00:00:06,200
+I can't see it.
+
+6
+00:00:06,391 --> 00:00:07,640
+It's next to the notebook.
+
+7
+00:00:07,865 --> 00:00:09,560
+I see it now, thank you.
+
+8
+00:00:09,831 --> 00:00:11,160
+How long do you need the pen?
+
+9
+00:00:11,417 --> 00:00:13,000
+I only need it for five minutes.
+
+10
+00:00:13,216 --> 00:00:14,600
+Sure, you can use it.
+
+11
+00:00:14,811 --> 00:00:16,280
+Can I borrow an eraser too?
+
+12
+00:00:16,462 --> 00:00:18,120
+The eraser is in the pencil case.
+
+13
+00:00:18,243 --> 00:00:19,480
+Where is the pencil case?
+
+14
+00:00:19,649 --> 00:00:20,680
+It's under the chair.
+
+15
+00:00:20,816 --> 00:00:21,960
+I found the eraser.
+
+16
+00:00:22,110 --> 00:00:23,080
+I'm done with the pen.
+
+17
+00:00:23,387 --> 00:00:25,240
+Here, I'm giving your pen back.
+
+18
+00:00:25,412 --> 00:00:26,600
+Thanks for giving it back.
+
+19
+00:00:26,791 --> 00:00:28,040
+Do you want your eraser back?
+
+20
+00:00:28,234 --> 00:00:30,200
+Yes, please put it on the desk.
+

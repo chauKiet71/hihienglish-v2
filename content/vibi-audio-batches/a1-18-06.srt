@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,960
+Do you want the red shirt or the blue shirt?
+
+2
+00:00:02,247 --> 00:00:03,400
+I'll take the blue shirt.
+
+3
+00:00:03,596 --> 00:00:04,600
+Why do you choose it?
+
+4
+00:00:04,739 --> 00:00:05,960
+Because blue suits me.
+
+5
+00:00:06,268 --> 00:00:08,360
+Do you prefer the small hat or the large one?
+
+6
+00:00:08,738 --> 00:00:10,040
+I prefer the larger hat.
+
+7
+00:00:10,403 --> 00:00:11,720
+How much is the larger hat?
+
+8
+00:00:12,063 --> 00:00:13,240
+It's ten dollars.
+
+9
+00:00:13,535 --> 00:00:15,320
+The small hat is eight dollars.
+
+10
+00:00:15,636 --> 00:00:17,080
+I only have nine dollars.
+
+11
+00:00:17,222 --> 00:00:18,520
+Then I'll take the small hat.
+
+12
+00:00:18,660 --> 00:00:20,200
+Would you like apples or bananas?
+
+13
+00:00:20,399 --> 00:00:21,560
+I'd like two apples.
+
+14
+00:00:21,741 --> 00:00:22,840
+Which apple looks better?
+
+15
+00:00:23,311 --> 00:00:25,160
+The one on the left looks fresher.
+
+16
+00:00:25,505 --> 00:00:27,080
+I'll choose the one on the left.
+
+17
+00:00:27,497 --> 00:00:29,720
+Would you like to pay by card or in cash?
+
+18
+00:00:30,071 --> 00:00:31,240
+I'll pay in cash.
+
+19
+00:00:31,448 --> 00:00:33,000
+Choose an item you can afford.
+
+20
+00:00:33,356 --> 00:00:34,680
+I choose the cheaper item.
+

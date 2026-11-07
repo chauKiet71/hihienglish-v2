@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-09",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 9,
+  "title": "Viết email công việc",
+  "sentences": [
+    {"id":"b1-11-09-01","vi":"Tôi cần gửi email cho nhóm về việc đổi phòng họp cho buổi hướng dẫn thứ Năm.","en":"I need to email the team about a room change for Thursday's training session.","explanation":"‘Email the team about’ là gửi email cho nhóm về việc gì; ‘room change’ là đổi phòng."},
+    {"id":"b1-11-09-02","vi":"Phòng A đang được sửa nên buổi hướng dẫn sẽ chuyển sang phòng B.","en":"Room A is being repaired, so the training session will move to Room B.","explanation":"‘Is being repaired’ là đang được sửa; ‘so’ nối lý do với thay đổi."},
+    {"id":"b1-11-09-03","vi":"Tôi kiểm tra lại với bộ phận lễ tân rằng phòng B còn trống lúc hai giờ chiều.","en":"I confirmed with reception that Room B was available at two in the afternoon.","explanation":"‘Confirmed with’ là xác nhận với; ‘was available’ nghĩa là còn trống."},
+    {"id":"b1-11-09-04","vi":"Tôi chọn dòng chủ đề: 'Đổi phòng cho buổi hướng dẫn thứ Năm'.","en":"I chose the subject line 'Room change for Thursday's training session'.","explanation":"‘Subject line’ là dòng chủ đề email; tên ngắn nêu ngay nội dung thay đổi."},
+    {"id":"b1-11-09-05","vi":"Dòng chủ đề rõ ràng giúp người nhận biết email nói về điều gì.","en":"A clear subject line helps recipients see what the email is about.","explanation":"‘Recipients’ là người nhận; ‘what the email is about’ là nội dung chính của thư."},
+    {"id":"b1-11-09-06","vi":"Tôi mở đầu bằng lời chào chung vì email gửi cho cả nhóm.","en":"I begin with a group greeting because the email is for the whole team.","explanation":"‘Group greeting’ là lời chào tập thể; ‘because’ nêu lý do chọn cách chào."},
+    {"id":"b1-11-09-07","vi":"Câu đầu tiên thông báo ngay rằng địa điểm đã đổi, còn thời gian giữ nguyên.","en":"The first sentence says right away that the room has changed but the time has stayed the same.","explanation":"‘Right away’ là ngay lập tức; ‘but’ đối chiếu điều thay đổi với điều giữ nguyên."},
+    {"id":"b1-11-09-08","vi":"Tôi viết: 'Buổi hướng dẫn vẫn bắt đầu lúc hai giờ chiều thứ Năm, nhưng sẽ diễn ra ở phòng B.'","en":"I write, 'Thursday's training session will still start at 2 p.m., but it will take place in Room B.'","explanation":"‘Will still start’ nhấn mạnh giờ không đổi; ‘take place in’ là diễn ra tại."},
+    {"id":"b1-11-09-09","vi":"Ở câu tiếp theo, tôi giải thích ngắn gọn rằng phòng A đang được sửa.","en":"In the next sentence, I briefly explain that Room A is being repaired.","explanation":"‘Briefly explain’ là giải thích ngắn; cấu trúc bị động nêu tình trạng phòng."},
+    {"id":"b1-11-09-10","vi":"Tôi thêm chỉ dẫn đến phòng B vì có người mới chưa quen tòa nhà.","en":"I add directions to Room B because some new staff do not know the building yet.","explanation":"‘Directions to’ là chỉ dẫn đường đến; ‘because’ nêu lý do cần thêm."},
+    {"id":"b1-11-09-11","vi":"Phòng B ở tầng hai, ngay cạnh cầu thang phía đông.","en":"Room B is on the second floor, next to the east staircase.","explanation":"‘On the second floor’ nêu tầng; ‘next to’ chỉ vị trí ngay cạnh."},
+    {"id":"b1-11-09-12","vi":"Tôi không đưa thêm chi tiết về việc sửa phòng vì nhóm chỉ cần biết nơi gặp.","en":"I leave out details about the repairs because the team only needs the meeting location.","explanation":"‘Leave out’ là lược bỏ; ‘only needs’ giải thích vì sao không kể thêm."},
+    {"id":"b1-11-09-13","vi":"Tôi nhờ mọi người báo lại nếu họ cần hỗ trợ tìm phòng.","en":"I ask everyone to let me know if they need help finding the room.","explanation":"‘Let me know’ là báo cho tôi biết; ‘if’ nêu trường hợp cần hỗ trợ."},
+    {"id":"b1-11-09-14","vi":"Tôi kết thư bằng lời cảm ơn vì mọi người đã linh hoạt với thay đổi này.","en":"I end the email by thanking everyone for being flexible about the change.","explanation":"‘Thanking ... for’ là cảm ơn vì; ‘being flexible’ là sẵn sàng thích ứng."},
+    {"id":"b1-11-09-15","vi":"Tôi ký tên và ghi số máy lẻ để đồng nghiệp dễ liên hệ.","en":"I sign my name and include my extension number so coworkers can reach me easily.","explanation":"‘Extension number’ là số máy lẻ; ‘so’ nêu mục đích để dễ liên hệ."},
+    {"id":"b1-11-09-16","vi":"Trước khi gửi, tôi kiểm tra danh sách người nhận có đủ cả nhóm hay chưa.","en":"Before sending it, I check whether the recipient list includes the whole team.","explanation":"‘Check whether’ là kiểm tra có hay không; ‘recipient list’ là danh sách người nhận."},
+    {"id":"b1-11-09-17","vi":"Tôi đọc lại ngày, giờ và số phòng để tránh thông tin sai.","en":"I reread the date, time, and room number to avoid giving incorrect information.","explanation":"‘To avoid’ nêu mục đích kiểm tra; ba danh từ là thông tin quan trọng nhất."},
+    {"id":"b1-11-09-18","vi":"Tôi cũng xem thư có câu nào quá dài hoặc khó hiểu không.","en":"I also check for sentences that are too long or unclear.","explanation":"‘Check for’ là tìm xem có lỗi gì; ‘too long or unclear’ nêu hai vấn đề cần sửa."},
+    {"id":"b1-11-09-19","vi":"Sau khi gửi, tôi cập nhật lời mời họp để ghi phòng B.","en":"After sending the email, I update the calendar invitation to show Room B.","explanation":"‘After sending’ nêu bước tiếp theo; ‘calendar invitation’ là lời mời họp trong lịch."},
+    {"id":"b1-11-09-20","vi":"Email ngắn gọn và lời mời đã sửa giúp mọi người đến đúng nơi.","en":"The brief email and updated invitation help everyone arrive at the right place.","explanation":"‘Brief email’ là thư ngắn gọn; ‘help everyone arrive’ nêu kết quả thực tế."}
+  ]
+}

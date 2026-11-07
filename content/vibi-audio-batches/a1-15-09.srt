@@ -1,0 +1,80 @@
+1
+00:00:00,075 --> 00:00:01,720
+The weekend is my favorite time.
+
+2
+00:00:02,071 --> 00:00:04,200
+I usually get up later on Saturdays.
+
+3
+00:00:04,514 --> 00:00:06,200
+I have breakfast with my family.
+
+4
+00:00:06,478 --> 00:00:08,760
+After breakfast, I cycle to the park.
+
+5
+00:00:09,044 --> 00:00:11,240
+My best friend meets me at the park gate.
+
+6
+00:00:11,524 --> 00:00:13,640
+We play badminton in the shade of the trees.
+
+7
+00:00:13,906 --> 00:00:15,640
+I like exercising outdoors.
+
+8
+00:00:15,917 --> 00:00:17,560
+We have lunch at home on Saturday.
+
+9
+00:00:17,757 --> 00:00:19,880
+In the afternoon, I read comics.
+
+10
+00:00:20,163 --> 00:00:21,560
+My younger brother reads with me.
+
+11
+00:00:21,764 --> 00:00:24,920
+On Saturday evening, the whole family watches a movie.
+
+12
+00:00:25,169 --> 00:00:26,680
+We choose a funny movie.
+
+13
+00:00:27,045 --> 00:00:29,640
+On Sunday, I visit my grandparents.
+
+14
+00:00:29,878 --> 00:00:32,119
+My grandfather teaches me to play chess.
+
+15
+00:00:32,258 --> 00:00:34,120
+My grandmother bakes a cake for us.
+
+16
+00:00:34,489 --> 00:00:35,960
+I help her wash the dishes.
+
+17
+00:00:36,359 --> 00:00:39,240
+On Sunday afternoon, I prepare my schoolbooks.
+
+18
+00:00:39,455 --> 00:00:41,320
+I go to bed early on Sunday night.
+
+19
+00:00:41,602 --> 00:00:44,520
+I like this weekend because I spend time with my family.
+
+20
+00:00:44,765 --> 00:00:47,480
+On weekends, I have time to play and rest.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-10",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 10,
+  "title": "Trả phòng và thanh toán",
+  "sentences": [
+    {
+      "id": "a2-08-10-01",
+      "vi": "Xin chào, tôi muốn làm thủ tục trả phòng.",
+      "en": "Hello, I'd like to check out.",
+      "explanation": "“Check out” nghĩa là làm thủ tục trả phòng."
+    },
+    {
+      "id": "a2-08-10-02",
+      "vi": "Bạn ở phòng số mấy?",
+      "en": "What room were you in?",
+      "explanation": "“Were” hỏi phòng đã ở trong kỳ lưu trú."
+    },
+    {
+      "id": "a2-08-10-03",
+      "vi": "Tôi ở phòng hai trăm mười bốn.",
+      "en": "I was in room two fourteen.",
+      "explanation": "Số phòng 214 có thể đọc “two fourteen”."
+    },
+    {
+      "id": "a2-08-10-04",
+      "vi": "Tôi có thể đưa thẻ phòng cho bạn.",
+      "en": "I can give you my room key card.",
+      "explanation": "“Room key card” là thẻ khóa phòng; “give you” là đưa cho bạn."
+    },
+    {
+      "id": "a2-08-10-05",
+      "vi": "Cảm ơn, tôi sẽ kiểm tra hóa đơn.",
+      "en": "Thank you. I'll check your bill.",
+      "explanation": "“Bill” là hóa đơn; “I'll check” là sẽ kiểm tra."
+    },
+    {
+      "id": "a2-08-10-06",
+      "vi": "Bạn đã ở hai đêm, đúng không?",
+      "en": "You stayed for two nights, right?",
+      "explanation": "“Right?” xin xác nhận; “for two nights” chỉ thời gian."
+    },
+    {
+      "id": "a2-08-10-07",
+      "vi": "Đúng, tôi nhận phòng vào thứ Hai.",
+      "en": "Yes, I checked in on Monday.",
+      "explanation": "“Checked in” là đã nhận phòng; “on” đi với ngày."
+    },
+    {
+      "id": "a2-08-10-08",
+      "vi": "Tổng tiền phòng là một triệu đồng.",
+      "en": "The total room charge is one million dong.",
+      "explanation": "“Total room charge” là tổng tiền phòng."
+    },
+    {
+      "id": "a2-08-10-09",
+      "vi": "Bữa sáng đã nằm trong giá này.",
+      "en": "Breakfast is included in this price.",
+      "explanation": "“Is included” nghĩa là đã bao gồm."
+    },
+    {
+      "id": "a2-08-10-10",
+      "vi": "Tôi đã uống một chai nước trong minibar.",
+      "en": "I had a bottle of water from the minibar.",
+      "explanation": "“Had” ở đây nghĩa là đã uống; “from the minibar” chỉ nơi lấy."
+    },
+    {
+      "id": "a2-08-10-11",
+      "vi": "Chai nước đó giá hai mươi nghìn đồng.",
+      "en": "That bottle costs twenty thousand dong.",
+      "explanation": "“Costs” là giá của một món; “that bottle” chỉ chai nước."
+    },
+    {
+      "id": "a2-08-10-12",
+      "vi": "Vậy tổng cộng là một triệu hai mươi nghìn đồng.",
+      "en": "So the total is one million and twenty thousand dong.",
+      "explanation": "“So” nêu phép cộng; tiền phòng cộng tiền nước."
+    },
+    {
+      "id": "a2-08-10-13",
+      "vi": "Tôi có thể xem hóa đơn chi tiết không?",
+      "en": "Could I see an itemized bill?",
+      "explanation": "“Itemized bill” là hóa đơn ghi từng khoản."
+    },
+    {
+      "id": "a2-08-10-14",
+      "vi": "Đây là hóa đơn với hai khoản phí.",
+      "en": "Here is the bill with both charges.",
+      "explanation": "“Both charges” là hai khoản tiền vừa nêu."
+    },
+    {
+      "id": "a2-08-10-15",
+      "vi": "Tôi muốn thanh toán bằng thẻ.",
+      "en": "I'd like to pay by card.",
+      "explanation": "“I'd like to” là yêu cầu lịch sự; “pay by card” là trả bằng thẻ."
+    },
+    {
+      "id": "a2-08-10-16",
+      "vi": "Xin chạm thẻ vào máy ở quầy.",
+      "en": "Please tap your card on the machine at the desk.",
+      "explanation": "“Tap your card” là chạm thẻ; “at the desk” chỉ nơi."
+    },
+    {
+      "id": "a2-08-10-17",
+      "vi": "Giao dịch đã hoàn tất.",
+      "en": "The payment went through.",
+      "explanation": "“Went through” nghĩa là thanh toán đã thành công."
+    },
+    {
+      "id": "a2-08-10-18",
+      "vi": "Bạn có muốn nhận biên lai qua email không?",
+      "en": "Would you like the receipt by email?",
+      "explanation": "“Would you like” hỏi ý muốn lịch sự; “receipt” là biên lai."
+    },
+    {
+      "id": "a2-08-10-19",
+      "vi": "Có, xin gửi đến địa chỉ email của tôi.",
+      "en": "Yes, please send it to my email address.",
+      "explanation": "“Send it to” là gửi đến; “it” thay cho biên lai."
+    },
+    {
+      "id": "a2-08-10-20",
+      "vi": "Cảm ơn, tôi đã trả phòng xong.",
+      "en": "Thank you, I've checked out now.",
+      "explanation": "“Checked out” là đã trả phòng; “now” là lúc này."
+    }
+  ]
+}

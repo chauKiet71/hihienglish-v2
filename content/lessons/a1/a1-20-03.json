@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-03",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 3,
+  "title": "Hỏi bạn thích gì",
+  "sentences": [
+    {
+      "id": "a1-20-03-01",
+      "vi": "Bạn thích ăn gì?",
+      "en": "What do you like to eat?",
+      "explanation": "“What” hỏi món ăn; “do you like to eat” hỏi sở thích."
+    },
+    {
+      "id": "a1-20-03-02",
+      "vi": "Tôi thích ăn mì.",
+      "en": "I like to eat noodles.",
+      "explanation": "“Like to eat” nêu sở thích; “noodles” là mì."
+    },
+    {
+      "id": "a1-20-03-03",
+      "vi": "Bạn thích uống gì?",
+      "en": "What do you like to drink?",
+      "explanation": "“What” hỏi đồ uống; “like to drink” là thích uống."
+    },
+    {
+      "id": "a1-20-03-04",
+      "vi": "Tôi thích nước cam.",
+      "en": "I like orange juice.",
+      "explanation": "“Orange juice” không đếm được khi nói chung."
+    },
+    {
+      "id": "a1-20-03-05",
+      "vi": "Bạn thích môn học nào?",
+      "en": "Which subject do you like?",
+      "explanation": "“Which subject” hỏi chọn môn học; “do you like” hỏi sở thích."
+    },
+    {
+      "id": "a1-20-03-06",
+      "vi": "Tôi thích môn Khoa học.",
+      "en": "I like science.",
+      "explanation": "“Science” là môn Khoa học, không cần mạo từ khi nói chung."
+    },
+    {
+      "id": "a1-20-03-07",
+      "vi": "Bạn thích làm gì sau giờ học?",
+      "en": "What do you like doing after school?",
+      "explanation": "“Like doing” hỏi hoạt động yêu thích; “after school” chỉ thời gian."
+    },
+    {
+      "id": "a1-20-03-08",
+      "vi": "Tôi thích đọc sách.",
+      "en": "I like reading.",
+      "explanation": "“Like reading” là thích đọc sách."
+    },
+    {
+      "id": "a1-20-03-09",
+      "vi": "Bạn có thích bơi không?",
+      "en": "Do you like swimming?",
+      "explanation": "“Do you like” hỏi sở thích; “swimming” là bơi."
+    },
+    {
+      "id": "a1-20-03-10",
+      "vi": "Có, tôi thích bơi vào mùa hè.",
+      "en": "Yes, I like swimming in summer.",
+      "explanation": "“In summer” chỉ mùa; “like swimming” nêu sở thích."
+    },
+    {
+      "id": "a1-20-03-11",
+      "vi": "Em gái bạn thích màu gì?",
+      "en": "What color does your younger sister like?",
+      "explanation": "“Does” đi với chủ ngữ số ít; động từ chính giữ “like”."
+    },
+    {
+      "id": "a1-20-03-12",
+      "vi": "Em ấy thích màu vàng.",
+      "en": "She likes yellow.",
+      "explanation": "“Likes” đi với “she”; tên màu đứng một mình."
+    },
+    {
+      "id": "a1-20-03-13",
+      "vi": "Bố bạn thích món ăn nào?",
+      "en": "What food does your father like?",
+      "explanation": "“What food” hỏi loại món ăn; “does” đi với bố số ít."
+    },
+    {
+      "id": "a1-20-03-14",
+      "vi": "Bố tôi thích cá.",
+      "en": "My father likes fish.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “fish” nói chung về món cá."
+    },
+    {
+      "id": "a1-20-03-15",
+      "vi": "Bạn của bạn thích chơi môn gì?",
+      "en": "What sport does your friend like playing?",
+      "explanation": "“What sport” hỏi môn; sau “does” dùng “like”."
+    },
+    {
+      "id": "a1-20-03-16",
+      "vi": "Bạn ấy thích chơi bóng rổ.",
+      "en": "My friend likes playing basketball.",
+      "explanation": "“Likes playing” diễn tả sở thích chơi một môn."
+    },
+    {
+      "id": "a1-20-03-17",
+      "vi": "Bạn thích ngày nắng hay ngày mưa?",
+      "en": "Do you prefer sunny days or rainy days?",
+      "explanation": "“Prefer” hỏi lựa chọn thích hơn; “or” nối hai phương án."
+    },
+    {
+      "id": "a1-20-03-18",
+      "vi": "Tôi thích ngày nắng.",
+      "en": "I prefer sunny days.",
+      "explanation": "“Prefer” nêu lựa chọn; “sunny days” nói chung."
+    },
+    {
+      "id": "a1-20-03-19",
+      "vi": "Vì sao bạn thích ngày nắng?",
+      "en": "Why do you like sunny days?",
+      "explanation": "“Why” hỏi lý do thích."
+    },
+    {
+      "id": "a1-20-03-20",
+      "vi": "Vì tôi có thể chơi ngoài trời.",
+      "en": "Because I can play outside.",
+      "explanation": "“Because” nêu lý do; sau “can” dùng “play” nguyên mẫu."
+    }
+  ]
+}

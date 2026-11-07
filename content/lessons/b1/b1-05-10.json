@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-10",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 10,
+  "title": "Viết nhật ký du lịch",
+  "sentences": [
+    {"id":"b1-05-10-01","vi":"Hôm nay là ngày thứ hai tôi ở thị trấn ven biển này.","en":"Today is my second day in this coastal town.","explanation":"‘My second day’ nêu ngày thứ hai của chuyến đi; ‘coastal town’ là thị trấn ven biển."},
+    {"id":"b1-05-10-02","vi":"Sáng nay tôi thức dậy sớm vì nghe tiếng chuông từ bến tàu.","en":"This morning, I woke up early because I heard a bell from the harbour.","explanation":"Quá khứ đơn kể việc sáng nay; ‘because’ nêu lý do thức dậy."},
+    {"id":"b1-05-10-03","vi":"Từ cửa sổ, tôi nhìn thấy những con thuyền đang rời bến.","en":"From my window, I could see boats leaving the harbour.","explanation":"‘Could see’ nói điều nhìn thấy; ‘leaving the harbour’ mô tả thuyền đang rời bến."},
+    {"id":"b1-05-10-04","vi":"Sau bữa sáng, tôi đi bộ đến một tiệm sách nhỏ gần biển.","en":"After breakfast, I walked to a small bookshop near the sea.","explanation":"‘After breakfast’ sắp xếp thời gian; ‘walked to’ nói cách di chuyển và điểm đến."},
+    {"id":"b1-05-10-05","vi":"Chủ tiệm giới thiệu một cuốn sách ảnh về lịch sử thị trấn.","en":"The shop owner recommended a photo book about the town's history.","explanation":"‘Recommended’ nghĩa là giới thiệu; sở hữu cách ‘town's’ chỉ lịch sử của thị trấn."},
+    {"id":"b1-05-10-06","vi":"Tôi hỏi vì sao bến tàu cũ xuất hiện trong nhiều bức ảnh.","en":"I asked why the old harbour appeared in so many pictures.","explanation":"‘Asked why’ dẫn câu hỏi gián tiếp; ‘appeared in’ nghĩa là xuất hiện trong."},
+    {"id":"b1-05-10-07","vi":"Chủ tiệm kể rằng nhiều gia đình từng làm nghề đánh cá ở đó.","en":"The owner explained that many families had once worked as fishers there.","explanation":"‘Explained that’ dẫn lời kể; quá khứ hoàn thành đặt nghề cũ trước hiện tại của thị trấn."},
+    {"id":"b1-05-10-08","vi":"Tôi không biết câu chuyện ấy trước khi bước vào tiệm.","en":"I had not known that story before I entered the shop.","explanation":"Quá khứ hoàn thành ‘had not known’ đặt việc chưa biết trước lúc bước vào tiệm."},
+    {"id":"b1-05-10-09","vi":"Buổi trưa, tôi ngồi ở một quán nhỏ và ghi lại cuộc trò chuyện.","en":"At noon, I sat in a small café and wrote down our conversation.","explanation":"Hai động từ quá khứ ‘sat’ và ‘wrote down’ kể hoạt động tiếp theo."},
+    {"id":"b1-05-10-10","vi":"Tôi chỉ nhớ vài ý chính, nên viết chúng ra khi ký ức còn mới.","en":"I could only remember a few main points, so I wrote them down while the memory was fresh.","explanation":"‘So’ nối nguyên nhân với hành động; ‘while the memory was fresh’ là lúc còn nhớ rõ."},
+    {"id":"b1-05-10-11","vi":"Chiều nay, trời bắt đầu mưa khi tôi đang đi dọc bờ biển.","en":"This afternoon, it started raining while I was walking along the coast.","explanation":"‘While I was walking’ là quá khứ tiếp diễn làm nền cho việc trời mưa."},
+    {"id":"b1-05-10-12","vi":"Tôi trú mưa dưới mái hiên cùng vài người dân địa phương.","en":"I sheltered from the rain under an awning with a few local residents.","explanation":"‘Sheltered from the rain’ là trú mưa; ‘awning’ là mái hiên che phía ngoài."},
+    {"id":"b1-05-10-13","vi":"Một người chỉ cho tôi con đường ngắn nhất về chỗ ở.","en":"One person showed me the shortest way back to my accommodation.","explanation":"‘Showed me’ là chỉ đường; ‘shortest’ là so sánh nhất của ‘short’."},
+    {"id":"b1-05-10-14","vi":"Tôi cảm ơn rồi lặp lại hướng dẫn để chắc mình không đi sai.","en":"I thanked them and repeated the directions to make sure I would not get lost.","explanation":"‘Repeated the directions’ là nhắc lại chỉ dẫn; ‘to make sure’ nêu mục đích."},
+    {"id":"b1-05-10-15","vi":"Sau cơn mưa, mặt đường phản chiếu ánh đèn từ các cửa hàng.","en":"After the rain, the road reflected the lights from the shops.","explanation":"‘After the rain’ chuyển thời điểm; ‘reflected’ miêu tả ánh đèn trên mặt đường."},
+    {"id":"b1-05-10-16","vi":"Tôi chụp một bức ảnh để nhớ khung cảnh ấy.","en":"I took a photo to remember that scene.","explanation":"‘Took a photo’ là chụp ảnh; ‘to remember’ nêu mục đích."},
+    {"id":"b1-05-10-17","vi":"Buổi tối, tôi đọc lại ghi chép và thêm cảm xúc của mình.","en":"In the evening, I reread my notes and added how I felt.","explanation":"‘Reread’ là đọc lại; ‘how I felt’ nói cảm xúc được thêm vào nhật ký."},
+    {"id":"b1-05-10-18","vi":"Tôi vui vì một câu hỏi ở tiệm sách đã giúp mình hiểu thị trấn hơn.","en":"I was glad that one question in the bookshop had helped me understand the town better.","explanation":"‘Was glad that’ nói cảm xúc; ‘had helped’ đặt việc hiểu ra trước lúc ghi nhật ký."},
+    {"id":"b1-05-10-19","vi":"Ngày mai, tôi muốn đến bến tàu cũ để nhìn nơi chủ tiệm nhắc đến.","en":"Tomorrow, I want to visit the old harbour that the shop owner mentioned.","explanation":"‘Tomorrow’ nêu kế hoạch; ‘that ... mentioned’ xác định bến tàu cũ."},
+    {"id":"b1-05-10-20","vi":"Viết nhật ký giúp tôi nhớ cả những điều nhỏ mà ảnh không ghi lại được.","en":"Writing a diary helps me remember small details that photos cannot capture.","explanation":"‘Writing a diary’ làm chủ ngữ; ‘that photos cannot capture’ xác định các chi tiết ảnh bỏ lỡ."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-07",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 7,
+  "title": "Mô tả thời khóa biểu",
+  "sentences": [
+    {
+      "id": "a1-12-07-01",
+      "vi": "Đây là thời khóa biểu của tôi.",
+      "en": "This is my timetable.",
+      "explanation": "“Timetable” là thời khóa biểu; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-12-07-02",
+      "vi": "Tôi có năm tiết học vào thứ Hai.",
+      "en": "I have five classes on Monday.",
+      "explanation": "“On Monday” chỉ ngày trong tuần; “five classes” là năm tiết."
+    },
+    {
+      "id": "a1-12-07-03",
+      "vi": "Tiết đầu tiên là môn Toán.",
+      "en": "The first class is math.",
+      "explanation": "“First” là thứ nhất; “is” nối tiết với môn học."
+    },
+    {
+      "id": "a1-12-07-04",
+      "vi": "Sau đó chúng tôi học tiếng Anh.",
+      "en": "Then we have English.",
+      "explanation": "“Then” chỉ thứ tự tiếp theo trong thời khóa biểu."
+    },
+    {
+      "id": "a1-12-07-05",
+      "vi": "Tiết Khoa học bắt đầu lúc chín giờ.",
+      "en": "Science starts at nine.",
+      "explanation": "“At nine” chỉ giờ; “starts” đi với môn số ít."
+    },
+    {
+      "id": "a1-12-07-06",
+      "vi": "Chúng tôi nghỉ giải lao lúc mười giờ.",
+      "en": "We have a break at ten.",
+      "explanation": "“Have a break” là nghỉ giải lao; “at ten” chỉ giờ."
+    },
+    {
+      "id": "a1-12-07-07",
+      "vi": "Sau giờ nghỉ, chúng tôi học Lịch sử.",
+      "en": "After the break, we have history.",
+      "explanation": "“After the break” chỉ thứ tự thời gian."
+    },
+    {
+      "id": "a1-12-07-08",
+      "vi": "Tiết cuối là môn Mĩ thuật.",
+      "en": "The last class is art.",
+      "explanation": "“Last” nghĩa là cuối cùng; “art” là môn Mĩ thuật."
+    },
+    {
+      "id": "a1-12-07-09",
+      "vi": "Thứ Ba tôi có tiết Thể dục.",
+      "en": "I have PE on Tuesday.",
+      "explanation": "“On Tuesday” chỉ ngày học; “PE” là Thể dục."
+    },
+    {
+      "id": "a1-12-07-10",
+      "vi": "Tôi mang giày thể thao vào ngày đó.",
+      "en": "I wear sneakers that day.",
+      "explanation": "“That day” chỉ thứ Ba vừa nhắc; “wear” là mang trên người."
+    },
+    {
+      "id": "a1-12-07-11",
+      "vi": "Thứ Tư chúng tôi học Âm nhạc.",
+      "en": "We have music on Wednesday.",
+      "explanation": "Giới từ “on” đứng trước thứ trong tuần."
+    },
+    {
+      "id": "a1-12-07-12",
+      "vi": "Lớp tôi hát trong tiết Âm nhạc.",
+      "en": "My class sings in music class.",
+      "explanation": "“Sings” đi với “my class” số ít; “in” chỉ trong giờ học."
+    },
+    {
+      "id": "a1-12-07-13",
+      "vi": "Thứ Năm tôi học Tin học.",
+      "en": "I have computer science on Thursday.",
+      "explanation": "“Computer science” là môn Tin học; “on” đứng trước thứ."
+    },
+    {
+      "id": "a1-12-07-14",
+      "vi": "Chúng tôi dùng máy tính trong tiết đó.",
+      "en": "We use computers in that class.",
+      "explanation": "“That class” chỉ tiết Tin học đã nói."
+    },
+    {
+      "id": "a1-12-07-15",
+      "vi": "Thứ Sáu có hai tiết tiếng Anh.",
+      "en": "There are two English classes on Friday.",
+      "explanation": "“There are” đi với “two classes” số nhiều."
+    },
+    {
+      "id": "a1-12-07-16",
+      "vi": "Tôi thích lịch học thứ Sáu.",
+      "en": "I like my Friday schedule.",
+      "explanation": "“Friday schedule” là lịch học thứ Sáu."
+    },
+    {
+      "id": "a1-12-07-17",
+      "vi": "Bạn có môn gì vào ngày mai?",
+      "en": "What subjects do you have tomorrow?",
+      "explanation": "“What subjects” hỏi những môn học; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-12-07-18",
+      "vi": "Ngày mai tôi có Toán và Địa lý.",
+      "en": "Tomorrow I have math and geography.",
+      "explanation": "“And” nối hai môn học trong danh sách."
+    },
+    {
+      "id": "a1-12-07-19",
+      "vi": "Tôi xem thời khóa biểu mỗi tối.",
+      "en": "I check my timetable every evening.",
+      "explanation": "“Every evening” chỉ thói quen hằng tối."
+    },
+    {
+      "id": "a1-12-07-20",
+      "vi": "Nhờ vậy tôi biết cần mang sách nào.",
+      "en": "That way, I know which books to bring.",
+      "explanation": "“Which books to bring” nghĩa là những sách cần mang."
+    }
+  ]
+}

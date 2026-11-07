@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-08",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 8,
+  "title": "Yêu cầu thêm nước",
+  "sentences": [
+    {
+      "id": "a2-09-08-01",
+      "vi": "Xin lỗi, bạn có thể cho tôi thêm nước không?",
+      "en": "Excuse me, could I have some more water?",
+      "explanation": "“Could I have” là yêu cầu lịch sự; “some more” là thêm."
+    },
+    {
+      "id": "a2-09-08-02",
+      "vi": "Tất nhiên, tôi sẽ mang một bình nước.",
+      "en": "Of course. I'll bring a jug of water.",
+      "explanation": "“A jug of” là một bình; “I'll bring” là sẽ mang."
+    },
+    {
+      "id": "a2-09-08-03",
+      "vi": "Tôi có thể xin thêm hai chiếc cốc không?",
+      "en": "Could I have two more glasses?",
+      "explanation": "“Two more” là thêm hai; “glasses” là những chiếc cốc."
+    },
+    {
+      "id": "a2-09-08-04",
+      "vi": "Chúng tôi có thêm hai người bạn vừa đến.",
+      "en": "Two more friends just arrived.",
+      "explanation": "“Two more friends” là thêm hai bạn; “just arrived” là vừa đến."
+    },
+    {
+      "id": "a2-09-08-05",
+      "vi": "Tôi sẽ mang cốc ra ngay.",
+      "en": "I'll bring the glasses right away.",
+      "explanation": "“Right away” nghĩa là ngay lập tức."
+    },
+    {
+      "id": "a2-09-08-06",
+      "vi": "Bạn muốn nước lạnh hay nước thường?",
+      "en": "Would you like cold water or room-temperature water?",
+      "explanation": "“Or” nêu hai lựa chọn; “room-temperature” là nước nhiệt độ phòng."
+    },
+    {
+      "id": "a2-09-08-07",
+      "vi": "Cho chúng tôi nước thường.",
+      "en": "Room-temperature water, please.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a2-09-08-08",
+      "vi": "Tôi có thể xin một ít đá để riêng không?",
+      "en": "Could I have some ice on the side?",
+      "explanation": "“On the side” là để riêng; “some ice” là một ít đá."
+    },
+    {
+      "id": "a2-09-08-09",
+      "vi": "Được, tôi sẽ mang đá trong một chiếc bát nhỏ.",
+      "en": "Sure, I'll bring the ice in a small bowl.",
+      "explanation": "“In a small bowl” chỉ đồ đựng đá."
+    },
+    {
+      "id": "a2-09-08-10",
+      "vi": "Bình nước này đã hết rồi.",
+      "en": "This jug of water is empty.",
+      "explanation": "“Empty” nghĩa là đã hết, không còn nước."
+    },
+    {
+      "id": "a2-09-08-11",
+      "vi": "Bạn có thể rót thêm giúp không?",
+      "en": "Could you refill it, please?",
+      "explanation": "“Refill” là rót đầy lại; “please” tăng lịch sự."
+    },
+    {
+      "id": "a2-09-08-12",
+      "vi": "Tôi sẽ lấy thêm nước từ quầy.",
+      "en": "I'll get more water from the counter.",
+      "explanation": "“From the counter” chỉ nơi lấy nước."
+    },
+    {
+      "id": "a2-09-08-13",
+      "vi": "Nước lọc có tính thêm tiền không?",
+      "en": "Is there an extra charge for water?",
+      "explanation": "“Extra charge” là khoản tính thêm; “for water” chỉ món."
+    },
+    {
+      "id": "a2-09-08-14",
+      "vi": "Nước lọc ở đây miễn phí.",
+      "en": "Plain water is free here.",
+      "explanation": "“Plain water” là nước lọc; “free” là miễn phí."
+    },
+    {
+      "id": "a2-09-08-15",
+      "vi": "Tôi muốn gọi thêm một chai nước có ga.",
+      "en": "I'd like to order a bottle of sparkling water too.",
+      "explanation": "“Sparkling water” là nước có ga; “too” là thêm."
+    },
+    {
+      "id": "a2-09-08-16",
+      "vi": "Chai nước có ga có trong thực đơn đồ uống.",
+      "en": "Sparkling water is on the drinks menu.",
+      "explanation": "“On the menu” là có ghi trong thực đơn."
+    },
+    {
+      "id": "a2-09-08-17",
+      "vi": "Bạn có thể mang chai còn đóng nắp ra không?",
+      "en": "Could you bring the bottle unopened?",
+      "explanation": "“Unopened” nghĩa là còn nguyên nắp, chưa mở."
+    },
+    {
+      "id": "a2-09-08-18",
+      "vi": "Được, tôi sẽ mang nguyên chai đến bàn.",
+      "en": "Yes, I'll bring it to the table unopened.",
+      "explanation": "“Unopened” mô tả tình trạng chai khi mang ra."
+    },
+    {
+      "id": "a2-09-08-19",
+      "vi": "Cảm ơn, giờ cả nhóm đều có đủ nước.",
+      "en": "Thanks, everyone has enough water now.",
+      "explanation": "“Enough water” là đủ nước; “everyone” dùng động từ số ít."
+    },
+    {
+      "id": "a2-09-08-20",
+      "vi": "Nếu cần thêm, chúng tôi sẽ gọi bạn.",
+      "en": "If we need more, we'll let you know.",
+      "explanation": "“If” nêu điều kiện; “let you know” là báo cho bạn."
+    }
+  ]
+}

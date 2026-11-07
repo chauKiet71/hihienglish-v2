@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:03,080
+I want to know what makes my workday pass so quickly.
+
+2
+00:00:03,271 --> 00:00:07,320
+For three days, I record when I start and finish each task.
+
+3
+00:00:07,540 --> 00:00:10,520
+I do not measure only the tasks on my to-do list.
+
+4
+00:00:10,815 --> 00:00:13,640
+I also record interruptions and what caused them.
+
+5
+00:00:13,914 --> 00:00:18,200
+On Monday morning, I opened my inbox whenever a new notification arrived.
+
+6
+00:00:18,475 --> 00:00:22,760
+Some messages needed an immediate reply, but many could wait until late morning.
+
+7
+00:00:22,971 --> 00:00:27,720
+Each time I switched from the report to my inbox, I had to remember where I had left off.
+
+8
+00:00:28,073 --> 00:00:32,920
+That afternoon, I spent fifteen minutes looking for a file saved in the wrong folder.
+
+9
+00:00:33,212 --> 00:00:37,160
+Finding the file was necessary, but its unclear name slowed me down.
+
+10
+00:00:37,450 --> 00:00:41,240
+On Tuesday, a meeting started late because the documents were not ready.
+
+11
+00:00:41,613 --> 00:00:45,560
+I record it as a shared preparation problem, not one person's fault.
+
+12
+00:00:45,696 --> 00:00:49,880
+On Wednesday, I noticed that I checked my phone while the software was loading.
+
+13
+00:00:50,172 --> 00:00:53,640
+Sometimes I kept looking at my phone even after the software was ready.
+
+14
+00:00:53,843 --> 00:00:57,880
+I distinguish necessary waiting time from the extra time I spend on my phone.
+
+15
+00:00:58,067 --> 00:01:01,560
+My lunch break is not wasted time just because I am not working.
+
+16
+00:01:01,913 --> 00:01:05,320
+I need to include breaks in my record to understand the whole day.
+
+17
+00:01:05,639 --> 00:01:10,600
+At the end of three days, I see that checking my inbox repeatedly is the most common pattern.
+
+18
+00:01:10,958 --> 00:01:15,240
+I decide to try checking email at two set times, unless something urgent comes up.
+
+19
+00:01:15,547 --> 00:01:19,400
+I will also give files clearer names so I can find them faster next time.
+
+20
+00:01:19,681 --> 00:01:23,480
+Identifying time wasters helps me choose which problem to address first.
+

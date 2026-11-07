@@ -1,0 +1,229 @@
+/* [project]/src/components/profile-identity.css [app-client] (css) */
+.profile-page .profile-identity {
+  gap: clamp(20px, 3.5vw, 44px);
+  min-height: 245px;
+  padding: clamp(25px, 4vw, 42px);
+}
+
+.profile-page .profile-avatar-wrap {
+  flex: none;
+  width: clamp(138px, 17vw, 184px);
+  height: clamp(138px, 17vw, 184px);
+  position: relative;
+}
+
+.profile-page .profile-avatar {
+  color: #1d805b;
+  letter-spacing: -.06em;
+  background: linear-gradient(145deg, #d6f1dc, #a9ddc0);
+  border-radius: 50%;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  font-size: clamp(43px, 6vw, 67px);
+  font-weight: 800;
+  display: grid;
+  overflow: hidden;
+  box-shadow: 0 7px #a9d3b6, 0 13px 27px #9ac9ab36;
+}
+
+.profile-page .profile-avatar img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.profile-camera {
+  color: #fff;
+  background: #2b9d6f;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  position: absolute;
+  bottom: 1px;
+  right: -6px;
+  box-shadow: 0 4px 10px #386f4b38;
+}
+
+.profile-camera:hover:not(:disabled) {
+  background: #1f8159;
+}
+
+.profile-camera:disabled {
+  opacity: .6;
+}
+
+.profile-avatar-input {
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+  position: absolute;
+}
+
+.profile-page .profile-identity-copy {
+  align-content: center;
+  gap: 12px;
+  min-width: 0;
+  display: grid;
+}
+
+.profile-name-line {
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  display: flex;
+}
+
+.profile-page .profile-name-line h2 {
+  color: #254734;
+  letter-spacing: -.05em;
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-size: clamp(27px, 3.5vw, 42px);
+  line-height: 1.2;
+}
+
+.profile-name-edit {
+  color: #278b62;
+  border-radius: 12px;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  display: grid;
+}
+
+.profile-name-edit:hover {
+  background: #e7f4e9;
+}
+
+.profile-page .profile-role {
+  color: #778579;
+  font-size: 15px;
+}
+
+.profile-page .profile-email {
+  color: #62766a;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  display: flex;
+}
+
+.profile-email svg {
+  flex: none;
+}
+
+.profile-page .profile-guest-note {
+  color: #728779;
+  max-width: 390px;
+  font-size: 14px;
+}
+
+.profile-avatar-progress {
+  color: #2a855b;
+  font-size: 13px;
+}
+
+.profile-login {
+  margin-left: auto;
+}
+
+.profile-camera:focus-visible, .profile-name-edit:focus-visible {
+  outline-offset: 3px;
+  outline: 3px solid #36a67d;
+}
+
+@media (max-width: 700px) {
+  .profile-page .profile-identity {
+    gap: 22px;
+    min-height: 0;
+  }
+
+  .profile-page .profile-avatar-wrap {
+    width: 108px;
+    height: 108px;
+  }
+
+  .profile-page .profile-avatar {
+    font-size: 39px;
+  }
+
+  .profile-camera {
+    width: 42px;
+    height: 42px;
+    bottom: -3px;
+    right: -9px;
+  }
+
+  .profile-page .profile-name-line h2 {
+    font-size: 27px;
+  }
+
+  .profile-page .profile-role, .profile-page .profile-email {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-page .profile-identity {
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .profile-page .profile-avatar-wrap {
+    width: 84px;
+    height: 84px;
+  }
+
+  .profile-page .profile-avatar {
+    font-size: 30px;
+  }
+
+  .profile-camera {
+    border-width: 3px;
+    width: 38px;
+    height: 38px;
+    bottom: -5px;
+    right: -8px;
+  }
+
+  .profile-camera svg {
+    width: 17px;
+  }
+
+  .profile-page .profile-identity-copy {
+    flex: 1;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .profile-page .profile-name-line h2 {
+    font-size: 22px;
+  }
+
+  .profile-name-edit {
+    width: 36px;
+    height: 36px;
+  }
+
+  .profile-name-edit svg {
+    width: 17px;
+  }
+
+  .profile-page .profile-email {
+    overflow-wrap: anywhere;
+    font-size: 12px;
+  }
+
+  .profile-login {
+    margin-left: 0;
+  }
+}
+
+/*# sourceMappingURL=src_components_profile-identity_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,320
+I see with my eyes.
+
+2
+00:00:01,521 --> 00:00:02,840
+I hear with my ears.
+
+3
+00:00:03,170 --> 00:00:04,440
+I smell with my nose.
+
+4
+00:00:04,670 --> 00:00:06,040
+I taste with my tongue.
+
+5
+00:00:06,347 --> 00:00:07,880
+I feel things with my skin.
+
+6
+00:00:08,124 --> 00:00:09,080
+I see a cat.
+
+7
+00:00:09,314 --> 00:00:10,280
+I hear a bell.
+
+8
+00:00:10,536 --> 00:00:11,720
+I smell flowers.
+
+9
+00:00:11,974 --> 00:00:13,320
+I taste something sweet.
+
+10
+00:00:13,622 --> 00:00:14,760
+I touch the table.
+
+11
+00:00:14,943 --> 00:00:16,280
+The picture looks beautiful.
+
+12
+00:00:16,548 --> 00:00:17,720
+The music sounds good.
+
+13
+00:00:17,981 --> 00:00:19,160
+The soup smells good.
+
+14
+00:00:19,436 --> 00:00:20,760
+The apple tastes sweet.
+
+15
+00:00:21,084 --> 00:00:22,440
+The blanket feels soft.
+
+16
+00:00:22,698 --> 00:00:23,800
+What color do you see?
+
+17
+00:00:24,020 --> 00:00:25,160
+What sound do you hear?
+
+18
+00:00:25,394 --> 00:00:26,200
+What do you smell?
+
+19
+00:00:26,447 --> 00:00:27,480
+What can you taste?
+
+20
+00:00:27,606 --> 00:00:28,840
+How does this shirt feel?
+

@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-13",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Mô tả món đã ăn và Nói điều thú vị",
+  "sentences": [
+    {
+      "id": "a2-05-13-01",
+      "vi": "Bạn đã ăn món gì ngon trong kỳ nghỉ?",
+      "en": "What tasty food did you have on holiday?",
+      "explanation": "“Did you have” hỏi món đã ăn; “on holiday” là trong kỳ nghỉ."
+    },
+    {
+      "id": "a2-05-13-02",
+      "vi": "Tôi ăn một bát mì với rau và thịt.",
+      "en": "I had a bowl of noodles with vegetables and meat.",
+      "explanation": "“A bowl of” là một bát; “with” nêu thành phần."
+    },
+    {
+      "id": "a2-05-13-03",
+      "vi": "Món mì có cay không?",
+      "en": "Were the noodles spicy?",
+      "explanation": "“Were” đi với “noodles” số nhiều; “spicy” là cay."
+    },
+    {
+      "id": "a2-05-13-04",
+      "vi": "Không, nước dùng khá nhẹ vị.",
+      "en": "No, the broth had a mild flavor.",
+      "explanation": "“Mild flavor” nghĩa là vị nhẹ, không cay gắt."
+    },
+    {
+      "id": "a2-05-13-05",
+      "vi": "Bạn thích điều gì nhất ở món đó?",
+      "en": "What did you like most about it?",
+      "explanation": "“Like most” hỏi điểm thích nhất; “about it” chỉ món ăn."
+    },
+    {
+      "id": "a2-05-13-06",
+      "vi": "Tôi thích mùi thơm của rau tươi.",
+      "en": "I liked the smell of the fresh vegetables.",
+      "explanation": "“The smell of” là mùi của; “fresh” là tươi."
+    },
+    {
+      "id": "a2-05-13-07",
+      "vi": "Tôi còn ăn một chiếc bánh nóng vào buổi sáng.",
+      "en": "I also had a warm pastry in the morning.",
+      "explanation": "“Also” là còn; “warm pastry” là bánh nướng ấm."
+    },
+    {
+      "id": "a2-05-13-08",
+      "vi": "Bạn mua bánh ở đâu?",
+      "en": "Where did you buy it?",
+      "explanation": "“Where” hỏi nơi; “did ... buy” hỏi quá khứ."
+    },
+    {
+      "id": "a2-05-13-09",
+      "vi": "Tôi mua ở một tiệm gần chợ.",
+      "en": "I bought it at a shop near the market.",
+      "explanation": "“Bought” là đã mua; “near” chỉ gần."
+    },
+    {
+      "id": "a2-05-13-10",
+      "vi": "Điều gì thú vị nhất trong chuyến đi?",
+      "en": "What was the most interesting part of the trip?",
+      "explanation": "“Most interesting” là thú vị nhất; “part” là phần trải nghiệm."
+    },
+    {
+      "id": "a2-05-13-11",
+      "vi": "Tôi được học làm chiếc bánh đó.",
+      "en": "I learned how to make that pastry.",
+      "explanation": "“Learned how to” nghĩa là học cách làm."
+    },
+    {
+      "id": "a2-05-13-12",
+      "vi": "Người thợ cho tôi xem cách nhào bột.",
+      "en": "The baker showed me how to knead the dough.",
+      "explanation": "“Showed me how to” là chỉ cách; “knead” là nhào."
+    },
+    {
+      "id": "a2-05-13-13",
+      "vi": "Tôi thử làm một chiếc bánh nhỏ.",
+      "en": "I tried making a small pastry.",
+      "explanation": "“Tried making” là thử làm một hoạt động mới."
+    },
+    {
+      "id": "a2-05-13-14",
+      "vi": "Chiếc bánh của tôi không đẹp bằng bánh của người thợ.",
+      "en": "Mine wasn't as pretty as the baker's.",
+      "explanation": "“Not as ... as” so sánh; “mine” là bánh của tôi."
+    },
+    {
+      "id": "a2-05-13-15",
+      "vi": "Nhưng nó vẫn có vị rất ngon.",
+      "en": "But it still tasted very good.",
+      "explanation": "“Still” nghĩa là vẫn; “tasted” chỉ mùi vị."
+    },
+    {
+      "id": "a2-05-13-16",
+      "vi": "Bạn có mang công thức về không?",
+      "en": "Did you bring the recipe home?",
+      "explanation": "“Did ... bring” hỏi việc quá khứ; “recipe” là công thức."
+    },
+    {
+      "id": "a2-05-13-17",
+      "vi": "Có, tôi đã viết công thức vào sổ.",
+      "en": "Yes, I wrote it in my notebook.",
+      "explanation": "“Wrote” là quá khứ của “write”; “it” thay cho công thức."
+    },
+    {
+      "id": "a2-05-13-18",
+      "vi": "Bạn sẽ thử làm lại ở nhà chứ?",
+      "en": "Will you try making it again at home?",
+      "explanation": "“Will you” hỏi dự định; “again” là làm lại."
+    },
+    {
+      "id": "a2-05-13-19",
+      "vi": "Có, tôi muốn làm cho cả gia đình ăn.",
+      "en": "Yes, I want to make it for my family.",
+      "explanation": "“For my family” chỉ người sẽ được ăn."
+    },
+    {
+      "id": "a2-05-13-20",
+      "vi": "Tôi nghĩ họ sẽ thích món bánh đó.",
+      "en": "I think they'll enjoy it.",
+      "explanation": "“They'll enjoy” dự đoán gia đình sẽ thích; “it” thay cho món bánh."
+    }
+  ]
+}

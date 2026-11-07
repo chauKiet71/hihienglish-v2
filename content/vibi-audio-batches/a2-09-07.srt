@@ -1,0 +1,80 @@
+1
+00:00:00,106 --> 00:00:03,560
+Excuse me, we ordered a while ago, but our food isn't here yet.
+
+2
+00:00:04,011 --> 00:00:05,800
+Could you check our order, please?
+
+3
+00:00:06,240 --> 00:00:07,800
+We ordered at twelve ten.
+
+4
+00:00:08,191 --> 00:00:09,880
+It's almost twelve forty now.
+
+5
+00:00:10,426 --> 00:00:11,880
+Is my chicken rice ready yet?
+
+6
+00:00:12,310 --> 00:00:13,800
+I'll ask the kitchen right away.
+
+7
+00:00:14,435 --> 00:00:16,760
+The chef says it'll be ready in five minutes.
+
+8
+00:00:17,198 --> 00:00:19,320
+My friend is waiting for her noodles too.
+
+9
+00:00:19,722 --> 00:00:21,560
+Can both dishes be served together?
+
+10
+00:00:22,129 --> 00:00:24,200
+I'll ask the kitchen to bring them out together.
+
+11
+00:00:24,452 --> 00:00:26,600
+We have a bus to catch at one fifteen.
+
+12
+00:00:26,987 --> 00:00:28,760
+So we need to eat fairly quickly.
+
+13
+00:00:29,113 --> 00:00:31,560
+I'm sorry your food is taking so long.
+
+14
+00:00:31,976 --> 00:00:33,400
+Thank you for checking for us.
+
+15
+00:00:33,734 --> 00:00:35,080
+Here are your two dishes.
+
+16
+00:00:35,543 --> 00:00:37,080
+This chicken rice is mine.
+
+17
+00:00:37,445 --> 00:00:38,760
+The noodles are my friend's.
+
+18
+00:00:39,208 --> 00:00:40,360
+The food is still hot.
+
+19
+00:00:40,808 --> 00:00:42,520
+We still have time to catch the bus.
+
+20
+00:00:42,868 --> 00:00:45,560
+Next time, I'll ask how long the food will take.
+

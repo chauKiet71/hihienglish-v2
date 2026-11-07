@@ -1,0 +1,84 @@
+1
+00:00:00,104 --> 00:00:00,840
+I'm hungry.
+
+2
+00:00:01,123 --> 00:00:02,040
+Are you hungry?
+
+3
+00:00:02,385 --> 00:00:04,360
+Yes, I'm very hungry.
+
+4
+00:00:04,558 --> 00:00:05,800
+I want to eat a sandwich.
+
+5
+00:00:06,062 --> 00:00:07,000
+I'm thirsty.
+
+6
+00:00:07,245 --> 00:00:08,360
+What would you like to drink?
+
+7
+00:00:08,713 --> 00:00:10,120
+I'd like a glass of water.
+
+8
+00:00:10,446 --> 00:00:11,480
+I'm a little hungry.
+
+9
+00:00:11,920 --> 00:00:13,080
+I'm not hungry yet.
+
+10
+00:00:13,425 --> 00:00:15,960
+My younger sibling is hungry after playing soccer.
+
+11
+00:00:16,254 --> 00:00:18,120
+My younger sibling wants a banana.
+
+12
+00:00:18,369 --> 00:00:19,800
+We're thirsty after running.
+
+13
+00:00:20,067 --> 00:00:21,000
+Drink some water.
+
+14
+00:00:21,196 --> 00:00:22,280
+Have you had lunch yet?
+
+15
+00:00:22,599 --> 00:00:23,960
+No, not yet.
+
+16
+00:00:24,258 --> 00:00:25,400
+That's why I'm hungry.
+
+17
+00:00:25,541 --> 00:00:27,400
+I'm not thirsty, thank you.
+
+18
+00:00:27,751 --> 00:00:28,920
+Do you need some food?
+
+19
+00:00:29,363 --> 00:00:31,400
+Yes, I'd like a bowl of soup.
+
+20
+00:00:31,757 --> 00:00:34,040
+After dinner, I'm not hungry anymore.
+
+21
+00:00:34,388 --> 00:00:35,640
+I'm still a little thirsty.
+

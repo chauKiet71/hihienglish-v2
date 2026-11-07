@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:03,480
+I read two documents about preparing a workshop at the library.
+
+2
+00:00:03,778 --> 00:00:08,680
+The first document is the organizer's weekly schedule, while the second is a time estimate.
+
+3
+00:00:09,033 --> 00:00:12,360
+The schedule shows that the workshop will take place on Saturday morning.
+
+4
+00:00:12,731 --> 00:00:16,840
+The organizer has set aside one hour for preparation on Monday afternoon.
+
+5
+00:00:17,161 --> 00:00:21,400
+There is another hour on Wednesday afternoon to print materials for participants.
+
+6
+00:00:21,523 --> 00:00:25,720
+Friday is left open to deal with unexpected tasks before the event.
+
+7
+00:00:26,309 --> 00:00:30,200
+The second document divides the preparation into three separate steps.
+
+8
+00:00:30,636 --> 00:00:33,800
+Drafting the content is estimated to take ninety minutes.
+
+9
+00:00:34,179 --> 00:00:37,240
+Checking the equipment is expected to take about thirty minutes.
+
+10
+00:00:37,636 --> 00:00:42,440
+Printing the materials is expected to take another forty-five minutes if the printer works properly.
+
+11
+00:00:42,625 --> 00:00:45,960
+The estimated total is two hours and forty-five minutes.
+
+12
+00:00:46,240 --> 00:00:50,520
+Therefore, the two hours on the schedule are not enough for all three steps.
+
+13
+00:00:50,846 --> 00:00:53,880
+I underline the two figures to make the difference easier to see.
+
+14
+00:00:54,082 --> 00:00:57,880
+In addition, the schedule does not include time to check the equipment.
+
+15
+00:00:58,251 --> 00:01:03,000
+The estimate, on the other hand, does not say which day each step will be done.
+
+16
+00:01:03,306 --> 00:01:08,840
+The two documents complement each other because one shows when the work happens and the other shows how long it takes.
+
+17
+00:01:09,030 --> 00:01:13,400
+I suggest adding an hour on Thursday afternoon so the schedule better matches the estimate.
+
+18
+00:01:13,536 --> 00:01:17,960
+That extra hour also leaves some room if one step takes longer than expected.
+
+19
+00:01:18,434 --> 00:01:22,360
+I still want to ask the organizer whether Thursday afternoon is free.
+
+20
+00:01:22,677 --> 00:01:27,640
+Reading both the schedule and the estimate helps me spot a time shortage before the event begins.
+

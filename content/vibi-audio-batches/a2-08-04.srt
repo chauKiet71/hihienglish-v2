@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:01,480
+How many people are in your group?
+
+2
+00:00:01,703 --> 00:00:04,520
+There are three adults and one child in our group.
+
+3
+00:00:04,869 --> 00:00:06,280
+How old is the child?
+
+4
+00:00:06,614 --> 00:00:08,440
+The child is five years old.
+
+5
+00:00:08,823 --> 00:00:10,920
+Would you like to stay in one room together?
+
+6
+00:00:11,180 --> 00:00:13,400
+We'd prefer two rooms close to each other.
+
+7
+00:00:13,732 --> 00:00:15,720
+Could we have one room for two adults?
+
+8
+00:00:16,034 --> 00:00:18,360
+The other room is for one adult and the child.
+
+9
+00:00:18,665 --> 00:00:20,520
+I'll check for rooms next to each other.
+
+10
+00:00:20,779 --> 00:00:22,600
+My grandparents are coming with us too.
+
+11
+00:00:22,716 --> 00:00:24,440
+That makes six people in total.
+
+12
+00:00:24,709 --> 00:00:27,080
+We need to update the number of guests on the booking.
+
+13
+00:00:27,277 --> 00:00:29,320
+Would you like another room for your grandparents?
+
+14
+00:00:29,758 --> 00:00:32,200
+Yes, please give them a quiet room.
+
+15
+00:00:32,521 --> 00:00:34,360
+My grandfather has some trouble walking.
+
+16
+00:00:34,572 --> 00:00:36,040
+Could their room be on the ground floor?
+
+17
+00:00:36,439 --> 00:00:39,320
+Yes, one ground-floor room is still available.
+
+18
+00:00:39,496 --> 00:00:41,560
+We'll enter all six names when we book.
+
+19
+00:00:41,723 --> 00:00:43,480
+Do you need an extra bed for the child?
+
+20
+00:00:43,745 --> 00:00:46,200
+No, the child will share a bed with her mother.
+

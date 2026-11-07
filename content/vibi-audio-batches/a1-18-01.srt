@@ -1,0 +1,84 @@
+1
+00:00:00,095 --> 00:00:01,320
+How much is this pen?
+
+2
+00:00:01,566 --> 00:00:02,760
+It's two dollars.
+
+3
+00:00:02,974 --> 00:00:04,200
+How much is that notebook?
+
+4
+00:00:04,527 --> 00:00:05,640
+It's three dollars.
+
+5
+00:00:05,865 --> 00:00:07,560
+How much are these two apples?
+
+6
+00:00:07,833 --> 00:00:09,000
+They're four dollars.
+
+7
+00:00:09,216 --> 00:00:10,520
+Do you know the price of this bag?
+
+8
+00:00:10,795 --> 00:00:12,600
+The price tag says ten dollars.
+
+9
+00:00:12,875 --> 00:00:14,040
+Is that coat expensive?
+
+10
+00:00:14,305 --> 00:00:16,200
+Yes, it's fifty dollars.
+
+11
+00:00:16,342 --> 00:00:17,480
+Is this hat cheaper?
+
+12
+00:00:17,684 --> 00:00:19,720
+Yes, it's only eight dollars.
+
+13
+00:00:19,958 --> 00:00:21,560
+How much is a bottle of water?
+
+14
+00:00:21,712 --> 00:00:23,400
+One bottle is one dollar.
+
+15
+00:00:23,557 --> 00:00:24,920
+What's the price of this cake?
+
+16
+00:00:25,175 --> 00:00:26,920
+The cake costs six dollars.
+
+17
+00:00:27,177 --> 00:00:29,080
+May I ask how much this book is?
+
+18
+00:00:29,446 --> 00:00:31,000
+The book is twelve dollars.
+
+19
+00:00:31,267 --> 00:00:31,960
+Thank you.
+
+20
+00:00:32,155 --> 00:00:33,000
+I'll think about it.
+
+21
+00:00:33,438 --> 00:00:34,920
+This price works for me.
+

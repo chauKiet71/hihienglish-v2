@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:01,080
+This is my house.
+
+2
+00:00:01,268 --> 00:00:02,920
+My house has four rooms.
+
+3
+00:00:03,082 --> 00:00:04,040
+This is the living room.
+
+4
+00:00:04,236 --> 00:00:05,480
+We sit in the living room.
+
+5
+00:00:05,701 --> 00:00:06,520
+This is the kitchen.
+
+6
+00:00:06,712 --> 00:00:08,200
+My mother cooks in the kitchen.
+
+7
+00:00:08,348 --> 00:00:09,320
+This is my bedroom.
+
+8
+00:00:09,594 --> 00:00:10,760
+I sleep in my bedroom.
+
+9
+00:00:10,906 --> 00:00:11,880
+This is the bathroom.
+
+10
+00:00:12,155 --> 00:00:13,800
+The bathroom is next to the bedroom.
+
+11
+00:00:14,013 --> 00:00:15,400
+My house has a dining room.
+
+12
+00:00:15,534 --> 00:00:17,240
+My family eats in the dining room.
+
+13
+00:00:17,390 --> 00:00:18,680
+This is my father's study.
+
+14
+00:00:18,919 --> 00:00:20,680
+My sister studies in the study room.
+
+15
+00:00:20,849 --> 00:00:22,440
+The garage is behind the house.
+
+16
+00:00:22,666 --> 00:00:24,280
+I keep my bicycle in the garage.
+
+17
+00:00:24,404 --> 00:00:25,960
+The hallway connects the rooms.
+
+18
+00:00:26,155 --> 00:00:27,640
+The stairs lead upstairs.
+
+19
+00:00:27,833 --> 00:00:29,320
+Which room do you like best?
+
+20
+00:00:29,458 --> 00:00:30,840
+I like the living room best.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-13",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói các thứ trong tuần và Hỏi giờ",
+  "sentences": [
+    {
+      "id": "a1-03-13-01",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is it today?",
+      "explanation": "“What day” hỏi thứ trong tuần; “it” là chủ ngữ trong câu hỏi."
+    },
+    {
+      "id": "a1-03-13-02",
+      "vi": "Hôm nay là thứ Ba.",
+      "en": "It's Tuesday today.",
+      "explanation": "“It's” là “it is”; tên thứ “Tuesday” viết hoa."
+    },
+    {
+      "id": "a1-03-13-03",
+      "vi": "Bạn rảnh vào thứ Tư không?",
+      "en": "Are you free on Wednesday?",
+      "explanation": "Câu hỏi với “be” đặt “are” trước “you”; “on” dùng với thứ."
+    },
+    {
+      "id": "a1-03-13-04",
+      "vi": "Vâng, tôi rảnh vào thứ Tư.",
+      "en": "Yes, I'm free on Wednesday.",
+      "explanation": "“I'm” là “I am”; “on” đứng trước ngày trong tuần."
+    },
+    {
+      "id": "a1-03-13-05",
+      "vi": "Chúng ta gặp lúc mấy giờ?",
+      "en": "What time do we meet?",
+      "explanation": "“What time” hỏi giờ; “do” tạo câu hỏi với chủ ngữ “we”."
+    },
+    {
+      "id": "a1-03-13-06",
+      "vi": "Chúng ta gặp lúc bốn giờ.",
+      "en": "We meet at four o'clock.",
+      "explanation": "Giới từ “at” dùng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-03-13-07",
+      "vi": "Bốn giờ chiều phải không?",
+      "en": "Four p.m., right?",
+      "explanation": "“P.m.” chỉ thời gian sau buổi trưa; “right?” hỏi xác nhận."
+    },
+    {
+      "id": "a1-03-13-08",
+      "vi": "Đúng, bốn giờ chiều.",
+      "en": "Yes, four p.m.",
+      "explanation": "Câu đáp ngắn có thể bỏ động từ khi giờ đã được hỏi rõ."
+    },
+    {
+      "id": "a1-03-13-09",
+      "vi": "Bạn có bận vào thứ Năm không?",
+      "en": "Are you busy on Thursday?",
+      "explanation": "Câu hỏi với tính từ “busy” dùng “are”; “on” đi với thứ."
+    },
+    {
+      "id": "a1-03-13-10",
+      "vi": "Tôi bận vào buổi sáng.",
+      "en": "I'm busy in the morning.",
+      "explanation": "“In the morning” chỉ khoảng thời gian buổi sáng."
+    },
+    {
+      "id": "a1-03-13-11",
+      "vi": "Bạn rảnh vào buổi chiều không?",
+      "en": "Are you free in the afternoon?",
+      "explanation": "“In the afternoon” chỉ khoảng thời gian buổi chiều."
+    },
+    {
+      "id": "a1-03-13-12",
+      "vi": "Tôi rảnh sau hai giờ.",
+      "en": "I'm free after two o'clock.",
+      "explanation": "“After” chỉ thời gian muộn hơn mốc hai giờ."
+    },
+    {
+      "id": "a1-03-13-13",
+      "vi": "Thứ Sáu bạn học lúc nào?",
+      "en": "What time is your class on Friday?",
+      "explanation": "“On Friday” nêu ngày; “what time” hỏi giờ của buổi học."
+    },
+    {
+      "id": "a1-03-13-14",
+      "vi": "Lớp tôi bắt đầu lúc tám giờ sáng.",
+      "en": "My class starts at eight a.m.",
+      "explanation": "“My class” số ít nên “start” thêm “s”; “a.m.” chỉ buổi sáng."
+    },
+    {
+      "id": "a1-03-13-15",
+      "vi": "Lớp bạn kết thúc lúc nào?",
+      "en": "What time does your class end?",
+      "explanation": "Câu hỏi hiện tại đơn với “your class” số ít dùng “does”."
+    },
+    {
+      "id": "a1-03-13-16",
+      "vi": "Lớp kết thúc lúc chín giờ rưỡi.",
+      "en": "It ends at half past nine.",
+      "explanation": "“Half past nine” là chín giờ ba mươi; “it” thay cho lớp học."
+    },
+    {
+      "id": "a1-03-13-17",
+      "vi": "Chúng ta gặp sau giờ học nhé.",
+      "en": "Let's meet after class.",
+      "explanation": "“Let's + động từ nguyên mẫu” là lời đề nghị; “after class” là sau giờ học."
+    },
+    {
+      "id": "a1-03-13-18",
+      "vi": "Thứ Bảy lúc mười giờ có phù hợp không?",
+      "en": "Does ten o'clock on Saturday work for you?",
+      "explanation": "“Does ... work for you?” hỏi một thời điểm có phù hợp không."
+    },
+    {
+      "id": "a1-03-13-19",
+      "vi": "Có, thời gian đó phù hợp.",
+      "en": "Yes, that time works for me.",
+      "explanation": "“That time” số ít nên “work” thêm “s”."
+    },
+    {
+      "id": "a1-03-13-20",
+      "vi": "Hẹn gặp bạn vào thứ Bảy lúc mười giờ.",
+      "en": "See you on Saturday at ten o'clock.",
+      "explanation": "“On” dùng với ngày và “at” dùng với giờ."
+    }
+  ]
+}

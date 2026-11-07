@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-08",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 8,
+  "title": "So sánh hai màu",
+  "sentences": [
+    {
+      "id": "a1-07-08-01",
+      "vi": "Màu xanh dương này nhạt hơn màu kia.",
+      "en": "This blue is lighter than that one.",
+      "explanation": "“Lighter than” là so sánh hơn; “that one” thay cho màu kia."
+    },
+    {
+      "id": "a1-07-08-02",
+      "vi": "Màu xanh dương kia đậm hơn.",
+      "en": "That blue is darker.",
+      "explanation": "“Darker” là so sánh hơn của “dark” khi nói sắc độ."
+    },
+    {
+      "id": "a1-07-08-03",
+      "vi": "Màu đỏ này sáng hơn.",
+      "en": "This red is brighter.",
+      "explanation": "“Brighter” là so sánh hơn của “bright”, chỉ độ sáng."
+    },
+    {
+      "id": "a1-07-08-04",
+      "vi": "Màu đỏ kia tối hơn.",
+      "en": "That red is darker.",
+      "explanation": "“Darker” chỉ sắc đỏ tối hơn; “that” chỉ màu ở xa hơn."
+    },
+    {
+      "id": "a1-07-08-05",
+      "vi": "Hai màu này có giống nhau không?",
+      "en": "Are these two colors the same?",
+      "explanation": "“These two colors” là số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-07-08-06",
+      "vi": "Không, chúng khác nhau.",
+      "en": "No, they are different.",
+      "explanation": "“They” thay cho hai màu nên dùng “are”; “different” là khác nhau."
+    },
+    {
+      "id": "a1-07-08-07",
+      "vi": "Màu hồng này nhạt hơn màu đỏ kia.",
+      "en": "This pink is lighter than that red.",
+      "explanation": "“Lighter than” so sánh hai sắc màu cụ thể; “this” và “that” phân biệt chúng."
+    },
+    {
+      "id": "a1-07-08-08",
+      "vi": "Màu đen tối hơn màu xám.",
+      "en": "Black is darker than grey.",
+      "explanation": "“Darker than” so sánh sắc độ; tên màu có thể làm chủ ngữ."
+    },
+    {
+      "id": "a1-07-08-09",
+      "vi": "Màu trắng sáng hơn màu kem.",
+      "en": "White is brighter than cream.",
+      "explanation": "“Brighter than” nói màu trắng sáng hơn màu kem."
+    },
+    {
+      "id": "a1-07-08-10",
+      "vi": "Màu xanh lá này đậm hơn màu xanh lá kia.",
+      "en": "This green is darker than that green.",
+      "explanation": "“This” và “that” phân biệt hai sắc xanh; “darker than” là đậm hơn."
+    },
+    {
+      "id": "a1-07-08-11",
+      "vi": "Bạn thích màu nào hơn?",
+      "en": "Which color do you prefer?",
+      "explanation": "“Which” hỏi chọn giữa các màu; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-07-08-12",
+      "vi": "Tôi thích màu nhạt hơn.",
+      "en": "I prefer the lighter color.",
+      "explanation": "“Lighter” đứng trước “color” để chỉ màu nhạt hơn."
+    },
+    {
+      "id": "a1-07-08-13",
+      "vi": "Cái áo nào có màu tối hơn?",
+      "en": "Which shirt is darker?",
+      "explanation": "“Darker” là tính từ so sánh hơn sau “is”."
+    },
+    {
+      "id": "a1-07-08-14",
+      "vi": "Áo của tôi tối màu hơn.",
+      "en": "My shirt is darker.",
+      "explanation": "“My shirt” là chủ ngữ số ít; “darker” nêu sắc độ tối hơn."
+    },
+    {
+      "id": "a1-07-08-15",
+      "vi": "Chiếc cốc này và chiếc cốc kia cùng màu.",
+      "en": "This cup and that cup are the same color.",
+      "explanation": "Hai chủ ngữ nối bằng “and” nên dùng “are”."
+    },
+    {
+      "id": "a1-07-08-16",
+      "vi": "Hai cây bút này khác màu.",
+      "en": "These two pens are different colors.",
+      "explanation": "“These two pens” số nhiều dùng “are”; “different colors” là khác màu."
+    },
+    {
+      "id": "a1-07-08-17",
+      "vi": "Màu vàng này ấm hơn màu xanh dương.",
+      "en": "This yellow looks warmer than blue.",
+      "explanation": "“Looks warmer than” diễn tả cảm giác màu sắc; “this yellow” số ít dùng “looks”."
+    },
+    {
+      "id": "a1-07-08-18",
+      "vi": "Màu xanh dương này trông mát hơn.",
+      "en": "This blue looks cooler.",
+      "explanation": "“Looks cooler” mô tả cảm giác thị giác, không phải nhiệt độ thật."
+    },
+    {
+      "id": "a1-07-08-19",
+      "vi": "Tôi muốn chọn màu sáng hơn.",
+      "en": "I want to choose a brighter color.",
+      "explanation": "“Want to + động từ nguyên mẫu” nêu mong muốn; “brighter” là so sánh hơn."
+    },
+    {
+      "id": "a1-07-08-20",
+      "vi": "Hãy đặt hai màu cạnh nhau.",
+      "en": "Put the two colors next to each other.",
+      "explanation": "“Next to each other” nghĩa là cạnh nhau để dễ so sánh."
+    }
+  ]
+}

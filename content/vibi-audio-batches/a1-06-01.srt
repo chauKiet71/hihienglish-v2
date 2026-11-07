@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:00,920
+This is a pen.
+
+2
+00:00:01,175 --> 00:00:02,040
+That is a pencil.
+
+3
+00:00:02,328 --> 00:00:03,320
+I have a notebook.
+
+4
+00:00:03,553 --> 00:00:04,360
+She has a book.
+
+5
+00:00:04,516 --> 00:00:05,720
+This is my school bag.
+
+6
+00:00:05,954 --> 00:00:07,240
+The ruler is on the desk.
+
+7
+00:00:07,459 --> 00:00:08,280
+I need an eraser.
+
+8
+00:00:08,519 --> 00:00:09,640
+Do you have a pencil sharpener?
+
+9
+00:00:09,922 --> 00:00:11,240
+The scissors are in the box.
+
+10
+00:00:11,425 --> 00:00:12,360
+I have a highlighter.
+
+11
+00:00:12,611 --> 00:00:14,280
+The paper is next to the computer.
+
+12
+00:00:14,500 --> 00:00:15,800
+This is a sheet of paper.
+
+13
+00:00:16,040 --> 00:00:17,240
+The teacher has a board.
+
+14
+00:00:17,387 --> 00:00:18,280
+I write with a pen.
+
+15
+00:00:18,514 --> 00:00:19,800
+He draws with a pencil.
+
+16
+00:00:20,101 --> 00:00:21,160
+I have a pencil case.
+
+17
+00:00:21,386 --> 00:00:22,680
+The folder is on the chair.
+
+18
+00:00:22,811 --> 00:00:24,200
+We use computers in class.
+
+19
+00:00:24,349 --> 00:00:25,560
+I open my textbook.
+
+20
+00:00:25,755 --> 00:00:27,400
+Please put away your school supplies.
+

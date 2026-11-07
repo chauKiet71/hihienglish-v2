@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-15",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Mua một món đồ mặc và Xếp quần áo vào hành lý",
+  "sentences": [
+    {
+      "id": "a1-09-15-01",
+      "vi": "Ngày mai chúng ta đi du lịch.",
+      "en": "We're going on a trip tomorrow.",
+      "explanation": "Hiện tại tiếp diễn “are going” có thể nói kế hoạch đã định cho ngày mai."
+    },
+    {
+      "id": "a1-09-15-02",
+      "vi": "Bạn đã xếp quần áo chưa?",
+      "en": "Have you packed your clothes yet?",
+      "explanation": "“Have you packed” hỏi việc đã hoàn thành chưa; “yet” đi với câu hỏi."
+    },
+    {
+      "id": "a1-09-15-03",
+      "vi": "Chưa, tôi cần mua một chiếc áo khoác.",
+      "en": "Not yet. I need to buy a jacket.",
+      "explanation": "“Not yet” nghĩa là chưa; “need to buy” là cần mua."
+    },
+    {
+      "id": "a1-09-15-04",
+      "vi": "Hãy đến cửa hàng quần áo.",
+      "en": "Let's go to the clothing store.",
+      "explanation": "“Let's” dùng để rủ nhau; “clothing store” là cửa hàng quần áo."
+    },
+    {
+      "id": "a1-09-15-05",
+      "vi": "Xin chào, tôi có thể giúp gì cho bạn?",
+      "en": "Hello, how can I help you?",
+      "explanation": "“How can I help you?” là lời chào thường dùng của nhân viên bán hàng."
+    },
+    {
+      "id": "a1-09-15-06",
+      "vi": "Tôi đang tìm một chiếc áo khoác nhẹ.",
+      "en": "I'm looking for a light jacket.",
+      "explanation": "“Looking for” nghĩa là đang tìm; “light” tả áo không quá dày."
+    },
+    {
+      "id": "a1-09-15-07",
+      "vi": "Bạn thích màu nào?",
+      "en": "What color do you like?",
+      "explanation": "“What color” hỏi màu yêu thích; “do” tạo câu hỏi hiện tại đơn."
+    },
+    {
+      "id": "a1-09-15-08",
+      "vi": "Tôi thích màu xanh dương.",
+      "en": "I like blue.",
+      "explanation": "Tên màu đứng một mình sau “like” khi nói sở thích."
+    },
+    {
+      "id": "a1-09-15-09",
+      "vi": "Mời bạn thử chiếc áo này.",
+      "en": "Please try this jacket on.",
+      "explanation": "“Try ... on” nghĩa là mặc thử; “please” làm lời mời lịch sự."
+    },
+    {
+      "id": "a1-09-15-10",
+      "vi": "Chiếc áo này vừa với tôi.",
+      "en": "This jacket fits me.",
+      "explanation": "“Fits” đi với chủ ngữ số ít “this jacket”."
+    },
+    {
+      "id": "a1-09-15-11",
+      "vi": "Nó giá bao nhiêu?",
+      "en": "How much is it?",
+      "explanation": "“How much” hỏi giá; “it” thay cho chiếc áo khoác."
+    },
+    {
+      "id": "a1-09-15-12",
+      "vi": "Nó giá hai mươi lăm đô la.",
+      "en": "It's twenty-five dollars.",
+      "explanation": "“It's” thay cho áo; số tiền theo sau “is”."
+    },
+    {
+      "id": "a1-09-15-13",
+      "vi": "Được, tôi sẽ lấy nó.",
+      "en": "Okay, I'll take it.",
+      "explanation": "“I'll take it” dùng khi quyết định mua."
+    },
+    {
+      "id": "a1-09-15-14",
+      "vi": "Về nhà, tôi gấp chiếc áo khoác.",
+      "en": "At home, I fold the jacket.",
+      "explanation": "“At home” chỉ nơi; “fold” nghĩa là gấp quần áo."
+    },
+    {
+      "id": "a1-09-15-15",
+      "vi": "Tôi đặt nó vào vali.",
+      "en": "I put it in my suitcase.",
+      "explanation": "“It” thay cho áo khoác; “in” chỉ bên trong vali."
+    },
+    {
+      "id": "a1-09-15-16",
+      "vi": "Bạn đã mang theo áo phông chưa?",
+      "en": "Have you packed a T-shirt?",
+      "explanation": "“Have you packed” hỏi việc xếp đồ đã xong chưa."
+    },
+    {
+      "id": "a1-09-15-17",
+      "vi": "Rồi, tôi đã mang hai chiếc áo phông.",
+      "en": "Yes, I've packed two T-shirts.",
+      "explanation": "“I've packed” nói việc đã làm; “two” đi với danh từ số nhiều."
+    },
+    {
+      "id": "a1-09-15-18",
+      "vi": "Đừng quên tất và giày.",
+      "en": "Don't forget socks and shoes.",
+      "explanation": "“Don't forget” là lời nhắc; “and” nối hai món đồ."
+    },
+    {
+      "id": "a1-09-15-19",
+      "vi": "Tôi đã đặt tất cạnh đôi giày.",
+      "en": "I've put the socks next to the shoes.",
+      "explanation": "“Next to” chỉ vị trí bên cạnh; “I've put” nói việc đã làm."
+    },
+    {
+      "id": "a1-09-15-20",
+      "vi": "Bây giờ vali đã sẵn sàng.",
+      "en": "Now the suitcase is ready.",
+      "explanation": "“Now” chỉ lúc này; “is ready” nghĩa là đã sẵn sàng."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-03",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 3,
+  "title": "So sánh nhu cầu và mong muốn",
+  "sentences": [
+    {"id":"b1-09-03-01","vi":"Trước khi mua đồ, tôi tự hỏi món đó đáp ứng nhu cầu hay chỉ là điều mình muốn.","en":"Before buying something, I ask myself whether I need it or simply want it.","explanation":"‘Whether ... or ...’ đặt hai khả năng; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-03-02","vi":"Nhu cầu là điều tôi cần để sinh hoạt, học tập hoặc làm việc bình thường.","en":"A need is something I require for daily life, study or work.","explanation":"‘Something I require’ định nghĩa nhu cầu; ba danh từ nêu các hoàn cảnh sử dụng."},
+    {"id":"b1-09-03-03","vi":"Mong muốn có thể làm cuộc sống thú vị hơn nhưng thường có thể chờ.","en":"A want may make life more enjoyable, but it can often wait.","explanation":"‘May’ nêu khả năng; ‘but’ đối chiếu ích lợi với khả năng trì hoãn."},
+    {"id":"b1-09-03-04","vi":"Đôi giày đi làm của tôi đã mòn nên tôi cần thay đôi khác.","en":"My work shoes are worn out, so I need to replace them.","explanation":"‘Worn out’ nghĩa là đã mòn vì dùng lâu; ‘so’ dẫn nhu cầu thay giày."},
+    {"id":"b1-09-03-05","vi":"Tôi không nhất thiết cần đôi giày đắt nhất trong cửa hàng.","en":"I do not necessarily need the most expensive pair in the shop.","explanation":"‘Not necessarily’ giới hạn điều cần; ‘the most expensive’ là so sánh nhất."},
+    {"id":"b1-09-03-06","vi":"Tôi tìm một đôi vừa chân và đủ bền để đi làm hằng ngày.","en":"I look for a pair that fits and is durable enough to wear to work every day.","explanation":"‘That fits’ bổ nghĩa cho đôi giày; ‘durable enough to wear’ là đủ bền để đi thường xuyên."},
+    {"id":"b1-09-03-07","vi":"Một đôi thứ hai chỉ vì màu đẹp là điều tôi muốn, không phải điều cần ngay.","en":"A second pair just because I like the color is a want, not an immediate need.","explanation":"‘Just because’ nêu lý do thiên về sở thích; ‘not an immediate need’ chỉ chưa cần ngay."},
+    {"id":"b1-09-03-08","vi":"Chiếc máy tính của tôi vẫn chạy được nhưng pin đã yếu.","en":"My laptop still works, but its battery is weak.","explanation":"‘Still works’ cho thấy máy còn dùng được; ‘but’ bổ sung vấn đề về pin."},
+    {"id":"b1-09-03-09","vi":"Nếu phải học ở nơi không có ổ cắm, việc thay pin có thể trở thành nhu cầu.","en":"If I have to study somewhere without a power outlet, replacing the battery may become a need.","explanation":"‘If’ nêu bối cảnh; ‘may become a need’ cho thấy cách phân loại phụ thuộc hoàn cảnh."},
+    {"id":"b1-09-03-10","vi":"Ngược lại, đổi sang máy mới chỉ vì mẫu mới ra mắt là một mong muốn.","en":"By contrast, replacing it just because a new model has come out is a want.","explanation":"‘By contrast’ chuyển sang trường hợp khác; ‘has come out’ là đã ra mắt."},
+    {"id":"b1-09-03-11","vi":"Tôi cũng cần ăn uống đầy đủ nhưng có thể chọn nấu ở nhà.","en":"I also need regular meals, but I can choose to cook at home.","explanation":"‘Need ... but can choose’ phân biệt nhu cầu ăn uống với cách đáp ứng nhu cầu."},
+    {"id":"b1-09-03-12","vi":"Bữa tối ở nhà hàng là một lựa chọn vui, nhưng thường tốn nhiều hơn.","en":"Dinner at a restaurant is an enjoyable option, but it usually costs more.","explanation":"‘An enjoyable option’ là lựa chọn thú vị; ‘costs more’ so sánh mức chi với bữa ở nhà."},
+    {"id":"b1-09-03-13","vi":"Không phải mong muốn nào cũng xấu hoặc cần bị loại bỏ.","en":"Not every want is bad or needs to be removed from a budget.","explanation":"‘Not every’ phủ định ý tuyệt đối; ‘removed from a budget’ là bỏ khỏi ngân sách."},
+    {"id":"b1-09-03-14","vi":"Một chuyến đi chơi với bạn bè có thể quan trọng với các mối quan hệ của tôi.","en":"An outing with friends can be important for my relationships.","explanation":"‘Can be important for’ nêu giá trị trong hoàn cảnh cá nhân; ‘outing’ là buổi đi chơi."},
+    {"id":"b1-09-03-15","vi":"Tôi chỉ cần quyết định khoản đó có phù hợp với ngân sách của mình không.","en":"I just need to decide whether that expense fits my budget.","explanation":"‘Decide whether’ mở câu hỏi cần cân nhắc; ‘fits my budget’ nghĩa là phù hợp với ngân sách."},
+    {"id":"b1-09-03-16","vi":"Khi tiền hạn chế, tôi trả các khoản thiết yếu trước.","en":"When money is limited, I pay for essentials first.","explanation":"‘When’ nêu tình huống; ‘essentials first’ đặt khoản thiết yếu lên trước."},
+    {"id":"b1-09-03-17","vi":"Sau đó, tôi xem còn bao nhiêu cho các điều mình muốn.","en":"Then I check how much is left for the things I want.","explanation":"‘Then’ chỉ bước tiếp theo; ‘how much is left’ hỏi số tiền còn lại."},
+    {"id":"b1-09-03-18","vi":"Nếu chưa đủ tiền, tôi có thể đợi đến tháng sau thay vì mua vội.","en":"If I do not have enough, I can wait until next month instead of buying in a rush.","explanation":"‘If’ nêu điều kiện thiếu tiền; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-03-19","vi":"Đôi khi cùng một món đồ là nhu cầu của người này nhưng chỉ là mong muốn của người khác.","en":"Sometimes the same item is a need for one person but only a want for another.","explanation":"‘For one person ... for another’ so sánh hai hoàn cảnh; ‘sometimes’ giới hạn nhận định."},
+    {"id":"b1-09-03-20","vi":"So sánh nhu cầu và mong muốn giúp tôi chọn cách dùng tiền phù hợp với hoàn cảnh của mình.","en":"Comparing needs and wants helps me spend money in a way that fits my situation.","explanation":"‘Comparing’ làm chủ ngữ; ‘that fits my situation’ chỉ lựa chọn hợp hoàn cảnh."}
+  ]
+}

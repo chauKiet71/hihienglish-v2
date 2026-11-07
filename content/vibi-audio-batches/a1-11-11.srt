@@ -1,0 +1,72 @@
+1
+00:00:00,096 --> 00:00:01,400
+I hear the word “kitchen”.
+
+2
+00:00:01,641 --> 00:00:03,080
+The speaker is in the kitchen.
+
+3
+00:00:03,489 --> 00:00:05,000
+I hear the word “bedroom”.
+
+4
+00:00:05,349 --> 00:00:07,240
+The younger sister is in the bedroom.
+
+5
+00:00:07,585 --> 00:00:09,480
+I hear the phrase “living room”.
+
+6
+00:00:09,859 --> 00:00:11,640
+The father is sitting in the living room.
+
+7
+00:00:11,896 --> 00:00:13,480
+I hear the word “bathroom”.
+
+8
+00:00:13,904 --> 00:00:15,400
+The mother is in the bathroom.
+
+9
+00:00:15,784 --> 00:00:17,720
+The speaker mentions the dining room.
+
+10
+00:00:18,115 --> 00:00:19,960
+The grandfather is in the dining room.
+
+11
+00:00:20,199 --> 00:00:21,640
+I hear the word “garage”.
+
+12
+00:00:21,945 --> 00:00:23,720
+The older brother is in the garage.
+
+13
+00:00:23,939 --> 00:00:25,400
+I hear the word “garden”.
+
+14
+00:00:25,675 --> 00:00:27,320
+The grandmother is in the garden.
+
+15
+00:00:27,502 --> 00:00:31,560
+The speaker asks, “Who is at home?” The older sister is at home.
+
+16
+00:00:31,827 --> 00:00:36,120
+I hear the sentence, “The cat is in the kitchen.” Which room is the cat in?
+
+17
+00:00:36,354 --> 00:00:37,720
+The cat is in the kitchen.
+
+18
+00:00:37,949 --> 00:00:40,040
+Choose the picture with the father in the living room.
+

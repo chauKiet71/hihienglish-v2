@@ -1,0 +1,80 @@
+1
+00:00:00,061 --> 00:00:01,800
+Can you show me the way to the library?
+
+2
+00:00:02,046 --> 00:00:04,200
+Sure, go straight down the hallway.
+
+3
+00:00:04,536 --> 00:00:06,040
+Then turn left at the stairs.
+
+4
+00:00:06,351 --> 00:00:07,720
+The library is on your right.
+
+5
+00:00:07,950 --> 00:00:09,240
+Is it next to the classroom?
+
+6
+00:00:09,655 --> 00:00:11,880
+Yes, it's right next to the classroom.
+
+7
+00:00:12,083 --> 00:00:13,480
+I want to find the music room.
+
+8
+00:00:13,559 --> 00:00:14,520
+It's upstairs.
+
+9
+00:00:14,831 --> 00:00:16,200
+Where can I take the stairs?
+
+10
+00:00:16,603 --> 00:00:18,200
+The stairs are behind the office.
+
+11
+00:00:18,516 --> 00:00:19,560
+Go up one floor.
+
+12
+00:00:19,918 --> 00:00:21,800
+The music room is at the end of the hallway.
+
+13
+00:00:21,968 --> 00:00:23,720
+Can you show me where the restroom is?
+
+14
+00:00:24,018 --> 00:00:26,280
+The restroom is to the left of the elevator.
+
+15
+00:00:26,466 --> 00:00:27,960
+Do I need to pass the music room?
+
+16
+00:00:28,210 --> 00:00:30,680
+No, the restroom is before that room.
+
+17
+00:00:30,813 --> 00:00:32,439
+The blue sign points the way there.
+
+18
+00:00:32,696 --> 00:00:34,440
+Thanks, I know the way now.
+
+19
+00:00:34,708 --> 00:00:36,200
+Ask me again if you need help.
+
+20
+00:00:36,543 --> 00:00:37,720
+I'll follow the signs.
+

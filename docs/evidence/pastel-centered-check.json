@@ -1,0 +1,59 @@
+[
+  {
+    "mode": "desktop-full",
+    "geometry": {
+      "inside": true,
+      "dx": 0,
+      "dy": 0,
+      "size": 500,
+      "square": 0,
+      "contained": true,
+      "pointerEvents": "none"
+    },
+    "motion": {
+      "particles": 35,
+      "movement": 27.518559519464574
+    },
+    "resizeAndScroll": "passed",
+    "cleanup": "passed",
+    "pageErrors": []
+  },
+  {
+    "mode": "desktop-reduced",
+    "geometry": {
+      "inside": true,
+      "dx": 0,
+      "dy": 0,
+      "size": 500,
+      "square": 0,
+      "contained": true,
+      "pointerEvents": "none"
+    },
+    "motion": {
+      "particles": 24,
+      "movement": 5.615349747031744
+    },
+    "resizeAndScroll": "passed",
+    "cleanup": "passed",
+    "pageErrors": []
+  },
+  {
+    "mode": "mobile-reduced",
+    "geometry": {
+      "inside": true,
+      "dx": 0,
+      "dy": 0,
+      "size": 311,
+      "square": 0,
+      "contained": true,
+      "pointerEvents": "none"
+    },
+    "motion": {
+      "particles": 24,
+      "movement": 4.2418464077955695
+    },
+    "resizeAndScroll": "passed",
+    "cleanup": "passed",
+    "pageErrors": []
+  }
+]

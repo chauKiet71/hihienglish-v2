@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-09",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 9,
+  "title": "Báo vấn đề trong phòng",
+  "sentences": [
+    {
+      "id": "a2-08-09-01",
+      "vi": "Xin chào, tôi muốn báo một vấn đề trong phòng.",
+      "en": "Hello, I'd like to report a problem with my room.",
+      "explanation": "“I'd like to report” là muốn thông báo lịch sự; “with my room” chỉ phòng có vấn đề."
+    },
+    {
+      "id": "a2-08-09-02",
+      "vi": "Phòng của bạn số mấy?",
+      "en": "What is your room number?",
+      "explanation": "“Room number” là số phòng; “what” hỏi thông tin."
+    },
+    {
+      "id": "a2-08-09-03",
+      "vi": "Tôi ở phòng ba trăm linh hai.",
+      "en": "I'm in room three oh two.",
+      "explanation": "Số phòng 302 thường được đọc “three oh two”."
+    },
+    {
+      "id": "a2-08-09-04",
+      "vi": "Máy điều hòa không làm mát.",
+      "en": "The air conditioner isn't cooling the room.",
+      "explanation": "“Isn't cooling” diễn tả thiết bị không làm mát."
+    },
+    {
+      "id": "a2-08-09-05",
+      "vi": "Tôi đã thử giảm nhiệt độ rồi.",
+      "en": "I tried lowering the temperature.",
+      "explanation": "Sau “tried” dùng “lowering” khi nói đã thử một cách xử lý."
+    },
+    {
+      "id": "a2-08-09-06",
+      "vi": "Nhưng phòng vẫn rất nóng.",
+      "en": "But the room is still very warm.",
+      "explanation": "“Still” nghĩa là vẫn; “but” nêu kết quả trái mong đợi."
+    },
+    {
+      "id": "a2-08-09-07",
+      "vi": "Tôi xin lỗi vì sự bất tiện này.",
+      "en": "I'm sorry for the inconvenience.",
+      "explanation": "“Inconvenience” nghĩa là sự bất tiện."
+    },
+    {
+      "id": "a2-08-09-08",
+      "vi": "Chúng tôi sẽ nhờ nhân viên lên kiểm tra.",
+      "en": "We'll send someone up to check it.",
+      "explanation": "“Send someone up” là cử người lên; “to check” nêu mục đích."
+    },
+    {
+      "id": "a2-08-09-09",
+      "vi": "Họ có thể lên trong khoảng mười phút không?",
+      "en": "Can they come up in about ten minutes?",
+      "explanation": "“In about ten minutes” là khoảng mười phút nữa."
+    },
+    {
+      "id": "a2-08-09-10",
+      "vi": "Có, tôi sẽ báo cho nhân viên ngay.",
+      "en": "Yes, I'll let the staff know right away.",
+      "explanation": "“Right away” nghĩa là ngay; “let ... know” là báo."
+    },
+    {
+      "id": "a2-08-09-11",
+      "vi": "Tôi cũng muốn xin thêm một chiếc khăn tắm.",
+      "en": "I'd also like an extra bath towel.",
+      "explanation": "“Also” là cũng; “extra” là thêm."
+    },
+    {
+      "id": "a2-08-09-12",
+      "vi": "Tôi sẽ nhờ nhân viên mang khăn lên cùng lúc.",
+      "en": "I'll ask them to bring a towel at the same time.",
+      "explanation": "“At the same time” là cùng lúc; “ask ... to” là nhờ."
+    },
+    {
+      "id": "a2-08-09-13",
+      "vi": "Đèn cạnh giường cũng không sáng.",
+      "en": "The lamp beside the bed doesn't work either.",
+      "explanation": "“Either” dùng trong câu phủ định để nói thêm vấn đề."
+    },
+    {
+      "id": "a2-08-09-14",
+      "vi": "Bạn có thể kiểm tra đèn giúp tôi không?",
+      "en": "Could you check the lamp too?",
+      "explanation": "“Could you” nhờ lịch sự; “too” là thêm nữa."
+    },
+    {
+      "id": "a2-08-09-15",
+      "vi": "Tất nhiên, chúng tôi sẽ kiểm tra cả hai thiết bị.",
+      "en": "Of course. We'll check both items.",
+      "explanation": "“Both” chỉ hai thứ: điều hòa và đèn."
+    },
+    {
+      "id": "a2-08-09-16",
+      "vi": "Nếu không sửa được, tôi có thể đổi phòng không?",
+      "en": "If they can't be fixed, could I change rooms?",
+      "explanation": "“If” nêu điều kiện; “could I” hỏi lịch sự."
+    },
+    {
+      "id": "a2-08-09-17",
+      "vi": "Chúng tôi sẽ tìm phòng khác nếu cần.",
+      "en": "We'll find another room if necessary.",
+      "explanation": "“If necessary” nghĩa là nếu cần."
+    },
+    {
+      "id": "a2-08-09-18",
+      "vi": "Cảm ơn bạn đã xử lý nhanh.",
+      "en": "Thank you for dealing with this quickly.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-08-09-19",
+      "vi": "Tôi sẽ chờ nhân viên trong phòng.",
+      "en": "I'll wait for the staff in my room.",
+      "explanation": "“Wait for” là chờ; “in my room” chỉ nơi chờ."
+    },
+    {
+      "id": "a2-08-09-20",
+      "vi": "Xin gọi cho tôi nếu có thông tin mới.",
+      "en": "Please call me if there is an update.",
+      "explanation": "“If” nêu điều kiện; “update” là thông tin mới."
+    }
+  ]
+}

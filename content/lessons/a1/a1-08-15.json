@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-15",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Nhận biết các giác quan và Nói cảm giác khỏe hoặc mệt",
+  "sentences": [
+    {
+      "id": "a1-08-15-01",
+      "vi": "Hôm nay bạn thấy thế nào?",
+      "en": "How do you feel today?",
+      "explanation": "“How” hỏi tình trạng; “do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-08-15-02",
+      "vi": "Tôi hơi mệt.",
+      "en": "I feel a little tired.",
+      "explanation": "“A little” giảm mức độ của tính từ “tired”."
+    },
+    {
+      "id": "a1-08-15-03",
+      "vi": "Bạn có nghe rõ tôi không?",
+      "en": "Can you hear me clearly?",
+      "explanation": "Sau “can” dùng “hear” nguyên mẫu; “clearly” bổ nghĩa cho việc nghe."
+    },
+    {
+      "id": "a1-08-15-04",
+      "vi": "Có, tôi nghe rõ.",
+      "en": "Yes, I can hear you clearly.",
+      "explanation": "“Can” diễn tả khả năng nghe; “clearly” là rõ ràng."
+    },
+    {
+      "id": "a1-08-15-05",
+      "vi": "Bạn có nhìn thấy cái bảng không?",
+      "en": "Can you see the board?",
+      "explanation": "Sau “can” dùng “see” nguyên mẫu; “the board” là cái bảng đã biết."
+    },
+    {
+      "id": "a1-08-15-06",
+      "vi": "Có, tôi thấy cái bảng.",
+      "en": "Yes, I can see the board.",
+      "explanation": "“See” là nhìn thấy; “can” diễn tả khả năng lúc này."
+    },
+    {
+      "id": "a1-08-15-07",
+      "vi": "Bạn thấy chữ trên bảng không?",
+      "en": "Can you see the words on the board?",
+      "explanation": "“On the board” chỉ chữ viết trên bảng; “words” số nhiều."
+    },
+    {
+      "id": "a1-08-15-08",
+      "vi": "Tôi thấy chữ nhưng mắt hơi mỏi.",
+      "en": "I can see the words, but my eyes are tired.",
+      "explanation": "“But” nối hai ý đối lập; “eyes” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-08-15-09",
+      "vi": "Bạn có muốn ngồi gần hơn không?",
+      "en": "Do you want to sit closer?",
+      "explanation": "“Want to + động từ nguyên mẫu” hỏi mong muốn; “closer” là gần hơn."
+    },
+    {
+      "id": "a1-08-15-10",
+      "vi": "Có, tôi muốn ngồi gần bảng.",
+      "en": "Yes, I want to sit near the board.",
+      "explanation": "“Near” chỉ vị trí gần; “want to sit” là muốn ngồi."
+    },
+    {
+      "id": "a1-08-15-11",
+      "vi": "Bạn có ngửi thấy mùi hoa không?",
+      "en": "Can you smell the flowers?",
+      "explanation": "Sau “can” dùng “smell” nguyên mẫu; “the flowers” là những bông hoa đã biết."
+    },
+    {
+      "id": "a1-08-15-12",
+      "vi": "Có, hoa có mùi thơm.",
+      "en": "Yes, the flowers smell nice.",
+      "explanation": "“Flowers” số nhiều nên động từ “smell” không thêm “s”."
+    },
+    {
+      "id": "a1-08-15-13",
+      "vi": "Bạn có muốn uống nước không?",
+      "en": "Would you like some water?",
+      "explanation": "“Would you like” là lời mời lịch sự; “some water” là một ít nước."
+    },
+    {
+      "id": "a1-08-15-14",
+      "vi": "Cảm ơn, tôi hơi khát.",
+      "en": "Thanks, I'm a little thirsty.",
+      "explanation": "“A little” giảm mức độ của tính từ “thirsty”."
+    },
+    {
+      "id": "a1-08-15-15",
+      "vi": "Nước có vị lạnh dễ chịu.",
+      "en": "The water tastes cool and fresh.",
+      "explanation": "“Tastes” đi với “the water” số ít; “cool and fresh” mô tả cảm giác khi uống."
+    },
+    {
+      "id": "a1-08-15-16",
+      "vi": "Bạn có khỏe hơn không?",
+      "en": "Do you feel better?",
+      "explanation": "“Better” là dạng so sánh hơn, hỏi tình trạng đã cải thiện chưa."
+    },
+    {
+      "id": "a1-08-15-17",
+      "vi": "Có, tôi thấy khỏe hơn rồi.",
+      "en": "Yes, I feel better now.",
+      "explanation": "“Now” chỉ tình trạng hiện tại; “feel better” là thấy khỏe hơn."
+    },
+    {
+      "id": "a1-08-15-18",
+      "vi": "Chúng ta nghỉ một chút nhé.",
+      "en": "Let's take a short break.",
+      "explanation": "“Let's + động từ nguyên mẫu” đề nghị cùng nghỉ."
+    },
+    {
+      "id": "a1-08-15-19",
+      "vi": "Được, sau đó chúng ta học tiếp.",
+      "en": "Okay, then we can study again.",
+      "explanation": "“Then” nêu hành động tiếp theo; sau “can” dùng “study”."
+    },
+    {
+      "id": "a1-08-15-20",
+      "vi": "Cảm ơn bạn đã hỏi thăm.",
+      "en": "Thank you for asking.",
+      "explanation": "Sau giới từ “for”, động từ “ask” dùng dạng “-ing”."
+    }
+  ]
+}

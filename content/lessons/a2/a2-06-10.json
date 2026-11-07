@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-10",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 10,
+  "title": "Đóng vai người hỏi đường",
+  "sentences": [
+    {
+      "id": "a2-06-10-01",
+      "vi": "Xin lỗi, bạn có thể giúp tôi tìm đường không?",
+      "en": "Excuse me, could you help me find my way?",
+      "explanation": "“Could you” nhờ lịch sự; “find my way” là tìm đường."
+    },
+    {
+      "id": "a2-06-10-02",
+      "vi": "Tôi muốn đến trung tâm thể thao.",
+      "en": "I want to get to the sports center.",
+      "explanation": "“Get to” là đến nơi; “sports center” là trung tâm thể thao."
+    },
+    {
+      "id": "a2-06-10-03",
+      "vi": "Từ đây tôi nên đi hướng nào?",
+      "en": "Which way should I go from here?",
+      "explanation": "“Which way” hỏi hướng; “from here” là từ đây."
+    },
+    {
+      "id": "a2-06-10-04",
+      "vi": "Tôi có cần băng qua đường không?",
+      "en": "Do I need to cross the street?",
+      "explanation": "“Cross the street” là băng qua đường; “need to” hỏi cần không."
+    },
+    {
+      "id": "a2-06-10-05",
+      "vi": "Tôi nên rẽ ở ngã tư đầu hay ngã tư thứ hai?",
+      "en": "Should I turn at the first or second intersection?",
+      "explanation": "“First or second” đưa hai ngã tư để chọn."
+    },
+    {
+      "id": "a2-06-10-06",
+      "vi": "Bạn có thể nói chậm hơn một chút không?",
+      "en": "Could you speak a little more slowly?",
+      "explanation": "“Could you” yêu cầu lịch sự; “more slowly” là chậm hơn."
+    },
+    {
+      "id": "a2-06-10-07",
+      "vi": "Tôi chưa nghe rõ tên con đường.",
+      "en": "I didn't catch the street name.",
+      "explanation": "“Didn't catch” là chưa nghe rõ; “street name” là tên đường."
+    },
+    {
+      "id": "a2-06-10-08",
+      "vi": "Tên đường đó viết như thế nào?",
+      "en": "How do you spell that street name?",
+      "explanation": "“How do you spell” hỏi cách đánh vần."
+    },
+    {
+      "id": "a2-06-10-09",
+      "vi": "Có một tòa nhà nào dễ nhận ra ở gần đó không?",
+      "en": "Is there an easy-to-spot building nearby?",
+      "explanation": "“Is there” hỏi có mốc nào; “nearby” là gần đó."
+    },
+    {
+      "id": "a2-06-10-10",
+      "vi": "Tôi có thấy một siêu thị ở bên trái.",
+      "en": "I can see a supermarket on my left.",
+      "explanation": "“On my left” chỉ vị trí so với người hỏi."
+    },
+    {
+      "id": "a2-06-10-11",
+      "vi": "Tôi đi qua siêu thị rồi đúng không?",
+      "en": "I go past the supermarket, right?",
+      "explanation": "“Right?” dùng để xác nhận hướng đi."
+    },
+    {
+      "id": "a2-06-10-12",
+      "vi": "Sau đó tôi làm gì?",
+      "en": "What do I do after that?",
+      "explanation": "“After that” hỏi bước tiếp theo."
+    },
+    {
+      "id": "a2-06-10-13",
+      "vi": "Từ đó đến nơi còn xa không?",
+      "en": "Is it far from there?",
+      "explanation": "“Far from there” hỏi khoảng cách từ mốc vừa nói."
+    },
+    {
+      "id": "a2-06-10-14",
+      "vi": "Tôi mất bao lâu nếu đi bộ?",
+      "en": "How long will it take me on foot?",
+      "explanation": "“How long will it take me” hỏi thời gian; “on foot” là đi bộ."
+    },
+    {
+      "id": "a2-06-10-15",
+      "vi": "Tôi có thể đi xe buýt thay vì đi bộ không?",
+      "en": "Can I take a bus instead of walking?",
+      "explanation": "“Instead of” nói lựa chọn thay thế."
+    },
+    {
+      "id": "a2-06-10-16",
+      "vi": "Trạm xe gần nhất ở đâu?",
+      "en": "Where is the nearest bus stop?",
+      "explanation": "“Nearest” là gần nhất; “where” hỏi vị trí."
+    },
+    {
+      "id": "a2-06-10-17",
+      "vi": "Xe buýt nào đi đến trung tâm thể thao?",
+      "en": "Which bus goes to the sports center?",
+      "explanation": "“Which bus” hỏi tuyến xe; “goes” đi với “bus” số ít."
+    },
+    {
+      "id": "a2-06-10-18",
+      "vi": "Bạn có thể chỉ đường trên bản đồ của tôi không?",
+      "en": "Could you show me the route on my map?",
+      "explanation": "“Could you” nhờ lịch sự; “route” là tuyến đường."
+    },
+    {
+      "id": "a2-06-10-19",
+      "vi": "Để tôi nhắc lại xem mình hiểu đúng chưa.",
+      "en": "Let me repeat it to make sure I understood.",
+      "explanation": "“Make sure” là chắc chắn; “repeat it” là nhắc lại."
+    },
+    {
+      "id": "a2-06-10-20",
+      "vi": "Cảm ơn bạn, giờ tôi biết phải đi đâu.",
+      "en": "Thank you. Now I know where to go.",
+      "explanation": "“Where to go” là nơi hoặc hướng cần đi."
+    }
+  ]
+}

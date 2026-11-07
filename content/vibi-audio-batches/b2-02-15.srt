@@ -1,0 +1,80 @@
+1
+00:00:00,060 --> 00:00:04,760
+Our team wants to write a short guide for people who direct students to support services.
+
+2
+00:00:04,893 --> 00:00:09,240
+The aim is to help them respond clearly without presenting themselves as experts.
+
+3
+00:00:09,454 --> 00:00:13,000
+The guide would begin with a question about what information the person wants.
+
+4
+00:00:13,243 --> 00:00:17,080
+Responders would be reminded to listen before offering a list of options.
+
+5
+00:00:17,293 --> 00:00:20,680
+They should not guess at a diagnosis from a few lines in a message.
+
+6
+00:00:20,802 --> 00:00:25,480
+If a service costs money or requires an appointment, that should be stated clearly.
+
+7
+00:00:25,721 --> 00:00:29,400
+We would verify contact details with the service provider directly.
+
+8
+00:00:29,630 --> 00:00:33,800
+A separate section would point to urgent local help in cases of immediate danger.
+
+9
+00:00:34,295 --> 00:00:38,600
+The rest of the guide should avoid language that makes every difficulty sound like an emergency.
+
+10
+00:00:38,809 --> 00:00:42,760
+We also want sample phrases that sound respectful and non-judgemental.
+
+11
+00:00:43,119 --> 00:00:48,440
+For example, a responder could ask whether the person wants options or simply wants to be heard.
+
+12
+00:00:48,951 --> 00:00:53,160
+The guide must remind readers not to pass on personal stories without consent.
+
+13
+00:00:53,360 --> 00:00:57,720
+Before publication, we would ask students and support staff to review the draft.
+
+14
+00:00:57,919 --> 00:01:01,399
+Students could identify wording that is confusing or unwelcoming.
+
+15
+00:01:01,715 --> 00:01:05,160
+Support staff would check the accuracy of procedures and links.
+
+16
+00:01:05,329 --> 00:01:09,400
+We would test whether a new reader could find the next step without further explanation.
+
+17
+00:01:09,685 --> 00:01:13,880
+If they get stuck in a section, we will revise the layout rather than blame the reader.
+
+18
+00:01:14,028 --> 00:01:17,960
+A designated person would update the information at the start of each term.
+
+19
+00:01:18,222 --> 00:01:22,600
+After three months, we would ask users whether the guide is clear and useful.
+
+20
+00:01:22,790 --> 00:01:26,680
+This approach combines careful advice with a clearer route to support services.
+

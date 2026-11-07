@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-05",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 5,
+  "title": "Nhận biết biển chỉ dẫn",
+  "sentences": [
+    {
+      "id": "a1-17-05-01",
+      "vi": "Biển này ghi “Bệnh viện”.",
+      "en": "This sign says “Hospital”.",
+      "explanation": "“This sign says” dùng để đọc chữ trên biển chỉ dẫn."
+    },
+    {
+      "id": "a1-17-05-02",
+      "vi": "Mũi tên chỉ sang trái.",
+      "en": "The arrow points left.",
+      "explanation": "“Points left” nghĩa là mũi tên chỉ về bên trái."
+    },
+    {
+      "id": "a1-17-05-03",
+      "vi": "Hãy rẽ trái để đến bệnh viện.",
+      "en": "Turn left to get to the hospital.",
+      "explanation": "“To get to” nêu mục đích rẽ trái."
+    },
+    {
+      "id": "a1-17-05-04",
+      "vi": "Biển kia ghi “Thư viện”.",
+      "en": "That sign says “Library”.",
+      "explanation": "“That” chỉ biển ở xa; “says” dẫn chữ trên biển."
+    },
+    {
+      "id": "a1-17-05-05",
+      "vi": "Thư viện ở phía bên phải.",
+      "en": "The library is on the right.",
+      "explanation": "“On the right” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-17-05-06",
+      "vi": "Biển màu xanh chỉ đến công viên.",
+      "en": "The blue sign points to the park.",
+      "explanation": "“Points to” chỉ hướng dẫn đến địa điểm."
+    },
+    {
+      "id": "a1-17-05-07",
+      "vi": "Hãy đi thẳng theo biển chỉ dẫn.",
+      "en": "Go straight and follow the sign.",
+      "explanation": "“Go straight” là đi thẳng; “follow” là đi theo."
+    },
+    {
+      "id": "a1-17-05-08",
+      "vi": "Biển “Lối vào” ở phía trước.",
+      "en": "The “Entrance” sign is ahead.",
+      "explanation": "“Entrance” là lối vào; “ahead” là phía trước."
+    },
+    {
+      "id": "a1-17-05-09",
+      "vi": "Chúng ta vào ở cửa này.",
+      "en": "We go in through this door.",
+      "explanation": "“Through this door” chỉ lối đi qua cửa."
+    },
+    {
+      "id": "a1-17-05-10",
+      "vi": "Biển “Lối ra” ở cạnh cầu thang.",
+      "en": "The “Exit” sign is next to the stairs.",
+      "explanation": "“Exit” là lối ra; “next to” là cạnh."
+    },
+    {
+      "id": "a1-17-05-11",
+      "vi": "Hãy nhìn biển “Trạm xe buýt”.",
+      "en": "Look at the “Bus Stop” sign.",
+      "explanation": "“Look at” là nhìn; “Bus Stop” là trạm xe buýt."
+    },
+    {
+      "id": "a1-17-05-12",
+      "vi": "Xe buýt dừng ở đây.",
+      "en": "The bus stops here.",
+      "explanation": "“Stops” đi với chủ ngữ số ít; “here” là ở đây."
+    },
+    {
+      "id": "a1-17-05-13",
+      "vi": "Biển “Bưu điện” chỉ về phía trước.",
+      "en": "The “Post Office” sign points ahead.",
+      "explanation": "“Points ahead” là chỉ về phía trước."
+    },
+    {
+      "id": "a1-17-05-14",
+      "vi": "Chúng ta đi thẳng thêm một con phố.",
+      "en": "We go straight for one more block.",
+      "explanation": "“One more block” nghĩa là thêm một dãy phố."
+    },
+    {
+      "id": "a1-17-05-15",
+      "vi": "Biển này ghi “Không đỗ xe”.",
+      "en": "This sign says “No Parking”.",
+      "explanation": "“No Parking” là cấm đỗ xe."
+    },
+    {
+      "id": "a1-17-05-16",
+      "vi": "Chúng ta không thể đỗ xe ở đây.",
+      "en": "We can't park here.",
+      "explanation": "“Can't” là không được hoặc không thể; “park” là đỗ xe."
+    },
+    {
+      "id": "a1-17-05-17",
+      "vi": "Biển “Qua đường” ở gần đèn giao thông.",
+      "en": "The “Crosswalk” sign is near the traffic light.",
+      "explanation": "“Crosswalk” là vạch sang đường; “near” là gần."
+    },
+    {
+      "id": "a1-17-05-18",
+      "vi": "Hãy sang đường ở vạch dành cho người đi bộ.",
+      "en": "Cross at the crosswalk.",
+      "explanation": "“Cross at” chỉ nơi sang đường an toàn."
+    },
+    {
+      "id": "a1-17-05-19",
+      "vi": "Biển chỉ dẫn giúp chúng ta tìm đường.",
+      "en": "Signs help us find our way.",
+      "explanation": "“Help us find” là giúp tìm; “our way” là đường đi."
+    },
+    {
+      "id": "a1-17-05-20",
+      "vi": "Tôi đọc biển trước khi rẽ.",
+      "en": "I read the sign before I turn.",
+      "explanation": "“Before” chỉ đọc biển trước khi rẽ."
+    }
+  ]
+}

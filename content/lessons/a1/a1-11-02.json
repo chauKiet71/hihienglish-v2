@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-02",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 2,
+  "title": "Nói ai ở trong nhà",
+  "sentences": [
+    {
+      "id": "a1-11-02-01",
+      "vi": "Ai đang ở nhà?",
+      "en": "Who is at home?",
+      "explanation": "“Who” hỏi người; “at home” nghĩa là ở nhà."
+    },
+    {
+      "id": "a1-11-02-02",
+      "vi": "Mẹ tôi đang ở nhà.",
+      "en": "My mother is at home.",
+      "explanation": "Chủ ngữ số ít “my mother” đi với “is”."
+    },
+    {
+      "id": "a1-11-02-03",
+      "vi": "Bố tôi đang ở trong bếp.",
+      "en": "My father is in the kitchen.",
+      "explanation": "“In the kitchen” chỉ bên trong nhà bếp."
+    },
+    {
+      "id": "a1-11-02-04",
+      "vi": "Bố đang nấu bữa tối.",
+      "en": "He's cooking dinner.",
+      "explanation": "“Is cooking” chỉ hành động đang diễn ra lúc này."
+    },
+    {
+      "id": "a1-11-02-05",
+      "vi": "Chị tôi đang ở phòng khách.",
+      "en": "My sister is in the living room.",
+      "explanation": "“In” chỉ vị trí bên trong phòng khách."
+    },
+    {
+      "id": "a1-11-02-06",
+      "vi": "Chị ấy đang đọc sách.",
+      "en": "She's reading a book.",
+      "explanation": "“Is reading” là hiện tại tiếp diễn; “a book” là một cuốn sách."
+    },
+    {
+      "id": "a1-11-02-07",
+      "vi": "Em trai tôi đang ở đâu?",
+      "en": "Where is my younger brother?",
+      "explanation": "“Where” hỏi vị trí của người được nhắc."
+    },
+    {
+      "id": "a1-11-02-08",
+      "vi": "Em ấy đang ở trong phòng ngủ.",
+      "en": "He's in the bedroom.",
+      "explanation": "“He's” là “he is”; “in” chỉ bên trong phòng."
+    },
+    {
+      "id": "a1-11-02-09",
+      "vi": "Ông bà tôi đang ở nhà.",
+      "en": "My grandparents are at home.",
+      "explanation": "“Grandparents” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-11-02-10",
+      "vi": "Ông tôi đang ngồi trong phòng ăn.",
+      "en": "My grandfather is sitting in the dining room.",
+      "explanation": "“Is sitting” chỉ hành động đang diễn ra."
+    },
+    {
+      "id": "a1-11-02-11",
+      "vi": "Bà tôi đang ở ngoài vườn.",
+      "en": "My grandmother is in the garden.",
+      "explanation": "“In the garden” chỉ vị trí ngoài vườn."
+    },
+    {
+      "id": "a1-11-02-12",
+      "vi": "Bạn của tôi đang ở cửa trước.",
+      "en": "My friend is at the front door.",
+      "explanation": "“At the front door” chỉ vị trí tại cửa trước."
+    },
+    {
+      "id": "a1-11-02-13",
+      "vi": "Có ai trong phòng tắm không?",
+      "en": "Is anyone in the bathroom?",
+      "explanation": "“Anyone” dùng trong câu hỏi về một người nào đó."
+    },
+    {
+      "id": "a1-11-02-14",
+      "vi": "Có, em gái tôi đang ở đó.",
+      "en": "Yes, my younger sister is in there.",
+      "explanation": "“In there” nghĩa là ở bên trong nơi vừa nhắc."
+    },
+    {
+      "id": "a1-11-02-15",
+      "vi": "Còn bạn đang ở đâu?",
+      "en": "And where are you?",
+      "explanation": "“Where are you” hỏi vị trí của người đối thoại."
+    },
+    {
+      "id": "a1-11-02-16",
+      "vi": "Tôi đang ở phòng làm việc.",
+      "en": "I'm in the study.",
+      "explanation": "“I'm” là “I am”; “study” chỉ phòng làm việc."
+    },
+    {
+      "id": "a1-11-02-17",
+      "vi": "Chúng tôi đều đang ở trong nhà.",
+      "en": "We're all inside the house.",
+      "explanation": "“All” chỉ toàn bộ chúng tôi; “inside” là bên trong."
+    },
+    {
+      "id": "a1-11-02-18",
+      "vi": "Con mèo cũng ở trong nhà.",
+      "en": "The cat is inside the house too.",
+      "explanation": "“Too” nghĩa là cũng; “inside” chỉ vị trí bên trong."
+    },
+    {
+      "id": "a1-11-02-19",
+      "vi": "Bây giờ không có ai ở ngoài sân.",
+      "en": "No one is in the yard now.",
+      "explanation": "“No one” nghĩa là không ai và đi với “is”."
+    },
+    {
+      "id": "a1-11-02-20",
+      "vi": "Cả gia đình đang ở nhà tối nay.",
+      "en": "The whole family is at home tonight.",
+      "explanation": "“The whole family” chỉ cả nhà và đi với “is”."
+    }
+  ]
+}

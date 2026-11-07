@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,480
+I hear the word “park”.
+
+2
+00:00:01,665 --> 00:00:03,240
+The speaker walks in the park.
+
+3
+00:00:03,625 --> 00:00:05,320
+I hear the word “library”.
+
+4
+00:00:05,744 --> 00:00:08,119
+The speaker borrows books from the library.
+
+5
+00:00:08,487 --> 00:00:10,040
+I hear the word “hospital”.
+
+6
+00:00:10,335 --> 00:00:11,880
+Doctors work at the hospital.
+
+7
+00:00:12,224 --> 00:00:13,720
+I hear the word “supermarket”.
+
+8
+00:00:14,072 --> 00:00:16,120
+The speaker buys milk at the supermarket.
+
+9
+00:00:16,336 --> 00:00:18,200
+I hear the phrase “post office”.
+
+10
+00:00:18,449 --> 00:00:20,680
+The speaker sends a letter at the post office.
+
+11
+00:00:20,988 --> 00:00:22,280
+I hear the word “bakery”.
+
+12
+00:00:22,737 --> 00:00:23,800
+Where can I buy bread?
+
+13
+00:00:23,963 --> 00:00:25,640
+You can buy bread at the bakery.
+
+14
+00:00:25,886 --> 00:00:27,560
+I hear the word “pharmacy”.
+
+15
+00:00:27,811 --> 00:00:29,160
+Where can I buy medicine?
+
+16
+00:00:29,461 --> 00:00:31,320
+You can buy medicine at the pharmacy.
+
+17
+00:00:31,755 --> 00:00:33,480
+I hear the word “bookstore”.
+
+18
+00:00:33,790 --> 00:00:35,880
+The speaker buys a notebook at the bookstore.
+
+19
+00:00:36,218 --> 00:00:38,040
+Choose the picture of the place you hear.
+
+20
+00:00:38,378 --> 00:00:40,120
+Write down where you can buy milk.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-02",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 2,
+  "title": "Ăn sáng",
+  "sentences": [
+    {
+      "id": "a1-14-02-01",
+      "vi": "Tôi ăn sáng mỗi ngày.",
+      "en": "I have breakfast every day.",
+      "explanation": "“Have breakfast” là ăn sáng; “every day” chỉ thói quen."
+    },
+    {
+      "id": "a1-14-02-02",
+      "vi": "Tôi ăn sáng lúc bảy giờ.",
+      "en": "I have breakfast at seven.",
+      "explanation": "“At seven” nêu giờ cụ thể."
+    },
+    {
+      "id": "a1-14-02-03",
+      "vi": "Bạn ăn sáng ở đâu?",
+      "en": "Where do you have breakfast?",
+      "explanation": "“Where” hỏi địa điểm; “do you have” hỏi thói quen."
+    },
+    {
+      "id": "a1-14-02-04",
+      "vi": "Tôi ăn sáng ở nhà.",
+      "en": "I have breakfast at home.",
+      "explanation": "“At home” nghĩa là ở nhà."
+    },
+    {
+      "id": "a1-14-02-05",
+      "vi": "Tôi thường ăn bánh mì và trứng.",
+      "en": "I usually have bread and eggs.",
+      "explanation": "“Usually” chỉ thói quen; “and” nối hai món."
+    },
+    {
+      "id": "a1-14-02-06",
+      "vi": "Tôi uống một cốc sữa.",
+      "en": "I drink a glass of milk.",
+      "explanation": "“A glass of” chỉ một cốc sữa."
+    },
+    {
+      "id": "a1-14-02-07",
+      "vi": "Em gái tôi thích ăn ngũ cốc.",
+      "en": "My younger sister likes cereal.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “cereal” là ngũ cốc ăn sáng."
+    },
+    {
+      "id": "a1-14-02-08",
+      "vi": "Em ấy thêm sữa vào ngũ cốc.",
+      "en": "She adds milk to her cereal.",
+      "explanation": "“Adds ... to” là thêm một thứ vào thứ khác."
+    },
+    {
+      "id": "a1-14-02-09",
+      "vi": "Bố tôi làm bánh mì kẹp cho cả nhà.",
+      "en": "My father makes sandwiches for the family.",
+      "explanation": "“Makes ... for” là làm món ăn cho ai."
+    },
+    {
+      "id": "a1-14-02-10",
+      "vi": "Mẹ tôi ăn một quả chuối.",
+      "en": "My mother eats a banana.",
+      "explanation": "“Eats” đi với chủ ngữ số ít; “a banana” là một quả chuối."
+    },
+    {
+      "id": "a1-14-02-11",
+      "vi": "Hôm nay tôi muốn ăn một bát mì.",
+      "en": "Today I'd like a bowl of noodles.",
+      "explanation": "“A bowl of” chỉ một bát; “I'd like” nói mong muốn lịch sự."
+    },
+    {
+      "id": "a1-14-02-12",
+      "vi": "Mì còn nóng.",
+      "en": "The noodles are still hot.",
+      "explanation": "“Noodles” số nhiều nên đi với “are”; “still” là vẫn còn."
+    },
+    {
+      "id": "a1-14-02-13",
+      "vi": "Tôi ăn chậm vì mì nóng.",
+      "en": "I eat slowly because the noodles are hot.",
+      "explanation": "“Because” nêu lý do; “slowly” bổ nghĩa cho “eat”."
+    },
+    {
+      "id": "a1-14-02-14",
+      "vi": "Bạn có ăn sáng trước khi đi học không?",
+      "en": "Do you have breakfast before school?",
+      "explanation": "“Before school” chỉ thời điểm trước khi đến trường."
+    },
+    {
+      "id": "a1-14-02-15",
+      "vi": "Có, tôi không muốn đến lớp khi đói.",
+      "en": "Yes, I don't want to go to class hungry.",
+      "explanation": "“Go to class hungry” nghĩa là đến lớp trong trạng thái đói."
+    },
+    {
+      "id": "a1-14-02-16",
+      "vi": "Sáng nay tôi không có nhiều thời gian.",
+      "en": "I don't have much time this morning.",
+      "explanation": "“Much” dùng với “time” không đếm được."
+    },
+    {
+      "id": "a1-14-02-17",
+      "vi": "Tôi ăn nhanh một quả táo.",
+      "en": "I eat an apple quickly.",
+      "explanation": "“An” đứng trước “apple”; “quickly” nói cách ăn."
+    },
+    {
+      "id": "a1-14-02-18",
+      "vi": "Sau bữa sáng, tôi rửa cốc.",
+      "en": "After breakfast, I wash my glass.",
+      "explanation": "“After breakfast” chỉ thời điểm sau bữa ăn."
+    },
+    {
+      "id": "a1-14-02-19",
+      "vi": "Tôi mang cặp đi học.",
+      "en": "I take my schoolbag to school.",
+      "explanation": "“Take ... to” là mang vật đến một nơi."
+    },
+    {
+      "id": "a1-14-02-20",
+      "vi": "Bữa sáng cho tôi năng lượng để học.",
+      "en": "Breakfast gives me energy to study.",
+      "explanation": "“Gives me energy” là cho tôi năng lượng; “to study” nêu mục đích."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-12",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: Hỏi rõ nhiệm vụ và Đưa ý kiến trong cuộc họp",
+  "sentences": [
+    {"id":"b1-11-12-01","vi":"Tôi đọc email giao việc và biên bản họp về một khảo sát khách hàng.","en":"I read a task email and meeting notes about a customer survey.","explanation":"‘Task email’ là email giao việc; ‘meeting notes’ là biên bản hoặc ghi chú cuộc họp."},
+    {"id":"b1-11-12-02","vi":"Email yêu cầu tôi chuẩn bị bản nháp khảo sát trước chiều thứ Năm.","en":"The email asked me to prepare a survey draft by Thursday afternoon.","explanation":"‘Asked me to prepare’ là giao việc chuẩn bị; ‘by’ nêu hạn chót."},
+    {"id":"b1-11-12-03","vi":"Trong email, quản lý đề nghị khoảng mười câu hỏi.","en":"In the email, my manager suggested about ten questions.","explanation":"‘Suggested’ là đề nghị; ‘about ten’ là khoảng mười, chưa phải con số chính xác."},
+    {"id":"b1-11-12-04","vi":"Biên bản họp lại ghi nhóm muốn một khảo sát chỉ có năm câu.","en":"The meeting notes, however, said the team wanted a survey with only five questions.","explanation":"‘However’ làm rõ thông tin trái với email; ‘only five’ nhấn mạnh khảo sát ngắn."},
+    {"id":"b1-11-12-05","vi":"Tôi gạch chân hai con số khác nhau để hỏi lại trong cuộc họp tiếp theo.","en":"I underlined the two different numbers so I could ask about them at the next meeting.","explanation":"‘Underlined’ là gạch chân; ‘so I could’ nêu mục đích đánh dấu."},
+    {"id":"b1-11-12-06","vi":"Cả hai tài liệu đều nêu rằng khảo sát cần dễ dùng trên điện thoại.","en":"Both documents said the survey needed to work well on phones.","explanation":"‘Both documents’ chỉ hai nguồn; ‘needed to work well on phones’ là yêu cầu chung."},
+    {"id":"b1-11-12-07","vi":"Tôi ghi yêu cầu chung đó vào cột 'đã rõ' trong bảng đối chiếu.","en":"I put that shared requirement in the 'clear' column of my comparison table.","explanation":"‘Shared requirement’ là yêu cầu có ở cả hai nguồn; ‘comparison table’ là bảng đối chiếu."},
+    {"id":"b1-11-12-08","vi":"Email không nói khách có cần ghi tên khi trả lời hay không.","en":"The email did not say whether customers had to give their names when answering.","explanation":"‘Did not say whether’ nêu thông tin thiếu; ‘had to give their names’ là phải ghi tên."},
+    {"id":"b1-11-12-09","vi":"Biên bản họp nói câu trả lời nên được thu thập ẩn danh.","en":"The meeting notes said responses should be collected anonymously.","explanation":"‘Should be collected’ là bị động nêu cách thu thập; ‘anonymously’ nghĩa là ẩn danh."},
+    {"id":"b1-11-12-10","vi":"Tôi không tự thêm ô điền tên vì điều đó có thể trái với quyết định của nhóm.","en":"I did not add a name field because it might conflict with the team's decision.","explanation":"‘Name field’ là ô điền tên; ‘might conflict with’ nghĩa là có thể trái với."},
+    {"id":"b1-11-12-11","vi":"Trong cuộc họp, tôi hỏi: 'Chúng ta chốt năm câu hay khoảng mười câu?'","en":"At the meeting, I asked, 'Are we going with five questions or about ten?'","explanation":"‘Are we going with’ là cách hỏi phương án được chọn; ‘or’ đưa ra hai lựa chọn."},
+    {"id":"b1-11-12-12","vi":"Quản lý giải thích rằng email được gửi trước khi nhóm quyết định rút ngắn khảo sát.","en":"My manager explained that the email had been sent before the team decided to shorten the survey.","explanation":"‘Had been sent’ nêu email có trước quyết định; ‘to shorten’ nghĩa là rút ngắn."},
+    {"id":"b1-11-12-13","vi":"Cả nhóm xác nhận bản nháp mới chỉ cần năm câu hỏi.","en":"The team confirmed that the new draft only needed five questions.","explanation":"‘Confirmed that’ là xác nhận; ‘only needed’ giới hạn số câu cần viết."},
+    {"id":"b1-11-12-14","vi":"Tôi nhắc lại yêu cầu ẩn danh để chắc mình hiểu đúng.","en":"I repeated the anonymity requirement to make sure I had understood it correctly.","explanation":"‘Anonymity requirement’ là yêu cầu ẩn danh; ‘to make sure’ nêu mục đích hỏi lại."},
+    {"id":"b1-11-12-15","vi":"Sau khi nhiệm vụ đã rõ, tôi đưa ý kiến về cách viết câu hỏi đầu tiên.","en":"Once the task was clear, I shared an idea about how to word the first question.","explanation":"‘Once’ nghĩa là sau khi; ‘how to word’ là chọn cách diễn đạt câu hỏi."},
+    {"id":"b1-11-12-16","vi":"Tôi đề nghị hỏi về trải nghiệm giao hàng gần đây thay vì hỏi chung về mọi dịch vụ.","en":"I suggested asking about a recent delivery experience instead of asking about every service.","explanation":"‘Suggested asking’ nêu đề xuất; ‘instead of’ đối chiếu câu hỏi cụ thể với câu hỏi quá rộng."},
+    {"id":"b1-11-12-17","vi":"Tôi giải thích rằng câu hỏi cụ thể sẽ dễ trả lời trên điện thoại hơn.","en":"I explained that a specific question would be easier to answer on a phone.","explanation":"‘Explained that’ dẫn lý do; ‘would be easier’ nêu lợi ích dự kiến."},
+    {"id":"b1-11-12-18","vi":"Một đồng nghiệp đồng ý nhưng muốn thêm lựa chọn 'chưa từng đặt hàng'.","en":"A coworker agreed but wanted to add a 'never placed an order' option.","explanation":"‘Agreed but’ vừa đồng ý vừa bổ sung; cụm trong nháy đơn là một lựa chọn trả lời."},
+    {"id":"b1-11-12-19","vi":"Tôi ghi nhận góp ý đó và sửa câu hỏi để phù hợp với nhiều khách hơn.","en":"I accepted that feedback and revised the question for a wider range of customers.","explanation":"‘Accepted that feedback’ là tiếp nhận góp ý; ‘wider range’ là nhiều nhóm khách hơn."},
+    {"id":"b1-11-12-20","vi":"Việc đối chiếu tài liệu giúp tôi làm rõ các điểm còn vướng rồi mới đưa ra đề xuất.","en":"Comparing the documents helped me resolve the questions I had before making a suggestion.","explanation":"‘Helped me resolve’ là giúp giải đáp; ‘before making’ nêu thứ tự làm việc."}
+  ]
+}

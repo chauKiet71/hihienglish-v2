@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-15",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 15,
+  "title": "Trình bày trải nghiệm về: Viết email công việc và Tóm tắt việc sau cuộc họp",
+  "sentences": [
+    {"id":"b1-11-15-01","vi":"Tuần trước, nhóm tôi họp để chuẩn bị ngày mở cửa cho khách tham quan thư viện.","en":"Last week, my team met to plan an open day at the library.","explanation":"‘Last week’ đặt câu chuyện trong quá khứ; ‘met to plan’ nêu mục đích họp."},
+    {"id":"b1-11-15-02","vi":"Tôi được giao ghi lại quyết định và gửi email tóm tắt sau buổi họp.","en":"I was asked to record the decisions and send a summary email after the meeting.","explanation":"‘Was asked to’ là được giao việc; hai động từ nêu hai trách nhiệm."},
+    {"id":"b1-11-15-03","vi":"Trong cuộc họp, tôi ghi tên người phụ trách bên cạnh mỗi việc.","en":"During the meeting, I wrote the owner's name next to each task.","explanation":"‘Owner’ ở đây là người phụ trách; ‘next to each task’ nêu cách ghi."},
+    {"id":"b1-11-15-04","vi":"Lan nhận đặt phòng đọc lớn trước chiều thứ Ba.","en":"Lan agreed to book the large reading room by Tuesday afternoon.","explanation":"‘Agreed to book’ là nhận đặt phòng; ‘by’ nêu hạn chót."},
+    {"id":"b1-11-15-05","vi":"Minh nhận làm áp phích và gửi bản nháp trước sáng thứ Tư.","en":"Minh agreed to make a poster and send a draft by Wednesday morning.","explanation":"‘Agreed to’ nêu việc nhận làm; ‘draft’ là bản nháp để xem."},
+    {"id":"b1-11-15-06","vi":"Tôi phụ trách danh sách đăng ký và cần hoàn thành trước chiều thứ Năm.","en":"I was responsible for the registration list, which was due by Thursday afternoon.","explanation":"‘Was responsible for’ nêu phần việc; ‘due by’ chỉ hạn hoàn thành."},
+    {"id":"b1-11-15-07","vi":"Cả nhóm thống nhất ngày mở cửa sẽ bắt đầu lúc chín giờ sáng thứ Bảy.","en":"The team agreed that the open day would begin at 9 a.m. on Saturday.","explanation":"‘Agreed that’ dẫn quyết định chung; ‘would begin’ nêu kế hoạch lúc đó."},
+    {"id":"b1-11-15-08","vi":"Chúng tôi chưa quyết định có phục vụ nước uống hay không.","en":"We had not decided whether to provide drinks.","explanation":"‘Had not decided whether’ nêu câu hỏi còn mở; ‘provide drinks’ là chuẩn bị nước uống."},
+    {"id":"b1-11-15-09","vi":"Tôi đánh dấu chuyện nước uống là việc cần xác nhận, không phải quyết định đã chốt.","en":"I marked the drinks question as pending, not as a final decision.","explanation":"‘Pending’ nghĩa là còn chờ; ‘not as’ phân biệt với việc đã quyết."},
+    {"id":"b1-11-15-10","vi":"Sau cuộc họp, tôi chia ghi chú thành quyết định, việc được giao và câu hỏi còn mở.","en":"After the meeting, I divided my notes into decisions, assigned tasks, and open questions.","explanation":"‘Divided ... into’ là chia thành các phần; ba nhóm giúp bản tóm tắt dễ đọc."},
+    {"id":"b1-11-15-11","vi":"Tôi kiểm tra lại các hạn vì mình không muốn gửi sai thời gian.","en":"I checked the deadlines again because I did not want to send incorrect times.","explanation":"‘Checked ... again’ là kiểm tra lại; ‘because’ nêu lý do."},
+    {"id":"b1-11-15-12","vi":"Một chỗ trong ghi chú không rõ, nên tôi hỏi Lan trước khi viết email.","en":"One part of my notes was unclear, so I asked Lan before writing the email.","explanation":"‘So’ nối vấn đề với cách xử lý; ‘before writing’ nêu thứ tự."},
+    {"id":"b1-11-15-13","vi":"Lan xác nhận hạn đặt phòng là chiều thứ Ba, không phải sáng thứ Ba.","en":"Lan confirmed that the room-booking deadline was Tuesday afternoon, not Tuesday morning.","explanation":"‘Confirmed that’ là xác nhận; ‘not’ đối chiếu hai mốc dễ nhầm."},
+    {"id":"b1-11-15-14","vi":"Tôi chọn dòng chủ đề email: 'Việc cần làm sau họp về ngày mở cửa thư viện'.","en":"I chose the subject line 'Action items from the library open day meeting'.","explanation":"‘Subject line’ là dòng chủ đề; ‘action items’ là các việc cần làm sau họp."},
+    {"id":"b1-11-15-15","vi":"Ở đầu email, tôi nhắc lại thời gian bắt đầu ngày mở cửa.","en":"At the start of the email, I repeated the open day's start time.","explanation":"‘At the start’ chỉ vị trí; ‘repeated’ là nhắc lại quyết định chính."},
+    {"id":"b1-11-15-16","vi":"Tôi liệt kê từng việc cùng tên người phụ trách và hạn hoàn thành.","en":"I listed each task with its owner and deadline.","explanation":"‘Listed each task’ là liệt kê từng việc; ‘with’ thêm hai thông tin cần thiết."},
+    {"id":"b1-11-15-17","vi":"Tôi viết rõ rằng quyết định về nước uống vẫn đang chờ.","en":"I made it clear that the decision about drinks was still pending.","explanation":"‘Made it clear that’ nhấn mạnh thông tin; ‘still pending’ là vẫn chưa chốt."},
+    {"id":"b1-11-15-18","vi":"Trước khi gửi, tôi kiểm tra người nhận và đọc lại toàn bộ email.","en":"Before sending it, I checked the recipients and reread the whole email.","explanation":"‘Before sending’ nêu bước kiểm tra; ‘recipients’ là người nhận."},
+    {"id":"b1-11-15-19","vi":"Minh trả lời rằng bản tóm tắt giúp anh ấy nhớ hạn gửi áp phích.","en":"Minh replied that the summary helped him remember the poster deadline.","explanation":"‘Replied that’ dẫn phản hồi; ‘helped him remember’ nêu ích lợi của bản tóm tắt."},
+    {"id":"b1-11-15-20","vi":"Trải nghiệm này dạy tôi rằng email sau họp cần phân biệt điều đã quyết với điều còn chờ.","en":"This experience taught me that a post-meeting email should separate decisions from open questions.","explanation":"‘Taught me that’ dẫn bài học; ‘separate ... from’ là tách hai loại thông tin."}
+  ]
+}

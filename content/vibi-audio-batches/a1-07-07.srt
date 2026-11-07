@@ -1,0 +1,80 @@
+1
+00:00:00,065 --> 00:00:01,080
+Choose the red ball.
+
+2
+00:00:01,419 --> 00:00:03,160
+The red ball is on the left.
+
+3
+00:00:03,364 --> 00:00:04,600
+Find the blue box.
+
+4
+00:00:04,843 --> 00:00:06,600
+The blue box is under the table.
+
+5
+00:00:06,924 --> 00:00:08,520
+I want the tall yellow cup.
+
+6
+00:00:08,716 --> 00:00:10,280
+Where is the short yellow cup?
+
+7
+00:00:10,682 --> 00:00:12,040
+Choose the purple circle.
+
+8
+00:00:12,435 --> 00:00:14,120
+The purple circle is in the middle.
+
+9
+00:00:14,503 --> 00:00:16,040
+Don't choose the purple square.
+
+10
+00:00:16,410 --> 00:00:17,880
+Take the long green pen.
+
+11
+00:00:18,182 --> 00:00:19,800
+The short green pen is mine.
+
+12
+00:00:20,016 --> 00:00:21,400
+Point to the round pink bag.
+
+13
+00:00:21,663 --> 00:00:23,080
+The square black bag is here.
+
+14
+00:00:23,454 --> 00:00:25,240
+Which object is small and white?
+
+15
+00:00:25,337 --> 00:00:27,400
+The small white eraser is on the desk.
+
+16
+00:00:27,605 --> 00:00:29,400
+Choose the book with the orange cover.
+
+17
+00:00:29,538 --> 00:00:31,160
+That book is next to the window.
+
+18
+00:00:31,385 --> 00:00:32,600
+Which shirt is light blue?
+
+19
+00:00:32,812 --> 00:00:34,200
+I choose the light blue shirt.
+
+20
+00:00:34,333 --> 00:00:35,800
+You chose the correct object.
+

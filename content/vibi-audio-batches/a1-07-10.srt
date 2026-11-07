@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:01,640
+There is a house in the picture.
+
+2
+00:00:01,868 --> 00:00:03,080
+The house is white.
+
+3
+00:00:03,331 --> 00:00:04,520
+The roof is red.
+
+4
+00:00:04,795 --> 00:00:05,800
+The door is blue.
+
+5
+00:00:06,067 --> 00:00:07,800
+There are two square windows.
+
+6
+00:00:08,001 --> 00:00:10,120
+There is a tree to the left of the house.
+
+7
+00:00:10,415 --> 00:00:11,480
+The leaves are green.
+
+8
+00:00:11,830 --> 00:00:13,800
+There is a car to the right of the house.
+
+9
+00:00:14,021 --> 00:00:15,160
+The car is yellow.
+
+10
+00:00:15,503 --> 00:00:17,320
+There is a round sun in the sky.
+
+11
+00:00:17,635 --> 00:00:19,000
+The sun is orange.
+
+12
+00:00:19,291 --> 00:00:21,000
+There are three white clouds.
+
+13
+00:00:21,263 --> 00:00:22,920
+There is a cat under the tree.
+
+14
+00:00:23,356 --> 00:00:24,680
+The cat is black.
+
+15
+00:00:24,865 --> 00:00:26,520
+There is a ball next to the cat.
+
+16
+00:00:26,784 --> 00:00:27,800
+The ball is pink.
+
+17
+00:00:28,040 --> 00:00:29,880
+How many people do you see in the picture?
+
+18
+00:00:30,197 --> 00:00:31,400
+I see two people.
+
+19
+00:00:31,702 --> 00:00:33,880
+One person is standing in front of the house.
+
+20
+00:00:34,066 --> 00:00:36,360
+The other person is standing next to the car.
+

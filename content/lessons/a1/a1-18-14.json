@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-14",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Hỏi có hàng hay không và Trả tiền tại quầy",
+  "sentences": [
+    {
+      "id": "a1-18-14-01",
+      "vi": "Hãy viết câu hỏi xem cửa hàng có bút đỏ không.",
+      "en": "Write a question asking if the store has red pens.",
+      "explanation": "“If the store has” hỏi có hàng hay không."
+    },
+    {
+      "id": "a1-18-14-02",
+      "vi": "Bạn có bút màu đỏ không?",
+      "en": "Do you have red pens?",
+      "explanation": "“Do you have” hỏi người bán có món hàng."
+    },
+    {
+      "id": "a1-18-14-03",
+      "vi": "Có, chúng tôi còn bút đỏ.",
+      "en": "Yes, we have red pens in stock.",
+      "explanation": "“In stock” nghĩa là còn hàng."
+    },
+    {
+      "id": "a1-18-14-04",
+      "vi": "Hãy hỏi về vở cỡ lớn.",
+      "en": "Ask about large notebooks.",
+      "explanation": "“Ask about” là hỏi về; “large” chỉ cỡ vở."
+    },
+    {
+      "id": "a1-18-14-05",
+      "vi": "Bạn có vở cỡ lớn không?",
+      "en": "Do you have large notebooks?",
+      "explanation": "“Do you have” hỏi có sẵn loại vở được nêu."
+    },
+    {
+      "id": "a1-18-14-06",
+      "vi": "Xin lỗi, loại đó hết hàng.",
+      "en": "Sorry, they're out of stock.",
+      "explanation": "“Out of stock” là hết hàng; “they” thay cho vở."
+    },
+    {
+      "id": "a1-18-14-07",
+      "vi": "Hãy viết câu hỏi về ngày có hàng lại.",
+      "en": "Write a question about when they'll be back in stock.",
+      "explanation": "“Back in stock” nghĩa là có hàng trở lại."
+    },
+    {
+      "id": "a1-18-14-08",
+      "vi": "Khi nào cửa hàng có lại loại vở đó?",
+      "en": "When will you have those notebooks again?",
+      "explanation": "“When” hỏi thời điểm; “again” là có lại."
+    },
+    {
+      "id": "a1-18-14-09",
+      "vi": "Chúng tôi sẽ có vào thứ Hai.",
+      "en": "We'll have them on Monday.",
+      "explanation": "“On Monday” chỉ ngày; “them” thay cho vở."
+    },
+    {
+      "id": "a1-18-14-10",
+      "vi": "Hãy viết lời nói khi đến quầy thu ngân.",
+      "en": "Write what to say at the checkout counter.",
+      "explanation": "“Checkout counter” là quầy thu ngân; “what to say” là lời cần nói."
+    },
+    {
+      "id": "a1-18-14-11",
+      "vi": "Tôi muốn trả tiền cho những món này.",
+      "en": "I'd like to pay for these items.",
+      "explanation": "“Pay for” là trả tiền cho; “I'd like” lịch sự."
+    },
+    {
+      "id": "a1-18-14-12",
+      "vi": "Tổng cộng là bao nhiêu?",
+      "en": "How much is the total?",
+      "explanation": "“How much” hỏi số tiền; “the total” là tổng cộng."
+    },
+    {
+      "id": "a1-18-14-13",
+      "vi": "Tổng cộng là mười lăm đô la.",
+      "en": "The total is fifteen dollars.",
+      "explanation": "“Is” nối tổng tiền với số tiền."
+    },
+    {
+      "id": "a1-18-14-14",
+      "vi": "Tôi sẽ trả bằng thẻ.",
+      "en": "I'll pay by card.",
+      "explanation": "“Pay by card” là trả bằng thẻ."
+    },
+    {
+      "id": "a1-18-14-15",
+      "vi": "Bạn có cần hóa đơn không?",
+      "en": "Do you need a receipt?",
+      "explanation": "“Receipt” là hóa đơn; “do you need” hỏi nhu cầu."
+    },
+    {
+      "id": "a1-18-14-16",
+      "vi": "Có, cho tôi hóa đơn nhé.",
+      "en": "Yes, a receipt, please.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-18-14-17",
+      "vi": "Hãy kiểm tra tiền thối lại.",
+      "en": "Check your change.",
+      "explanation": "“Change” là tiền thối lại; “check” là kiểm tra."
+    },
+    {
+      "id": "a1-18-14-18",
+      "vi": "Tôi đã nhận đủ tiền thối lại.",
+      "en": "I have the right change.",
+      "explanation": "“The right change” nghĩa là số tiền thối lại chính xác."
+    },
+    {
+      "id": "a1-18-14-19",
+      "vi": "Hãy cảm ơn người bán.",
+      "en": "Thank the shop assistant.",
+      "explanation": "“Thank” là động từ cảm ơn; “shop assistant” là nhân viên bán hàng."
+    },
+    {
+      "id": "a1-18-14-20",
+      "vi": "Cảm ơn bạn, chúc một ngày tốt lành.",
+      "en": "Thank you. Have a nice day.",
+      "explanation": "“Have a nice day” là lời chúc khi kết thúc giao dịch."
+    }
+  ]
+}

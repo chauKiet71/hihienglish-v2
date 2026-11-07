@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-09",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 9,
+  "title": "Mô tả cặp sách",
+  "sentences": [
+    {
+      "id": "a1-06-09-01",
+      "vi": "Đây là cặp sách của tôi.",
+      "en": "This is my school bag.",
+      "explanation": "“This is” dùng để giới thiệu; “my” chỉ cặp thuộc về tôi."
+    },
+    {
+      "id": "a1-06-09-02",
+      "vi": "Cặp của tôi màu xanh dương.",
+      "en": "My bag is blue.",
+      "explanation": "“Blue” là tính từ chỉ màu đứng sau “is”."
+    },
+    {
+      "id": "a1-06-09-03",
+      "vi": "Cặp của tôi khá lớn.",
+      "en": "My bag is quite big.",
+      "explanation": "“Quite” đứng trước tính từ “big” để chỉ mức độ khá."
+    },
+    {
+      "id": "a1-06-09-04",
+      "vi": "Cặp của tôi không nặng.",
+      "en": "My bag isn't heavy.",
+      "explanation": "“Isn't” là “is not”; “heavy” là tính từ mô tả trọng lượng."
+    },
+    {
+      "id": "a1-06-09-05",
+      "vi": "Cặp có hai ngăn.",
+      "en": "The bag has two compartments.",
+      "explanation": "“The bag” số ít nên dùng “has”; “compartments” số nhiều sau “two”."
+    },
+    {
+      "id": "a1-06-09-06",
+      "vi": "Ngăn trước nhỏ.",
+      "en": "The front pocket is small.",
+      "explanation": "“Front” đứng trước “pocket” để chỉ ngăn phía trước."
+    },
+    {
+      "id": "a1-06-09-07",
+      "vi": "Ngăn chính rất rộng.",
+      "en": "The main compartment is very roomy.",
+      "explanation": "“Very” tăng mức độ của tính từ “roomy”, nghĩa là rộng chỗ."
+    },
+    {
+      "id": "a1-06-09-08",
+      "vi": "Tôi để sách trong ngăn chính.",
+      "en": "I keep my books in the main compartment.",
+      "explanation": "“In” chỉ vị trí bên trong; “keep” là cất hoặc để."
+    },
+    {
+      "id": "a1-06-09-09",
+      "vi": "Hộp bút ở ngăn trước.",
+      "en": "The pencil case is in the front pocket.",
+      "explanation": "“In” chỉ vị trí bên trong; “the front pocket” là ngăn phía trước."
+    },
+    {
+      "id": "a1-06-09-10",
+      "vi": "Cặp có một dây kéo màu đen.",
+      "en": "The bag has a black zip.",
+      "explanation": "“Black” đứng trước “zip”; “a” dùng với danh từ đếm được số ít."
+    },
+    {
+      "id": "a1-06-09-11",
+      "vi": "Tôi có một móc khóa trên cặp.",
+      "en": "I have a key ring on my bag.",
+      "explanation": "“On my bag” chỉ vị trí gắn trên cặp; “a key ring” là một móc khóa."
+    },
+    {
+      "id": "a1-06-09-12",
+      "vi": "Móc khóa đó hình ngôi sao.",
+      "en": "The key ring is shaped like a star.",
+      "explanation": "“Shaped like” nghĩa là có hình dạng giống; “a star” là một ngôi sao."
+    },
+    {
+      "id": "a1-06-09-13",
+      "vi": "Tôi mang cặp đến trường mỗi ngày.",
+      "en": "I take my bag to school every day.",
+      "explanation": "“Every day” chỉ thói quen; “take ... to school” là mang đến trường."
+    },
+    {
+      "id": "a1-06-09-14",
+      "vi": "Cặp của tôi mới.",
+      "en": "My bag is new.",
+      "explanation": "“New” là tính từ đứng sau “is” để nói cặp còn mới."
+    },
+    {
+      "id": "a1-06-09-15",
+      "vi": "Cặp của bạn tôi màu đỏ.",
+      "en": "My friend's bag is red.",
+      "explanation": "“Friend's” là sở hữu cách; “red” là màu đỏ."
+    },
+    {
+      "id": "a1-06-09-16",
+      "vi": "Cặp của bạn ấy nhỏ hơn cặp tôi.",
+      "en": "Her bag is smaller than mine.",
+      "explanation": "“Smaller than” là so sánh hơn; “mine” thay cho “my bag”."
+    },
+    {
+      "id": "a1-06-09-17",
+      "vi": "Cặp tôi có nhiều sách.",
+      "en": "My bag has many books in it.",
+      "explanation": "“Has” đi với “my bag” số ít; “in it” nhấn mạnh sách ở bên trong."
+    },
+    {
+      "id": "a1-06-09-18",
+      "vi": "Hôm nay cặp của tôi nặng.",
+      "en": "My bag is heavy today.",
+      "explanation": "“Today” chỉ hôm nay; “heavy” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-06-09-19",
+      "vi": "Tôi cần lấy bớt một quyển sách ra.",
+      "en": "I need to take one book out.",
+      "explanation": "“Need to + động từ nguyên mẫu” diễn tả việc cần làm; “take out” là lấy ra."
+    },
+    {
+      "id": "a1-06-09-20",
+      "vi": "Bây giờ cặp nhẹ hơn.",
+      "en": "Now my bag is lighter.",
+      "explanation": "“Lighter” là dạng so sánh hơn của “light” khi nói ít nặng hơn."
+    }
+  ]
+}

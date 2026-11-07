@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-08",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 8,
+  "title": "Hỏi giá món ăn",
+  "sentences": [
+    {
+      "id": "a1-10-08-01",
+      "vi": "Chiếc bánh mì kẹp này giá bao nhiêu?",
+      "en": "How much is this sandwich?",
+      "explanation": "“How much” hỏi giá; “this sandwich” chỉ món cụ thể."
+    },
+    {
+      "id": "a1-10-08-02",
+      "vi": "Nó giá năm đô la.",
+      "en": "It's five dollars.",
+      "explanation": "“It's” thay cho chiếc bánh; giá tiền theo sau “is”."
+    },
+    {
+      "id": "a1-10-08-03",
+      "vi": "Một bát súp giá bao nhiêu?",
+      "en": "How much is a bowl of soup?",
+      "explanation": "“A bowl of” đếm một bát súp; “how much” hỏi giá."
+    },
+    {
+      "id": "a1-10-08-04",
+      "vi": "Một bát súp giá bốn đô la.",
+      "en": "A bowl of soup is four dollars.",
+      "explanation": "“Is” nối món ăn với giá bán."
+    },
+    {
+      "id": "a1-10-08-05",
+      "vi": "Món cơm gà có đắt không?",
+      "en": "Is the chicken and rice expensive?",
+      "explanation": "“Expensive” nghĩa là đắt; đảo “is” để hỏi."
+    },
+    {
+      "id": "a1-10-08-06",
+      "vi": "Không, món đó giá bảy đô la.",
+      "en": "No, it's seven dollars.",
+      "explanation": "“It's” thay cho món cơm gà đã nhắc."
+    },
+    {
+      "id": "a1-10-08-07",
+      "vi": "Nước cam giá bao nhiêu một ly?",
+      "en": "How much is a glass of orange juice?",
+      "explanation": "“A glass of” xác định lượng đồ uống được hỏi giá."
+    },
+    {
+      "id": "a1-10-08-08",
+      "vi": "Một ly giá ba đô la.",
+      "en": "One glass is three dollars.",
+      "explanation": "“One glass” chỉ một ly; “is” đi với số ít."
+    },
+    {
+      "id": "a1-10-08-09",
+      "vi": "Tôi chỉ có mười đô la.",
+      "en": "I only have ten dollars.",
+      "explanation": "“Only” nhấn mạnh giới hạn số tiền đang có."
+    },
+    {
+      "id": "a1-10-08-10",
+      "vi": "Tôi có đủ tiền mua súp và bánh mì kẹp không?",
+      "en": "Do I have enough for soup and a sandwich?",
+      "explanation": "“Have enough” nghĩa là có đủ tiền; “for” chỉ món định mua."
+    },
+    {
+      "id": "a1-10-08-11",
+      "vi": "Có, tổng cộng là chín đô la.",
+      "en": "Yes, the total is nine dollars.",
+      "explanation": "“The total” là tổng tiền của các món."
+    },
+    {
+      "id": "a1-10-08-12",
+      "vi": "Tôi còn một đô la.",
+      "en": "I have one dollar left.",
+      "explanation": "“Left” ở cuối câu chỉ số tiền còn lại."
+    },
+    {
+      "id": "a1-10-08-13",
+      "vi": "Giá của món salad là bao nhiêu?",
+      "en": "What's the price of the salad?",
+      "explanation": "“The price of” chỉ giá của món salad."
+    },
+    {
+      "id": "a1-10-08-14",
+      "vi": "Món salad giá sáu đô la.",
+      "en": "The salad costs six dollars.",
+      "explanation": "“Costs” đi với chủ ngữ số ít và có nghĩa là có giá."
+    },
+    {
+      "id": "a1-10-08-15",
+      "vi": "Món cá rẻ hơn món thịt gà không?",
+      "en": "Is the fish cheaper than the chicken?",
+      "explanation": "“Cheaper than” nghĩa là rẻ hơn khi so hai món."
+    },
+    {
+      "id": "a1-10-08-16",
+      "vi": "Không, món cá đắt hơn một đô la.",
+      "en": "No, the fish is one dollar more.",
+      "explanation": "“One dollar more” chỉ chênh lệch giá cao hơn một đô la."
+    },
+    {
+      "id": "a1-10-08-17",
+      "vi": "Hôm nay bánh ngọt có giảm giá không?",
+      "en": "Is the cake on sale today?",
+      "explanation": "“On sale” hỏi món bánh có đang giảm giá không."
+    },
+    {
+      "id": "a1-10-08-18",
+      "vi": "Có, một miếng bánh chỉ giá hai đô la.",
+      "en": "Yes, a slice is only two dollars.",
+      "explanation": "“A slice” là một miếng bánh; “only” nhấn mạnh giá thấp."
+    },
+    {
+      "id": "a1-10-08-19",
+      "vi": "Hai miếng bánh giá bao nhiêu?",
+      "en": "How much are two slices of cake?",
+      "explanation": "“Two slices” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-10-08-20",
+      "vi": "Hai miếng bánh giá bốn đô la.",
+      "en": "Two slices are four dollars.",
+      "explanation": "“Two slices” là chủ ngữ số nhiều, đi với “are”."
+    }
+  ]
+}

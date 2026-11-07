@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,160
+What are you wearing today?
+
+2
+00:00:01,541 --> 00:00:02,840
+I'm wearing a white T-shirt.
+
+3
+00:00:03,094 --> 00:00:04,600
+I'm also wearing blue jeans.
+
+4
+00:00:04,958 --> 00:00:06,280
+What shoes are you wearing?
+
+5
+00:00:06,572 --> 00:00:08,039
+I'm wearing black sneakers.
+
+6
+00:00:08,362 --> 00:00:10,200
+My sister is wearing a red dress.
+
+7
+00:00:10,331 --> 00:00:11,560
+He's wearing a blue hat.
+
+8
+00:00:11,803 --> 00:00:13,400
+My mother is wearing a scarf.
+
+9
+00:00:13,661 --> 00:00:14,600
+Are you wearing a jacket?
+
+10
+00:00:14,862 --> 00:00:16,520
+No, I'm not wearing a jacket.
+
+11
+00:00:16,896 --> 00:00:18,760
+My father is wearing a white shirt.
+
+12
+00:00:18,961 --> 00:00:20,280
+He's wearing gray trousers.
+
+13
+00:00:20,666 --> 00:00:21,960
+Are you wearing uniforms?
+
+14
+00:00:22,101 --> 00:00:24,520
+Yes, we're wearing school uniforms.
+
+15
+00:00:24,779 --> 00:00:26,280
+The shirt I'm wearing is yellow.
+
+16
+00:00:26,625 --> 00:00:27,880
+Are you wearing gloves?
+
+17
+00:00:28,210 --> 00:00:29,480
+I'm wearing white socks.
+
+18
+00:00:29,754 --> 00:00:31,240
+She's wearing a warm sweater.
+
+19
+00:00:31,485 --> 00:00:32,920
+We're all wearing blue today.
+
+20
+00:00:33,212 --> 00:00:35,000
+I'm not wearing that old shirt today.
+

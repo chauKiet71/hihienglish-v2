@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-14",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Gọi món đơn giản và Hỏi giá món ăn",
+  "sentences": [
+    {
+      "id": "a1-10-14-01",
+      "vi": "Hãy viết tên món bạn muốn gọi.",
+      "en": "Write the name of the dish you want to order.",
+      "explanation": "“Want to order” là muốn gọi món; “dish” là món ăn."
+    },
+    {
+      "id": "a1-10-14-02",
+      "vi": "Tôi muốn gọi súp gà.",
+      "en": "I'd like to order chicken soup.",
+      "explanation": "“I'd like to order” là cách gọi món lịch sự."
+    },
+    {
+      "id": "a1-10-14-03",
+      "vi": "Hãy thêm một đồ uống vào đơn gọi món.",
+      "en": "Add a drink to the order.",
+      "explanation": "“Add ... to” là thêm vào; “order” là đơn gọi món."
+    },
+    {
+      "id": "a1-10-14-04",
+      "vi": "Tôi muốn một cốc nước.",
+      "en": "I'd like a glass of water.",
+      "explanation": "“A glass of” chỉ một cốc nước."
+    },
+    {
+      "id": "a1-10-14-05",
+      "vi": "Tôi cũng muốn một đĩa rau.",
+      "en": "I'd also like a plate of vegetables.",
+      "explanation": "“Also” bổ sung món nữa; “a plate of” chỉ một đĩa."
+    },
+    {
+      "id": "a1-10-14-06",
+      "vi": "Hãy viết câu hỏi về giá món súp.",
+      "en": "Write a question about the price of the soup.",
+      "explanation": "“The price of” chỉ giá của món súp."
+    },
+    {
+      "id": "a1-10-14-07",
+      "vi": "Món súp giá bao nhiêu?",
+      "en": "How much is the soup?",
+      "explanation": "“How much” hỏi giá; “the soup” là món cụ thể."
+    },
+    {
+      "id": "a1-10-14-08",
+      "vi": "Món súp giá năm đô la.",
+      "en": "The soup is five dollars.",
+      "explanation": "“Is” nối món ăn với giá tiền."
+    },
+    {
+      "id": "a1-10-14-09",
+      "vi": "Hãy hỏi giá cốc nước cam.",
+      "en": "Ask the price of a glass of orange juice.",
+      "explanation": "“A glass of” xác định lượng đồ uống muốn hỏi giá."
+    },
+    {
+      "id": "a1-10-14-10",
+      "vi": "Một cốc nước cam giá bao nhiêu?",
+      "en": "How much is a glass of orange juice?",
+      "explanation": "“How much is” dùng để hỏi giá một món số ít."
+    },
+    {
+      "id": "a1-10-14-11",
+      "vi": "Nước cam giá ba đô la.",
+      "en": "The orange juice is three dollars.",
+      "explanation": "“The orange juice” chỉ cốc nước cam vừa nhắc."
+    },
+    {
+      "id": "a1-10-14-12",
+      "vi": "Hãy viết tổng giá của hai món.",
+      "en": "Write the total price of the two items.",
+      "explanation": "“Total price” là tổng giá; “two items” là hai món."
+    },
+    {
+      "id": "a1-10-14-13",
+      "vi": "Súp và nước cam tổng cộng tám đô la.",
+      "en": "The soup and orange juice are eight dollars altogether.",
+      "explanation": "Hai món làm chủ ngữ số nhiều; “altogether” nghĩa là tổng cộng."
+    },
+    {
+      "id": "a1-10-14-14",
+      "vi": "Hãy viết lời gọi một món tráng miệng.",
+      "en": "Write a request for a dessert.",
+      "explanation": "“A request for” là lời yêu cầu; “dessert” là món tráng miệng."
+    },
+    {
+      "id": "a1-10-14-15",
+      "vi": "Cho tôi một miếng bánh ngọt, xin vui lòng.",
+      "en": "A slice of cake, please.",
+      "explanation": "“A slice of” là một miếng; “please” làm lời gọi món lịch sự."
+    },
+    {
+      "id": "a1-10-14-16",
+      "vi": "Một miếng bánh giá hai đô la.",
+      "en": "A slice of cake is two dollars.",
+      "explanation": "Chủ ngữ số ít “a slice” đi với “is”."
+    },
+    {
+      "id": "a1-10-14-17",
+      "vi": "Tôi có thể xem thực đơn không?",
+      "en": "May I see the menu?",
+      "explanation": "“May I” là cách xin phép lịch sự; “menu” là thực đơn."
+    },
+    {
+      "id": "a1-10-14-18",
+      "vi": "Tôi muốn đổi món gọi của mình.",
+      "en": "I'd like to change my order.",
+      "explanation": "“Change my order” nghĩa là thay đổi món đã gọi."
+    },
+    {
+      "id": "a1-10-14-19",
+      "vi": "Tôi sẽ gọi cá thay cho gà.",
+      "en": "I'll have fish instead of chicken.",
+      "explanation": "“Instead of” nghĩa là thay cho món khác."
+    },
+    {
+      "id": "a1-10-14-20",
+      "vi": "Đây là đơn gọi món cuối cùng của tôi.",
+      "en": "This is my final order.",
+      "explanation": "“Final order” là đơn gọi món sau khi đã chọn xong."
+    }
+  ]
+}

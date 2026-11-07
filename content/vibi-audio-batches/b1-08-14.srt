@@ -1,0 +1,80 @@
+1
+00:00:00,084 --> 00:00:03,960
+I write a short paragraph explaining why a study schedule needs breaks.
+
+2
+00:00:04,148 --> 00:00:07,720
+The opening sentence should state the main idea before giving an example.
+
+3
+00:00:07,909 --> 00:00:10,680
+I write that short breaks help students stay focused.
+
+4
+00:00:10,827 --> 00:00:14,920
+Then I explain what happens if someone studies for too long without a break.
+
+5
+00:00:15,139 --> 00:00:19,400
+When students get too tired, they may read more slowly and miss information.
+
+6
+00:00:19,608 --> 00:00:23,320
+A five-minute break can help them return to their work feeling more alert.
+
+7
+00:00:23,552 --> 00:00:27,000
+I give the example of getting up for water after an hour of reading.
+
+8
+00:00:27,366 --> 00:00:30,680
+A specific example makes my reason easier to understand.
+
+9
+00:00:30,928 --> 00:00:34,040
+Next, I turn to what happens when a plan changes.
+
+10
+00:00:34,372 --> 00:00:36,920
+A rescheduled meeting can take up a planned break.
+
+11
+00:00:37,059 --> 00:00:40,600
+In that case, a student or worker can move the break to another time.
+
+12
+00:00:40,849 --> 00:00:44,760
+They should check which tasks are due soon before rearranging the schedule.
+
+13
+00:00:45,262 --> 00:00:50,280
+If an urgent task needs immediate attention, they can still take a few minutes off afterward.
+
+14
+00:00:50,493 --> 00:00:55,160
+The important thing is to change the time of the break rather than remove it from the schedule.
+
+15
+00:00:55,395 --> 00:00:59,640
+I add a linking sentence to show how breaks and flexible planning are connected.
+
+16
+00:01:00,022 --> 00:01:00,680
+I write:
+
+17
+00:01:01,019 --> 00:01:10,680
+'A flexible schedule protects break time even when the order of tasks changes.' The closing sentence repeats that breaks and schedule changes both help people work steadily for longer.
+
+18
+00:01:10,805 --> 00:01:14,840
+I reread the paragraph to make sure each example supports the main idea.
+
+19
+00:01:15,266 --> 00:01:18,920
+I remove a repetitive sentence because it adds no new information.
+
+20
+00:01:19,481 --> 00:01:24,200
+The final paragraph has a main point, two reasons and two clear examples.
+

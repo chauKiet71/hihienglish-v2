@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,560
+I want to tell you about my friend.
+
+2
+00:00:01,786 --> 00:00:02,920
+Her name is Ha.
+
+3
+00:00:03,089 --> 00:00:04,200
+We met in class.
+
+4
+00:00:04,409 --> 00:00:06,120
+Ha is fourteen years old.
+
+5
+00:00:06,360 --> 00:00:07,640
+She lives near the school.
+
+6
+00:00:07,884 --> 00:00:08,920
+She has short hair.
+
+7
+00:00:09,180 --> 00:00:10,360
+She has brown eyes.
+
+8
+00:00:10,634 --> 00:00:12,120
+Ha is very funny.
+
+9
+00:00:12,362 --> 00:00:13,720
+She is kind too.
+
+10
+00:00:14,127 --> 00:00:15,480
+Ha likes drawing.
+
+11
+00:00:15,664 --> 00:00:16,840
+She draws animals.
+
+12
+00:00:17,114 --> 00:00:18,600
+I like looking at her pictures.
+
+13
+00:00:18,850 --> 00:00:20,520
+We often sit next to each other.
+
+14
+00:00:20,733 --> 00:00:22,440
+Ha helps me with my homework.
+
+15
+00:00:22,615 --> 00:00:24,120
+I help Ha study English.
+
+16
+00:00:24,316 --> 00:00:25,880
+We play together on weekends.
+
+17
+00:00:26,124 --> 00:00:27,560
+We sometimes go to the park.
+
+18
+00:00:27,858 --> 00:00:29,400
+Ha always listens to me.
+
+19
+00:00:29,598 --> 00:00:30,520
+I can trust her.
+
+20
+00:00:30,731 --> 00:00:32,200
+I'm glad Ha is my friend.
+

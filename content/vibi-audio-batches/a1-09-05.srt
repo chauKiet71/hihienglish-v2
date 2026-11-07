@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,080
+It's cold today.
+
+2
+00:00:01,357 --> 00:00:02,200
+Put on a jacket.
+
+3
+00:00:02,341 --> 00:00:03,240
+I'll wear a sweater.
+
+4
+00:00:03,475 --> 00:00:04,520
+Do you need a scarf?
+
+5
+00:00:04,784 --> 00:00:06,520
+Yes, my neck is cold.
+
+6
+00:00:06,800 --> 00:00:07,480
+It's raining.
+
+7
+00:00:07,820 --> 00:00:08,920
+Put on your raincoat.
+
+8
+00:00:09,211 --> 00:00:10,680
+I'll wear boots when it rains.
+
+9
+00:00:10,934 --> 00:00:12,200
+It's very hot today.
+
+10
+00:00:12,410 --> 00:00:13,880
+I want to wear a light T-shirt.
+
+11
+00:00:14,090 --> 00:00:15,480
+Don't wear that thick coat.
+
+12
+00:00:15,770 --> 00:00:16,680
+I'll wear shorts.
+
+13
+00:00:16,865 --> 00:00:18,680
+It's sunny, so wear a hat.
+
+14
+00:00:18,979 --> 00:00:20,280
+I need sunglasses.
+
+15
+00:00:20,496 --> 00:00:21,560
+It's cool in the morning.
+
+16
+00:00:21,760 --> 00:00:23,080
+I'll bring a light jacket.
+
+17
+00:00:23,281 --> 00:00:24,200
+Does it snow here?
+
+18
+00:00:24,436 --> 00:00:26,040
+Yes, wear gloves.
+
+19
+00:00:26,248 --> 00:00:28,280
+It's warm, so I don't need a sweater.
+
+20
+00:00:28,536 --> 00:00:30,360
+Check the weather before you choose your clothes.
+

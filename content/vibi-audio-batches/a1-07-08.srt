@@ -1,0 +1,80 @@
+1
+00:00:00,174 --> 00:00:02,200
+This blue is lighter than that one.
+
+2
+00:00:02,392 --> 00:00:03,880
+That blue is darker.
+
+3
+00:00:04,330 --> 00:00:05,960
+This red is brighter.
+
+4
+00:00:06,549 --> 00:00:08,039
+That red is darker.
+
+5
+00:00:08,603 --> 00:00:10,360
+Are these two colors the same?
+
+6
+00:00:10,873 --> 00:00:12,920
+No, they are different.
+
+7
+00:00:13,408 --> 00:00:15,560
+This pink is lighter than that red.
+
+8
+00:00:16,178 --> 00:00:18,040
+Black is darker than grey.
+
+9
+00:00:18,516 --> 00:00:20,280
+White is brighter than cream.
+
+10
+00:00:20,830 --> 00:00:23,000
+This green is darker than that green.
+
+11
+00:00:23,625 --> 00:00:25,160
+Which color do you prefer?
+
+12
+00:00:25,596 --> 00:00:27,080
+I prefer the lighter color.
+
+13
+00:00:27,517 --> 00:00:28,840
+Which shirt is darker?
+
+14
+00:00:29,302 --> 00:00:30,680
+My shirt is darker.
+
+15
+00:00:30,889 --> 00:00:33,000
+This cup and that cup are the same color.
+
+16
+00:00:33,216 --> 00:00:35,160
+These two pens are different colors.
+
+17
+00:00:35,384 --> 00:00:37,320
+This yellow looks warmer than blue.
+
+18
+00:00:37,482 --> 00:00:38,920
+This blue looks cooler.
+
+19
+00:00:39,144 --> 00:00:41,000
+I want to choose a brighter color.
+
+20
+00:00:41,149 --> 00:00:42,840
+Put the two colors next to each other.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-01",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 1,
+  "title": "Gọi tên màu cơ bản",
+  "sentences": [
+    {
+      "id": "a1-07-01-01",
+      "vi": "Màu này là màu đỏ.",
+      "en": "This color is red.",
+      "explanation": "“This color” là chủ ngữ số ít nên dùng “is”; “red” là tính từ màu sắc."
+    },
+    {
+      "id": "a1-07-01-02",
+      "vi": "Quả táo màu đỏ.",
+      "en": "The apple is red.",
+      "explanation": "“Red” đứng sau “is” để mô tả quả táo."
+    },
+    {
+      "id": "a1-07-01-03",
+      "vi": "Màu kia là màu xanh dương.",
+      "en": "That color is blue.",
+      "explanation": "“That” chỉ màu ở xa hơn; “blue” là màu xanh dương."
+    },
+    {
+      "id": "a1-07-01-04",
+      "vi": "Bầu trời màu xanh dương.",
+      "en": "The sky is blue.",
+      "explanation": "“The sky” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-07-01-05",
+      "vi": "Lá cây màu xanh lá.",
+      "en": "The leaves are green.",
+      "explanation": "“Leaves” là số nhiều của “leaf” nên dùng “are”."
+    },
+    {
+      "id": "a1-07-01-06",
+      "vi": "Quả chuối này màu vàng.",
+      "en": "This banana is yellow.",
+      "explanation": "“This banana” số ít đi với “is”; “yellow” chỉ màu vàng."
+    },
+    {
+      "id": "a1-07-01-07",
+      "vi": "Túi của tôi màu đen.",
+      "en": "My bag is black.",
+      "explanation": "“My” chỉ sở hữu; “black” là màu đen."
+    },
+    {
+      "id": "a1-07-01-08",
+      "vi": "Áo của bạn màu trắng.",
+      "en": "Your shirt is white.",
+      "explanation": "“Your shirt” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-07-01-09",
+      "vi": "Con mèo đó màu xám.",
+      "en": "That cat is grey.",
+      "explanation": "“That” chỉ con mèo ở xa hơn; “grey” là màu xám."
+    },
+    {
+      "id": "a1-07-01-10",
+      "vi": "Chiếc bàn màu nâu.",
+      "en": "The table is brown.",
+      "explanation": "“Brown” là tính từ chỉ màu đứng sau động từ “is”."
+    },
+    {
+      "id": "a1-07-01-11",
+      "vi": "Bông hoa màu hồng.",
+      "en": "The flower is pink.",
+      "explanation": "“Pink” nghĩa là màu hồng; “the flower” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-01-12",
+      "vi": "Cây bút màu tím ở đây.",
+      "en": "The purple pen is here.",
+      "explanation": "Tính từ “purple” đứng trước danh từ “pen”."
+    },
+    {
+      "id": "a1-07-01-13",
+      "vi": "Quả cam có màu cam.",
+      "en": "The orange is orange.",
+      "explanation": "“Orange” thứ nhất là danh từ quả cam; thứ hai là tính từ chỉ màu."
+    },
+    {
+      "id": "a1-07-01-14",
+      "vi": "Tôi thích màu xanh lá.",
+      "en": "I like green.",
+      "explanation": "Tên màu có thể đứng một mình sau “like”."
+    },
+    {
+      "id": "a1-07-01-15",
+      "vi": "Bạn thích màu gì?",
+      "en": "What color do you like?",
+      "explanation": "“What color” hỏi màu yêu thích; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-07-01-16",
+      "vi": "Màu tôi thích nhất là màu đỏ.",
+      "en": "My favorite color is red.",
+      "explanation": "“My favorite color” số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-07-01-17",
+      "vi": "Bạn muốn cây bút màu xanh hay màu đen?",
+      "en": "Do you want the blue pen or the black pen?",
+      "explanation": "“Or” đưa ra hai lựa chọn; tính từ màu đứng trước “pen”."
+    },
+    {
+      "id": "a1-07-01-18",
+      "vi": "Tôi muốn cây bút màu đen.",
+      "en": "I want the black pen.",
+      "explanation": "“The black pen” chỉ cây bút cụ thể trong các lựa chọn."
+    },
+    {
+      "id": "a1-07-01-19",
+      "vi": "Hai chiếc cốc này cùng màu.",
+      "en": "These two cups are the same color.",
+      "explanation": "“These two cups” số nhiều đi với “are”; “the same color” là cùng màu."
+    },
+    {
+      "id": "a1-07-01-20",
+      "vi": "Các màu trong tranh rất đẹp.",
+      "en": "The colors in the picture are beautiful.",
+      "explanation": "“Colors” số nhiều nên dùng “are”; “in the picture” chỉ vị trí."
+    }
+  ]
+}

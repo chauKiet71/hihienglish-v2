@@ -1,0 +1,80 @@
+1
+00:00:00,072 --> 00:00:01,080
+Where are my keys?
+
+2
+00:00:01,281 --> 00:00:02,280
+They're on the table.
+
+3
+00:00:02,561 --> 00:00:03,800
+Where is your schoolbag?
+
+4
+00:00:03,980 --> 00:00:05,000
+It's under the chair.
+
+5
+00:00:05,216 --> 00:00:06,200
+Where is the book?
+
+6
+00:00:06,427 --> 00:00:07,320
+It's in the drawer.
+
+7
+00:00:07,471 --> 00:00:08,600
+Where is my hat?
+
+8
+00:00:08,812 --> 00:00:10,280
+It's on the shelf near the door.
+
+9
+00:00:10,506 --> 00:00:11,400
+Can you see my phone?
+
+10
+00:00:11,515 --> 00:00:12,840
+I see it behind the pillow.
+
+11
+00:00:13,055 --> 00:00:14,200
+Where are your shoes?
+
+12
+00:00:14,352 --> 00:00:15,560
+They're outside the door.
+
+13
+00:00:15,704 --> 00:00:16,840
+Where is the umbrella?
+
+14
+00:00:17,022 --> 00:00:18,440
+It's next to the refrigerator.
+
+15
+00:00:18,535 --> 00:00:20,280
+Where are my younger brother's toys?
+
+16
+00:00:20,494 --> 00:00:21,560
+They're in the blue box.
+
+17
+00:00:21,668 --> 00:00:22,680
+Where is the cat?
+
+18
+00:00:22,752 --> 00:00:23,800
+It's under the bed.
+
+19
+00:00:23,901 --> 00:00:26,040
+Ask before taking someone else's things.
+
+20
+00:00:26,177 --> 00:00:27,400
+I've found everything now.
+

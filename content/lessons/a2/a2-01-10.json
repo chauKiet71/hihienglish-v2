@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-10",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 10,
+  "title": "Kể lại một ngày bận rộn",
+  "sentences": [
+    {
+      "id": "a2-01-10-01",
+      "vi": "Hôm qua là một trong những ngày bận nhất tuần này.",
+      "en": "Yesterday was one of the busiest days this week.",
+      "explanation": "“One of the busiest days” nghĩa là một trong những ngày bận nhất."
+    },
+    {
+      "id": "a2-01-10-02",
+      "vi": "Tôi dậy sớm để ôn bài kiểm tra.",
+      "en": "I got up early to study for a test.",
+      "explanation": "“To study” nêu mục đích dậy sớm; “got up” là đã dậy."
+    },
+    {
+      "id": "a2-01-10-03",
+      "vi": "Tôi đọc ghi chú trong hai mươi phút.",
+      "en": "I read my notes for twenty minutes.",
+      "explanation": "“For twenty minutes” chỉ khoảng thời gian ôn bài."
+    },
+    {
+      "id": "a2-01-10-04",
+      "vi": "Sau bữa sáng, tôi đi bộ vội đến trường.",
+      "en": "After breakfast, I hurried to school on foot.",
+      "explanation": "“Hurried” nghĩa là vội; “on foot” là đi bộ."
+    },
+    {
+      "id": "a2-01-10-05",
+      "vi": "Tôi làm bài kiểm tra đầu tiên lúc tám giờ.",
+      "en": "I took my first test at eight.",
+      "explanation": "“Took a test” là làm bài kiểm tra; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a2-01-10-06",
+      "vi": "Đề khó hơn tôi nghĩ.",
+      "en": "The test was harder than I expected.",
+      "explanation": "“Harder than” là khó hơn; “expected” là đã nghĩ trước."
+    },
+    {
+      "id": "a2-01-10-07",
+      "vi": "Tôi kiểm tra lại đáp án trước khi nộp bài.",
+      "en": "I checked my answers before handing in the test.",
+      "explanation": "“Before handing in” là trước khi nộp bài."
+    },
+    {
+      "id": "a2-01-10-08",
+      "vi": "Sau đó tôi tham gia một cuộc họp nhóm.",
+      "en": "Then I joined a group meeting.",
+      "explanation": "“Then” chỉ thứ tự; “joined” là đã tham gia."
+    },
+    {
+      "id": "a2-01-10-09",
+      "vi": "Chúng tôi chia việc cho bài thuyết trình.",
+      "en": "We divided the work for our presentation.",
+      "explanation": "“Divided the work” là phân chia công việc."
+    },
+    {
+      "id": "a2-01-10-10",
+      "vi": "Tôi nhận phần tìm hình minh họa.",
+      "en": "I agreed to find pictures for it.",
+      "explanation": "“Agreed to” là đồng ý làm; “pictures” là hình minh họa."
+    },
+    {
+      "id": "a2-01-10-11",
+      "vi": "Giờ ăn trưa chỉ kéo dài nửa tiếng.",
+      "en": "Lunch break lasted only half an hour.",
+      "explanation": "“Lasted” diễn tả thời lượng; “only” nhấn mạnh ngắn."
+    },
+    {
+      "id": "a2-01-10-12",
+      "vi": "Tôi ăn nhanh rồi đến thư viện.",
+      "en": "I ate quickly and went to the library.",
+      "explanation": "“Ate” và “went” kể hai việc liên tiếp đã xảy ra."
+    },
+    {
+      "id": "a2-01-10-13",
+      "vi": "Ở đó tôi tìm được ba bức ảnh phù hợp.",
+      "en": "There, I found three suitable pictures.",
+      "explanation": "“There” chỉ thư viện; “suitable” nghĩa là phù hợp."
+    },
+    {
+      "id": "a2-01-10-14",
+      "vi": "Buổi chiều, tôi có thêm hai tiết học.",
+      "en": "In the afternoon, I had two more classes.",
+      "explanation": "“Two more classes” là thêm hai tiết học."
+    },
+    {
+      "id": "a2-01-10-15",
+      "vi": "Tôi hơi mệt nhưng vẫn chăm chú nghe giảng.",
+      "en": "I was a little tired, but I still paid attention.",
+      "explanation": "“But” nối ý tương phản; “paid attention” là chú ý."
+    },
+    {
+      "id": "a2-01-10-16",
+      "vi": "Tan học, tôi ghé cửa hàng mua sữa.",
+      "en": "After school, I stopped at a shop to buy milk.",
+      "explanation": "“Stopped at” là ghé; “to buy” nêu mục đích."
+    },
+    {
+      "id": "a2-01-10-17",
+      "vi": "Về nhà, tôi giúp mẹ nấu bữa tối.",
+      "en": "At home, I helped my mother cook dinner.",
+      "explanation": "“Helped ... cook” là giúp ai nấu ăn."
+    },
+    {
+      "id": "a2-01-10-18",
+      "vi": "Tôi hoàn thành bài tập lúc chín giờ.",
+      "en": "I finished my homework at nine.",
+      "explanation": "“Finished” là hoàn thành; “at nine” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-10-19",
+      "vi": "Cuối cùng tôi được nghỉ ngơi một chút.",
+      "en": "At last, I had a little time to rest.",
+      "explanation": "“At last” nghĩa là cuối cùng; “to rest” là để nghỉ."
+    },
+    {
+      "id": "a2-01-10-20",
+      "vi": "Dù bận rộn, tôi thấy vui vì đã làm được nhiều việc.",
+      "en": "Although I was busy, I felt good about everything I did.",
+      "explanation": "“Although” nối hai ý đối lập; “everything I did” là mọi việc tôi đã làm."
+    }
+  ]
+}

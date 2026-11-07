@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-12",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Hỏi giá vé và Mua vé",
+  "sentences": [
+    {
+      "id": "a2-07-12-01",
+      "vi": "Hà cần mua vé tàu cho mình và mẹ.",
+      "en": "Ha needs to buy train tickets for herself and her mother.",
+      "explanation": "“Needs to buy” là cần mua; “for” chỉ người dùng vé."
+    },
+    {
+      "id": "a2-07-12-02",
+      "vi": "Hai mẹ con đến quầy vé ở nhà ga.",
+      "en": "They go to the ticket counter at the station.",
+      "explanation": "“Ticket counter” là quầy vé; “at” chỉ nơi."
+    },
+    {
+      "id": "a2-07-12-03",
+      "vi": "Hà hỏi giá vé đến thị trấn bên cạnh.",
+      "en": "Ha asks the fare to the next town.",
+      "explanation": "“Fare” là giá vé đi lại; “to” chỉ điểm đến."
+    },
+    {
+      "id": "a2-07-12-04",
+      "vi": "Nhân viên nói vé người lớn là ba mươi nghìn đồng.",
+      "en": "The clerk says an adult ticket is thirty thousand dong.",
+      "explanation": "“Adult ticket” là vé người lớn; “is” nêu giá."
+    },
+    {
+      "id": "a2-07-12-05",
+      "vi": "Hà hỏi liệu học sinh có được giảm giá không.",
+      "en": "Ha asks if there is a student discount.",
+      "explanation": "“Asks if” dẫn câu hỏi có hoặc không."
+    },
+    {
+      "id": "a2-07-12-06",
+      "vi": "Nhân viên bảo vé học sinh là hai mươi nghìn đồng.",
+      "en": "The clerk says a student ticket is twenty thousand dong.",
+      "explanation": "“Student ticket” là vé học sinh; giá thấp hơn vé người lớn."
+    },
+    {
+      "id": "a2-07-12-07",
+      "vi": "Hà đưa thẻ học sinh cho nhân viên.",
+      "en": "Ha shows the clerk her student card.",
+      "explanation": "“Shows someone something” là đưa cho xem."
+    },
+    {
+      "id": "a2-07-12-08",
+      "vi": "Mẹ Hà cần vé người lớn.",
+      "en": "Ha's mother needs an adult ticket.",
+      "explanation": "“Ha's” chỉ sở hữu; “needs” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a2-07-12-09",
+      "vi": "Hai vé tổng cộng là năm mươi nghìn đồng.",
+      "en": "The two tickets cost fifty thousand dong in total.",
+      "explanation": "“In total” là tổng cộng; 30 nghìn cộng 20 nghìn."
+    },
+    {
+      "id": "a2-07-12-10",
+      "vi": "Hà hỏi có thể trả bằng thẻ không.",
+      "en": "Ha asks if she can pay by card.",
+      "explanation": "“Pay by card” là thanh toán bằng thẻ."
+    },
+    {
+      "id": "a2-07-12-11",
+      "vi": "Nhân viên chỉ chiếc máy bên cạnh quầy.",
+      "en": "The clerk points to the machine beside the counter.",
+      "explanation": "“Points to” là chỉ về phía; “beside” là cạnh."
+    },
+    {
+      "id": "a2-07-12-12",
+      "vi": "Hà chạm thẻ lên máy để thanh toán.",
+      "en": "Ha taps her card on the machine to pay.",
+      "explanation": "“To pay” nêu mục đích; “taps” là chạm thẻ."
+    },
+    {
+      "id": "a2-07-12-13",
+      "vi": "Máy in ra một tờ biên lai.",
+      "en": "The machine prints a receipt.",
+      "explanation": "“Receipt” là biên lai; “prints” là in ra."
+    },
+    {
+      "id": "a2-07-12-14",
+      "vi": "Nhân viên đưa cho Hà hai tấm vé.",
+      "en": "The clerk gives Ha two tickets.",
+      "explanation": "“Gives someone something” là đưa vật cho ai."
+    },
+    {
+      "id": "a2-07-12-15",
+      "vi": "Hà kiểm tra ngày và giờ trên vé.",
+      "en": "Ha checks the date and time on the tickets.",
+      "explanation": "“Checks” là kiểm tra; “on” chỉ nơi in thông tin."
+    },
+    {
+      "id": "a2-07-12-16",
+      "vi": "Một vé ghi tên mẹ, vé kia ghi tên Hà.",
+      "en": "One ticket has her mother's name, and the other has Ha's.",
+      "explanation": "“The other” thay cho tấm vé còn lại."
+    },
+    {
+      "id": "a2-07-12-17",
+      "vi": "Hà hỏi tàu rời từ sân ga nào.",
+      "en": "Ha asks which platform the train leaves from.",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự “the train leaves”."
+    },
+    {
+      "id": "a2-07-12-18",
+      "vi": "Nhân viên nói tàu ở sân ga số ba.",
+      "en": "The clerk says the train leaves from platform three.",
+      "explanation": "“Leaves from” chỉ sân ga khởi hành."
+    },
+    {
+      "id": "a2-07-12-19",
+      "vi": "Hà cảm ơn và cất vé vào túi.",
+      "en": "Ha thanks the clerk and puts the tickets in her bag.",
+      "explanation": "“Puts ... in” là cất vào; “thanks” là cảm ơn."
+    },
+    {
+      "id": "a2-07-12-20",
+      "vi": "Hai mẹ con đi đến sân ga trước giờ khởi hành.",
+      "en": "They go to the platform before departure.",
+      "explanation": "“Before departure” nghĩa là trước khi tàu đi."
+    }
+  ]
+}

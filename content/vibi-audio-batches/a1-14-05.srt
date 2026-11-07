@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:01,560
+I have art in the afternoon.
+
+2
+00:00:01,837 --> 00:00:03,160
+School ends at three.
+
+3
+00:00:03,392 --> 00:00:04,840
+I walk home after school.
+
+4
+00:00:05,094 --> 00:00:06,760
+I eat a banana when I get home.
+
+5
+00:00:07,058 --> 00:00:09,000
+I drink water because I'm thirsty.
+
+6
+00:00:09,307 --> 00:00:10,520
+I rest for a while.
+
+7
+00:00:10,850 --> 00:00:11,960
+Then I do my homework.
+
+8
+00:00:12,154 --> 00:00:14,120
+My younger brother plays ball in the yard.
+
+9
+00:00:14,381 --> 00:00:15,880
+My mother gets home at five.
+
+10
+00:00:16,144 --> 00:00:17,640
+I help my mother set the table.
+
+11
+00:00:17,963 --> 00:00:19,640
+Sometimes I read in the afternoon.
+
+12
+00:00:19,940 --> 00:00:21,240
+I read a short chapter.
+
+13
+00:00:21,451 --> 00:00:23,080
+My friend calls me after school.
+
+14
+00:00:23,253 --> 00:00:24,840
+We talk about our math homework.
+
+15
+00:00:25,066 --> 00:00:26,680
+I water the plants at four.
+
+16
+00:00:26,939 --> 00:00:29,320
+My father gets home from work in the late afternoon.
+
+17
+00:00:29,639 --> 00:00:30,920
+We prepare dinner together.
+
+18
+00:00:31,172 --> 00:00:33,400
+Before dinner, I put away my toys.
+
+19
+00:00:33,737 --> 00:00:35,240
+My afternoons are quite busy.
+
+20
+00:00:35,510 --> 00:00:38,120
+I like the time I spend playing with my younger brother.
+

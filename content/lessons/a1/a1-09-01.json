@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-01",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 1,
+  "title": "Gọi tên quần áo thường ngày",
+  "sentences": [
+    {
+      "id": "a1-09-01-01",
+      "vi": "Đây là một chiếc áo phông.",
+      "en": "This is a T-shirt.",
+      "explanation": "“A T-shirt” là một chiếc áo phông; “this is” dùng để giới thiệu đồ vật."
+    },
+    {
+      "id": "a1-09-01-02",
+      "vi": "Tôi mặc áo sơ mi đi học.",
+      "en": "I wear a shirt to school.",
+      "explanation": "“Wear” ở hiện tại đơn diễn tả thói quen; “to school” nêu nơi đến."
+    },
+    {
+      "id": "a1-09-01-03",
+      "vi": "Đây là một chiếc áo khoác.",
+      "en": "This is a jacket.",
+      "explanation": "“A jacket” là một chiếc áo khoác; danh từ số ít dùng “a”."
+    },
+    {
+      "id": "a1-09-01-04",
+      "vi": "Tôi có một chiếc áo len.",
+      "en": "I have a sweater.",
+      "explanation": "“A sweater” là một áo len; “have” diễn tả sở hữu."
+    },
+    {
+      "id": "a1-09-01-05",
+      "vi": "Tôi mặc quần dài.",
+      "en": "I wear trousers.",
+      "explanation": "“Trousers” luôn ở dạng số nhiều khi chỉ quần dài."
+    },
+    {
+      "id": "a1-09-01-06",
+      "vi": "Bạn ấy mặc quần bò.",
+      "en": "She wears jeans.",
+      "explanation": "“Jeans” là danh từ số nhiều; “she” làm “wear” thêm “s”."
+    },
+    {
+      "id": "a1-09-01-07",
+      "vi": "Tôi có một chiếc quần soóc.",
+      "en": "I have a pair of shorts.",
+      "explanation": "“A pair of shorts” dùng để đếm một chiếc quần soóc."
+    },
+    {
+      "id": "a1-09-01-08",
+      "vi": "Cô ấy mặc một chiếc váy liền.",
+      "en": "She wears a dress.",
+      "explanation": "“Dress” là váy liền; danh từ số ít cần mạo từ “a”."
+    },
+    {
+      "id": "a1-09-01-09",
+      "vi": "Đây là một chiếc chân váy.",
+      "en": "This is a skirt.",
+      "explanation": "“Skirt” là chân váy; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-09-01-10",
+      "vi": "Tôi đi giày thể thao.",
+      "en": "I wear trainers.",
+      "explanation": "“Trainers” là giày thể thao trong cách dùng Anh-Anh, thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-01-11",
+      "vi": "Anh ấy đi một đôi giày da.",
+      "en": "He wears a pair of leather shoes.",
+      "explanation": "“A pair of” dùng để nói một đôi giày; “leather” mô tả chất liệu."
+    },
+    {
+      "id": "a1-09-01-12",
+      "vi": "Tôi đi tất.",
+      "en": "I wear socks.",
+      "explanation": "“Socks” số nhiều vì nói đến hai chiếc tất."
+    },
+    {
+      "id": "a1-09-01-13",
+      "vi": "Tôi đội mũ khi ra ngoài.",
+      "en": "I wear a hat when I go out.",
+      "explanation": "“Wear a hat” là đội mũ; “when” nêu thời điểm."
+    },
+    {
+      "id": "a1-09-01-14",
+      "vi": "Bạn ấy đeo khăn quàng.",
+      "en": "She wears a scarf.",
+      "explanation": "“A scarf” là một khăn quàng; “she” dùng “wears”."
+    },
+    {
+      "id": "a1-09-01-15",
+      "vi": "Tôi đeo găng tay.",
+      "en": "I wear gloves.",
+      "explanation": "“Gloves” là găng tay ở dạng số nhiều khi nói về hai chiếc."
+    },
+    {
+      "id": "a1-09-01-16",
+      "vi": "Đây là áo mưa của tôi.",
+      "en": "This is my raincoat.",
+      "explanation": "“My” chỉ sở hữu; “raincoat” là áo mưa."
+    },
+    {
+      "id": "a1-09-01-17",
+      "vi": "Tôi có một chiếc thắt lưng.",
+      "en": "I have a belt.",
+      "explanation": "“A belt” là một chiếc thắt lưng; danh từ số ít cần “a”."
+    },
+    {
+      "id": "a1-09-01-18",
+      "vi": "Anh ấy đeo một chiếc cà vạt.",
+      "en": "He wears a tie.",
+      "explanation": "“Tie” là cà vạt; “he” làm “wear” thêm “s”."
+    },
+    {
+      "id": "a1-09-01-19",
+      "vi": "Tôi mặc đồ ngủ vào ban đêm.",
+      "en": "I wear pajamas at night.",
+      "explanation": "“Pajamas” thường dùng ở dạng số nhiều; “at night” là vào ban đêm."
+    },
+    {
+      "id": "a1-09-01-20",
+      "vi": "Hãy cất quần áo vào tủ.",
+      "en": "Put your clothes in the wardrobe.",
+      "explanation": "“Clothes” là quần áo; “in” chỉ vị trí bên trong tủ."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-08",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 8,
+  "title": "Nêu bất tiện mỗi nơi",
+  "sentences": [
+    {"id":"b1-06-08-01","vi":"Cả thành phố và nông thôn đều có những bất tiện cần cân nhắc.","en":"Both city and rural life have inconveniences worth considering.","explanation":"‘Both ... and ...’ nối hai nơi; ‘worth considering’ nghĩa là đáng cân nhắc."},
+    {"id":"b1-06-08-02","vi":"Ở khu phố tôi, căn hộ nhỏ khiến việc cất đồ khá khó.","en":"In my neighbourhood, our small apartment makes storage difficult.","explanation":"‘Makes storage difficult’ nêu tác động của diện tích nhỏ; ‘storage’ là việc cất giữ đồ."},
+    {"id":"b1-06-08-03","vi":"Khi có khách ở lại, chúng tôi phải sắp xếp lại phòng khách.","en":"When guests stay over, we have to rearrange the living room.","explanation":"‘When’ nêu tình huống; ‘have to’ diễn tả việc bắt buộc."},
+    {"id":"b1-06-08-04","vi":"Tiếng xe ngoài đường đôi khi làm con tôi khó ngủ.","en":"Traffic noise outside sometimes makes it hard for my child to sleep.","explanation":"‘Makes it hard for ... to’ nêu ảnh hưởng; ‘sometimes’ chỉ tần suất."},
+    {"id":"b1-06-08-05","vi":"Tôi đóng cửa sổ, nhưng mùa nóng căn phòng lại dễ bí.","en":"I close the window, but the room can feel stuffy in hot weather.","explanation":"‘But’ nêu bất tiện mới; ‘stuffy’ nghĩa là ngột ngạt, bí khí."},
+    {"id":"b1-06-08-06","vi":"Chỗ đỗ xe gần tòa nhà cũng có hạn.","en":"Parking spaces near the building are limited too.","explanation":"‘Are limited’ nói số chỗ có hạn; ‘too’ thêm một bất tiện nữa."},
+    {"id":"b1-06-08-07","vi":"Vào ngày mưa, đi bộ qua những đoạn đường đông xe không dễ chịu.","en":"On rainy days, walking along busy roads is unpleasant.","explanation":"‘On rainy days’ nêu thời điểm; ‘walking along’ làm chủ ngữ."},
+    {"id":"b1-06-08-08","vi":"Nhiều dịch vụ gần nhà, nhưng tôi thường phải xếp hàng sau giờ làm.","en":"Many services are nearby, but I often have to wait in line after work.","explanation":"‘But’ đối chiếu sự gần với thời gian chờ; ‘have to’ nêu điều khó tránh."},
+    {"id":"b1-06-08-09","vi":"Ở làng anh họ tôi, nhà rộng hơn nhưng các cửa hàng ở xa hơn.","en":"In my cousin's village, homes are larger, but the shops are farther away.","explanation":"‘Larger’ và ‘farther away’ so sánh hai mặt; ‘but’ nối lợi và bất tiện."},
+    {"id":"b1-06-08-10","vi":"Nếu hết một món cần dùng, không phải lúc nào anh ấy cũng mua được vào tối muộn.","en":"If he runs out of something he needs, he cannot always buy it late at night.","explanation":"‘Runs out of’ nghĩa là dùng hết; ‘cannot always’ tránh khẳng định tuyệt đối."},
+    {"id":"b1-06-08-11","vi":"Chuyến xe buýt cuối về làng thường chạy trước khi các lớp học tối kết thúc.","en":"The last bus to the village often leaves before evening classes finish.","explanation":"‘The last bus’ là chuyến cuối; ‘before’ so sánh hai thời điểm."},
+    {"id":"b1-06-08-12","vi":"Vì thế, anh ấy phải cân nhắc đường về nếu muốn học thêm.","en":"Therefore, he has to consider how to get home if he wants to take an evening class.","explanation":"‘Therefore’ nêu hệ quả; ‘how to get home’ là cách về nhà."},
+    {"id":"b1-06-08-13","vi":"Mạng yếu đôi khi làm các cuộc gọi công việc bị ngắt.","en":"A weak internet connection sometimes interrupts his work calls.","explanation":"‘Sometimes’ chỉ tần suất; ‘interrupts’ là làm gián đoạn."},
+    {"id":"b1-06-08-14","vi":"Anh ấy phải kiểm tra kết nối trước mỗi cuộc họp trực tuyến quan trọng.","en":"He has to check the connection before each important online meeting.","explanation":"‘Has to’ nêu việc cần làm; ‘before each’ nêu thời điểm lặp lại."},
+    {"id":"b1-06-08-15","vi":"Một số bạn anh ấy đã chuyển đi nên việc gặp mặt không còn dễ.","en":"Some of his friends have moved away, so meeting in person is no longer easy.","explanation":"‘Have moved away’ nói thay đổi còn ảnh hưởng hiện tại; ‘so’ nêu hệ quả."},
+    {"id":"b1-06-08-16","vi":"Tuy nhiên, anh ấy vẫn có hàng xóm sẵn lòng giúp khi cần.","en":"However, he still has neighbours who are willing to help when needed.","explanation":"‘However’ cân bằng khó khăn với sự hỗ trợ; ‘who are willing to help’ bổ nghĩa cho hàng xóm."},
+    {"id":"b1-06-08-17","vi":"Tôi cũng có bạn bè gần nhà, dù đôi khi chúng tôi quá bận để gặp.","en":"I also have friends nearby, although we are sometimes too busy to meet.","explanation":"‘Although’ nhượng bộ; ‘too busy to’ nói bận đến mức khó gặp."},
+    {"id":"b1-06-08-18","vi":"Vì vậy, chỉ nhìn khoảng cách không đủ để biết một nơi có thuận tiện hay không.","en":"So distance alone is not enough to tell whether a place is convenient.","explanation":"‘Alone is not enough’ nêu giới hạn của một tiêu chí; ‘whether’ dẫn câu hỏi có hoặc không."},
+    {"id":"b1-06-08-19","vi":"Tôi ghi những bất tiện có thể giải quyết và những điều khó thay đổi.","en":"I list the problems I can solve and the ones that are harder to change.","explanation":"‘The ones’ thay cho ‘problems’ để tránh lặp; ‘harder to change’ so sánh độ khó."},
+    {"id":"b1-06-08-20","vi":"Lựa chọn nơi sống tốt cần xét bất tiện thực tế của từng gia đình.","en":"A good choice of where to live requires looking at each family's real difficulties.","explanation":"‘Requires looking at’ dùng động từ thêm ‘-ing’ sau ‘requires’; ‘each family's’ chỉ từng gia đình."}
+  ]
+}

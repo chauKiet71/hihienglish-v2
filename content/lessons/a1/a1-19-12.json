@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-12",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Dùng trước và sau và Dùng bên trái và bên phải",
+  "sentences": [
+    {
+      "id": "a1-19-12-01",
+      "vi": "Hãy đọc đoạn văn về lớp học.",
+      "en": "Read the passage about the classroom.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu chủ đề."
+    },
+    {
+      "id": "a1-19-12-02",
+      "vi": "Lan ngồi trước Bình.",
+      "en": "Lan sits in front of Binh.",
+      "explanation": "“In front of” chỉ vị trí phía trước."
+    },
+    {
+      "id": "a1-19-12-03",
+      "vi": "Bình ngồi ở đâu?",
+      "en": "Where does Binh sit?",
+      "explanation": "“Where” hỏi vị trí; sau “does” dùng “sit”."
+    },
+    {
+      "id": "a1-19-12-04",
+      "vi": "Bình ngồi sau Lan.",
+      "en": "Binh sits behind Lan.",
+      "explanation": "“Behind” nghĩa là phía sau."
+    },
+    {
+      "id": "a1-19-12-05",
+      "vi": "Minh ngồi bên trái Lan.",
+      "en": "Minh sits to Lan's left.",
+      "explanation": "“Lan's left” là phía trái của Lan; “to” chỉ vị trí."
+    },
+    {
+      "id": "a1-19-12-06",
+      "vi": "Hoa ngồi bên phải Lan.",
+      "en": "Hoa sits to Lan's right.",
+      "explanation": "“Lan's right” là phía phải của Lan."
+    },
+    {
+      "id": "a1-19-12-07",
+      "vi": "Hãy chọn học sinh ở bên trái Lan.",
+      "en": "Choose the student to Lan's left.",
+      "explanation": "“To Lan's left” xác định học sinh cần chọn."
+    },
+    {
+      "id": "a1-19-12-08",
+      "vi": "Đó là Minh.",
+      "en": "It's Minh.",
+      "explanation": "“It's” dùng để xác định người được hỏi."
+    },
+    {
+      "id": "a1-19-12-09",
+      "vi": "Hãy đọc câu về phòng khách.",
+      "en": "Read the sentence about the living room.",
+      "explanation": "“About the living room” nêu chủ đề câu."
+    },
+    {
+      "id": "a1-19-12-10",
+      "vi": "Câu ghi: “Ghế sofa ở trước ti vi.”",
+      "en": "The sentence says, “The sofa is in front of the television.”",
+      "explanation": "“Says” dẫn nội dung câu; “in front of” là trước."
+    },
+    {
+      "id": "a1-19-12-11",
+      "vi": "Ti vi có ở sau ghế sofa không?",
+      "en": "Is the television behind the sofa?",
+      "explanation": "Đảo “is” để hỏi; “behind” là phía sau."
+    },
+    {
+      "id": "a1-19-12-12",
+      "vi": "Có, ti vi ở sau ghế sofa.",
+      "en": "Yes, the television is behind the sofa.",
+      "explanation": "“Behind the sofa” nêu vị trí tương đối."
+    },
+    {
+      "id": "a1-19-12-13",
+      "vi": "Chiếc đèn ở bên trái ghế sofa.",
+      "en": "The lamp is to the left of the sofa.",
+      "explanation": "“To the left of” chỉ bên trái."
+    },
+    {
+      "id": "a1-19-12-14",
+      "vi": "Kệ sách ở bên phải ghế sofa.",
+      "en": "The bookshelf is to the right of the sofa.",
+      "explanation": "“To the right of” chỉ bên phải."
+    },
+    {
+      "id": "a1-19-12-15",
+      "vi": "Hãy chọn hình có đèn bên trái.",
+      "en": "Choose the picture with the lamp on the left.",
+      "explanation": "“On the left” chỉ vị trí trong hình."
+    },
+    {
+      "id": "a1-19-12-16",
+      "vi": "Hãy đọc đoạn về sân trường.",
+      "en": "Read the passage about the schoolyard.",
+      "explanation": "“Schoolyard” là sân trường; “about” nêu chủ đề."
+    },
+    {
+      "id": "a1-19-12-17",
+      "vi": "Cổng ở trước sân chơi.",
+      "en": "The gate is in front of the playground.",
+      "explanation": "“In front of” chỉ cổng ở phía trước sân chơi."
+    },
+    {
+      "id": "a1-19-12-18",
+      "vi": "Thư viện ở sau sân chơi.",
+      "en": "The library is behind the playground.",
+      "explanation": "“Behind” chỉ thư viện ở phía sau."
+    },
+    {
+      "id": "a1-19-12-19",
+      "vi": "Cầu thang ở bên phải thư viện.",
+      "en": "The stairs are to the right of the library.",
+      "explanation": "“Stairs” số nhiều đi với “are”; “to the right of” là bên phải."
+    },
+    {
+      "id": "a1-19-12-20",
+      "vi": "Hãy viết nơi ở bên phải thư viện.",
+      "en": "Write down what is to the right of the library.",
+      "explanation": "“What is to the right of” hỏi vật hoặc nơi ở bên phải."
+    }
+  ]
+}

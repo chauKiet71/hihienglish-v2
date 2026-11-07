@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-09",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 9,
+  "title": "Phản biện luận điểm càng nhiều càng tốt",
+  "sentences": [
+    {
+      "id": "c2-04-09-01",
+      "vi": "Luận điểm 'càng nhiều lựa chọn càng tốt' hấp dẫn vì nó gắn lựa chọn với tự do.",
+      "en": "The claim that 'more choice is always better' appeals because choice is associated with freedom.",
+      "explanation": "‘Because’ nêu sức hấp dẫn của luận điểm trước khi phản biện."
+    },
+    {
+      "id": "c2-04-09-02",
+      "vi": "Nếu một người chỉ có một nhà cung cấp, thêm nhà cung cấp khác có thể cải thiện vị thế của họ.",
+      "en": "If someone has only one provider, adding another may improve their position.",
+      "explanation": "Câu điều kiện công nhận trường hợp tăng lựa chọn có lợi."
+    },
+    {
+      "id": "c2-04-09-03",
+      "vi": "Nhưng từ trường hợp đó không suy ra mỗi phương án bổ sung đều có giá trị ngang nhau.",
+      "en": "That case does not show, however, that every additional option has equal value.",
+      "explanation": "‘Does not show’ chỉ giới hạn của phép suy từ một ví dụ."
+    },
+    {
+      "id": "c2-04-09-04",
+      "vi": "Mười gói dịch vụ có điều khoản gần giống nhau có thể tạo thêm công việc đọc mà ít thêm quyền chọn thực.",
+      "en": "Ten nearly identical plans may add reading work while adding little meaningful choice.",
+      "explanation": "‘While’ so chi phí so sánh với lợi ích."
+    },
+    {
+      "id": "c2-04-09-05",
+      "vi": "Một số phương án còn được thiết kế để làm gói đắt hơn trông có lợi.",
+      "en": "Some options are even designed to make an expensive plan look attractive.",
+      "explanation": "‘Even’ chỉ phương án được thêm vì tác động so sánh, không vì nhu cầu."
+    },
+    {
+      "id": "c2-04-09-06",
+      "vi": "Sự hiện diện của chúng không tự nâng mức tự chủ của người mua.",
+      "en": "Their presence does not automatically increase a buyer's autonomy.",
+      "explanation": "‘Does not automatically’ tách số lượng khỏi tự chủ."
+    },
+    {
+      "id": "c2-04-09-07",
+      "vi": "Người bênh vực luận điểm có thể nói ai không thích nhiều lựa chọn thì cứ bỏ qua.",
+      "en": "A defender may say that anyone overwhelmed by options can simply ignore some.",
+      "explanation": "‘May say’ giới thiệu phản biện cần đáp."
+    },
+    {
+      "id": "c2-04-09-08",
+      "vi": "Lời đáp ấy giả định người dùng biết phương án nào có thể bỏ mà không mất lợi ích.",
+      "en": "That reply assumes users know which options they can safely disregard.",
+      "explanation": "‘Assumes’ phơi bày tiền đề ngầm của phản biện."
+    },
+    {
+      "id": "c2-04-09-09",
+      "vi": "Khi thông tin phức tạp, việc bỏ qua cũng là một quyết định cần kiến thức.",
+      "en": "When information is complex, ignoring an option also requires judgement.",
+      "explanation": "‘When’ chỉ điều kiện khiến lời khuyên ‘bỏ qua’ khó thực hiện."
+    },
+    {
+      "id": "c2-04-09-10",
+      "vi": "Một phản biện khác cho rằng ít phương án có thể trao quyền quá lớn cho người thiết kế danh sách.",
+      "en": "Another objection is that fewer options may give the list-maker too much power.",
+      "explanation": "‘May give’ công nhận rủi ro của việc giới hạn lựa chọn."
+    },
+    {
+      "id": "c2-04-09-11",
+      "vi": "Phản biện đó mạnh, nhất là khi người dùng không thể xem những phương án bị ẩn.",
+      "en": "That concern is strong, especially if users cannot inspect what was hidden.",
+      "explanation": "‘Especially if’ chỉ trường hợp rủi ro lớn."
+    },
+    {
+      "id": "c2-04-09-12",
+      "vi": "Tôi không đề nghị cấm phương án; tôi đề nghị tổ chức thông tin để người dùng có thể hiểu chúng.",
+      "en": "I do not propose banning options; I propose organising information so users can understand them.",
+      "explanation": "Dấu chấm phẩy làm rõ phương án thay thế là tổ chức thông tin."
+    },
+    {
+      "id": "c2-04-09-13",
+      "vi": "Bộ lọc có thể đổi và tiêu chí xếp hạng công khai giữ quyền kiểm soát ở người dùng.",
+      "en": "Adjustable filters and transparent ranking criteria keep control with users.",
+      "explanation": "Hai đặc điểm cụ thể cho cách bảo vệ quyền kiểm soát."
+    },
+    {
+      "id": "c2-04-09-14",
+      "vi": "Nếu phương án mới đáp ứng nhu cầu trước đó bị bỏ quên, nó có giá trị lớn dù tổng số chỉ tăng một.",
+      "en": "If a new option meets a previously neglected need, it has great value even if the total rises by just one.",
+      "explanation": "‘Even if’ phân biệt giá trị theo nhu cầu với số lượng."
+    },
+    {
+      "id": "c2-04-09-15",
+      "vi": "Nếu phương án mới chỉ khác tên, lợi ích có thể gần như bằng không.",
+      "en": "If an option differs only in name, its benefit may be negligible.",
+      "explanation": "Câu điều kiện đối xứng cho trường hợp tăng số mà không tăng chất."
+    },
+    {
+      "id": "c2-04-09-16",
+      "vi": "Do đó, câu hỏi đúng không phải 'có bao nhiêu' mà là 'ai có thể chọn được gì'.",
+      "en": "The better question is not 'how many' but 'who can meaningfully choose what'.",
+      "explanation": "‘Not ... but’ chuyển thước đo từ số lượng sang khả năng thật."
+    },
+    {
+      "id": "c2-04-09-17",
+      "vi": "Cần tính cả thời gian và chi phí nhận biết phương án phù hợp.",
+      "en": "We must also count the time and effort needed to identify a suitable option.",
+      "explanation": "‘Also count’ bổ sung chi phí thông tin vào đánh giá."
+    },
+    {
+      "id": "c2-04-09-18",
+      "vi": "Tăng lựa chọn có thể tốt khi nó mở cơ hội mới mà không làm so sánh trở nên không thể quản lý.",
+      "en": "More choice can be beneficial when it opens new opportunities without making comparison unmanageable.",
+      "explanation": "‘When’ nêu điều kiện ủng hộ tăng lựa chọn."
+    },
+    {
+      "id": "c2-04-09-19",
+      "vi": "Luận điểm tuyệt đối thất bại vì bỏ qua điều kiện ấy.",
+      "en": "The absolute claim fails because it ignores that condition.",
+      "explanation": "‘Because’ chỉ đúng điểm yếu của mệnh đề ‘càng nhiều càng tốt’."
+    },
+    {
+      "id": "c2-04-09-20",
+      "vi": "Một nguyên tắc tốt hơn là mở rộng phương án có ý nghĩa và giữ quá trình chọn đủ rõ để sử dụng.",
+      "en": "A better principle is to expand meaningful options while keeping the selection process usable.",
+      "explanation": "‘While’ kết luận kết hợp mở rộng thực chất với khả năng sử dụng."
+    }
+  ]
+}

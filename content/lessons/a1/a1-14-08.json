@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-08",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 8,
+  "title": "Nói tần suất đơn giản",
+  "sentences": [
+    {
+      "id": "a1-14-08-01",
+      "vi": "Tôi luôn đánh răng vào buổi sáng.",
+      "en": "I always brush my teeth in the morning.",
+      "explanation": "“Always” chỉ việc luôn xảy ra; đứng trước động từ chính."
+    },
+    {
+      "id": "a1-14-08-02",
+      "vi": "Tôi thường ăn sáng ở nhà.",
+      "en": "I usually have breakfast at home.",
+      "explanation": "“Usually” chỉ thói quen thường xuyên; “at home” chỉ nơi."
+    },
+    {
+      "id": "a1-14-08-03",
+      "vi": "Tôi hay đi bộ đến trường.",
+      "en": "I often walk to school.",
+      "explanation": "“Often” diễn tả tần suất nhiều lần."
+    },
+    {
+      "id": "a1-14-08-04",
+      "vi": "Thỉnh thoảng tôi đi xe buýt.",
+      "en": "I sometimes take the bus.",
+      "explanation": "“Sometimes” nghĩa là thỉnh thoảng; “take the bus” là đi xe buýt."
+    },
+    {
+      "id": "a1-14-08-05",
+      "vi": "Tôi hiếm khi đến trường muộn.",
+      "en": "I rarely arrive at school late.",
+      "explanation": "“Rarely” là hiếm khi; “late” là muộn."
+    },
+    {
+      "id": "a1-14-08-06",
+      "vi": "Tôi không bao giờ bỏ bữa sáng.",
+      "en": "I never skip breakfast.",
+      "explanation": "“Never” nghĩa là không bao giờ; “skip breakfast” là bỏ bữa sáng."
+    },
+    {
+      "id": "a1-14-08-07",
+      "vi": "Em tôi luôn mang theo chai nước.",
+      "en": "My younger sibling always brings a water bottle.",
+      "explanation": "“Always” đứng trước “brings”; “water bottle” là chai nước."
+    },
+    {
+      "id": "a1-14-08-08",
+      "vi": "Mẹ tôi thường đọc sách buổi tối.",
+      "en": "My mother usually reads in the evening.",
+      "explanation": "“Usually” đứng trước “reads”; “in the evening” chỉ buổi tối."
+    },
+    {
+      "id": "a1-14-08-09",
+      "vi": "Bố tôi đôi khi nấu bữa tối.",
+      "en": "My father sometimes cooks dinner.",
+      "explanation": "“Sometimes” chỉ việc thỉnh thoảng xảy ra."
+    },
+    {
+      "id": "a1-14-08-10",
+      "vi": "Chúng tôi hiếm khi ăn tối muộn.",
+      "en": "We rarely have dinner late.",
+      "explanation": "“Rarely” là hiếm khi; “have dinner” là ăn tối."
+    },
+    {
+      "id": "a1-14-08-11",
+      "vi": "Bạn có thường chơi bóng không?",
+      "en": "Do you often play ball?",
+      "explanation": "“Often” hỏi tần suất; “do you” tạo câu hỏi hiện tại đơn."
+    },
+    {
+      "id": "a1-14-08-12",
+      "vi": "Có, tôi chơi bóng ba lần một tuần.",
+      "en": "Yes, I play ball three times a week.",
+      "explanation": "“Three times a week” nghĩa là ba lần mỗi tuần."
+    },
+    {
+      "id": "a1-14-08-13",
+      "vi": "Bạn đi thư viện bao lâu một lần?",
+      "en": "How often do you go to the library?",
+      "explanation": "“How often” hỏi tần suất của một hành động."
+    },
+    {
+      "id": "a1-14-08-14",
+      "vi": "Tôi đi thư viện mỗi thứ Sáu.",
+      "en": "I go to the library every Friday.",
+      "explanation": "“Every Friday” chỉ thói quen hằng tuần."
+    },
+    {
+      "id": "a1-14-08-15",
+      "vi": "Tôi gọi cho ông bà hai lần một tuần.",
+      "en": "I call my grandparents twice a week.",
+      "explanation": "“Twice a week” nghĩa là hai lần mỗi tuần."
+    },
+    {
+      "id": "a1-14-08-16",
+      "vi": "Chị tôi học tiếng Anh hằng ngày.",
+      "en": "My sister studies English every day.",
+      "explanation": "“Every day” chỉ tần suất mỗi ngày; “studies” đi với “sister”."
+    },
+    {
+      "id": "a1-14-08-17",
+      "vi": "Chúng tôi thỉnh thoảng xem phim cùng nhau.",
+      "en": "We sometimes watch movies together.",
+      "explanation": "“Together” là cùng nhau; “sometimes” chỉ tần suất."
+    },
+    {
+      "id": "a1-14-08-18",
+      "vi": "Tôi luôn kiểm tra bài tập trước khi ngủ.",
+      "en": "I always check my homework before bed.",
+      "explanation": "“Always” nói thói quen chắc chắn; “before bed” chỉ thời gian."
+    },
+    {
+      "id": "a1-14-08-19",
+      "vi": "Vào cuối tuần, tôi thường dậy muộn hơn.",
+      "en": "On weekends, I usually get up later.",
+      "explanation": "“Usually” chỉ thường xuyên; “later” là muộn hơn."
+    },
+    {
+      "id": "a1-14-08-20",
+      "vi": "Tôi chưa bao giờ đi ngủ lúc nửa đêm.",
+      "en": "I never go to bed at midnight.",
+      "explanation": "“Never” là không bao giờ; “at midnight” là lúc nửa đêm."
+    }
+  ]
+}

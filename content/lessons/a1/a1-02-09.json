@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-09",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 9,
+  "title": "Ghi lại tên được nghe",
+  "sentences": [
+    {
+      "id": "a1-02-09-01",
+      "vi": "Xin hãy nói tên của bạn.",
+      "en": "Please say your name.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự; “your name” là tên của người nghe."
+    },
+    {
+      "id": "a1-02-09-02",
+      "vi": "Tôi sẽ ghi lại tên bạn.",
+      "en": "I'll write down your name.",
+      "explanation": "“I'll” là “I will”; “write down” nghĩa là ghi lại."
+    },
+    {
+      "id": "a1-02-09-03",
+      "vi": "Bạn có thể nói chậm hơn không?",
+      "en": "Can you speak more slowly?",
+      "explanation": "“More slowly” là dạng so sánh hơn của trạng từ “slowly”."
+    },
+    {
+      "id": "a1-02-09-04",
+      "vi": "Tên bạn bắt đầu bằng chữ A phải không?",
+      "en": "Does your name start with A?",
+      "explanation": "Câu hỏi hiện tại đơn với chủ ngữ số ít “your name” dùng “does”."
+    },
+    {
+      "id": "a1-02-09-05",
+      "vi": "Vâng, chữ đầu tiên là A.",
+      "en": "Yes, the first letter is A.",
+      "explanation": "“First” là số thứ tự; “the first letter” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-09-06",
+      "vi": "Chữ tiếp theo là chữ N.",
+      "en": "The next letter is N.",
+      "explanation": "“Next” chỉ vị trí ngay sau; “is” đi với chủ ngữ số ít “letter”."
+    },
+    {
+      "id": "a1-02-09-07",
+      "vi": "Tôi nghe thấy tên An.",
+      "en": "I heard the name An.",
+      "explanation": "“Heard” là quá khứ của “hear”, nói về điều vừa nghe."
+    },
+    {
+      "id": "a1-02-09-08",
+      "vi": "Tên bạn có phải là An không?",
+      "en": "Is your name An?",
+      "explanation": "Câu hỏi với “to be” đảo “is” lên trước “your name”."
+    },
+    {
+      "id": "a1-02-09-09",
+      "vi": "Không, tôi tên là Anh.",
+      "en": "No, my name is Anh.",
+      "explanation": "“No” bác bỏ tên nghe nhầm; “my name is” nêu tên đúng."
+    },
+    {
+      "id": "a1-02-09-10",
+      "vi": "Xin hãy đánh vần tên đó.",
+      "en": "Please spell that name.",
+      "explanation": "“Spell” là động từ mệnh lệnh sau “please”; “that name” chỉ tên vừa nói."
+    },
+    {
+      "id": "a1-02-09-11",
+      "vi": "Tôi nghe thấy chữ H ở cuối.",
+      "en": "I heard an H at the end.",
+      "explanation": "Dùng “an” vì tên chữ H được phát âm bắt đầu bằng âm nguyên âm /eɪtʃ/."
+    },
+    {
+      "id": "a1-02-09-12",
+      "vi": "Tôi đã viết A-N-H.",
+      "en": "I wrote A-N-H.",
+      "explanation": "“Wrote” là quá khứ của “write”; các chữ cái được tách khi đánh vần."
+    },
+    {
+      "id": "a1-02-09-13",
+      "vi": "Bạn có thể kiểm tra tên này không?",
+      "en": "Can you check this name?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “check”."
+    },
+    {
+      "id": "a1-02-09-14",
+      "vi": "Chữ thứ hai là chữ N phải không?",
+      "en": "Is the second letter N?",
+      "explanation": "Câu hỏi với “be” đặt “is” trước chủ ngữ “the second letter”."
+    },
+    {
+      "id": "a1-02-09-15",
+      "vi": "Tôi nghĩ đó là chữ M.",
+      "en": "I think it's M.",
+      "explanation": "“It's” là “it is”; “I think” cho biết người nói chưa hoàn toàn chắc chắn."
+    },
+    {
+      "id": "a1-02-09-16",
+      "vi": "Xin hãy nói lại chữ thứ hai.",
+      "en": "Please say the second letter again.",
+      "explanation": "“Again” yêu cầu lặp lại; “second” là số thứ tự."
+    },
+    {
+      "id": "a1-02-09-17",
+      "vi": "À, đó là chữ N.",
+      "en": "Oh, it's N.",
+      "explanation": "“Oh” thể hiện vừa nhận ra; “it's” chỉ chữ vừa nghe rõ."
+    },
+    {
+      "id": "a1-02-09-18",
+      "vi": "Bây giờ tôi viết đúng tên rồi.",
+      "en": "Now I have the name right.",
+      "explanation": "“Have the name right” diễn tả đã ghi đúng tên; “now” chỉ kết quả hiện tại."
+    },
+    {
+      "id": "a1-02-09-19",
+      "vi": "Tên đó có ba chữ cái.",
+      "en": "That name has three letters.",
+      "explanation": "“That name” số ít đi với “has”; sau “three” dùng “letters”."
+    },
+    {
+      "id": "a1-02-09-20",
+      "vi": "Cảm ơn bạn đã giúp tôi.",
+      "en": "Thank you for helping me.",
+      "explanation": "Sau giới từ “for”, động từ “help” dùng dạng “-ing”."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:04,360
+My manager asks me to write descriptions for four books on the shop's website.
+
+2
+00:00:04,761 --> 00:00:09,400
+Before agreeing on a deadline, I want to estimate how long the task will take.
+
+3
+00:00:09,830 --> 00:00:13,960
+I divide the task into gathering information, writing and reviewing.
+
+4
+00:00:14,471 --> 00:00:18,600
+Last time, it took me about fifteen minutes to write one description.
+
+5
+00:00:18,863 --> 00:00:21,720
+For four books, the writing may take about an hour.
+
+6
+00:00:21,932 --> 00:00:26,040
+I allow another thirty minutes to check the titles, authors and prices.
+
+7
+00:00:26,509 --> 00:00:30,520
+I allow twenty minutes to reread the text and correct typing errors.
+
+8
+00:00:30,703 --> 00:00:33,800
+Those three parts add up to one hour and fifty minutes.
+
+9
+00:00:34,236 --> 00:00:38,120
+I add a twenty-minute buffer in case I need to check any information again.
+
+10
+00:00:38,450 --> 00:00:42,360
+Therefore, I schedule two hours and ten minutes for the whole task.
+
+11
+00:00:42,551 --> 00:00:47,000
+I ask my manager whether the cover images are ready or I need to take new photos.
+
+12
+00:00:47,145 --> 00:00:51,560
+She says the images are ready, so I do not need to allow time for photography.
+
+13
+00:00:51,742 --> 00:00:55,640
+On Wednesday afternoon, I start work and note when I finish each part.
+
+14
+00:00:55,765 --> 00:01:00,280
+The first description takes twenty-five minutes because I have to check the price again.
+
+15
+00:01:00,637 --> 00:01:05,160
+The other three descriptions each take about fifteen minutes, as expected.
+
+16
+00:01:05,541 --> 00:01:09,720
+I still spend the planned time checking book details and reviewing the text.
+
+17
+00:01:10,041 --> 00:01:15,160
+In the end, I finish in two hours, ten minutes longer than my original estimate.
+
+18
+00:01:15,475 --> 00:01:19,400
+I still finish within my two-hour-and-ten-minute slot because of the buffer.
+
+19
+00:01:19,578 --> 00:01:24,600
+Next time, I will ask about images and product details before giving a time estimate.
+
+20
+00:01:24,902 --> 00:01:28,920
+A useful estimate helps me discuss deadlines more clearly with my manager.
+

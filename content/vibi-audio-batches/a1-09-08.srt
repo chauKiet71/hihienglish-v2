@@ -1,0 +1,80 @@
+1
+00:00:00,064 --> 00:00:01,240
+What's your favorite outfit?
+
+2
+00:00:01,603 --> 00:00:03,160
+I like a T-shirt and jeans.
+
+3
+00:00:03,353 --> 00:00:05,000
+I often wear them on weekends.
+
+4
+00:00:05,326 --> 00:00:06,920
+My favorite T-shirt is green.
+
+5
+00:00:07,180 --> 00:00:08,840
+It's very soft and comfortable.
+
+6
+00:00:09,081 --> 00:00:11,000
+I like wearing sneakers with jeans.
+
+7
+00:00:11,189 --> 00:00:12,520
+Which dress do you like best?
+
+8
+00:00:12,856 --> 00:00:14,440
+I like the yellow dress best.
+
+9
+00:00:14,784 --> 00:00:16,600
+I wear it on special occasions.
+
+10
+00:00:16,899 --> 00:00:18,360
+My mother likes the red coat.
+
+11
+00:00:18,615 --> 00:00:20,200
+She wears it whenever it's cold.
+
+12
+00:00:20,477 --> 00:00:22,040
+My father likes white shirts.
+
+13
+00:00:22,344 --> 00:00:23,560
+He wears shirts to work.
+
+14
+00:00:23,689 --> 00:00:25,320
+My younger brother likes shorts.
+
+15
+00:00:25,582 --> 00:00:27,560
+He wears shorts when he plays soccer.
+
+16
+00:00:27,860 --> 00:00:29,560
+I don't like shoes that are too tight.
+
+17
+00:00:29,765 --> 00:00:31,720
+I like clothes that are easy to wear.
+
+18
+00:00:31,988 --> 00:00:33,400
+My favorite color is blue.
+
+19
+00:00:33,686 --> 00:00:35,240
+That's why I have many blue shirts.
+
+20
+00:00:35,520 --> 00:00:37,320
+I like this outfit because it's comfortable.
+

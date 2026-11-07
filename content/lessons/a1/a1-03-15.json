@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-15",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Nói ngày sinh và Sắp xếp thời gian gặp mặt",
+  "sentences": [
+    {
+      "id": "a1-03-15-01",
+      "vi": "Sinh nhật bạn là ngày nào?",
+      "en": "When is your birthday?",
+      "explanation": "“When” hỏi thời gian; “your birthday” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-03-15-02",
+      "vi": "Sinh nhật tôi là ngày 18 tháng 6.",
+      "en": "My birthday is on 18 June.",
+      "explanation": "“On” dùng trước ngày cụ thể; tên tháng “June” viết hoa."
+    },
+    {
+      "id": "a1-03-15-03",
+      "vi": "Ngày đó là thứ mấy?",
+      "en": "What day is that?",
+      "explanation": "“What day” hỏi thứ trong tuần; “that” chỉ ngày vừa được nhắc."
+    },
+    {
+      "id": "a1-03-15-04",
+      "vi": "Đó là thứ Bảy.",
+      "en": "It's Saturday.",
+      "explanation": "“It's” là “it is”; tên ngày trong tuần viết hoa."
+    },
+    {
+      "id": "a1-03-15-05",
+      "vi": "Bạn muốn gặp nhau hôm đó không?",
+      "en": "Do you want to meet that day?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “that day” chỉ ngày sinh nhật."
+    },
+    {
+      "id": "a1-03-15-06",
+      "vi": "Có, chúng ta gặp nhau nhé.",
+      "en": "Yes, let's meet.",
+      "explanation": "“Let's + động từ nguyên mẫu” đưa ra lời đề nghị cùng gặp nhau."
+    },
+    {
+      "id": "a1-03-15-07",
+      "vi": "Bạn rảnh lúc mấy giờ?",
+      "en": "What time are you free?",
+      "explanation": "“What time” hỏi giờ; “are” đứng trước “you” trong câu hỏi với “be”."
+    },
+    {
+      "id": "a1-03-15-08",
+      "vi": "Tôi rảnh sau hai giờ chiều.",
+      "en": "I'm free after two p.m.",
+      "explanation": "“After” chỉ thời gian muộn hơn mốc hai giờ; “p.m.” là buổi chiều."
+    },
+    {
+      "id": "a1-03-15-09",
+      "vi": "Ba giờ chiều có được không?",
+      "en": "Is three p.m. okay?",
+      "explanation": "Câu hỏi với “be” đặt “is” trước thời điểm được đề xuất."
+    },
+    {
+      "id": "a1-03-15-10",
+      "vi": "Ba giờ chiều phù hợp với tôi.",
+      "en": "Three p.m. works for me.",
+      "explanation": "“Works for me” nghĩa là phù hợp với tôi; thời điểm là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-03-15-11",
+      "vi": "Chúng ta gặp nhau ở đâu?",
+      "en": "Where shall we meet?",
+      "explanation": "“Where” hỏi địa điểm; “shall we” dùng khi cùng sắp xếp cuộc gặp."
+    },
+    {
+      "id": "a1-03-15-12",
+      "vi": "Chúng ta gặp ở quán cà phê nhé.",
+      "en": "Let's meet at the café.",
+      "explanation": "“At” nêu địa điểm gặp; “let's” là lời đề nghị."
+    },
+    {
+      "id": "a1-03-15-13",
+      "vi": "Quán cà phê mở lúc mấy giờ?",
+      "en": "What time does the café open?",
+      "explanation": "“The café” số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-03-15-14",
+      "vi": "Quán mở lúc tám giờ sáng.",
+      "en": "It opens at eight a.m.",
+      "explanation": "“It” thay cho quán; động từ “open” thêm “s”."
+    },
+    {
+      "id": "a1-03-15-15",
+      "vi": "Tôi sẽ mang một chiếc bánh.",
+      "en": "I'll bring a cake.",
+      "explanation": "“I'll” là “I will”; “a cake” là danh từ đếm được số ít."
+    },
+    {
+      "id": "a1-03-15-16",
+      "vi": "Tôi sẽ đến sớm mười phút.",
+      "en": "I'll arrive ten minutes early.",
+      "explanation": "“Ten minutes early” diễn tả đến trước giờ hẹn mười phút."
+    },
+    {
+      "id": "a1-03-15-17",
+      "vi": "Tôi có thể mời Mai đến không?",
+      "en": "Can I invite Mai?",
+      "explanation": "“Can I” xin phép; sau “can” dùng động từ nguyên mẫu “invite”."
+    },
+    {
+      "id": "a1-03-15-18",
+      "vi": "Được chứ, hãy mời Mai.",
+      "en": "Of course, invite Mai.",
+      "explanation": "“Of course” thể hiện đồng ý; “invite” ở dạng mệnh lệnh."
+    },
+    {
+      "id": "a1-03-15-19",
+      "vi": "Tôi sẽ nhắn cho Mai ngày và giờ.",
+      "en": "I'll text Mai the date and time.",
+      "explanation": "“Text + người + thông tin” nghĩa là nhắn thông tin cho người đó."
+    },
+    {
+      "id": "a1-03-15-20",
+      "vi": "Hẹn gặp bạn vào thứ Bảy lúc ba giờ.",
+      "en": "See you on Saturday at three o'clock.",
+      "explanation": "“On” dùng với ngày và “at” dùng với giờ trong cùng một câu."
+    }
+  ]
+}

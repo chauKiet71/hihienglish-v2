@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-10",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 10,
+  "title": "Kể thời tiết nơi mình sống",
+  "sentences": [
+    {
+      "id": "a1-16-10-01",
+      "vi": "Tôi sống ở một thị trấn nhỏ.",
+      "en": "I live in a small town.",
+      "explanation": "“Live in” chỉ nơi ở; “small town” là thị trấn nhỏ."
+    },
+    {
+      "id": "a1-16-10-02",
+      "vi": "Thời tiết ở đây thay đổi theo mùa.",
+      "en": "The weather here changes with the seasons.",
+      "explanation": "“Changes with” là thay đổi theo; “seasons” là các mùa."
+    },
+    {
+      "id": "a1-16-10-03",
+      "vi": "Mùa xuân thường ấm.",
+      "en": "Spring is usually warm.",
+      "explanation": "“Usually” chỉ điều thường xảy ra; “warm” là ấm."
+    },
+    {
+      "id": "a1-16-10-04",
+      "vi": "Buổi sáng mùa xuân có thể mát.",
+      "en": "Spring mornings can be cool.",
+      "explanation": "“Can be” chỉ khả năng; “cool” là mát."
+    },
+    {
+      "id": "a1-16-10-05",
+      "vi": "Mùa hè ở đây nóng.",
+      "en": "Summer is hot here.",
+      "explanation": "“Here” giới hạn nhận xét tại nơi tôi sống."
+    },
+    {
+      "id": "a1-16-10-06",
+      "vi": "Trời thường mưa vào buổi chiều mùa hè.",
+      "en": "It often rains on summer afternoons.",
+      "explanation": "“Often” chỉ tần suất; “on summer afternoons” chỉ thời điểm."
+    },
+    {
+      "id": "a1-16-10-07",
+      "vi": "Chúng tôi mang ô khi ra ngoài.",
+      "en": "We take umbrellas when we go out.",
+      "explanation": "“When” chỉ lúc ra ngoài; “take” là mang theo."
+    },
+    {
+      "id": "a1-16-10-08",
+      "vi": "Sau mưa, không khí mát hơn.",
+      "en": "After the rain, the air is cooler.",
+      "explanation": "“Cooler” là mát hơn; “after the rain” chỉ thời gian."
+    },
+    {
+      "id": "a1-16-10-09",
+      "vi": "Mùa thu thường ít mưa hơn.",
+      "en": "Autumn is usually less rainy.",
+      "explanation": "“Less rainy” nghĩa là ít mưa hơn."
+    },
+    {
+      "id": "a1-16-10-10",
+      "vi": "Tôi thích đi bộ vào buổi chiều mùa thu.",
+      "en": "I like walking on autumn afternoons.",
+      "explanation": "“On autumn afternoons” chỉ những buổi chiều mùa thu."
+    },
+    {
+      "id": "a1-16-10-11",
+      "vi": "Mùa đông ở đây khá lạnh.",
+      "en": "Winter is quite cold here.",
+      "explanation": "“Quite” là khá; “here” chỉ nơi nói đến."
+    },
+    {
+      "id": "a1-16-10-12",
+      "vi": "Tôi mặc áo khoác vào mùa đông.",
+      "en": "I wear a coat in winter.",
+      "explanation": "“In winter” chỉ mùa; “wear a coat” là mặc áo khoác."
+    },
+    {
+      "id": "a1-16-10-13",
+      "vi": "Nơi tôi sống không có tuyết.",
+      "en": "It doesn't snow where I live.",
+      "explanation": "“Doesn't snow” là không có tuyết rơi; “where I live” chỉ nơi ở."
+    },
+    {
+      "id": "a1-16-10-14",
+      "vi": "Bạn tôi sống ở nơi lạnh hơn.",
+      "en": "My friend lives in a colder place.",
+      "explanation": "“Colder” là lạnh hơn; “lives” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-16-10-15",
+      "vi": "Ở chỗ bạn ấy, mùa đông có tuyết.",
+      "en": "It snows there in winter.",
+      "explanation": "“There” chỉ nơi bạn sống; “in winter” chỉ mùa."
+    },
+    {
+      "id": "a1-16-10-16",
+      "vi": "Hôm nay thị trấn tôi nhiều mây.",
+      "en": "It's cloudy in my town today.",
+      "explanation": "“Cloudy” nghĩa là nhiều mây; “in my town” chỉ địa điểm."
+    },
+    {
+      "id": "a1-16-10-17",
+      "vi": "Ngày mai có thể nắng.",
+      "en": "It may be sunny tomorrow.",
+      "explanation": "“May be” chỉ khả năng; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-16-10-18",
+      "vi": "Tôi xem dự báo thời tiết mỗi sáng.",
+      "en": "I check the weather forecast every morning.",
+      "explanation": "“Every morning” chỉ thói quen; “weather forecast” là dự báo."
+    },
+    {
+      "id": "a1-16-10-19",
+      "vi": "Tôi chọn quần áo theo thời tiết.",
+      "en": "I choose my clothes for the weather.",
+      "explanation": "“For the weather” nói quần áo phù hợp với thời tiết."
+    },
+    {
+      "id": "a1-16-10-20",
+      "vi": "Tôi thích thời tiết mát ở nơi mình sống.",
+      "en": "I like the cool weather where I live.",
+      "explanation": "“Where I live” xác định thời tiết tại nơi tôi ở."
+    }
+  ]
+}

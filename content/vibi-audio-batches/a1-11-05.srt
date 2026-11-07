@@ -1,0 +1,80 @@
+1
+00:00:00,074 --> 00:00:01,080
+This is my bedroom.
+
+2
+00:00:01,269 --> 00:00:03,160
+My bedroom is small but bright.
+
+3
+00:00:03,289 --> 00:00:04,680
+There is a bed in the room.
+
+4
+00:00:04,911 --> 00:00:06,440
+My bed is next to the window.
+
+5
+00:00:06,589 --> 00:00:08,200
+There are two pillows on the bed.
+
+6
+00:00:08,440 --> 00:00:09,560
+My blanket is blue.
+
+7
+00:00:09,757 --> 00:00:11,000
+I have a small desk.
+
+8
+00:00:11,290 --> 00:00:12,680
+The desk is near the door.
+
+9
+00:00:12,841 --> 00:00:14,280
+There is a lamp on the desk.
+
+10
+00:00:14,576 --> 00:00:15,880
+My books are on the shelf.
+
+11
+00:00:16,168 --> 00:00:18,040
+The bookshelf is to the left of the bed.
+
+12
+00:00:18,299 --> 00:00:20,120
+The wardrobe is to the right of the door.
+
+13
+00:00:20,346 --> 00:00:22,040
+I keep my clothes in the wardrobe.
+
+14
+00:00:22,239 --> 00:00:23,640
+There is a rug on the floor.
+
+15
+00:00:23,981 --> 00:00:25,240
+The rug is yellow.
+
+16
+00:00:25,540 --> 00:00:27,080
+I hang a picture on the wall.
+
+17
+00:00:27,388 --> 00:00:28,760
+The picture is above the bed.
+
+18
+00:00:29,190 --> 00:00:31,400
+The window in my room is quite large.
+
+19
+00:00:31,768 --> 00:00:34,360
+In the morning, sunlight comes into the room.
+
+20
+00:00:34,727 --> 00:00:35,880
+I like my bedroom.
+

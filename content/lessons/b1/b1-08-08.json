@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-08",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 8,
+  "title": "Điều chỉnh khi kế hoạch đổi",
+  "sentences": [
+    {"id":"b1-08-08-01","vi":"Sáng nay, tôi định dành hai tiếng để chuẩn bị bài thuyết trình.","en":"This morning, I planned to spend two hours preparing my presentation.","explanation":"‘Planned to’ diễn tả dự định ban đầu; sau ‘spend two hours’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-08-02","vi":"Nhưng cuộc họp nhóm bất ngờ được chuyển sang lúc mười giờ.","en":"But our team meeting was unexpectedly moved to ten o'clock.","explanation":"‘Was moved to’ là bị chuyển sang giờ khác; ‘unexpectedly’ cho biết sự thay đổi không được báo trước."},
+    {"id":"b1-08-08-03","vi":"Tôi kiểm tra giờ họp mới trước khi sửa lịch của mình.","en":"I checked the new meeting time before changing my schedule.","explanation":"‘Before changing’ dùng dạng ‘-ing’ sau giới từ; câu nêu thứ tự kiểm tra rồi điều chỉnh."},
+    {"id":"b1-08-08-04","vi":"Việc đầu tiên là xem bài thuyết trình phải xong khi nào.","en":"The first thing I did was check when the presentation was due.","explanation":"‘The first thing I did was’ nêu bước đầu; ‘when ... was due’ hỏi hạn hoàn thành."},
+    {"id":"b1-08-08-05","vi":"Vì hạn là sáng thứ Sáu, tôi có thể dời một phần việc sang chiều nay.","en":"Since it is due on Friday morning, I can move some of the work to this afternoon.","explanation":"‘Since’ nêu lý do; ‘move some of the work to’ là dời một phần việc sang thời điểm khác."},
+    {"id":"b1-08-08-06","vi":"Tôi giữ lại ba mươi phút để phác thảo ý chính trước cuộc họp.","en":"I kept thirty minutes to outline the main points before the meeting.","explanation":"‘Keep ... minutes to’ là chừa thời gian để làm việc; ‘outline’ nghĩa là phác thảo."},
+    {"id":"b1-08-08-07","vi":"Phần tìm hình minh họa có thể đợi đến sau bữa trưa.","en":"Finding images for the slides can wait until after lunch.","explanation":"‘Finding images’ làm chủ ngữ; ‘can wait until’ diễn tả việc chưa cần làm ngay."},
+    {"id":"b1-08-08-08","vi":"Tôi gửi cho bạn cùng nhóm một tin nhắn về giờ chuẩn bị mới.","en":"I sent my teammate a message about the new preparation time.","explanation":"‘Sent ... a message’ là gửi tin nhắn cho ai; ‘about’ giới thiệu nội dung tin."},
+    {"id":"b1-08-08-09","vi":"Tôi nói rõ phần nào mình vẫn sẽ hoàn thành hôm nay.","en":"I made it clear which part I would still finish today.","explanation":"‘Made it clear’ nghĩa là nói rõ; ‘which part’ xác định phần việc được giữ lại."},
+    {"id":"b1-08-08-10","vi":"Nếu bạn ấy cần bản nháp sớm hơn, chúng tôi sẽ đổi thứ tự công việc.","en":"If my teammate needs the draft earlier, we will change the order of our tasks.","explanation":"‘If’ nêu điều kiện; ‘will change’ cho biết cách xử lý khi điều kiện xảy ra."},
+    {"id":"b1-08-08-11","vi":"Tôi không cố nhét toàn bộ kế hoạch cũ vào khoảng thời gian còn lại.","en":"I did not try to squeeze the entire original plan into the time left.","explanation":"‘Squeeze ... into’ diễn tả cố nhét quá nhiều việc vào thời gian ít; ‘the time left’ là thời gian còn lại."},
+    {"id":"b1-08-08-12","vi":"Làm thế chỉ khiến tôi vội vàng và dễ bỏ sót chi tiết.","en":"Doing that would only make me rush and miss details.","explanation":"‘Doing that’ chỉ hành động ở câu trước; ‘would only make me’ nêu hệ quả không mong muốn."},
+    {"id":"b1-08-08-13","vi":"Sau cuộc họp, tôi dành mười phút ghi lại các quyết định mới.","en":"After the meeting, I spent ten minutes writing down the new decisions.","explanation":"‘After the meeting’ đặt mốc thời gian; ‘spent ... writing down’ diễn tả thời gian ghi chép."},
+    {"id":"b1-08-08-14","vi":"Một nhiệm vụ mới xuất hiện, nên tôi bỏ một việc ít quan trọng khỏi lịch chiều.","en":"A new task came up, so I removed a less important item from my afternoon schedule.","explanation":"‘Came up’ là phát sinh; ‘so’ nối nhiệm vụ mới với việc giảm bớt lịch chiều."},
+    {"id":"b1-08-08-15","vi":"Tôi đánh dấu giờ bắt đầu và giờ kết thúc mới trên lịch.","en":"I marked the new start and finish times on my calendar.","explanation":"‘Start and finish times’ là giờ bắt đầu và kết thúc; ‘on my calendar’ chỉ nơi ghi lại."},
+    {"id":"b1-08-08-16","vi":"Tôi vẫn để một khoảng nghỉ ngắn giữa cuộc họp và phần viết.","en":"I still left a short break between the meeting and the writing session.","explanation":"‘Still’ nhấn mạnh khoảng nghỉ được giữ; ‘between ... and ...’ chỉ vị trí của khoảng nghỉ."},
+    {"id":"b1-08-08-17","vi":"Đến ba giờ, tôi kiểm tra xem mình đã làm được bao nhiêu.","en":"At three o'clock, I checked how much I had completed.","explanation":"‘At three o'clock’ chỉ giờ cụ thể; ‘how much I had completed’ đánh giá khối lượng đã xong."},
+    {"id":"b1-08-08-18","vi":"Nếu phần viết mất lâu hơn dự kiến, tôi sẽ báo lại cho bạn cùng nhóm.","en":"If the writing takes longer than expected, I will update my teammate.","explanation":"‘Longer than expected’ là lâu hơn dự kiến; ‘will update’ là báo tình hình mới."},
+    {"id":"b1-08-08-19","vi":"Kế hoạch đã thay đổi, nhưng hạn cuối và trách nhiệm của tôi vẫn rõ ràng.","en":"The plan has changed, but the deadline and my responsibilities are still clear.","explanation":"‘Has changed’ nhấn mạnh thay đổi còn ảnh hưởng hiện tại; ‘but’ nối điều đổi với điều vẫn rõ."},
+    {"id":"b1-08-08-20","vi":"Tôi thấy dễ xoay xở hơn khi sửa từng phần của lịch thay vì bỏ cả kế hoạch.","en":"I find it easier to adapt when I adjust one part of my schedule at a time instead of abandoning the whole plan.","explanation":"‘One part ... at a time’ là sửa từng phần; sau ‘instead of’ dùng động từ thêm ‘-ing’."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-06",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 6,
+  "title": "Nêu lý do đơn giản",
+  "sentences": [
+    {
+      "id": "a1-20-06-01",
+      "vi": "Tôi thích táo vì chúng ngọt.",
+      "en": "I like apples because they're sweet.",
+      "explanation": "“Because” nêu lý do; “they're” thay cho táo số nhiều."
+    },
+    {
+      "id": "a1-20-06-02",
+      "vi": "Tôi thích súp vì nó ấm.",
+      "en": "I like soup because it's warm.",
+      "explanation": "“It's” thay cho súp; “because” nêu lý do."
+    },
+    {
+      "id": "a1-20-06-03",
+      "vi": "Tôi thích môn Toán vì nó thú vị.",
+      "en": "I like math because it's interesting.",
+      "explanation": "“Interesting” là thú vị; “because” đưa lý do yêu thích."
+    },
+    {
+      "id": "a1-20-06-04",
+      "vi": "Tôi thích bơi vì nó vui.",
+      "en": "I like swimming because it's fun.",
+      "explanation": "“Swimming” là hoạt động bơi; “fun” là vui."
+    },
+    {
+      "id": "a1-20-06-05",
+      "vi": "Tôi thích đọc sách vì tôi học được điều mới.",
+      "en": "I like reading because I learn new things.",
+      "explanation": "“Because” nối sở thích với điều học được."
+    },
+    {
+      "id": "a1-20-06-06",
+      "vi": "Tôi thích mùa xuân vì thời tiết ấm.",
+      "en": "I like spring because the weather is warm.",
+      "explanation": "“The weather is warm” là lý do thích mùa xuân."
+    },
+    {
+      "id": "a1-20-06-07",
+      "vi": "Tôi thích ngày nắng vì có thể ra ngoài.",
+      "en": "I like sunny days because I can go outside.",
+      "explanation": "Sau “can” dùng “go” nguyên mẫu."
+    },
+    {
+      "id": "a1-20-06-08",
+      "vi": "Tôi không thích ngày mưa vì không thể chơi bóng.",
+      "en": "I don't like rainy days because I can't play ball.",
+      "explanation": "“Can't” diễn tả không thể; “because” nêu lý do."
+    },
+    {
+      "id": "a1-20-06-09",
+      "vi": "Tôi không thích cà phê vì nó đắng.",
+      "en": "I don't like coffee because it's bitter.",
+      "explanation": "“Bitter” là đắng; “it” thay cho cà phê."
+    },
+    {
+      "id": "a1-20-06-10",
+      "vi": "Tôi không thích hành tây vì mùi quá mạnh.",
+      "en": "I don't like onions because they smell too strong.",
+      "explanation": "“They” thay cho hành tây số nhiều; “too strong” là quá nồng."
+    },
+    {
+      "id": "a1-20-06-11",
+      "vi": "Em gái tôi thích vẽ vì em yêu màu sắc.",
+      "en": "My younger sister likes drawing because she loves colors.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “because” nêu lý do."
+    },
+    {
+      "id": "a1-20-06-12",
+      "vi": "Bố tôi thích chạy bộ vì bố thấy khỏe.",
+      "en": "My father likes running because it makes him feel good.",
+      "explanation": "“Makes him feel good” nghĩa là khiến bố thấy khỏe hoặc dễ chịu."
+    },
+    {
+      "id": "a1-20-06-13",
+      "vi": "Mẹ tôi thích làm vườn vì mẹ yêu hoa.",
+      "en": "My mother likes gardening because she loves flowers.",
+      "explanation": "“Gardening” là làm vườn; “because” nêu nguyên nhân."
+    },
+    {
+      "id": "a1-20-06-14",
+      "vi": "Chị tôi thích thư viện vì ở đó yên tĩnh.",
+      "en": "My older sister likes the library because it's quiet there.",
+      "explanation": "“Quiet” là yên tĩnh; “there” thay cho thư viện."
+    },
+    {
+      "id": "a1-20-06-15",
+      "vi": "Tôi không thích dậy muộn vì sẽ vội.",
+      "en": "I don't like getting up late because then I have to rush.",
+      "explanation": "“Have to rush” nghĩa là phải vội; “then” chỉ kết quả."
+    },
+    {
+      "id": "a1-20-06-16",
+      "vi": "Tôi thích ăn sáng vì tôi thấy có năng lượng.",
+      "en": "I like having breakfast because it gives me energy.",
+      "explanation": "“Gives me energy” nghĩa là cho tôi năng lượng."
+    },
+    {
+      "id": "a1-20-06-17",
+      "vi": "Bạn thích bóng rổ vì sao?",
+      "en": "Why do you like basketball?",
+      "explanation": "“Why” hỏi lý do thích bóng rổ."
+    },
+    {
+      "id": "a1-20-06-18",
+      "vi": "Vì tôi thích chơi cùng đồng đội.",
+      "en": "Because I like playing with my teammates.",
+      "explanation": "“Teammates” là đồng đội; “because” mở đầu câu trả lời."
+    },
+    {
+      "id": "a1-20-06-19",
+      "vi": "Tôi chọn áo này vì nó vừa với tôi.",
+      "en": "I choose this shirt because it fits me.",
+      "explanation": "“Fits me” nghĩa là vừa người; “because” nêu lý do."
+    },
+    {
+      "id": "a1-20-06-20",
+      "vi": "Tôi thích nhà mình vì cả gia đình ở đó.",
+      "en": "I love my home because my family is there.",
+      "explanation": "“Because” giải thích lý do; “there” chỉ nhà."
+    }
+  ]
+}

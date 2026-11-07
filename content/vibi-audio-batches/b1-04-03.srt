@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:03,320
+I have tried several different ways to learn English vocabulary.
+
+2
+00:00:03,660 --> 00:00:06,200
+I used to copy long lists of new words.
+
+3
+00:00:06,550 --> 00:00:11,000
+That method helped me recognize the written words, but I quickly forgot their meanings.
+
+4
+00:00:11,402 --> 00:00:14,600
+Then I started using flashcards with one word on the front.
+
+5
+00:00:14,976 --> 00:00:17,640
+I write the meaning and an example sentence on the back.
+
+6
+00:00:17,964 --> 00:00:21,160
+Flashcards let me test myself without looking at the answer first.
+
+7
+00:00:21,296 --> 00:00:25,560
+However, remembering a word's meaning is not enough to use it naturally.
+
+8
+00:00:25,849 --> 00:00:30,280
+Therefore, I also learn new words through sentences in reading passages.
+
+9
+00:00:30,797 --> 00:00:35,320
+When I see a word in context, I can guess how to use it more easily.
+
+10
+00:00:35,550 --> 00:00:40,280
+For example, I remember the phrase 'make a decision' better when I read a whole sentence.
+
+11
+00:00:40,686 --> 00:00:44,600
+I also try learning new words by making sentences about my own life.
+
+12
+00:00:44,806 --> 00:00:49,240
+My own sentences are easier to remember than examples that are unrelated to me.
+
+13
+00:00:49,710 --> 00:00:53,960
+Whichever method I use, I still need to review the words after a few days.
+
+14
+00:00:54,485 --> 00:00:57,720
+I review difficult words more often than familiar ones.
+
+15
+00:00:57,911 --> 00:01:01,320
+An app reminds me to review my flashcards on different days.
+
+16
+00:01:01,624 --> 00:01:04,680
+This is more convenient than carrying a large notebook.
+
+17
+00:01:05,043 --> 00:01:09,000
+But when I write by hand, I spend longer focusing on each word.
+
+18
+00:01:09,378 --> 00:01:14,360
+I choose flashcards for quick review and a notebook for useful example sentences.
+
+19
+00:01:14,686 --> 00:01:17,240
+I do not think one method works for everyone.
+
+20
+00:01:17,428 --> 00:01:23,000
+For me, the best approach is to combine flashcard review with using words in real sentences.
+

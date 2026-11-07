@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:02,520
+I like walking because it helps me relax.
+
+2
+00:00:02,701 --> 00:00:05,160
+I enjoy listening to music while I walk.
+
+3
+00:00:05,325 --> 00:00:07,320
+Music makes the walk more enjoyable.
+
+4
+00:00:07,515 --> 00:00:10,520
+My younger sister likes drawing because she loves colors.
+
+5
+00:00:10,717 --> 00:00:12,440
+She can create her own pictures.
+
+6
+00:00:12,629 --> 00:00:15,560
+I like reading stories because I always learn new words.
+
+7
+00:00:15,771 --> 00:00:18,040
+I find the characters in the stories interesting.
+
+8
+00:00:18,335 --> 00:00:21,080
+My friend likes cooking because she wants to try new dishes.
+
+9
+00:00:21,211 --> 00:00:23,720
+She is happy when her family enjoys her food.
+
+10
+00:00:23,908 --> 00:00:26,920
+My father likes fishing because the place is peaceful.
+
+11
+00:00:27,206 --> 00:00:29,320
+He doesn't have to talk much while fishing.
+
+12
+00:00:29,626 --> 00:00:32,439
+I like playing basketball because it keeps me active.
+
+13
+00:00:32,700 --> 00:00:34,680
+Playing with friends makes me happy too.
+
+14
+00:00:35,110 --> 00:00:36,920
+What do you like doing after school?
+
+15
+00:00:37,290 --> 00:00:40,520
+I enjoy caring for plants because I like watching them grow.
+
+16
+00:00:40,833 --> 00:00:43,320
+I water them every morning to keep them healthy.
+
+17
+00:00:43,518 --> 00:00:46,040
+I don't like long runs because I get tired quickly.
+
+18
+00:00:46,428 --> 00:00:48,200
+But I still enjoy short walks.
+
+19
+00:00:48,574 --> 00:00:50,360
+Different hobbies suit different people.
+
+20
+00:00:50,743 --> 00:00:53,160
+When you explain a hobby, give a reason too.
+

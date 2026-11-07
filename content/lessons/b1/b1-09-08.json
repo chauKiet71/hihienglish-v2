@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-08",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 8,
+  "title": "Đề xuất cách giảm chi",
+  "sentences": [
+    {"id":"b1-09-08-01","vi":"Tôi muốn giảm một số khoản chi trong tháng tới mà vẫn giữ các nhu cầu thiết yếu.","en":"I want to reduce some expenses next month while still covering my basic needs.","explanation":"‘Want to reduce’ nêu mục tiêu; ‘while still covering’ cho biết vẫn đáp ứng nhu cầu cơ bản."},
+    {"id":"b1-09-08-02","vi":"Tôi xem bảng chi tiêu để tìm những khoản có thể thay đổi.","en":"I look at my spending record to find costs I can change.","explanation":"‘To find’ nêu mục đích xem bảng; ‘costs I can change’ là khoản có thể điều chỉnh."},
+    {"id":"b1-09-08-03","vi":"Tôi nhận ra mình thường mua thêm thực phẩm rồi để hỏng trong tủ lạnh.","en":"I notice that I often buy extra food and let it spoil in the fridge.","explanation":"‘Notice that’ dẫn quan sát; ‘let it spoil’ là để thực phẩm hỏng."},
+    {"id":"b1-09-08-04","vi":"Tôi đề nghị bạn cùng nhà kiểm tra đồ còn lại trước khi đi chợ.","en":"I suggest that my housemate check what we already have before shopping.","explanation":"‘Suggest that ... check’ là đề xuất; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-08-05","vi":"Nếu lên thực đơn cho vài ngày, chúng tôi có thể mua đúng lượng cần dùng.","en":"If we plan meals for a few days, we can buy only what we need.","explanation":"‘If’ nêu điều kiện; ‘only what we need’ giới hạn lượng mua."},
+    {"id":"b1-09-08-06","vi":"Tôi cũng mang theo danh sách để tránh mua theo cảm hứng.","en":"I also take a shopping list to avoid buying things on impulse.","explanation":"‘To avoid’ nêu mục đích; ‘on impulse’ nghĩa là theo cảm hứng nhất thời."},
+    {"id":"b1-09-08-07","vi":"Cách này giúp giảm đồ ăn bị bỏ đi chứ không chỉ giảm số tiền ở quầy tính tiền.","en":"This approach reduces food waste as well as the amount we spend at the checkout.","explanation":"‘As well as’ nối hai lợi ích; ‘food waste’ là thực phẩm bị bỏ đi."},
+    {"id":"b1-09-08-08","vi":"Tiếp theo, tôi xem lại những gói dịch vụ đang trả theo tháng.","en":"Next, I review the services I pay for every month.","explanation":"‘Next’ chuyển sang nhóm chi khác; ‘pay for every month’ nói khoản phí lặp lại."},
+    {"id":"b1-09-08-09","vi":"Có một ứng dụng tôi không dùng từ nhiều tuần nhưng vẫn bị tính phí.","en":"There is an app I have not used for weeks, but I am still being charged for it.","explanation":"‘Have not used for weeks’ nêu thời gian không sử dụng; ‘being charged’ là vẫn bị thu phí."},
+    {"id":"b1-09-08-10","vi":"Tôi sẽ kiểm tra ngày gia hạn và hủy gói nếu không còn cần ứng dụng đó.","en":"I will check the renewal date and cancel the subscription if I no longer need the app.","explanation":"‘Renewal date’ là ngày gia hạn; ‘if’ nêu điều kiện hủy gói."},
+    {"id":"b1-09-08-11","vi":"Tôi không hủy gói điện thoại vì mình vẫn dùng nó cho công việc.","en":"I will keep my phone plan because I still use it for work.","explanation":"‘Will keep’ nói lựa chọn giữ lại; ‘because’ nêu lý do thực tế."},
+    {"id":"b1-09-08-12","vi":"Với việc đi lại, tôi so giá vé từng chuyến với giá vé tháng.","en":"For transport, I compare single fares with the price of a monthly pass.","explanation":"‘Compare ... with ...’ là đối chiếu hai cách mua vé; ‘monthly pass’ là vé tháng."},
+    {"id":"b1-09-08-13","vi":"Tôi chỉ mua vé tháng nếu số chuyến thực tế khiến nó thành lựa chọn rẻ hơn.","en":"I will buy a monthly pass only if my actual number of trips makes it the cheaper option.","explanation":"‘Only if’ đặt điều kiện cần; ‘actual number of trips’ là số chuyến đi thực tế."},
+    {"id":"b1-09-08-14","vi":"Tôi cũng có thể mượn sách ở thư viện thay vì mua mọi cuốn mình muốn đọc.","en":"I can also borrow books from the library instead of buying every book I want to read.","explanation":"‘Borrow ... from’ là mượn từ nơi nào; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-08-15","vi":"Tôi vẫn để tiền cho những buổi gặp bạn bè vì điều đó quan trọng với mình.","en":"I still set aside money to meet friends because that matters to me.","explanation":"‘Still set aside’ nhấn mạnh khoản được giữ; ‘matters to me’ là có ý nghĩa với tôi."},
+    {"id":"b1-09-08-16","vi":"Tôi đề xuất chọn quán phù hợp với mức chi của cả nhóm.","en":"I suggest choosing a cafe that fits everyone's budget.","explanation":"Sau ‘suggest’ dùng động từ thêm ‘-ing’; ‘fits everyone's budget’ là hợp mức chi cả nhóm."},
+    {"id":"b1-09-08-17","vi":"Tôi không đoán trước sẽ tiết kiệm được bao nhiêu từ mỗi thay đổi.","en":"I do not assume how much each change will save before trying it.","explanation":"‘Do not assume’ tránh khẳng định trước; ‘each change will save’ nói số tiền có thể tiết kiệm."},
+    {"id":"b1-09-08-18","vi":"Sau một tháng, tôi sẽ so sánh các khoản chi mới với tháng trước.","en":"After a month, I will compare my new spending figures with last month's.","explanation":"‘Will compare ... with ...’ nêu bước đánh giá; ‘last month's’ thay cho số liệu tháng trước."},
+    {"id":"b1-09-08-19","vi":"Nếu cách nào gây bất tiện quá lớn, tôi sẽ tìm lựa chọn khác.","en":"If an approach causes too much inconvenience, I will look for another option.","explanation":"‘If’ nêu tình huống cần đổi; ‘too much inconvenience’ là mức bất tiện quá lớn."},
+    {"id":"b1-09-08-20","vi":"Tôi muốn giảm chi bằng cách dùng tiền có chủ đích hơn, không bỏ những việc quan trọng.","en":"I want to spend less by making more deliberate choices, without giving up what matters.","explanation":"Sau ‘by’ dùng động từ thêm ‘-ing’; ‘without giving up’ nêu điều vẫn giữ lại."}
+  ]
+}

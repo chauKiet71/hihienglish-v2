@@ -1,0 +1,76 @@
+1
+00:00:00,095 --> 00:00:01,800
+Read today's weather forecast.
+
+2
+00:00:01,935 --> 00:00:06,680
+The forecast says, “It'll be sunny in the morning.” What will the weather be like in the morning?
+
+3
+00:00:06,847 --> 00:00:08,280
+It will be sunny in the morning.
+
+4
+00:00:08,589 --> 00:00:10,840
+The forecast says it will rain this afternoon.
+
+5
+00:00:11,096 --> 00:00:12,600
+Do you need to bring an umbrella?
+
+6
+00:00:12,869 --> 00:00:14,600
+Yes, I'll bring an umbrella.
+
+7
+00:00:14,993 --> 00:00:16,520
+Look at the temperature on the chart.
+
+8
+00:00:16,722 --> 00:00:18,440
+It will be thirty degrees at noon.
+
+9
+00:00:18,657 --> 00:00:20,680
+It will be twenty-four degrees in the evening.
+
+10
+00:00:20,869 --> 00:00:22,040
+Which time will be hotter?
+
+11
+00:00:22,336 --> 00:00:24,120
+Noon will be hotter than the evening.
+
+12
+00:00:24,438 --> 00:00:26,680
+The forecast says it will be cloudy tomorrow.
+
+13
+00:00:27,015 --> 00:00:28,200
+Will it rain tomorrow?
+
+14
+00:00:28,562 --> 00:00:30,440
+The forecast doesn't say it will rain.
+
+15
+00:00:30,656 --> 00:00:32,439
+Read the forecast for the weekend.
+
+16
+00:00:32,694 --> 00:00:34,600
+Saturday will be warm and sunny.
+
+17
+00:00:34,900 --> 00:00:36,680
+It may be windy on Sunday.
+
+18
+00:00:37,001 --> 00:00:38,440
+Which day would you like to go out?
+
+19
+00:00:38,704 --> 00:00:41,160
+I choose Saturday because the weather will be nice.
+

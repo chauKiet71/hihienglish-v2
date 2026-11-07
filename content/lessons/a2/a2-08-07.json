@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-07",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 7,
+  "title": "Xác nhận đặt phòng",
+  "sentences": [
+    {
+      "id": "a2-08-07-01",
+      "vi": "Tôi muốn xác nhận đặt phòng của mình.",
+      "en": "I'd like to confirm my reservation.",
+      "explanation": "“Confirm my reservation” là xác nhận đặt phòng."
+    },
+    {
+      "id": "a2-08-07-02",
+      "vi": "Tên người đặt là Nguyễn Mai.",
+      "en": "The booking is under the name Nguyen Mai.",
+      "explanation": "“Under the name” nghĩa là đặt dưới tên ai."
+    },
+    {
+      "id": "a2-08-07-03",
+      "vi": "Tôi đặt một phòng đôi cho hai đêm.",
+      "en": "I booked a double room for two nights.",
+      "explanation": "“Booked” là đã đặt; “for two nights” chỉ thời gian."
+    },
+    {
+      "id": "a2-08-07-04",
+      "vi": "Ngày nhận phòng là mười lăm tháng Bảy.",
+      "en": "My check-in date is July fifteenth.",
+      "explanation": "“Check-in date” là ngày nhận phòng; “July fifteenth” là ngày 15/7."
+    },
+    {
+      "id": "a2-08-07-05",
+      "vi": "Ngày trả phòng là mười bảy tháng Bảy.",
+      "en": "My check-out date is July seventeenth.",
+      "explanation": "“Check-out date” là ngày trả phòng; cách hai đêm."
+    },
+    {
+      "id": "a2-08-07-06",
+      "vi": "Bạn có thể kiểm tra thông tin đó không?",
+      "en": "Could you check those details, please?",
+      "explanation": "“Could you” nhờ lịch sự; “details” là các thông tin."
+    },
+    {
+      "id": "a2-08-07-07",
+      "vi": "Tôi thấy đặt phòng của bạn trong hệ thống.",
+      "en": "I can see your reservation in our system.",
+      "explanation": "“Reservation” là đặt phòng; “in our system” là trong hệ thống."
+    },
+    {
+      "id": "a2-08-07-08",
+      "vi": "Phòng của bạn có một giường lớn.",
+      "en": "Your room has one large bed.",
+      "explanation": "“Has” nêu đặc điểm của phòng."
+    },
+    {
+      "id": "a2-08-07-09",
+      "vi": "Giá phòng đã bao gồm bữa sáng.",
+      "en": "Breakfast is included in the room price.",
+      "explanation": "“Is included” nghĩa là đã bao gồm."
+    },
+    {
+      "id": "a2-08-07-10",
+      "vi": "Tôi muốn chắc rằng phòng không hút thuốc.",
+      "en": "I want to make sure the room is non-smoking.",
+      "explanation": "“Make sure” là kiểm tra cho chắc; “non-smoking” là không hút thuốc."
+    },
+    {
+      "id": "a2-08-07-11",
+      "vi": "Đúng, đó là phòng không hút thuốc.",
+      "en": "Yes, it's a non-smoking room.",
+      "explanation": "“It's” thay cho phòng; “non-smoking” mô tả phòng."
+    },
+    {
+      "id": "a2-08-07-12",
+      "vi": "Số xác nhận của tôi là bốn hai sáu một.",
+      "en": "My confirmation number is four two six one.",
+      "explanation": "“Confirmation number” là mã xác nhận; đọc từng chữ số."
+    },
+    {
+      "id": "a2-08-07-13",
+      "vi": "Tôi đã nhận thư xác nhận qua email.",
+      "en": "I received the confirmation email.",
+      "explanation": "“Received” là đã nhận; “confirmation email” là thư xác nhận."
+    },
+    {
+      "id": "a2-08-07-14",
+      "vi": "Tôi có cần in thư đó không?",
+      "en": "Do I need to print it?",
+      "explanation": "“Print it” là in thư; “need to” hỏi sự cần thiết."
+    },
+    {
+      "id": "a2-08-07-15",
+      "vi": "Bạn có thể đưa thư trên điện thoại.",
+      "en": "You can show it on your phone.",
+      "explanation": "“Show it” là trình thư; “on your phone” là trên điện thoại."
+    },
+    {
+      "id": "a2-08-07-16",
+      "vi": "Tôi cũng sẽ mang theo giấy tờ tùy thân.",
+      "en": "I'll bring my ID as well.",
+      "explanation": "“As well” nghĩa là cũng; “ID” là giấy tờ tùy thân."
+    },
+    {
+      "id": "a2-08-07-17",
+      "vi": "Tôi sẽ đến khoảng ba giờ chiều.",
+      "en": "I'll arrive around three in the afternoon.",
+      "explanation": "“Around three” nêu giờ dự kiến gần đúng."
+    },
+    {
+      "id": "a2-08-07-18",
+      "vi": "Chúng tôi sẽ chuẩn bị phòng sẵn cho bạn.",
+      "en": "We'll have the room ready for you.",
+      "explanation": "“Have the room ready” nghĩa là chuẩn bị phòng sẵn."
+    },
+    {
+      "id": "a2-08-07-19",
+      "vi": "Tốt, mọi thông tin đều đúng.",
+      "en": "Great, all the details are correct.",
+      "explanation": "“All the details” là toàn bộ thông tin; “correct” là đúng."
+    },
+    {
+      "id": "a2-08-07-20",
+      "vi": "Cảm ơn bạn đã xác nhận đặt phòng.",
+      "en": "Thank you for confirming my reservation.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

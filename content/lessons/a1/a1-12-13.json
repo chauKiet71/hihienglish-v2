@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-13",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói môn học yêu thích và Giới thiệu giáo viên",
+  "sentences": [
+    {
+      "id": "a1-12-13-01",
+      "vi": "Môn học yêu thích của bạn là gì?",
+      "en": "What's your favorite subject?",
+      "explanation": "“Favorite subject” là môn học thích nhất."
+    },
+    {
+      "id": "a1-12-13-02",
+      "vi": "Tôi thích môn Khoa học nhất.",
+      "en": "I like science best.",
+      "explanation": "“Best” nhấn mạnh mức độ thích nhất."
+    },
+    {
+      "id": "a1-12-13-03",
+      "vi": "Vì sao bạn thích môn đó?",
+      "en": "Why do you like it?",
+      "explanation": "“Why” hỏi lý do; “it” thay cho môn Khoa học."
+    },
+    {
+      "id": "a1-12-13-04",
+      "vi": "Vì tôi thích làm thí nghiệm.",
+      "en": "Because I like doing experiments.",
+      "explanation": "“Because” đưa ra lý do; “like doing” nêu sở thích."
+    },
+    {
+      "id": "a1-12-13-05",
+      "vi": "Ai dạy môn Khoa học?",
+      "en": "Who teaches science?",
+      "explanation": "“Who” hỏi người; “teaches” dùng với người dạy số ít."
+    },
+    {
+      "id": "a1-12-13-06",
+      "vi": "Cô Hương dạy môn Khoa học.",
+      "en": "Ms. Huong teaches science.",
+      "explanation": "“Teaches” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-12-13-07",
+      "vi": "Cô ấy là người như thế nào?",
+      "en": "What is she like?",
+      "explanation": "“What is she like?” hỏi tính cách hoặc đặc điểm."
+    },
+    {
+      "id": "a1-12-13-08",
+      "vi": "Cô ấy kiên nhẫn và vui vẻ.",
+      "en": "She's patient and cheerful.",
+      "explanation": "“And” nối hai tính từ; “patient” là kiên nhẫn."
+    },
+    {
+      "id": "a1-12-13-09",
+      "vi": "Còn môn yêu thích của bạn là gì?",
+      "en": "And what's your favorite subject?",
+      "explanation": "“And” chuyển câu hỏi sang người đối thoại."
+    },
+    {
+      "id": "a1-12-13-10",
+      "vi": "Tôi thích môn Mĩ thuật nhất.",
+      "en": "I like art best.",
+      "explanation": "“Best” nói mức độ yêu thích cao nhất."
+    },
+    {
+      "id": "a1-12-13-11",
+      "vi": "Bạn làm gì trong giờ Mĩ thuật?",
+      "en": "What do you do in art class?",
+      "explanation": "“What do you do” hỏi hoạt động thường làm."
+    },
+    {
+      "id": "a1-12-13-12",
+      "vi": "Tôi vẽ tranh và tô màu.",
+      "en": "I draw pictures and color them.",
+      "explanation": "“Them” thay cho các bức tranh; “and” nối hai hành động."
+    },
+    {
+      "id": "a1-12-13-13",
+      "vi": "Ai là giáo viên Mĩ thuật của bạn?",
+      "en": "Who is your art teacher?",
+      "explanation": "“Who” hỏi danh tính giáo viên."
+    },
+    {
+      "id": "a1-12-13-14",
+      "vi": "Thầy giáo của tôi là thầy Nam.",
+      "en": "My teacher is Mr. Nam.",
+      "explanation": "“My teacher is” dùng để giới thiệu tên thầy."
+    },
+    {
+      "id": "a1-12-13-15",
+      "vi": "Thầy ấy có tốt bụng không?",
+      "en": "Is he kind?",
+      "explanation": "Đảo “is” lên đầu để hỏi tính cách; “kind” là tốt bụng."
+    },
+    {
+      "id": "a1-12-13-16",
+      "vi": "Có, thầy luôn giúp học sinh.",
+      "en": "Yes, he always helps his students.",
+      "explanation": "“Always” chỉ tần suất; “helps” đi với “he”."
+    },
+    {
+      "id": "a1-12-13-17",
+      "vi": "Bạn có thích môn Toán không?",
+      "en": "Do you like math?",
+      "explanation": "“Do you like” hỏi sở thích đối với môn học."
+    },
+    {
+      "id": "a1-12-13-18",
+      "vi": "Có, nhưng môn Mĩ thuật là môn tôi thích nhất.",
+      "en": "Yes, but art is my favorite.",
+      "explanation": "“But” nêu sự khác biệt; “my favorite” thay cho môn thích nhất."
+    },
+    {
+      "id": "a1-12-13-19",
+      "vi": "Giáo viên Toán của bạn tên là gì?",
+      "en": "What is your math teacher's name?",
+      "explanation": "“Teacher's name” dùng sở hữu cách để hỏi tên."
+    },
+    {
+      "id": "a1-12-13-20",
+      "vi": "Thầy ấy tên là thầy Minh.",
+      "en": "His name is Mr. Minh.",
+      "explanation": "“His name is” giới thiệu tên của thầy giáo."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:02,760
+I am looking at a gym membership with a monthly price.
+
+2
+00:00:02,942 --> 00:00:07,400
+The advertised price is clear, but I want to know the total amount I would pay.
+
+3
+00:00:07,699 --> 00:00:11,400
+A staff member says there is a one-time joining fee in the first month.
+
+4
+00:00:11,739 --> 00:00:14,760
+I ask whether that fee is included in the price on the flyer.
+
+5
+00:00:15,178 --> 00:00:18,920
+She says it is not, so the first month will cost more than later months.
+
+6
+00:00:19,217 --> 00:00:21,880
+I also ask whether using a locker costs extra.
+
+7
+00:00:22,087 --> 00:00:25,800
+If I want a private locker, I have to pay an extra monthly fee.
+
+8
+00:00:26,240 --> 00:00:30,200
+I can use a shared locker for free, so I do not need a private one yet.
+
+9
+00:00:30,631 --> 00:00:34,120
+Some special classes have a separate price on top of the membership fee.
+
+10
+00:00:34,585 --> 00:00:38,440
+I ask the staff member to show me which classes are included in the membership.
+
+11
+00:00:38,811 --> 00:00:41,720
+I write the joining fee and locker rental on separate lines.
+
+12
+00:00:41,830 --> 00:00:46,440
+The joining fee appears only at the start, while locker rental repeats every month.
+
+13
+00:00:46,865 --> 00:00:50,440
+I read the terms to check whether there is a fee for canceling early.
+
+14
+00:00:50,858 --> 00:00:54,920
+The terms say I can cancel this membership after giving one month's notice.
+
+15
+00:00:55,122 --> 00:01:00,120
+I cannot find information about a cancellation fee, so I ask rather than guess.
+
+16
+00:01:00,586 --> 00:01:05,320
+The staff member confirms that there is no cancellation fee if I give notice on time.
+
+17
+00:01:05,824 --> 00:01:09,960
+I add the first month's fee to the joining fee to see what I must pay upfront.
+
+18
+00:01:10,298 --> 00:01:13,800
+Then I calculate how much I would pay each month without a private locker.
+
+19
+00:01:14,186 --> 00:01:18,360
+The total cost becomes clearer when I separate initial fees from recurring fees.
+
+20
+00:01:18,626 --> 00:01:22,280
+Before joining, I want the fees in writing so I can check them again.
+

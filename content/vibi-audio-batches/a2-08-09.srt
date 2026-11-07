@@ -1,0 +1,84 @@
+1
+00:00:00,109 --> 00:00:02,760
+Hello, I'd like to report a problem with my room.
+
+2
+00:00:03,005 --> 00:00:04,200
+What is your room number?
+
+3
+00:00:04,441 --> 00:00:06,200
+I'm in room three oh two.
+
+4
+00:00:06,463 --> 00:00:08,440
+The air conditioner isn't cooling the room.
+
+5
+00:00:08,762 --> 00:00:10,280
+I tried lowering the temperature.
+
+6
+00:00:10,470 --> 00:00:12,040
+But the room is still very warm.
+
+7
+00:00:12,397 --> 00:00:13,960
+I'm sorry for the inconvenience.
+
+8
+00:00:14,219 --> 00:00:15,640
+We'll send someone up to check it.
+
+9
+00:00:15,781 --> 00:00:17,400
+Can they come up in about ten minutes?
+
+10
+00:00:17,603 --> 00:00:19,720
+Yes, I'll let the staff know right away.
+
+11
+00:00:20,008 --> 00:00:21,640
+I'd also like an extra bath towel.
+
+12
+00:00:21,845 --> 00:00:24,120
+I'll ask them to bring a towel at the same time.
+
+13
+00:00:24,309 --> 00:00:26,360
+The lamp beside the bed doesn't work either.
+
+14
+00:00:26,497 --> 00:00:27,640
+Could you check the lamp too?
+
+15
+00:00:27,807 --> 00:00:28,520
+Of course.
+
+16
+00:00:28,764 --> 00:00:29,880
+We'll check both items.
+
+17
+00:00:30,091 --> 00:00:32,439
+If they can't be fixed, could I change rooms?
+
+18
+00:00:32,581 --> 00:00:34,360
+We'll find another room if necessary.
+
+19
+00:00:34,539 --> 00:00:36,040
+Thank you for dealing with this quickly.
+
+20
+00:00:36,209 --> 00:00:37,720
+I'll wait for the staff in my room.
+
+21
+00:00:37,868 --> 00:00:39,560
+Please call me if there is an update.
+

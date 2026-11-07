@@ -1,0 +1,80 @@
+1
+00:00:00,108 --> 00:00:02,200
+I live in a busy neighbourhood in the city.
+
+2
+00:00:02,686 --> 00:00:05,960
+In the morning, the streets become crowded before seven.
+
+3
+00:00:06,353 --> 00:00:10,040
+Many people go to work by bus, motorbike, or train.
+
+4
+00:00:10,529 --> 00:00:13,400
+I usually leave home early to avoid rush hour.
+
+5
+00:00:13,890 --> 00:00:17,160
+If the bus is late, my work schedule can be affected.
+
+6
+00:00:17,584 --> 00:00:21,080
+On my way to work, I see shops opening at different times.
+
+7
+00:00:21,591 --> 00:00:25,160
+The café near the station usually has customers before I arrive.
+
+8
+00:00:25,359 --> 00:00:28,520
+During the day, I can do several errands in the same area.
+
+9
+00:00:28,878 --> 00:00:33,400
+The post office, pharmacy, and supermarket are all close to my office.
+
+10
+00:00:33,706 --> 00:00:35,880
+That convenience helps me save travel time.
+
+11
+00:00:36,325 --> 00:00:39,880
+However, traffic noise makes it hard for me to relax during lunch.
+
+12
+00:00:40,197 --> 00:00:42,840
+When I need some quiet, I walk to a small park.
+
+13
+00:00:43,263 --> 00:00:46,760
+In the early evening, the roads get busy again as people head home.
+
+14
+00:00:46,888 --> 00:00:50,840
+I sometimes buy dinner on the way home because I do not want to cook too late.
+
+15
+00:00:51,116 --> 00:00:54,680
+The food stalls near my home often stay open past nine.
+
+16
+00:00:55,057 --> 00:00:58,120
+I like having several options when I get home from work late.
+
+17
+00:00:58,346 --> 00:01:02,440
+Although the city is busy, my neighbours still make time to greet one another.
+
+18
+00:01:02,784 --> 00:01:06,200
+At weekends, the neighbourhood slows down a little in the morning.
+
+19
+00:01:06,579 --> 00:01:09,720
+I use that time to shop at the market and meet friends.
+
+20
+00:01:10,089 --> 00:01:14,280
+My city life moves quickly, but it still has pleasant moments of calm.
+

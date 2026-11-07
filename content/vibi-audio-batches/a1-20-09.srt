@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,560
+Write three foods you like.
+
+2
+00:00:01,819 --> 00:00:03,240
+The first food is rice.
+
+3
+00:00:03,592 --> 00:00:05,080
+The second food is fish.
+
+4
+00:00:05,372 --> 00:00:06,760
+The third food is soup.
+
+5
+00:00:07,244 --> 00:00:09,400
+I like rice because it's easy to eat.
+
+6
+00:00:09,836 --> 00:00:11,720
+I like fish because it tastes good.
+
+7
+00:00:12,122 --> 00:00:14,040
+I like hot soup on cold days.
+
+8
+00:00:14,286 --> 00:00:15,880
+Write two activities you like.
+
+9
+00:00:16,257 --> 00:00:17,080
+I like reading.
+
+10
+00:00:17,436 --> 00:00:18,680
+I also like walking.
+
+11
+00:00:19,082 --> 00:00:20,280
+Add your favorite color.
+
+12
+00:00:20,583 --> 00:00:22,120
+My favorite color is blue.
+
+13
+00:00:22,422 --> 00:00:23,720
+Write your favorite season.
+
+14
+00:00:23,924 --> 00:00:25,160
+I like spring best.
+
+15
+00:00:25,362 --> 00:00:27,000
+Write one food you don't like.
+
+16
+00:00:27,266 --> 00:00:28,360
+I don't like onions.
+
+17
+00:00:28,589 --> 00:00:29,720
+Read your list again.
+
+18
+00:00:30,126 --> 00:00:31,800
+My list has six items.
+
+19
+00:00:32,059 --> 00:00:33,720
+I'll tell my friend what's on my list.
+
+20
+00:00:34,080 --> 00:00:36,440
+My friend likes two things on the list too.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-02",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 2,
+  "title": "Nói màu trang phục",
+  "sentences": [
+    {
+      "id": "a1-09-02-01",
+      "vi": "Áo phông của tôi màu trắng.",
+      "en": "My T-shirt is white.",
+      "explanation": "“My T-shirt” số ít đi với “is”; “white” là tính từ màu."
+    },
+    {
+      "id": "a1-09-02-02",
+      "vi": "Áo sơ mi của bạn màu xanh dương.",
+      "en": "Your shirt is blue.",
+      "explanation": "“Your shirt” là chủ ngữ số ít; “blue” đứng sau “is”."
+    },
+    {
+      "id": "a1-09-02-03",
+      "vi": "Áo khoác của anh ấy màu đen.",
+      "en": "His jacket is black.",
+      "explanation": "“His” chỉ sở hữu của người nam; “black” là màu đen."
+    },
+    {
+      "id": "a1-09-02-04",
+      "vi": "Áo len của cô ấy màu đỏ.",
+      "en": "Her sweater is red.",
+      "explanation": "“Her” chỉ sở hữu của người nữ; “red” là tính từ."
+    },
+    {
+      "id": "a1-09-02-05",
+      "vi": "Quần dài của tôi màu xám.",
+      "en": "My trousers are grey.",
+      "explanation": "“Trousers” là danh từ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-09-02-06",
+      "vi": "Quần bò của bạn ấy màu xanh đậm.",
+      "en": "Her jeans are dark blue.",
+      "explanation": "“Jeans” là số nhiều nên đi với “are”; “dark blue” là xanh đậm."
+    },
+    {
+      "id": "a1-09-02-07",
+      "vi": "Quần soóc của tôi màu nâu.",
+      "en": "My shorts are brown.",
+      "explanation": "“Shorts” số nhiều nên dùng “are”; “brown” là màu nâu."
+    },
+    {
+      "id": "a1-09-02-08",
+      "vi": "Váy liền của Mai màu hồng.",
+      "en": "Mai's dress is pink.",
+      "explanation": "“Mai's” là sở hữu cách; “dress” số ít dùng “is”."
+    },
+    {
+      "id": "a1-09-02-09",
+      "vi": "Chân váy của Lan màu tím.",
+      "en": "Lan's skirt is purple.",
+      "explanation": "Dấu “'s” chỉ chân váy của Lan; “purple” là màu tím."
+    },
+    {
+      "id": "a1-09-02-10",
+      "vi": "Giày thể thao của tôi màu trắng.",
+      "en": "My trainers are white.",
+      "explanation": "“Trainers” là số nhiều nên đi với “are”."
+    },
+    {
+      "id": "a1-09-02-11",
+      "vi": "Đôi giày kia màu đen.",
+      "en": "Those shoes are black.",
+      "explanation": "“Those” chỉ nhiều đồ vật ở xa; “shoes” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-09-02-12",
+      "vi": "Tất của tôi màu vàng.",
+      "en": "My socks are yellow.",
+      "explanation": "“Socks” là số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-09-02-13",
+      "vi": "Mũ của bố tôi màu xanh lá.",
+      "en": "My father's hat is green.",
+      "explanation": "“Father's” là sở hữu cách; “hat” số ít dùng “is”."
+    },
+    {
+      "id": "a1-09-02-14",
+      "vi": "Khăn quàng của mẹ tôi màu cam.",
+      "en": "My mother's scarf is orange.",
+      "explanation": "“Mother's” chỉ sở hữu; “orange” là tính từ màu sắc."
+    },
+    {
+      "id": "a1-09-02-15",
+      "vi": "Găng tay của bạn màu gì?",
+      "en": "What color are your gloves?",
+      "explanation": "“Gloves” số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-09-02-16",
+      "vi": "Găng tay của tôi màu đen.",
+      "en": "My gloves are black.",
+      "explanation": "“Gloves” số nhiều đi với “are”; “black” là tính từ màu."
+    },
+    {
+      "id": "a1-09-02-17",
+      "vi": "Áo mưa của tôi màu vàng.",
+      "en": "My raincoat is yellow.",
+      "explanation": "“Raincoat” số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-09-02-18",
+      "vi": "Bạn thích chiếc áo màu nào?",
+      "en": "Which color shirt do you like?",
+      "explanation": "“Which color” hỏi chọn một màu; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-09-02-19",
+      "vi": "Tôi thích áo màu xanh lá.",
+      "en": "I like the green shirt.",
+      "explanation": "“Green” đứng trước danh từ “shirt”; “the” chỉ áo cụ thể."
+    },
+    {
+      "id": "a1-09-02-20",
+      "vi": "Hai chiếc áo này khác màu.",
+      "en": "These two shirts are different colors.",
+      "explanation": "“These two shirts” số nhiều nên dùng “are”; “different colors” là khác màu."
+    }
+  ]
+}

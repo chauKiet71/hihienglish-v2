@@ -1,0 +1,130 @@
+{
+  "id": "a2-10-02",
+  "level": "A2",
+  "topicNumber": 10,
+  "topic": "Mua sắm và đổi trả hàng",
+  "lessonNumber": 2,
+  "title": "Hỏi kích cỡ",
+  "sentences": [
+    {
+      "id": "a2-10-02-01",
+      "vi": "Tôi muốn thử đôi giày thể thao này.",
+      "en": "I'd like to try on these trainers.",
+      "explanation": "“Try on” nghĩa là thử đồ; “trainers” là giày thể thao."
+    },
+    {
+      "id": "a2-10-02-02",
+      "vi": "Bạn đi giày cỡ bao nhiêu?",
+      "en": "What shoe size do you wear?",
+      "explanation": "“What shoe size” hỏi cỡ giày; “wear” là mang."
+    },
+    {
+      "id": "a2-10-02-03",
+      "vi": "Tôi thường đi cỡ ba mươi tám.",
+      "en": "I usually wear size thirty-eight.",
+      "explanation": "“Wear size” dùng để nói cỡ thường mang."
+    },
+    {
+      "id": "a2-10-02-04",
+      "vi": "Đôi này có cỡ ba mươi tám không?",
+      "en": "Do you have these in size thirty-eight?",
+      "explanation": "“In size” hỏi một sản phẩm ở cỡ cụ thể."
+    },
+    {
+      "id": "a2-10-02-05",
+      "vi": "Có, tôi sẽ lấy cho bạn một đôi.",
+      "en": "Yes, I'll get you a pair.",
+      "explanation": "“A pair” chỉ một đôi giày."
+    },
+    {
+      "id": "a2-10-02-06",
+      "vi": "Đôi giày hơi chật ở mũi chân.",
+      "en": "They're a little tight around my toes.",
+      "explanation": "“Tight” là chật; “around my toes” là vùng ngón chân."
+    },
+    {
+      "id": "a2-10-02-07",
+      "vi": "Bạn có cỡ lớn hơn một số không?",
+      "en": "Do you have the next size up?",
+      "explanation": "“The next size up” là cỡ lớn hơn một số."
+    },
+    {
+      "id": "a2-10-02-08",
+      "vi": "Cỡ ba mươi chín còn hàng.",
+      "en": "Size thirty-nine is still available.",
+      "explanation": "“Still available” là vẫn còn hàng."
+    },
+    {
+      "id": "a2-10-02-09",
+      "vi": "Đôi lớn hơn có vẻ thoải mái hơn.",
+      "en": "The larger pair feels more comfortable.",
+      "explanation": "“More comfortable” là thoải mái hơn."
+    },
+    {
+      "id": "a2-10-02-10",
+      "vi": "Tôi sẽ đi thử vài bước trong cửa hàng.",
+      "en": "I'll walk a few steps in the shop.",
+      "explanation": "“A few steps” là vài bước; “I'll” nói việc sẽ làm."
+    },
+    {
+      "id": "a2-10-02-11",
+      "vi": "Tôi cũng đang tìm một chiếc áo sơ mi.",
+      "en": "I'm also looking for a shirt.",
+      "explanation": "“Also” là cũng; “looking for” là đang tìm."
+    },
+    {
+      "id": "a2-10-02-12",
+      "vi": "Áo sơ mi này có cỡ vừa không?",
+      "en": "Do you have this shirt in medium?",
+      "explanation": "“In medium” hỏi cỡ vừa của áo."
+    },
+    {
+      "id": "a2-10-02-13",
+      "vi": "Cỡ vừa đã hết, nhưng còn cỡ nhỏ.",
+      "en": "Medium is sold out, but small is available.",
+      "explanation": "“Sold out” là hết hàng; “but” nêu lựa chọn khác."
+    },
+    {
+      "id": "a2-10-02-14",
+      "vi": "Tôi nghĩ cỡ nhỏ sẽ quá chật.",
+      "en": "I think small will be too tight.",
+      "explanation": "“Too tight” nghĩa là quá chật."
+    },
+    {
+      "id": "a2-10-02-15",
+      "vi": "Bạn có mẫu tương tự ở cỡ vừa không?",
+      "en": "Do you have a similar style in medium?",
+      "explanation": "“Similar style” là mẫu tương tự; “in medium” là cỡ vừa."
+    },
+    {
+      "id": "a2-10-02-16",
+      "vi": "Có, chúng tôi có chiếc màu trắng cỡ vừa.",
+      "en": "Yes, we have a white one in medium.",
+      "explanation": "“One” thay cho chiếc áo; “in medium” là cỡ vừa."
+    },
+    {
+      "id": "a2-10-02-17",
+      "vi": "Phòng thử đồ ở đâu?",
+      "en": "Where are the fitting rooms?",
+      "explanation": "“Fitting rooms” là phòng thử đồ; “where” hỏi vị trí."
+    },
+    {
+      "id": "a2-10-02-18",
+      "vi": "Phòng thử đồ nằm sau quầy thu ngân.",
+      "en": "They're behind the checkout counter.",
+      "explanation": "“Behind” nghĩa là phía sau; “they” thay cho phòng thử."
+    },
+    {
+      "id": "a2-10-02-19",
+      "vi": "Chiếc áo cỡ vừa này vừa với tôi.",
+      "en": "This medium shirt fits me well.",
+      "explanation": "“Fits me well” nghĩa là mặc vừa."
+    },
+    {
+      "id": "a2-10-02-20",
+      "vi": "Tôi sẽ mua đôi giày và chiếc áo này.",
+      "en": "I'll take the shoes and this shirt.",
+      "explanation": "“I'll take” là cách chốt mua hàng."
+    }
+  ]
+}

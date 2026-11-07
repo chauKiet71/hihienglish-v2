@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-10",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 10,
+  "title": "Sửa lỗi đánh vần",
+  "sentences": [
+    {
+      "id": "a1-02-10-01",
+      "vi": "Tôi viết sai tên bạn rồi.",
+      "en": "I spelled your name wrong.",
+      "explanation": "“Spelled” là quá khứ của “spell”; “wrong” mô tả cách đánh vần không đúng."
+    },
+    {
+      "id": "a1-02-10-02",
+      "vi": "Xin lỗi, để tôi sửa lại.",
+      "en": "Sorry, let me correct it.",
+      "explanation": "“Let me + động từ nguyên mẫu” dùng khi xin làm một việc; “it” chỉ lỗi vừa nói."
+    },
+    {
+      "id": "a1-02-10-03",
+      "vi": "Tên này thiếu một chữ cái.",
+      "en": "This name is missing a letter.",
+      "explanation": "“Is missing” diễn tả tình trạng còn thiếu; “a letter” là một chữ cái."
+    },
+    {
+      "id": "a1-02-10-04",
+      "vi": "Tôi đã bỏ quên chữ E.",
+      "en": "I left out the letter E.",
+      "explanation": "“Left out” là quá khứ của “leave out”, nghĩa là bỏ sót."
+    },
+    {
+      "id": "a1-02-10-05",
+      "vi": "Có thừa một chữ L.",
+      "en": "There is an extra L.",
+      "explanation": "“There is” giới thiệu thứ đang có; “an” dùng trước tên chữ L bắt đầu bằng âm /ɛl/."
+    },
+    {
+      "id": "a1-02-10-06",
+      "vi": "Hai chữ cái này bị đảo chỗ.",
+      "en": "These two letters are in the wrong order.",
+      "explanation": "“These two letters” là số nhiều nên dùng “are”; “wrong order” là sai thứ tự."
+    },
+    {
+      "id": "a1-02-10-07",
+      "vi": "Chữ đầu phải là chữ M.",
+      "en": "The first letter should be M.",
+      "explanation": "“Should be” nói điều đúng cần có; “first” xác định vị trí chữ."
+    },
+    {
+      "id": "a1-02-10-08",
+      "vi": "Chữ cuối không phải là chữ N.",
+      "en": "The last letter isn't N.",
+      "explanation": "“Isn't” là “is not”, phủ định chữ N ở vị trí cuối."
+    },
+    {
+      "id": "a1-02-10-09",
+      "vi": "Bạn viết A thay vì E.",
+      "en": "You wrote A instead of E.",
+      "explanation": "“Instead of” nghĩa là thay vì; “wrote” là quá khứ của “write”."
+    },
+    {
+      "id": "a1-02-10-10",
+      "vi": "Hãy đổi chữ A thành chữ E.",
+      "en": "Change the A to an E.",
+      "explanation": "“Change ... to ...” nói sự thay thế; “an” dùng trước tên chữ E."
+    },
+    {
+      "id": "a1-02-10-11",
+      "vi": "Tên tôi có hai chữ N.",
+      "en": "My name has two Ns.",
+      "explanation": "“Has” đi với “my name” số ít; “Ns” là dạng số nhiều khi nói hai chữ N."
+    },
+    {
+      "id": "a1-02-10-12",
+      "vi": "Bạn chỉ viết một chữ N.",
+      "en": "You wrote only one N.",
+      "explanation": "“Only one” nhấn mạnh số lượng một; “wrote” nói hành động đã viết."
+    },
+    {
+      "id": "a1-02-10-13",
+      "vi": "Xin hãy viết hoa chữ đầu.",
+      "en": "Please capitalize the first letter.",
+      "explanation": "“Capitalize” nghĩa là viết hoa; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-02-10-14",
+      "vi": "Chữ này phải viết thường.",
+      "en": "This letter should be lowercase.",
+      "explanation": "“Should be” nêu cách viết đúng; “lowercase” nghĩa là viết thường."
+    },
+    {
+      "id": "a1-02-10-15",
+      "vi": "Tôi đã sửa chữ cuối rồi.",
+      "en": "I corrected the last letter.",
+      "explanation": "“Corrected” là quá khứ của “correct”, nói lỗi vừa được sửa."
+    },
+    {
+      "id": "a1-02-10-16",
+      "vi": "Bây giờ tên đã đúng.",
+      "en": "Now the name is correct.",
+      "explanation": "“Now” chỉ trạng thái sau khi sửa; “correct” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-02-10-17",
+      "vi": "Bạn kiểm tra lại giúp tôi được không?",
+      "en": "Could you check it again for me?",
+      "explanation": "“Could you” là lời nhờ lịch sự; “again” nghĩa là một lần nữa."
+    },
+    {
+      "id": "a1-02-10-18",
+      "vi": "Vâng, cách viết này đúng.",
+      "en": "Yes, this spelling is correct.",
+      "explanation": "“This spelling” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-10-19",
+      "vi": "Không, chữ thứ ba vẫn sai.",
+      "en": "No, the third letter is still wrong.",
+      "explanation": "“Still” diễn tả lỗi còn tồn tại; “third” là số thứ tự."
+    },
+    {
+      "id": "a1-02-10-20",
+      "vi": "Cảm ơn, tôi sẽ ghi nhớ cách viết đúng.",
+      "en": "Thanks, I'll remember the correct spelling.",
+      "explanation": "“I'll” là “I will”; “correct spelling” chỉ cách viết đã được sửa."
+    }
+  ]
+}

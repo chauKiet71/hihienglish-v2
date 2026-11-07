@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-02",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 2,
+  "title": "Hỏi giá phòng",
+  "sentences": [
+    {
+      "id": "a2-08-02-01",
+      "vi": "Một đêm ở phòng đôi giá bao nhiêu?",
+      "en": "How much is a double room per night?",
+      "explanation": "“How much” hỏi giá; “per night” là mỗi đêm."
+    },
+    {
+      "id": "a2-08-02-02",
+      "vi": "Phòng đôi giá sáu trăm nghìn đồng một đêm.",
+      "en": "A double room costs six hundred thousand dong per night.",
+      "explanation": "“Costs” nêu giá; “per night” chỉ đơn vị tính."
+    },
+    {
+      "id": "a2-08-02-03",
+      "vi": "Giá đó đã bao gồm bữa sáng chưa?",
+      "en": "Does that price include breakfast?",
+      "explanation": "Sau “does” dùng “include”; “breakfast” là bữa sáng."
+    },
+    {
+      "id": "a2-08-02-04",
+      "vi": "Có, bữa sáng đã nằm trong giá phòng.",
+      "en": "Yes, breakfast is included in the room price.",
+      "explanation": "“Is included” nghĩa là đã bao gồm."
+    },
+    {
+      "id": "a2-08-02-05",
+      "vi": "Phòng hai giường đơn có giá như vậy không?",
+      "en": "Does a twin room cost the same?",
+      "explanation": "“Twin room” là phòng hai giường đơn; “the same” là bằng nhau."
+    },
+    {
+      "id": "a2-08-02-06",
+      "vi": "Phòng hai giường đơn rẻ hơn năm mươi nghìn đồng.",
+      "en": "A twin room is fifty thousand dong cheaper.",
+      "explanation": "“Cheaper” so sánh giá thấp hơn."
+    },
+    {
+      "id": "a2-08-02-07",
+      "vi": "Vậy giá phòng hai giường đơn là năm trăm năm mươi nghìn đồng.",
+      "en": "So a twin room costs five hundred and fifty thousand dong.",
+      "explanation": "“So” nêu phép tính; 600 nghìn trừ 50 nghìn."
+    },
+    {
+      "id": "a2-08-02-08",
+      "vi": "Tôi định ở hai đêm.",
+      "en": "I plan to stay for two nights.",
+      "explanation": "“Plan to” nói dự định; “for two nights” là hai đêm."
+    },
+    {
+      "id": "a2-08-02-09",
+      "vi": "Hai đêm phòng đôi sẽ là một triệu hai trăm nghìn đồng.",
+      "en": "Two nights in a double room will cost one million two hundred thousand dong.",
+      "explanation": "“Will cost” dự tính tổng giá cho hai đêm."
+    },
+    {
+      "id": "a2-08-02-10",
+      "vi": "Tôi có phải trả thêm thuế không?",
+      "en": "Do I have to pay extra tax?",
+      "explanation": "“Have to” hỏi nghĩa vụ; “extra tax” là thuế thêm."
+    },
+    {
+      "id": "a2-08-02-11",
+      "vi": "Giá trên đã gồm tất cả các khoản phí.",
+      "en": "The price shown includes all fees.",
+      "explanation": "“Includes” đi với “price” số ít; “all fees” là mọi khoản phí."
+    },
+    {
+      "id": "a2-08-02-12",
+      "vi": "Tôi muốn biết giá phòng cho ba người.",
+      "en": "I'd like to know the price of a room for three.",
+      "explanation": "“I'd like to know” là muốn biết lịch sự."
+    },
+    {
+      "id": "a2-08-02-13",
+      "vi": "Phòng ba người là tám trăm nghìn đồng một đêm.",
+      "en": "A room for three costs eight hundred thousand dong per night.",
+      "explanation": "“Room for three” là phòng ba người; “per night” là mỗi đêm."
+    },
+    {
+      "id": "a2-08-02-14",
+      "vi": "Có giảm giá nếu ở ba đêm không?",
+      "en": "Is there a discount for a three-night stay?",
+      "explanation": "“Three-night stay” là kỳ ở ba đêm; “discount” là giảm giá."
+    },
+    {
+      "id": "a2-08-02-15",
+      "vi": "Hãy xem mức giá cuối cùng trước khi đặt.",
+      "en": "Please check the final price before booking.",
+      "explanation": "“Final price” là giá cuối; “before booking” là trước khi đặt."
+    },
+    {
+      "id": "a2-08-02-16",
+      "vi": "Tôi có thể thanh toán khi nhận phòng không?",
+      "en": "Can I pay when I check in?",
+      "explanation": "“Check in” là nhận phòng; “when” chỉ thời điểm."
+    },
+    {
+      "id": "a2-08-02-17",
+      "vi": "Có, bạn có thể trả tại quầy lễ tân.",
+      "en": "Yes, you can pay at the front desk.",
+      "explanation": "“Front desk” là quầy lễ tân; “at” chỉ nơi."
+    },
+    {
+      "id": "a2-08-02-18",
+      "vi": "Khách sạn chấp nhận tiền mặt hay thẻ?",
+      "en": "Does the hotel accept cash or cards?",
+      "explanation": "“Accept” là chấp nhận; “or” nêu hai cách trả."
+    },
+    {
+      "id": "a2-08-02-19",
+      "vi": "Chúng tôi chấp nhận cả hai.",
+      "en": "We accept both.",
+      "explanation": "“Both” nghĩa là cả hai cách thanh toán."
+    },
+    {
+      "id": "a2-08-02-20",
+      "vi": "Cảm ơn, tôi sẽ chọn phòng phù hợp ngân sách.",
+      "en": "Thanks, I'll choose a room that fits my budget.",
+      "explanation": "“Fits my budget” là phù hợp ngân sách."
+    }
+  ]
+}

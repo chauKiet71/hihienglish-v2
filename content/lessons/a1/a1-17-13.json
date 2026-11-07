@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-13",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nhận biết biển chỉ dẫn và Hỏi nhà vệ sinh ở đâu",
+  "sentences": [
+    {
+      "id": "a1-17-13-01",
+      "vi": "Bạn thấy biển nào ở phía trước?",
+      "en": "Which sign do you see ahead?",
+      "explanation": "“Which sign” hỏi chọn biển; “ahead” là phía trước."
+    },
+    {
+      "id": "a1-17-13-02",
+      "vi": "Tôi thấy biển “Thư viện”.",
+      "en": "I see a “Library” sign.",
+      "explanation": "“A ... sign” chỉ một biển; “Library” là thư viện."
+    },
+    {
+      "id": "a1-17-13-03",
+      "vi": "Mũi tên chỉ hướng nào?",
+      "en": "Which way does the arrow point?",
+      "explanation": "“Which way” hỏi hướng; “point” là chỉ."
+    },
+    {
+      "id": "a1-17-13-04",
+      "vi": "Mũi tên chỉ sang trái.",
+      "en": "The arrow points left.",
+      "explanation": "“Points” đi với chủ ngữ số ít; “left” là trái."
+    },
+    {
+      "id": "a1-17-13-05",
+      "vi": "Vậy hãy rẽ trái ở góc phố.",
+      "en": "Then turn left at the corner.",
+      "explanation": "“Then” nối bước tiếp theo; “at the corner” chỉ nơi rẽ."
+    },
+    {
+      "id": "a1-17-13-06",
+      "vi": "Tôi cũng thấy biển “Nhà vệ sinh”.",
+      "en": "I also see a “Restroom” sign.",
+      "explanation": "“Also” bổ sung điều nhìn thấy; “Restroom” là nhà vệ sinh."
+    },
+    {
+      "id": "a1-17-13-07",
+      "vi": "Nhà vệ sinh ở đâu?",
+      "en": "Where is the restroom?",
+      "explanation": "“Where” hỏi vị trí của nhà vệ sinh."
+    },
+    {
+      "id": "a1-17-13-08",
+      "vi": "Biển chỉ nó ở bên phải.",
+      "en": "The sign says it's on the right.",
+      "explanation": "“Says” diễn tả thông tin biển chỉ; “on the right” là bên phải."
+    },
+    {
+      "id": "a1-17-13-09",
+      "vi": "Nó ở trước hay sau thang máy?",
+      "en": "Is it before or after the elevator?",
+      "explanation": "“Before or after” hỏi thứ tự vị trí dọc đường đi."
+    },
+    {
+      "id": "a1-17-13-10",
+      "vi": "Nó ở sau thang máy.",
+      "en": "It's after the elevator.",
+      "explanation": "“After” chỉ vị trí phía sau mốc thang máy trên đường đi."
+    },
+    {
+      "id": "a1-17-13-11",
+      "vi": "Bạn có thấy biển “Lối vào” không?",
+      "en": "Do you see the “Entrance” sign?",
+      "explanation": "“Do you see” hỏi có nhìn thấy; “Entrance” là lối vào."
+    },
+    {
+      "id": "a1-17-13-12",
+      "vi": "Có, biển ở trên cánh cửa.",
+      "en": "Yes, it's above the door.",
+      "explanation": "“Above” chỉ vị trí cao hơn cánh cửa."
+    },
+    {
+      "id": "a1-17-13-13",
+      "vi": "Chúng ta đi vào bằng cửa đó.",
+      "en": "We go in through that door.",
+      "explanation": "“Through that door” là đi qua cánh cửa đó."
+    },
+    {
+      "id": "a1-17-13-14",
+      "vi": "Biển “Lối ra” ở đâu?",
+      "en": "Where is the “Exit” sign?",
+      "explanation": "“Exit” là lối ra; “where” hỏi vị trí."
+    },
+    {
+      "id": "a1-17-13-15",
+      "vi": "Nó ở cạnh cầu thang.",
+      "en": "It's next to the stairs.",
+      "explanation": "“Next to” chỉ ở cạnh; “stairs” là cầu thang."
+    },
+    {
+      "id": "a1-17-13-16",
+      "vi": "Xin lỗi, nhà vệ sinh ở tầng này không?",
+      "en": "Excuse me, is the restroom on this floor?",
+      "explanation": "“Excuse me” mở lời lịch sự; “on this floor” là ở tầng này."
+    },
+    {
+      "id": "a1-17-13-17",
+      "vi": "Không, nó ở tầng trên.",
+      "en": "No, it's upstairs.",
+      "explanation": "“Upstairs” nghĩa là ở tầng trên."
+    },
+    {
+      "id": "a1-17-13-18",
+      "vi": "Tôi đi cầu thang được không?",
+      "en": "Can I take the stairs?",
+      "explanation": "“Can I” hỏi có thể làm gì; “take the stairs” là đi cầu thang."
+    },
+    {
+      "id": "a1-17-13-19",
+      "vi": "Được, hãy đi theo biển màu xanh.",
+      "en": "Yes, follow the blue sign.",
+      "explanation": "“Follow” là đi theo chỉ dẫn; “blue” chỉ màu biển."
+    },
+    {
+      "id": "a1-17-13-20",
+      "vi": "Cảm ơn, tôi thấy biển rồi.",
+      "en": "Thanks, I can see the sign now.",
+      "explanation": "“Can see” là nhìn thấy; “now” là lúc này."
+    }
+  ]
+}

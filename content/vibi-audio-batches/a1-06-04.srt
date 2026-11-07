@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:01,240
+I have one pen.
+
+2
+00:00:01,434 --> 00:00:02,760
+You have two pencils.
+
+3
+00:00:02,956 --> 00:00:04,840
+There are three notebooks on the desk.
+
+4
+00:00:04,994 --> 00:00:06,680
+There are four books in the bag.
+
+5
+00:00:06,875 --> 00:00:08,520
+I need five sheets of paper.
+
+6
+00:00:08,721 --> 00:00:10,760
+This box has six colored pencils.
+
+7
+00:00:11,042 --> 00:00:12,760
+Our classroom has seven desks.
+
+8
+00:00:12,904 --> 00:00:14,520
+There are eight chairs in the room.
+
+9
+00:00:14,744 --> 00:00:16,600
+I see nine pens on the desk.
+
+10
+00:00:16,779 --> 00:00:18,200
+The teacher has ten books.
+
+11
+00:00:18,397 --> 00:00:19,640
+How many pens do you have?
+
+12
+00:00:19,802 --> 00:00:21,000
+I have three pens.
+
+13
+00:00:21,217 --> 00:00:22,760
+How many notebooks are on the desk?
+
+14
+00:00:22,923 --> 00:00:24,600
+There are two notebooks on the desk.
+
+15
+00:00:24,757 --> 00:00:26,360
+There are no erasers in the box.
+
+16
+00:00:26,524 --> 00:00:27,960
+I have only one eraser.
+
+17
+00:00:28,106 --> 00:00:29,480
+We have two more rulers.
+
+18
+00:00:29,686 --> 00:00:30,520
+Count the chairs.
+
+19
+00:00:30,798 --> 00:00:32,360
+There are twelve chairs in total.
+
+20
+00:00:32,620 --> 00:00:33,960
+Each student has one book.
+

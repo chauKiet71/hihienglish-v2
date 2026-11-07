@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-15",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Giới thiệu một người bạn và Tự giới thiệu trong lớp",
+  "sentences": [
+    {
+      "id": "a1-01-15-01",
+      "vi": "Chào cả lớp, tôi là Vy.",
+      "en": "Hello, class. I'm Vy.",
+      "explanation": "“Hello, class” chào cả nhóm; “I'm” là dạng rút gọn của “I am”."
+    },
+    {
+      "id": "a1-01-15-02",
+      "vi": "Hôm nay tôi muốn giới thiệu bạn tôi.",
+      "en": "Today, I'd like to introduce my friend.",
+      "explanation": "“I'd like to” là cách nói lịch sự; “introduce” nghĩa là giới thiệu."
+    },
+    {
+      "id": "a1-01-15-03",
+      "vi": "Đây là bạn tôi, Nam.",
+      "en": "This is my friend Nam.",
+      "explanation": "“This is” dùng khi giới thiệu người đang có mặt; “my friend” nêu quan hệ."
+    },
+    {
+      "id": "a1-01-15-04",
+      "vi": "Nam là bạn cùng lớp của tôi.",
+      "en": "Nam is my classmate.",
+      "explanation": "Tên riêng “Nam” là chủ ngữ số ít nên dùng “is”; “classmate” là bạn cùng lớp."
+    },
+    {
+      "id": "a1-01-15-05",
+      "vi": "Bạn ấy mười bốn tuổi.",
+      "en": "He is fourteen years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” diễn tả tuổi; “he” đi với “is”."
+    },
+    {
+      "id": "a1-01-15-06",
+      "vi": "Bạn ấy đến từ Huế.",
+      "en": "He is from Hue.",
+      "explanation": "“Is from + địa điểm” cho biết nơi xuất thân của Nam."
+    },
+    {
+      "id": "a1-01-15-07",
+      "vi": "Bạn ấy thích chơi bóng đá.",
+      "en": "He likes playing football.",
+      "explanation": "Chủ ngữ “he” khiến “like” thêm “s”; sau “likes” có thể dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-01-15-08",
+      "vi": "Nam rất thân thiện.",
+      "en": "Nam is very friendly.",
+      "explanation": "“Very” đứng trước tính từ “friendly” để tăng mức độ."
+    },
+    {
+      "id": "a1-01-15-09",
+      "vi": "Nam, hãy chào cả lớp đi.",
+      "en": "Nam, please say hello to the class.",
+      "explanation": "Dấu phẩy sau “Nam” đánh dấu lời gọi; “please” làm yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-01-15-10",
+      "vi": "Chào mọi người, tôi là Nam.",
+      "en": "Hi, everyone. I'm Nam.",
+      "explanation": "“Hi” là lời chào thân mật; “I'm” dùng để tự giới thiệu."
+    },
+    {
+      "id": "a1-01-15-11",
+      "vi": "Tôi rất vui được ở đây.",
+      "en": "I'm happy to be here.",
+      "explanation": "“Happy to + động từ nguyên mẫu” diễn tả niềm vui khi làm điều gì."
+    },
+    {
+      "id": "a1-01-15-12",
+      "vi": "Đây là ngày đầu tiên của tôi ở lớp này.",
+      "en": "This is my first day in this class.",
+      "explanation": "“First” là số thứ tự; “in this class” chỉ lớp học cụ thể."
+    },
+    {
+      "id": "a1-01-15-13",
+      "vi": "Tôi mong được làm quen với các bạn.",
+      "en": "I hope to get to know you.",
+      "explanation": "“Hope to + động từ nguyên mẫu” nêu mong muốn; “get to know” nghĩa là làm quen."
+    },
+    {
+      "id": "a1-01-15-14",
+      "vi": "Tôi có thể ngồi cạnh bạn không?",
+      "en": "Can I sit next to you?",
+      "explanation": "“Can I” xin phép; “next to” nghĩa là bên cạnh."
+    },
+    {
+      "id": "a1-01-15-15",
+      "vi": "Được chứ, chỗ này còn trống.",
+      "en": "Sure, this seat is free.",
+      "explanation": "“This seat” là chủ ngữ số ít nên đi với “is”; “free” nghĩa là còn trống."
+    },
+    {
+      "id": "a1-01-15-16",
+      "vi": "Bạn tên là gì?",
+      "en": "What is your name?",
+      "explanation": "Trong câu hỏi với “be”, “is” đứng trước chủ ngữ “your name”."
+    },
+    {
+      "id": "a1-01-15-17",
+      "vi": "Tôi là Hoa. Rất vui được gặp bạn.",
+      "en": "I'm Hoa. Nice to meet you.",
+      "explanation": "Câu đầu giới thiệu tên; câu sau là lời chào khi gặp lần đầu."
+    },
+    {
+      "id": "a1-01-15-18",
+      "vi": "Tôi cũng rất vui được gặp bạn, Hoa.",
+      "en": "Nice to meet you too, Hoa.",
+      "explanation": "“Too” thể hiện lời đáp; tên người nghe được tách bằng dấu phẩy."
+    },
+    {
+      "id": "a1-01-15-19",
+      "vi": "Chúng ta đều là bạn cùng lớp.",
+      "en": "We are all classmates.",
+      "explanation": "“We” đi với “are”; “all” nhấn mạnh cả nhóm."
+    },
+    {
+      "id": "a1-01-15-20",
+      "vi": "Cảm ơn vì đã chào đón tôi.",
+      "en": "Thank you for welcoming me.",
+      "explanation": "Sau giới từ “for”, động từ “welcome” dùng dạng “-ing”."
+    }
+  ]
+}

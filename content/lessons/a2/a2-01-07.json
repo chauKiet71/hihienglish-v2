@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-07",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 7,
+  "title": "So sánh ngày thường và cuối tuần",
+  "sentences": [
+    {
+      "id": "a2-01-07-01",
+      "vi": "Ngày thường tôi dậy lúc sáu giờ.",
+      "en": "On weekdays, I get up at six.",
+      "explanation": "“On weekdays” là vào ngày trong tuần; “at six” chỉ giờ."
+    },
+    {
+      "id": "a2-01-07-02",
+      "vi": "Cuối tuần tôi dậy muộn hơn một tiếng.",
+      "en": "On weekends, I get up an hour later.",
+      "explanation": "“An hour later” so sánh thời gian dậy muộn hơn một tiếng."
+    },
+    {
+      "id": "a2-01-07-03",
+      "vi": "Tôi phải đến trường vào thứ Hai.",
+      "en": "I have to go to school on Mondays.",
+      "explanation": "“Have to” diễn tả việc phải làm; “on Mondays” chỉ các thứ Hai."
+    },
+    {
+      "id": "a2-01-07-04",
+      "vi": "Vào thứ Bảy, tôi có thể ở nhà.",
+      "en": "On Saturdays, I can stay at home.",
+      "explanation": "“Can” chỉ khả năng hoặc sự cho phép; “on Saturdays” là các thứ Bảy."
+    },
+    {
+      "id": "a2-01-07-05",
+      "vi": "Tôi ăn sáng nhanh vào ngày đi học.",
+      "en": "I have a quick breakfast on school days.",
+      "explanation": "“Quick breakfast” là bữa sáng nhanh; “on” đi với ngày."
+    },
+    {
+      "id": "a2-01-07-06",
+      "vi": "Vào Chủ nhật, gia đình tôi ăn sáng thong thả.",
+      "en": "On Sundays, my family has a relaxed breakfast.",
+      "explanation": "“Relaxed breakfast” diễn tả bữa sáng không vội."
+    },
+    {
+      "id": "a2-01-07-07",
+      "vi": "Ngày thường tôi đi xe buýt đến trường.",
+      "en": "On weekdays, I take the bus to school.",
+      "explanation": "“Take the bus” là đi xe buýt; “to school” chỉ điểm đến."
+    },
+    {
+      "id": "a2-01-07-08",
+      "vi": "Cuối tuần tôi thường đi bộ trong công viên.",
+      "en": "On weekends, I often walk in the park.",
+      "explanation": "“Often” chỉ thường xuyên; “in the park” là trong công viên."
+    },
+    {
+      "id": "a2-01-07-09",
+      "vi": "Tôi bận hơn vào buổi sáng ngày thường.",
+      "en": "I am busier on weekday mornings.",
+      "explanation": "“Busier” là dạng so sánh hơn của “busy”."
+    },
+    {
+      "id": "a2-01-07-10",
+      "vi": "Buổi sáng cuối tuần của tôi yên tĩnh hơn.",
+      "en": "My weekend mornings are quieter.",
+      "explanation": "“Quieter” là yên tĩnh hơn; “are” đi với “mornings” số nhiều."
+    },
+    {
+      "id": "a2-01-07-11",
+      "vi": "Tôi làm bài tập sau giờ học.",
+      "en": "I do my homework after school.",
+      "explanation": "“After school” chỉ thời điểm sau khi tan học."
+    },
+    {
+      "id": "a2-01-07-12",
+      "vi": "Tôi thường chơi bóng với bạn vào thứ Bảy.",
+      "en": "I usually play football with my friends on Saturdays.",
+      "explanation": "“On Saturdays” cho biết hoạt động lặp lại mỗi thứ Bảy."
+    },
+    {
+      "id": "a2-01-07-13",
+      "vi": "Ngày thường tôi ăn trưa ở căng tin.",
+      "en": "I have lunch in the cafeteria on weekdays.",
+      "explanation": "“In the cafeteria” chỉ địa điểm ăn trưa."
+    },
+    {
+      "id": "a2-01-07-14",
+      "vi": "Cuối tuần tôi ăn trưa cùng ông bà.",
+      "en": "On weekends, I have lunch with my grandparents.",
+      "explanation": "“With my grandparents” nói người cùng ăn."
+    },
+    {
+      "id": "a2-01-07-15",
+      "vi": "Tôi ngủ sớm vào tối Chủ nhật.",
+      "en": "I go to bed early on Sunday nights.",
+      "explanation": "“Go to bed early” là đi ngủ sớm; “on” đi với tối cụ thể."
+    },
+    {
+      "id": "a2-01-07-16",
+      "vi": "Tôi thường thức khuya hơn vào tối thứ Bảy.",
+      "en": "I often stay up later on Saturday nights.",
+      "explanation": "“Stay up later” nghĩa là thức khuya hơn."
+    },
+    {
+      "id": "a2-01-07-17",
+      "vi": "Tôi thích sự bận rộn của ngày đi học.",
+      "en": "I like the busy pace of school days.",
+      "explanation": "“Busy pace” diễn tả nhịp sinh hoạt bận rộn."
+    },
+    {
+      "id": "a2-01-07-18",
+      "vi": "Tôi cũng thích thời gian rảnh cuối tuần.",
+      "en": "I also enjoy my free time on weekends.",
+      "explanation": "“Also” nghĩa là cũng; “free time” là thời gian rảnh."
+    },
+    {
+      "id": "a2-01-07-19",
+      "vi": "Hai kiểu ngày đều có điều tôi mong chờ.",
+      "en": "I look forward to something on both kinds of days.",
+      "explanation": "“Look forward to” nghĩa là mong chờ; “both” là cả hai."
+    },
+    {
+      "id": "a2-01-07-20",
+      "vi": "Cuối tuần giúp tôi sẵn sàng cho tuần mới.",
+      "en": "The weekend helps me get ready for the new week.",
+      "explanation": "“Helps me get ready” là giúp tôi chuẩn bị sẵn sàng."
+    }
+  ]
+}

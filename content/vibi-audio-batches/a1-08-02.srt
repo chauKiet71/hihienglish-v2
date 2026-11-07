@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:01,080
+This is my face.
+
+2
+00:00:01,456 --> 00:00:02,680
+My face is round.
+
+3
+00:00:02,926 --> 00:00:04,440
+She has a long face.
+
+4
+00:00:04,690 --> 00:00:06,040
+My eyes are brown.
+
+5
+00:00:06,265 --> 00:00:07,480
+His eyes are blue.
+
+6
+00:00:07,739 --> 00:00:09,080
+My nose is small.
+
+7
+00:00:09,326 --> 00:00:10,600
+Her nose is long.
+
+8
+00:00:10,852 --> 00:00:12,120
+She has pink lips.
+
+9
+00:00:12,377 --> 00:00:13,480
+She is smiling.
+
+10
+00:00:13,706 --> 00:00:15,000
+He has a nice smile.
+
+11
+00:00:15,332 --> 00:00:16,680
+My ears are small.
+
+12
+00:00:16,883 --> 00:00:18,280
+His ears are a little big.
+
+13
+00:00:18,601 --> 00:00:19,960
+Her eyebrows are dark.
+
+14
+00:00:20,161 --> 00:00:21,800
+She has long eyelashes.
+
+15
+00:00:22,025 --> 00:00:23,480
+His forehead is wide.
+
+16
+00:00:23,747 --> 00:00:25,400
+The baby's cheeks are rosy.
+
+17
+00:00:25,677 --> 00:00:27,320
+She has a freckle on her nose.
+
+18
+00:00:27,568 --> 00:00:29,080
+Her hair covers one eye.
+
+19
+00:00:29,317 --> 00:00:30,600
+He wears glasses.
+
+20
+00:00:30,900 --> 00:00:32,840
+She has a very friendly face.
+

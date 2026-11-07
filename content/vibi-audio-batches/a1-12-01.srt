@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:01,240
+I have math today.
+
+2
+00:00:01,492 --> 00:00:02,520
+I like math.
+
+3
+00:00:02,717 --> 00:00:04,520
+My younger sister studies English.
+
+4
+00:00:04,786 --> 00:00:05,960
+English is interesting.
+
+5
+00:00:06,160 --> 00:00:07,640
+We have science on Mondays.
+
+6
+00:00:07,894 --> 00:00:09,960
+I do experiments in science class.
+
+7
+00:00:10,151 --> 00:00:11,080
+Do you like history?
+
+8
+00:00:11,415 --> 00:00:13,400
+I learn about the past in history class.
+
+9
+00:00:13,604 --> 00:00:15,640
+Geography is about places around the world.
+
+10
+00:00:15,907 --> 00:00:17,880
+I look at maps in geography class.
+
+11
+00:00:18,139 --> 00:00:19,080
+We have PE today.
+
+12
+00:00:19,308 --> 00:00:20,600
+I run in PE class.
+
+13
+00:00:20,879 --> 00:00:21,880
+I like art class.
+
+14
+00:00:22,132 --> 00:00:23,800
+We draw pictures in art class.
+
+15
+00:00:23,996 --> 00:00:25,720
+Music is my favorite subject.
+
+16
+00:00:25,937 --> 00:00:27,240
+We sing in music class.
+
+17
+00:00:27,423 --> 00:00:29,560
+I study computer science on Fridays.
+
+18
+00:00:29,841 --> 00:00:32,040
+We use computers in computer science class.
+
+19
+00:00:32,229 --> 00:00:33,720
+What subjects do you have tomorrow?
+
+20
+00:00:34,138 --> 00:00:37,160
+Tomorrow I have math, English, and music.
+

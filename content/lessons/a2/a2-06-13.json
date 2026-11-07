@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-13",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Hỏi thời gian đi bộ và Chỉ đường trên bản đồ",
+  "sentences": [
+    {
+      "id": "a2-06-13-01",
+      "vi": "Bạn có bản đồ khu này không?",
+      "en": "Do you have a map of this area?",
+      "explanation": "“A map of” là bản đồ của; “this area” là khu vực này."
+    },
+    {
+      "id": "a2-06-13-02",
+      "vi": "Có, tôi đang mở bản đồ trên điện thoại.",
+      "en": "Yes, I have a map open on my phone.",
+      "explanation": "“Have ... open” là đang mở sẵn; “on my phone” là trên điện thoại."
+    },
+    {
+      "id": "a2-06-13-03",
+      "vi": "Chúng ta đang đứng ở đâu?",
+      "en": "Where are we standing now?",
+      "explanation": "“Where” hỏi vị trí hiện tại; “now” là bây giờ."
+    },
+    {
+      "id": "a2-06-13-04",
+      "vi": "Chúng ta ở chấm xanh gần nhà ga.",
+      "en": "We're at the blue dot near the station.",
+      "explanation": "“At the blue dot” chỉ mốc vị trí trên bản đồ."
+    },
+    {
+      "id": "a2-06-13-05",
+      "vi": "Tôi muốn đi bộ đến chợ.",
+      "en": "I'd like to walk to the market.",
+      "explanation": "“I'd like to” nêu mong muốn; “walk to” là đi bộ đến."
+    },
+    {
+      "id": "a2-06-13-06",
+      "vi": "Trên bản đồ chợ được đánh dấu ở đâu?",
+      "en": "Where is the market marked on the map?",
+      "explanation": "“Is ... marked” nghĩa là được đánh dấu; “where” hỏi vị trí."
+    },
+    {
+      "id": "a2-06-13-07",
+      "vi": "Nó ở cạnh biểu tượng cây cầu.",
+      "en": "It's next to the bridge symbol.",
+      "explanation": "“Next to” là bên cạnh; “symbol” là biểu tượng."
+    },
+    {
+      "id": "a2-06-13-08",
+      "vi": "Đi bộ đến đó mất bao lâu?",
+      "en": "How long does it take to walk there?",
+      "explanation": "“How long does it take” hỏi thời gian cần."
+    },
+    {
+      "id": "a2-06-13-09",
+      "vi": "Ứng dụng báo khoảng mười tám phút.",
+      "en": "The app says about eighteen minutes.",
+      "explanation": "“Says” chỉ thông tin ứng dụng hiển thị; “about” là khoảng."
+    },
+    {
+      "id": "a2-06-13-10",
+      "vi": "Có con đường nào ngắn hơn không?",
+      "en": "Is there a shorter route?",
+      "explanation": "“Shorter” so sánh độ dài của tuyến đường."
+    },
+    {
+      "id": "a2-06-13-11",
+      "vi": "Lối qua công viên ngắn hơn hai phút.",
+      "en": "The path through the park is two minutes shorter.",
+      "explanation": "“Two minutes shorter” nghĩa là ngắn hơn hai phút đi bộ."
+    },
+    {
+      "id": "a2-06-13-12",
+      "vi": "Công viên nằm ở đâu trên bản đồ?",
+      "en": "Where is the park on the map?",
+      "explanation": "“Where” hỏi vị trí; “on the map” là trên bản đồ."
+    },
+    {
+      "id": "a2-06-13-13",
+      "vi": "Nó là vùng màu xanh ở giữa.",
+      "en": "It's the green area in the middle.",
+      "explanation": "“In the middle” là ở giữa; “green area” là vùng xanh."
+    },
+    {
+      "id": "a2-06-13-14",
+      "vi": "Hãy đi theo đường chấm màu vàng.",
+      "en": "Follow the yellow dotted line.",
+      "explanation": "“Dotted line” là đường chấm; “follow” là đi theo."
+    },
+    {
+      "id": "a2-06-13-15",
+      "vi": "Chúng ta sẽ ra khỏi công viên ở cổng nào?",
+      "en": "Which gate will we leave the park through?",
+      "explanation": "“Which gate” hỏi cổng nào; “through” chỉ đi qua."
+    },
+    {
+      "id": "a2-06-13-16",
+      "vi": "Hãy ra ở cổng gần hồ.",
+      "en": "Leave through the gate near the lake.",
+      "explanation": "“Through” là qua; “near” chỉ gần hồ."
+    },
+    {
+      "id": "a2-06-13-17",
+      "vi": "Từ đó đến chợ còn mấy phút?",
+      "en": "How many more minutes is it to the market from there?",
+      "explanation": "“How many more minutes” hỏi số phút còn lại."
+    },
+    {
+      "id": "a2-06-13-18",
+      "vi": "Chỉ khoảng năm phút đi bộ.",
+      "en": "It's only about five minutes on foot.",
+      "explanation": "“On foot” là đi bộ; “only about” là chỉ khoảng."
+    },
+    {
+      "id": "a2-06-13-19",
+      "vi": "Tôi sẽ lưu tuyến đường để không bị lạc.",
+      "en": "I'll save the route so I don't get lost.",
+      "explanation": "“So” nêu mục đích; “get lost” là bị lạc."
+    },
+    {
+      "id": "a2-06-13-20",
+      "vi": "Tốt, chúng ta có thể bắt đầu đi rồi.",
+      "en": "Good, we can start walking now.",
+      "explanation": "“Start walking” là bắt đầu đi bộ; “now” là lúc này."
+    }
+  ]
+}

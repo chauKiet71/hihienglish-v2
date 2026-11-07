@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-07",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 7,
+  "title": "Chọn đồ vật theo mô tả",
+  "sentences": [
+    {
+      "id": "a1-07-07-01",
+      "vi": "Hãy chọn quả bóng màu đỏ.",
+      "en": "Choose the red ball.",
+      "explanation": "“Red” đứng trước danh từ “ball”; câu mệnh lệnh bắt đầu bằng “Choose”."
+    },
+    {
+      "id": "a1-07-07-02",
+      "vi": "Quả bóng đỏ ở bên trái.",
+      "en": "The red ball is on the left.",
+      "explanation": "“On the left” chỉ vị trí bên trái của quả bóng."
+    },
+    {
+      "id": "a1-07-07-03",
+      "vi": "Hãy tìm chiếc hộp màu xanh.",
+      "en": "Find the blue box.",
+      "explanation": "“Blue” bổ nghĩa cho “box”; “find” là động từ mệnh lệnh."
+    },
+    {
+      "id": "a1-07-07-04",
+      "vi": "Chiếc hộp xanh ở dưới bàn.",
+      "en": "The blue box is under the table.",
+      "explanation": "“Under” chỉ vị trí phía dưới bàn."
+    },
+    {
+      "id": "a1-07-07-05",
+      "vi": "Tôi muốn chiếc cốc cao màu vàng.",
+      "en": "I want the tall yellow cup.",
+      "explanation": "“Tall” và “yellow” đều đứng trước danh từ “cup” để mô tả."
+    },
+    {
+      "id": "a1-07-07-06",
+      "vi": "Chiếc cốc thấp màu vàng ở đâu?",
+      "en": "Where is the short yellow cup?",
+      "explanation": "“Where” hỏi vị trí; “short yellow cup” mô tả chiếc cốc cần tìm."
+    },
+    {
+      "id": "a1-07-07-07",
+      "vi": "Hãy chọn hình tròn màu tím.",
+      "en": "Choose the purple circle.",
+      "explanation": "“Purple” đứng trước “circle”; “choose” yêu cầu chọn."
+    },
+    {
+      "id": "a1-07-07-08",
+      "vi": "Hình tròn màu tím ở giữa.",
+      "en": "The purple circle is in the middle.",
+      "explanation": "“In the middle” chỉ vị trí ở giữa."
+    },
+    {
+      "id": "a1-07-07-09",
+      "vi": "Đừng chọn hình vuông màu tím.",
+      "en": "Don't choose the purple square.",
+      "explanation": "“Don't + động từ nguyên mẫu” là mệnh lệnh phủ định."
+    },
+    {
+      "id": "a1-07-07-10",
+      "vi": "Hãy lấy cây bút dài màu xanh lá.",
+      "en": "Take the long green pen.",
+      "explanation": "Hai tính từ “long” và “green” đứng trước “pen”."
+    },
+    {
+      "id": "a1-07-07-11",
+      "vi": "Cây bút ngắn màu xanh lá là của tôi.",
+      "en": "The short green pen is mine.",
+      "explanation": "“Mine” là đại từ sở hữu, đứng một mình sau “is”."
+    },
+    {
+      "id": "a1-07-07-12",
+      "vi": "Hãy chỉ vào chiếc túi tròn màu hồng.",
+      "en": "Point to the round pink bag.",
+      "explanation": "“Point to” là chỉ vào; tính từ hình dạng và màu đứng trước “bag”."
+    },
+    {
+      "id": "a1-07-07-13",
+      "vi": "Chiếc túi hình vuông màu đen ở đây.",
+      "en": "The square black bag is here.",
+      "explanation": "“Square” chỉ hình dạng, “black” chỉ màu; cả hai đứng trước “bag”."
+    },
+    {
+      "id": "a1-07-07-14",
+      "vi": "Vật nào vừa nhỏ vừa màu trắng?",
+      "en": "Which object is small and white?",
+      "explanation": "“And” nối hai tính từ mô tả cùng một vật."
+    },
+    {
+      "id": "a1-07-07-15",
+      "vi": "Cục tẩy nhỏ màu trắng ở trên bàn.",
+      "en": "The small white eraser is on the desk.",
+      "explanation": "“Small” và “white” đứng trước “eraser”; “on” chỉ vị trí."
+    },
+    {
+      "id": "a1-07-07-16",
+      "vi": "Hãy chọn quyển sách có bìa màu cam.",
+      "en": "Choose the book with the orange cover.",
+      "explanation": "“With” nêu đặc điểm nhận diện của quyển sách."
+    },
+    {
+      "id": "a1-07-07-17",
+      "vi": "Quyển sách đó ở cạnh cửa sổ.",
+      "en": "That book is next to the window.",
+      "explanation": "“Next to” nghĩa là ngay bên cạnh."
+    },
+    {
+      "id": "a1-07-07-18",
+      "vi": "Chiếc áo nào có màu xanh nhạt?",
+      "en": "Which shirt is light blue?",
+      "explanation": "“Which shirt” hỏi chọn một chiếc; “light blue” chỉ sắc độ."
+    },
+    {
+      "id": "a1-07-07-19",
+      "vi": "Tôi chọn chiếc áo xanh nhạt.",
+      "en": "I choose the light blue shirt.",
+      "explanation": "“Light blue” đứng trước “shirt” để xác định chiếc áo."
+    },
+    {
+      "id": "a1-07-07-20",
+      "vi": "Bạn đã chọn đúng đồ vật.",
+      "en": "You chose the correct object.",
+      "explanation": "“Chose” là quá khứ của “choose”; “correct” đứng trước “object”."
+    }
+  ]
+}

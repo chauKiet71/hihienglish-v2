@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-09",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 9,
+  "title": "Sắp xếp hoạt động theo giờ",
+  "sentences": [
+    {
+      "id": "a1-14-09-01",
+      "vi": "Hãy nhìn lịch hoạt động của tôi.",
+      "en": "Look at my daily schedule.",
+      "explanation": "“Daily schedule” là lịch sinh hoạt hằng ngày; “look at” là xem."
+    },
+    {
+      "id": "a1-14-09-02",
+      "vi": "Tôi thức dậy lúc sáu giờ.",
+      "en": "I wake up at six.",
+      "explanation": "“At six” chỉ giờ cụ thể; “wake up” là thức dậy."
+    },
+    {
+      "id": "a1-14-09-03",
+      "vi": "Tôi đánh răng lúc sáu giờ mười.",
+      "en": "I brush my teeth at six ten.",
+      "explanation": "“At six ten” chỉ sáu giờ mười phút."
+    },
+    {
+      "id": "a1-14-09-04",
+      "vi": "Tôi ăn sáng lúc sáu giờ rưỡi.",
+      "en": "I have breakfast at six thirty.",
+      "explanation": "“Have breakfast” là ăn sáng; “six thirty” là sáu rưỡi."
+    },
+    {
+      "id": "a1-14-09-05",
+      "vi": "Việc nào xảy ra trước bữa sáng?",
+      "en": "What happens before breakfast?",
+      "explanation": "“Before breakfast” hỏi việc xảy ra trước bữa sáng."
+    },
+    {
+      "id": "a1-14-09-06",
+      "vi": "Tôi đánh răng trước bữa sáng.",
+      "en": "I brush my teeth before breakfast.",
+      "explanation": "“Before” chỉ thứ tự thời gian."
+    },
+    {
+      "id": "a1-14-09-07",
+      "vi": "Tôi rời nhà lúc bảy giờ.",
+      "en": "I leave home at seven.",
+      "explanation": "“Leave home” là rời nhà; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-08",
+      "vi": "Tôi đến trường lúc bảy giờ mười lăm.",
+      "en": "I get to school at seven fifteen.",
+      "explanation": "“Get to school” là đến trường; “seven fifteen” là bảy giờ mười lăm."
+    },
+    {
+      "id": "a1-14-09-09",
+      "vi": "Tôi ăn trưa lúc mười hai giờ.",
+      "en": "I have lunch at twelve.",
+      "explanation": "“Have lunch” là ăn trưa; “at twelve” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-10",
+      "vi": "Tôi về nhà lúc ba giờ.",
+      "en": "I get home at three.",
+      "explanation": "“Get home” là về đến nhà, không cần “to” trước “home”."
+    },
+    {
+      "id": "a1-14-09-11",
+      "vi": "Tôi làm bài tập lúc bốn giờ.",
+      "en": "I do my homework at four.",
+      "explanation": "“Do homework” là làm bài tập; “at four” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-12",
+      "vi": "Việc nào xảy ra sau khi về nhà?",
+      "en": "What happens after I get home?",
+      "explanation": "“After” hỏi việc xảy ra sau khi về đến nhà."
+    },
+    {
+      "id": "a1-14-09-13",
+      "vi": "Tôi làm bài tập sau khi về nhà.",
+      "en": "I do my homework after I get home.",
+      "explanation": "“After” nối hai việc theo trình tự."
+    },
+    {
+      "id": "a1-14-09-14",
+      "vi": "Tôi chơi bóng lúc năm giờ.",
+      "en": "I play ball at five.",
+      "explanation": "“At five” chỉ năm giờ; “play ball” là chơi bóng."
+    },
+    {
+      "id": "a1-14-09-15",
+      "vi": "Tôi ăn tối lúc sáu giờ.",
+      "en": "I have dinner at six.",
+      "explanation": "“Have dinner” là ăn tối; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-16",
+      "vi": "Tôi tắm lúc bảy giờ.",
+      "en": "I take a shower at seven.",
+      "explanation": "“Take a shower” là tắm; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-17",
+      "vi": "Tôi đọc sách lúc tám giờ.",
+      "en": "I read a book at eight.",
+      "explanation": "“At eight” chỉ tám giờ; “a book” là một cuốn sách."
+    },
+    {
+      "id": "a1-14-09-18",
+      "vi": "Tôi đi ngủ lúc chín giờ.",
+      "en": "I go to bed at nine.",
+      "explanation": "“Go to bed” là đi ngủ; “at nine” chỉ giờ."
+    },
+    {
+      "id": "a1-14-09-19",
+      "vi": "Hãy sắp xếp các việc từ sáng đến tối.",
+      "en": "Put the activities in order from morning to night.",
+      "explanation": "“In order” là theo thứ tự; “from ... to ...” chỉ khoảng thời gian."
+    },
+    {
+      "id": "a1-14-09-20",
+      "vi": "Đi ngủ là việc cuối cùng trong lịch.",
+      "en": "Going to bed is the last activity on the schedule.",
+      "explanation": "“Going to bed” là danh động từ làm chủ ngữ; “last” là cuối cùng."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-13",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Hỏi đồ vật ở đâu và Nói người đang ở đâu",
+  "sentences": [
+    {
+      "id": "a1-19-13-01",
+      "vi": "Chìa khóa của bạn ở đâu?",
+      "en": "Where are your keys?",
+      "explanation": "“Keys” số nhiều nên câu hỏi dùng “are”."
+    },
+    {
+      "id": "a1-19-13-02",
+      "vi": "Chúng ở trên bàn bếp.",
+      "en": "They're on the kitchen table.",
+      "explanation": "“They're” thay cho chìa khóa; “on” chỉ trên mặt bàn."
+    },
+    {
+      "id": "a1-19-13-03",
+      "vi": "Bạn có thấy chiếc cặp của tôi không?",
+      "en": "Can you see my schoolbag?",
+      "explanation": "“Can you see” hỏi người nghe có thấy vật không."
+    },
+    {
+      "id": "a1-19-13-04",
+      "vi": "Nó ở dưới ghế.",
+      "en": "It's under the chair.",
+      "explanation": "“Under” là phía dưới; “it” thay cho cặp."
+    },
+    {
+      "id": "a1-19-13-05",
+      "vi": "Quyển sách của Lan ở đâu?",
+      "en": "Where is Lan's book?",
+      "explanation": "“Lan's” chỉ sở hữu; “where” hỏi vị trí."
+    },
+    {
+      "id": "a1-19-13-06",
+      "vi": "Nó ở trong ngăn kéo.",
+      "en": "It's in the drawer.",
+      "explanation": "“In the drawer” chỉ bên trong ngăn kéo."
+    },
+    {
+      "id": "a1-19-13-07",
+      "vi": "Mẹ bạn đang ở đâu?",
+      "en": "Where is your mother?",
+      "explanation": "“Where” hỏi vị trí của một người."
+    },
+    {
+      "id": "a1-19-13-08",
+      "vi": "Mẹ tôi đang ở trong bếp.",
+      "en": "My mother is in the kitchen.",
+      "explanation": "“In the kitchen” chỉ bên trong bếp."
+    },
+    {
+      "id": "a1-19-13-09",
+      "vi": "Bố bạn có ở nhà không?",
+      "en": "Is your father at home?",
+      "explanation": "Đảo “is” để hỏi; “at home” là ở nhà."
+    },
+    {
+      "id": "a1-19-13-10",
+      "vi": "Không, bố tôi đang ở chỗ làm.",
+      "en": "No, he's at work.",
+      "explanation": "“At work” nghĩa là ở nơi làm việc; “he's” thay cho bố."
+    },
+    {
+      "id": "a1-19-13-11",
+      "vi": "Em trai bạn đang ở đâu?",
+      "en": "Where is your younger brother?",
+      "explanation": "“Where” hỏi nơi hiện tại của em trai."
+    },
+    {
+      "id": "a1-19-13-12",
+      "vi": "Em ấy đang chơi ngoài sân.",
+      "en": "He's playing outside in the yard.",
+      "explanation": "“Is playing” chỉ hành động đang diễn ra; “outside” là ngoài nhà."
+    },
+    {
+      "id": "a1-19-13-13",
+      "vi": "Con mèo của bạn ở đâu?",
+      "en": "Where is your cat?",
+      "explanation": "“Where” hỏi vị trí của con mèo."
+    },
+    {
+      "id": "a1-19-13-14",
+      "vi": "Nó đang ngủ dưới giường.",
+      "en": "It's sleeping under the bed.",
+      "explanation": "“Is sleeping” chỉ lúc này; “under” là dưới."
+    },
+    {
+      "id": "a1-19-13-15",
+      "vi": "Bạn thân của bạn đang ở thư viện à?",
+      "en": "Is your best friend at the library?",
+      "explanation": "Đảo “is” để hỏi vị trí; “at” chỉ địa điểm."
+    },
+    {
+      "id": "a1-19-13-16",
+      "vi": "Đúng, bạn ấy đang đọc sách ở đó.",
+      "en": "Yes, my friend is reading there.",
+      "explanation": "“Is reading” chỉ hành động hiện tại; “there” thay cho thư viện."
+    },
+    {
+      "id": "a1-19-13-17",
+      "vi": "Còn bạn đang ở đâu?",
+      "en": "And where are you?",
+      "explanation": "“Where are you” hỏi vị trí của người đối thoại."
+    },
+    {
+      "id": "a1-19-13-18",
+      "vi": "Tôi đang ở phòng khách.",
+      "en": "I'm in the living room.",
+      "explanation": "“I'm” là “I am”; “in” chỉ bên trong phòng."
+    },
+    {
+      "id": "a1-19-13-19",
+      "vi": "Điện thoại của bạn ở cạnh bạn không?",
+      "en": "Is your phone next to you?",
+      "explanation": "“Next to you” hỏi vật có ở sát bên người nghe không."
+    },
+    {
+      "id": "a1-19-13-20",
+      "vi": "Có, nó ở ngay bên tay phải tôi.",
+      "en": "Yes, it's next to my right hand.",
+      "explanation": "“Next to” nghĩa là ở cạnh; “right hand” là tay phải."
+    }
+  ]
+}

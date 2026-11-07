@@ -1,0 +1,80 @@
+1
+00:00:00,057 --> 00:00:02,920
+Use the buildings as landmarks when giving directions.
+
+2
+00:00:03,105 --> 00:00:04,760
+The pharmacy is next to the bank.
+
+3
+00:00:05,009 --> 00:00:07,000
+The cinema is opposite the supermarket.
+
+4
+00:00:07,236 --> 00:00:10,040
+The post office is between the café and the bookshop.
+
+5
+00:00:10,283 --> 00:00:12,280
+You'll see a small bridge before the park.
+
+6
+00:00:12,468 --> 00:00:14,360
+Turn left just after the bridge.
+
+7
+00:00:14,546 --> 00:00:15,960
+The school has a blue gate.
+
+8
+00:00:16,202 --> 00:00:18,360
+That gate is easy to spot from far away.
+
+9
+00:00:18,567 --> 00:00:20,600
+Go past the bus stop and keep going straight.
+
+10
+00:00:20,780 --> 00:00:23,000
+The library is the second building on the right.
+
+11
+00:00:23,425 --> 00:00:25,800
+If you see the hospital, you've gone too far.
+
+12
+00:00:26,041 --> 00:00:28,360
+Go back to the intersection with traffic lights.
+
+13
+00:00:28,539 --> 00:00:30,360
+There's a small bakery on the corner.
+
+14
+00:00:30,598 --> 00:00:32,040
+Turn right at the bakery.
+
+15
+00:00:32,400 --> 00:00:35,160
+The path to the museum is behind the row of trees.
+
+16
+00:00:35,437 --> 00:00:37,240
+You can see a statue at the entrance.
+
+17
+00:00:37,674 --> 00:00:39,880
+The walking path starts beside the statue.
+
+18
+00:00:40,250 --> 00:00:41,640
+Follow the yellow signs.
+
+19
+00:00:41,898 --> 00:00:44,360
+The last sign points toward the train station.
+
+20
+00:00:44,815 --> 00:00:47,480
+When you see the station, you're almost there.
+

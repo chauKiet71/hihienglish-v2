@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-02",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 2,
+  "title": "Đếm từ 21 đến 100",
+  "sentences": [
+    {
+      "id": "a1-03-02-01",
+      "vi": "Tôi có hai mươi mốt quyển sách.",
+      "en": "I have twenty-one books.",
+      "explanation": "Số từ 21 đến 99 không tròn chục dùng dấu gạch nối như “twenty-one”."
+    },
+    {
+      "id": "a1-03-02-02",
+      "vi": "Cô ấy hai mươi hai tuổi.",
+      "en": "She is twenty-two years old.",
+      "explanation": "Tuổi dùng “be”; “twenty-two” là số ghép có dấu gạch nối."
+    },
+    {
+      "id": "a1-03-02-03",
+      "vi": "Chúng tôi cần hai mươi lăm chiếc ghế.",
+      "en": "We need twenty-five chairs.",
+      "explanation": "Sau số lớn hơn một, “chair” dùng dạng số nhiều “chairs”."
+    },
+    {
+      "id": "a1-03-02-04",
+      "vi": "Có ba mươi người ở đây.",
+      "en": "There are thirty people here.",
+      "explanation": "“There are” đi với “people” số nhiều; “thirty” là ba mươi."
+    },
+    {
+      "id": "a1-03-02-05",
+      "vi": "Tôi có ba mươi mốt tấm thiệp.",
+      "en": "I have thirty-one cards.",
+      "explanation": "“Thirty-one” nối chục và đơn vị bằng dấu gạch nối."
+    },
+    {
+      "id": "a1-03-02-06",
+      "vi": "Anh ấy bốn mươi tuổi.",
+      "en": "He is forty years old.",
+      "explanation": "“Forty” là cách viết đúng của số 40, không phải “fourty”."
+    },
+    {
+      "id": "a1-03-02-07",
+      "vi": "Cửa hàng có bốn mươi hai chiếc áo.",
+      "en": "The shop has forty-two shirts.",
+      "explanation": "“The shop” số ít nên dùng “has”; “shirts” số nhiều."
+    },
+    {
+      "id": "a1-03-02-08",
+      "vi": "Chuyến đi dài năm mươi phút.",
+      "en": "The trip takes fifty minutes.",
+      "explanation": "“Takes” dùng với chủ ngữ số ít “the trip” để nói thời lượng."
+    },
+    {
+      "id": "a1-03-02-09",
+      "vi": "Tôi đếm được năm mươi sáu chiếc lá.",
+      "en": "I count fifty-six leaves.",
+      "explanation": "“Fifty-six” có dấu gạch nối; “leaves” là số nhiều của “leaf”."
+    },
+    {
+      "id": "a1-03-02-10",
+      "vi": "Ông tôi sáu mươi tuổi.",
+      "en": "My grandfather is sixty years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” nói tuổi của một người."
+    },
+    {
+      "id": "a1-03-02-11",
+      "vi": "Tôi có sáu mươi ba tấm ảnh.",
+      "en": "I have sixty-three photos.",
+      "explanation": "“Sixty-three” là số ghép; “photos” ở dạng số nhiều."
+    },
+    {
+      "id": "a1-03-02-12",
+      "vi": "Có bảy mươi trang trong cuốn sách.",
+      "en": "There are seventy pages in the book.",
+      "explanation": "“There are” giới thiệu số nhiều “pages”."
+    },
+    {
+      "id": "a1-03-02-13",
+      "vi": "Lớp học bắt đầu sau bảy mươi lăm phút nữa.",
+      "en": "The class starts in seventy-five minutes.",
+      "explanation": "“In + khoảng thời gian” diễn tả sau bao lâu; “starts” đi với “the class”."
+    },
+    {
+      "id": "a1-03-02-14",
+      "vi": "Tôi thấy tám mươi chiếc xe.",
+      "en": "I see eighty cars.",
+      "explanation": "“Eighty” là tám mươi; danh từ “cars” số nhiều."
+    },
+    {
+      "id": "a1-03-02-15",
+      "vi": "Bài kiểm tra có tám mươi tám câu hỏi.",
+      "en": "The test has eighty-eight questions.",
+      "explanation": "“Has” đi với chủ ngữ số ít “the test”; “eighty-eight” có dấu gạch nối."
+    },
+    {
+      "id": "a1-03-02-16",
+      "vi": "Có chín mươi ngày trong kế hoạch.",
+      "en": "There are ninety days in the plan.",
+      "explanation": "“Ninety” là chín mươi; “days” số nhiều."
+    },
+    {
+      "id": "a1-03-02-17",
+      "vi": "Tôi đếm được chín mươi chín viên bi.",
+      "en": "I count ninety-nine marbles.",
+      "explanation": "“Ninety-nine” nối hai phần bằng dấu gạch nối; “marbles” số nhiều."
+    },
+    {
+      "id": "a1-03-02-18",
+      "vi": "Một trăm học sinh tham gia.",
+      "en": "One hundred students take part.",
+      "explanation": "“One hundred” không thêm “s” vào “hundred” khi có số đứng trước."
+    },
+    {
+      "id": "a1-03-02-19",
+      "vi": "Con số này là một trăm.",
+      "en": "This number is one hundred.",
+      "explanation": "“This number” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-03-02-20",
+      "vi": "Hãy đếm từ hai mươi đến một trăm.",
+      "en": "Count from twenty to one hundred.",
+      "explanation": "“From ... to ...” nêu điểm bắt đầu và kết thúc của dãy số."
+    }
+  ]
+}

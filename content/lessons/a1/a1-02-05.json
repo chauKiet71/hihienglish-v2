@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-05",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 5,
+  "title": "Hỏi cách viết một từ",
+  "sentences": [
+    {
+      "id": "a1-02-05-01",
+      "vi": "Từ này viết thế nào?",
+      "en": "How do you spell this word?",
+      "explanation": "“How” hỏi cách làm; “do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-02-05-02",
+      "vi": "Bạn đánh vần từ đó được không?",
+      "en": "Can you spell that word?",
+      "explanation": "Sau động từ khuyết thiếu “can”, dùng động từ nguyên mẫu “spell”."
+    },
+    {
+      "id": "a1-02-05-03",
+      "vi": "Bạn có thể đánh vần lại không?",
+      "en": "Could you spell it again?",
+      "explanation": "“Could you” là lời nhờ lịch sự; “again” nghĩa là thêm một lần."
+    },
+    {
+      "id": "a1-02-05-04",
+      "vi": "Chữ đầu tiên là gì?",
+      "en": "What is the first letter?",
+      "explanation": "“First” là số thứ tự đứng trước danh từ “letter”."
+    },
+    {
+      "id": "a1-02-05-05",
+      "vi": "Chữ tiếp theo là gì?",
+      "en": "What is the next letter?",
+      "explanation": "“Next” chỉ chữ đứng ngay sau trong thứ tự đánh vần."
+    },
+    {
+      "id": "a1-02-05-06",
+      "vi": "Chữ cuối cùng là gì?",
+      "en": "What is the last letter?",
+      "explanation": "“The last letter” là chữ cuối xác định nên có “the”."
+    },
+    {
+      "id": "a1-02-05-07",
+      "vi": "Có bao nhiêu chữ cái?",
+      "en": "How many letters are there?",
+      "explanation": "“How many” hỏi số lượng danh từ đếm được số nhiều “letters”."
+    },
+    {
+      "id": "a1-02-05-08",
+      "vi": "Từ này có năm chữ cái không?",
+      "en": "Does this word have five letters?",
+      "explanation": "Chủ ngữ “this word” số ít nên câu hỏi hiện tại đơn dùng “does”; sau “does” dùng “have”."
+    },
+    {
+      "id": "a1-02-05-09",
+      "vi": "Đây có phải chữ B không?",
+      "en": "Is this the letter B?",
+      "explanation": "Câu hỏi với “to be” đảo “is” lên trước “this”."
+    },
+    {
+      "id": "a1-02-05-10",
+      "vi": "Đây là chữ P hay chữ B?",
+      "en": "Is this P or B?",
+      "explanation": "“Or” đưa ra hai lựa chọn trong cùng một câu hỏi."
+    },
+    {
+      "id": "a1-02-05-11",
+      "vi": "Bạn có thể viết từ đó ra không?",
+      "en": "Can you write that word down?",
+      "explanation": "“Write down” nghĩa là ghi ra; sau “can” dùng “write”."
+    },
+    {
+      "id": "a1-02-05-12",
+      "vi": "Xin hãy viết chậm thôi.",
+      "en": "Please write slowly.",
+      "explanation": "“Slowly” là trạng từ bổ nghĩa cho động từ “write”; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-02-05-13",
+      "vi": "Tôi chưa nghe rõ chữ thứ hai.",
+      "en": "I didn't catch the second letter.",
+      "explanation": "“Didn't catch” diễn tả không nghe rõ; sau “didn't” dùng động từ nguyên mẫu “catch”."
+    },
+    {
+      "id": "a1-02-05-14",
+      "vi": "Bạn nói chữ M phải không?",
+      "en": "Did you say M?",
+      "explanation": "Câu hỏi quá khứ dùng “did”; sau “did” động từ giữ dạng nguyên mẫu “say”."
+    },
+    {
+      "id": "a1-02-05-15",
+      "vi": "Không, tôi nói chữ N.",
+      "en": "No, I said N.",
+      "explanation": "“Said” là quá khứ của “say”; “No” bác bỏ chữ đã nghe nhầm."
+    },
+    {
+      "id": "a1-02-05-16",
+      "vi": "Bạn có thể nói lại chữ cuối không?",
+      "en": "Can you say the last letter again?",
+      "explanation": "“Again” yêu cầu lặp lại; “the last letter” chỉ chữ cuối đã được nhắc đến."
+    },
+    {
+      "id": "a1-02-05-17",
+      "vi": "Tôi viết đúng chưa?",
+      "en": "Did I spell it correctly?",
+      "explanation": "“Did” tạo câu hỏi về hành động vừa làm; “correctly” bổ nghĩa cho “spell”."
+    },
+    {
+      "id": "a1-02-05-18",
+      "vi": "Vâng, bạn viết đúng rồi.",
+      "en": "Yes, you spelled it correctly.",
+      "explanation": "“Spelled” là quá khứ của “spell”; “correctly” cho biết cách đánh vần đúng."
+    },
+    {
+      "id": "a1-02-05-19",
+      "vi": "Không, thiếu một chữ A.",
+      "en": "No, an A is missing.",
+      "explanation": "“Is missing” diễn tả chữ A còn thiếu; dùng “an” trước âm nguyên âm khi đọc tên chữ A."
+    },
+    {
+      "id": "a1-02-05-20",
+      "vi": "Cảm ơn vì đã đánh vần giúp tôi.",
+      "en": "Thank you for spelling it for me.",
+      "explanation": "Sau giới từ “for”, động từ “spell” dùng dạng “-ing”."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-07",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 7,
+  "title": "Giới thiệu ông bà",
+  "sentences": [
+    {
+      "id": "a1-04-07-01",
+      "vi": "Đây là ông của tôi.",
+      "en": "This is my grandfather.",
+      "explanation": "“This is” dùng để giới thiệu người ở gần; “grandfather” là ông."
+    },
+    {
+      "id": "a1-04-07-02",
+      "vi": "Tên ông tôi là Bình.",
+      "en": "My grandfather's name is Binh.",
+      "explanation": "Dấu sở hữu “'s” sau “grandfather” chỉ tên của ông."
+    },
+    {
+      "id": "a1-04-07-03",
+      "vi": "Ông tôi bảy mươi tuổi.",
+      "en": "My grandfather is seventy years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” dùng để nói tuổi."
+    },
+    {
+      "id": "a1-04-07-04",
+      "vi": "Ông tôi sống ở Huế.",
+      "en": "My grandfather lives in Hue.",
+      "explanation": "“Lives” đi với chủ ngữ số ít; “in” dùng trước tên thành phố."
+    },
+    {
+      "id": "a1-04-07-05",
+      "vi": "Ông tôi thích đọc báo.",
+      "en": "My grandfather likes reading newspapers.",
+      "explanation": "Sau “likes” có thể dùng động từ dạng “-ing” để nói sở thích."
+    },
+    {
+      "id": "a1-04-07-06",
+      "vi": "Đây là bà của tôi.",
+      "en": "This is my grandmother.",
+      "explanation": "“Grandmother” nghĩa là bà; “this is” giới thiệu người đang có mặt."
+    },
+    {
+      "id": "a1-04-07-07",
+      "vi": "Tên bà tôi là Lan.",
+      "en": "My grandmother's name is Lan.",
+      "explanation": "“Grandmother's name” là sở hữu cách; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-07-08",
+      "vi": "Bà tôi sáu mươi tám tuổi.",
+      "en": "My grandmother is sixty-eight years old.",
+      "explanation": "Số ghép “sixty-eight” dùng dấu gạch nối."
+    },
+    {
+      "id": "a1-04-07-09",
+      "vi": "Bà tôi sống cùng ông.",
+      "en": "My grandmother lives with my grandfather.",
+      "explanation": "“Live with” nghĩa là sống cùng; chủ ngữ số ít làm “live” thêm “s”."
+    },
+    {
+      "id": "a1-04-07-10",
+      "vi": "Bà tôi thích nấu ăn.",
+      "en": "My grandmother likes cooking.",
+      "explanation": "“Cooking” sau “likes” chỉ hoạt động yêu thích."
+    },
+    {
+      "id": "a1-04-07-11",
+      "vi": "Đây là ông bà tôi.",
+      "en": "These are my grandparents.",
+      "explanation": "“Grandparents” số nhiều nên dùng “these are” khi giới thiệu hai người."
+    },
+    {
+      "id": "a1-04-07-12",
+      "vi": "Ông bà tôi rất tốt bụng.",
+      "en": "My grandparents are very kind.",
+      "explanation": "“Grandparents” số nhiều đi với “are”; “very” tăng mức độ của “kind”."
+    },
+    {
+      "id": "a1-04-07-13",
+      "vi": "Ông bà tôi có một khu vườn.",
+      "en": "My grandparents have a garden.",
+      "explanation": "Chủ ngữ số nhiều “grandparents” dùng “have”, không dùng “has”."
+    },
+    {
+      "id": "a1-04-07-14",
+      "vi": "Tôi thăm ông bà vào Chủ nhật.",
+      "en": "I visit my grandparents on Sunday.",
+      "explanation": "“On” dùng trước ngày trong tuần; “visit” là đến thăm."
+    },
+    {
+      "id": "a1-04-07-15",
+      "vi": "Ông kể chuyện cho tôi.",
+      "en": "My grandfather tells me stories.",
+      "explanation": "“Tells” đi với chủ ngữ số ít; “me” là người được nghe kể."
+    },
+    {
+      "id": "a1-04-07-16",
+      "vi": "Bà làm bánh cho chúng tôi.",
+      "en": "My grandmother makes cakes for us.",
+      "explanation": "“Makes” đi với chủ ngữ số ít; “for us” nêu người nhận."
+    },
+    {
+      "id": "a1-04-07-17",
+      "vi": "Tôi gọi điện cho ông bà mỗi tuần.",
+      "en": "I call my grandparents every week.",
+      "explanation": "“Every week” chỉ thói quen lặp lại; hiện tại đơn dùng “call”."
+    },
+    {
+      "id": "a1-04-07-18",
+      "vi": "Ông bà hỏi tôi về trường học.",
+      "en": "My grandparents ask me about school.",
+      "explanation": "“Ask ... about ...” nghĩa là hỏi ai đó về một chủ đề."
+    },
+    {
+      "id": "a1-04-07-19",
+      "vi": "Tôi yêu ông bà mình.",
+      "en": "I love my grandparents.",
+      "explanation": "“Grandparents” là tân ngữ sau động từ “love”."
+    },
+    {
+      "id": "a1-04-07-20",
+      "vi": "Tôi muốn gặp ông bà sớm.",
+      "en": "I want to see my grandparents soon.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “soon” là sớm."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-12",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Đi học hoặc đi làm và Nói việc buổi sáng",
+  "sentences": [
+    {
+      "id": "a1-14-12-01",
+      "vi": "Hãy đọc đoạn văn về buổi sáng của Bình.",
+      "en": "Read the passage about Binh's morning.",
+      "explanation": "“About” nêu chủ đề; “Binh's” chỉ buổi sáng của Bình."
+    },
+    {
+      "id": "a1-14-12-02",
+      "vi": "Bình thức dậy lúc sáu giờ.",
+      "en": "Binh wakes up at six.",
+      "explanation": "“Wakes up” đi với chủ ngữ số ít; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-14-12-03",
+      "vi": "Bình ăn sáng lúc mấy giờ?",
+      "en": "What time does Binh have breakfast?",
+      "explanation": "Sau “does”, động từ chính giữ dạng “have”."
+    },
+    {
+      "id": "a1-14-12-04",
+      "vi": "Bình ăn sáng lúc sáu rưỡi.",
+      "en": "Binh has breakfast at six thirty.",
+      "explanation": "“Has breakfast” là ăn sáng; “six thirty” là sáu rưỡi."
+    },
+    {
+      "id": "a1-14-12-05",
+      "vi": "Hãy chọn món Bình ăn sáng.",
+      "en": "Choose what Binh eats for breakfast.",
+      "explanation": "“What Binh eats” là món Bình ăn; “for breakfast” chỉ bữa sáng."
+    },
+    {
+      "id": "a1-14-12-06",
+      "vi": "Bình ăn bánh mì và trứng.",
+      "en": "Binh has bread and eggs.",
+      "explanation": "“And” nối hai món; “has” là ăn trong ngữ cảnh bữa sáng."
+    },
+    {
+      "id": "a1-14-12-07",
+      "vi": "Bình đến trường bằng cách nào?",
+      "en": "How does Binh get to school?",
+      "explanation": "“How” hỏi cách đi; sau “does” dùng “get”."
+    },
+    {
+      "id": "a1-14-12-08",
+      "vi": "Bình đi bộ đến trường.",
+      "en": "Binh walks to school.",
+      "explanation": "“Walks” đi với chủ ngữ số ít; “to school” chỉ đích đến."
+    },
+    {
+      "id": "a1-14-12-09",
+      "vi": "Hãy đọc thẻ thông tin của mẹ Bình.",
+      "en": "Read Binh's mother's information card.",
+      "explanation": "Hai dấu sở hữu cho biết thẻ của mẹ Bình."
+    },
+    {
+      "id": "a1-14-12-10",
+      "vi": "Mẹ Bình đi làm bằng xe buýt.",
+      "en": "Binh's mother goes to work by bus.",
+      "explanation": "“By bus” chỉ phương tiện; “goes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-14-12-11",
+      "vi": "Mẹ Bình rời nhà lúc mấy giờ?",
+      "en": "What time does Binh's mother leave home?",
+      "explanation": "“What time” hỏi giờ rời nhà; sau “does” dùng “leave”."
+    },
+    {
+      "id": "a1-14-12-12",
+      "vi": "Bà ấy rời nhà lúc bảy giờ.",
+      "en": "She leaves home at seven.",
+      "explanation": "“Leaves” đi với “she”; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a1-14-12-13",
+      "vi": "Ai rời nhà trước?",
+      "en": "Who leaves home first?",
+      "explanation": "“Who” hỏi người; “first” là trước tiên."
+    },
+    {
+      "id": "a1-14-12-14",
+      "vi": "Bình rời nhà trước mẹ.",
+      "en": "Binh leaves home before his mother.",
+      "explanation": "“Before” dùng để so thứ tự thời gian."
+    },
+    {
+      "id": "a1-14-12-15",
+      "vi": "Hãy tìm việc Bình làm sau khi thức dậy.",
+      "en": "Find what Binh does after he wakes up.",
+      "explanation": "“After” chỉ việc xảy ra sau khi thức dậy."
+    },
+    {
+      "id": "a1-14-12-16",
+      "vi": "Bình rửa mặt rồi đánh răng.",
+      "en": "Binh washes his face and then brushes his teeth.",
+      "explanation": "“And then” nối hai việc theo thứ tự."
+    },
+    {
+      "id": "a1-14-12-17",
+      "vi": "Hãy chọn giờ mẹ Bình đến chỗ làm.",
+      "en": "Choose the time Binh's mother gets to work.",
+      "explanation": "“Gets to work” là đến nơi làm việc."
+    },
+    {
+      "id": "a1-14-12-18",
+      "vi": "Bà ấy đến chỗ làm lúc bảy giờ rưỡi.",
+      "en": "She gets to work at seven thirty.",
+      "explanation": "“At seven thirty” chỉ giờ đến nơi làm việc."
+    },
+    {
+      "id": "a1-14-12-19",
+      "vi": "Hai người có cùng đi xe buýt không?",
+      "en": "Do they both take the bus?",
+      "explanation": "“Both” hỏi cả hai người; “take the bus” là đi xe buýt."
+    },
+    {
+      "id": "a1-14-12-20",
+      "vi": "Không, Bình đi bộ còn mẹ đi xe buýt.",
+      "en": "No, Binh walks, and his mother takes the bus.",
+      "explanation": "“And” nối hai cách đi khác nhau; “takes” đi với “mother”."
+    }
+  ]
+}

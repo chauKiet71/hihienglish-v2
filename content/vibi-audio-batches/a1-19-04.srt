@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,880
+The cup is to the left of the plate.
+
+2
+00:00:02,188 --> 00:00:04,040
+The spoon is to the right of the plate.
+
+3
+00:00:04,233 --> 00:00:05,480
+You sit to my left.
+
+4
+00:00:05,698 --> 00:00:07,080
+Lan sits to my right.
+
+5
+00:00:07,236 --> 00:00:09,240
+The window is to the left of the door.
+
+6
+00:00:09,521 --> 00:00:11,320
+The mirror is to the right of the door.
+
+7
+00:00:11,526 --> 00:00:13,960
+The bookstore is on the left side of the street.
+
+8
+00:00:14,235 --> 00:00:16,440
+The bakery is on the right side of the street.
+
+9
+00:00:16,723 --> 00:00:18,200
+Turn left at the intersection.
+
+10
+00:00:18,416 --> 00:00:19,800
+Then turn right at the bank.
+
+11
+00:00:20,064 --> 00:00:21,400
+The park is on your right.
+
+12
+00:00:21,506 --> 00:00:23,160
+The library is on your left.
+
+13
+00:00:23,478 --> 00:00:25,160
+My left hand holds a book.
+
+14
+00:00:25,466 --> 00:00:27,240
+My right hand holds a pen.
+
+15
+00:00:27,619 --> 00:00:30,200
+In the picture, the cat is on the left.
+
+16
+00:00:30,583 --> 00:00:32,360
+The dog is to the right of the cat.
+
+17
+00:00:32,736 --> 00:00:35,000
+The desk is in the left corner of the room.
+
+18
+00:00:35,315 --> 00:00:37,720
+The bookshelf is in the right corner of the room.
+
+19
+00:00:38,078 --> 00:00:39,960
+Put the lamp to the left of the computer.
+
+20
+00:00:40,224 --> 00:00:42,200
+Put the notebook to the right of the computer.
+

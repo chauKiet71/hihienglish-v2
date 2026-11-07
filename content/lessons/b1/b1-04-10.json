@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-10",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 10,
+  "title": "Viết kế hoạch tự học",
+  "sentences": [
+    {"id":"b1-04-10-01","vi":"Tôi viết kế hoạch tự học tiếng Anh cho ba tháng tới.","en":"I am writing an English self-study plan for the next three months.","explanation":"‘Am writing’ diễn tả việc đang thực hiện; ‘for the next three months’ nêu thời hạn kế hoạch."},
+    {"id":"b1-04-10-02","vi":"Mục tiêu chính của tôi là nói tự tin hơn trong các cuộc họp.","en":"My main goal is to speak more confidently in meetings.","explanation":"‘My main goal is to’ dẫn mục tiêu; ‘more confidently’ so sánh mức tự tin khi nói."},
+    {"id":"b1-04-10-03","vi":"Tôi cũng muốn hiểu những câu hỏi đơn giản mà đồng nghiệp đặt ra.","en":"I also want to understand simple questions from my colleagues.","explanation":"‘Also’ thêm mục tiêu thứ hai; ‘questions from my colleagues’ là câu hỏi do đồng nghiệp đưa ra."},
+    {"id":"b1-04-10-04","vi":"Tôi có thể dành ba mươi phút mỗi ngày từ thứ Hai đến thứ Sáu.","en":"I can spend thirty minutes a day studying from Monday to Friday.","explanation":"Sau ‘spend time’ dùng động từ thêm ‘-ing’; ‘from Monday to Friday’ nêu khoảng ngày."},
+    {"id":"b1-04-10-05","vi":"Vào thứ Hai, tôi sẽ học các cụm từ dùng để nêu ý kiến.","en":"On Mondays, I will learn phrases for giving opinions.","explanation":"‘On Mondays’ chỉ lịch lặp hằng tuần; ‘for giving opinions’ nêu công dụng của cụm từ."},
+    {"id":"b1-04-10-06","vi":"Vào thứ Ba, tôi sẽ nghe một cuộc họp ngắn và ghi ý chính.","en":"On Tuesdays, I will listen to a short meeting and note the main points.","explanation":"Hai động từ ‘listen’ và ‘note’ song song sau ‘will’; ‘main points’ là các ý chính."},
+    {"id":"b1-04-10-07","vi":"Thứ Tư là ngày tôi luyện trả lời câu hỏi với một bạn học.","en":"Wednesdays are for practising how to answer questions with a classmate.","explanation":"‘Wednesdays are for’ nêu mục đích của ngày lặp hằng tuần; sau ‘for’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-10-08","vi":"Vào thứ Năm, tôi sẽ đọc một bài viết ngắn về công việc.","en":"On Thursdays, I will read a short article about work.","explanation":"‘On Thursdays’ dùng số nhiều để chỉ lịch hằng tuần; ‘about work’ nêu chủ đề."},
+    {"id":"b1-04-10-09","vi":"Tôi sẽ chọn ba cụm từ hữu ích từ bài viết đó.","en":"I will choose three useful phrases from that article.","explanation":"‘From that article’ chỉ nguồn của cụm từ; ‘will’ nêu bước dự định."},
+    {"id":"b1-04-10-10","vi":"Thứ Sáu, tôi sẽ ôn lại và tự ghi âm một câu trả lời ngắn.","en":"On Fridays, I will review the week's work and record a short answer.","explanation":"‘On Fridays’ chỉ việc lặp lại; ‘record a short answer’ là ghi âm một câu trả lời."},
+    {"id":"b1-04-10-11","vi":"Cuối tuần, tôi chỉ dành thêm thời gian học nếu mình còn sức.","en":"At the weekend, I will study more only if I have enough energy.","explanation":"‘Only if’ đặt điều kiện cần; ‘have enough energy’ diễn tả còn sức để học."},
+    {"id":"b1-04-10-12","vi":"Tôi sẽ lưu mọi bài ghi âm trong cùng một thư mục.","en":"I will keep all my recordings in the same folder.","explanation":"‘Keep ... in’ diễn tả lưu ở một nơi; ‘the same folder’ giúp đối chiếu về sau."},
+    {"id":"b1-04-10-13","vi":"Mỗi hai tuần, tôi sẽ nghe lại một bản cũ để xem mình tiến bộ ra sao.","en":"Every two weeks, I will listen to an old recording to see how I have improved.","explanation":"‘Every two weeks’ chỉ chu kỳ; ‘how I have improved’ nói tiến bộ đến hiện tại."},
+    {"id":"b1-04-10-14","vi":"Tôi sẽ ghi lại câu hỏi nào khiến mình mất nhiều thời gian trả lời.","en":"I will note which questions take me a long time to answer.","explanation":"‘Which questions’ dẫn câu hỏi gián tiếp; ‘take me a long time’ nêu độ khó khi trả lời."},
+    {"id":"b1-04-10-15","vi":"Nếu bỏ lỡ một ngày, tôi sẽ tiếp tục vào hôm sau thay vì học dồn.","en":"If I miss a day, I will continue the next day instead of trying to catch up all at once.","explanation":"Câu điều kiện loại một nêu phương án khi lỡ lịch; ‘instead of’ đi với động từ thêm ‘-ing’."},
+    {"id":"b1-04-10-16","vi":"Tôi sẽ không chọn nhiều tài liệu đến mức không dùng hết.","en":"I will not choose so many materials that I cannot use them all.","explanation":"‘So many ... that’ diễn tả lượng quá nhiều dẫn đến kết quả không dùng hết."},
+    {"id":"b1-04-10-17","vi":"Sau tháng đầu tiên, tôi sẽ hỏi bạn học xem lời nói của mình có dễ hiểu hơn không.","en":"After the first month, I will ask a classmate whether my speech is easier to understand.","explanation":"‘After the first month’ đặt mốc đánh giá; ‘whether’ dẫn câu hỏi gián tiếp."},
+    {"id":"b1-04-10-18","vi":"Nếu một hoạt động không giúp ích, tôi sẽ thay nó bằng cách luyện khác.","en":"If an activity is not helpful, I will replace it with a different exercise.","explanation":"‘Replace ... with’ diễn tả thay thế; ‘if’ nêu điều kiện cần điều chỉnh."},
+    {"id":"b1-04-10-19","vi":"Cuối ba tháng, tôi muốn trình bày ý kiến ngắn mà không cần đọc giấy.","en":"By the end of three months, I want to express a brief opinion without reading from notes.","explanation":"‘By the end of’ đặt hạn hoàn thành; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-10-20","vi":"Kế hoạch này đủ cụ thể để tôi biết ngày nào cần làm việc gì.","en":"This plan is specific enough for me to know what to do each day.","explanation":"‘Specific enough for me to’ diễn tả mức độ đủ rõ; ‘what to do’ là việc cần làm."}
+  ]
+}

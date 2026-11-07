@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,080
+It's sunny today.
+
+2
+00:00:01,349 --> 00:00:02,520
+The sun is shining.
+
+3
+00:00:02,720 --> 00:00:04,360
+I wear a hat when it's sunny.
+
+4
+00:00:04,637 --> 00:00:05,800
+It rained yesterday.
+
+5
+00:00:06,095 --> 00:00:07,160
+It's raining now.
+
+6
+00:00:07,346 --> 00:00:08,360
+Do you have an umbrella?
+
+7
+00:00:08,680 --> 00:00:10,280
+I need a raincoat for school.
+
+8
+00:00:10,425 --> 00:00:11,880
+It isn't raining this morning.
+
+9
+00:00:12,072 --> 00:00:13,640
+It may rain this afternoon.
+
+10
+00:00:13,857 --> 00:00:15,320
+Look at the dark clouds.
+
+11
+00:00:15,468 --> 00:00:17,480
+It's cloudy, but it isn't raining yet.
+
+12
+00:00:17,649 --> 00:00:20,200
+Do you prefer sunny days or rainy days?
+
+13
+00:00:20,463 --> 00:00:21,800
+I prefer sunny days.
+
+14
+00:00:22,063 --> 00:00:23,880
+My younger brother likes watching the rain.
+
+15
+00:00:24,067 --> 00:00:26,360
+We stay indoors when it rains heavily.
+
+16
+00:00:26,590 --> 00:00:28,680
+After the rain, it's sunny again.
+
+17
+00:00:28,873 --> 00:00:30,840
+The road is wet because it rained.
+
+18
+00:00:31,052 --> 00:00:33,000
+Check the weather before going outside.
+
+19
+00:00:33,264 --> 00:00:34,440
+Will it be sunny tomorrow?
+
+20
+00:00:34,713 --> 00:00:36,200
+I hope it will be sunny tomorrow.
+

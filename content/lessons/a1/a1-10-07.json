@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-07",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 7,
+  "title": "Gọi món đơn giản",
+  "sentences": [
+    {
+      "id": "a1-10-07-01",
+      "vi": "Cho tôi xem thực đơn được không?",
+      "en": "Can I see the menu, please?",
+      "explanation": "“Can I” dùng để yêu cầu lịch sự; “menu” là thực đơn."
+    },
+    {
+      "id": "a1-10-07-02",
+      "vi": "Tất nhiên, đây là thực đơn.",
+      "en": "Of course. Here's the menu.",
+      "explanation": "“Here's” dùng khi đưa vật cho người khác."
+    },
+    {
+      "id": "a1-10-07-03",
+      "vi": "Tôi muốn gọi một bát súp.",
+      "en": "I'd like to order a bowl of soup.",
+      "explanation": "“I'd like to order” là cách gọi món lịch sự."
+    },
+    {
+      "id": "a1-10-07-04",
+      "vi": "Bạn muốn súp gà hay súp rau?",
+      "en": "Would you like chicken or vegetable soup?",
+      "explanation": "“Or” đưa ra hai lựa chọn; “would you like” lịch sự."
+    },
+    {
+      "id": "a1-10-07-05",
+      "vi": "Tôi chọn súp rau.",
+      "en": "I'll have the vegetable soup.",
+      "explanation": "“I'll have” thường dùng khi quyết định gọi món."
+    },
+    {
+      "id": "a1-10-07-06",
+      "vi": "Bạn muốn món chính gì?",
+      "en": "What would you like for your main course?",
+      "explanation": "“Main course” là món chính; “what” hỏi lựa chọn."
+    },
+    {
+      "id": "a1-10-07-07",
+      "vi": "Tôi muốn cơm với cá.",
+      "en": "I'd like rice with fish.",
+      "explanation": "“With” nối cơm với món ăn kèm là cá."
+    },
+    {
+      "id": "a1-10-07-08",
+      "vi": "Tôi có thể gọi thêm rau không?",
+      "en": "Can I order some vegetables too?",
+      "explanation": "“Some” dùng với lượng rau không xác định; “too” là thêm nữa."
+    },
+    {
+      "id": "a1-10-07-09",
+      "vi": "Được, bạn muốn uống gì?",
+      "en": "Sure. What would you like to drink?",
+      "explanation": "“Would you like to drink” hỏi chọn đồ uống lịch sự."
+    },
+    {
+      "id": "a1-10-07-10",
+      "vi": "Cho tôi một cốc nước, xin vui lòng.",
+      "en": "A glass of water, please.",
+      "explanation": "“A glass of” đếm một cốc; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-10-07-11",
+      "vi": "Tôi muốn nước không có đá.",
+      "en": "I'd like water without ice.",
+      "explanation": "“Without” nghĩa là không có; “ice” là đá uống."
+    },
+    {
+      "id": "a1-10-07-12",
+      "vi": "Bạn còn muốn gọi gì nữa không?",
+      "en": "Would you like anything else?",
+      "explanation": "“Anything else” là món gì thêm nữa trong câu hỏi."
+    },
+    {
+      "id": "a1-10-07-13",
+      "vi": "Vâng, cho tôi một đĩa trái cây.",
+      "en": "Yes, I'd like a plate of fruit.",
+      "explanation": "“A plate of” chỉ một đĩa; “fruit” nói chung về trái cây."
+    },
+    {
+      "id": "a1-10-07-14",
+      "vi": "Tôi không muốn món tráng miệng.",
+      "en": "I don't want dessert.",
+      "explanation": "“Don't want” diễn tả không muốn; “dessert” là món tráng miệng."
+    },
+    {
+      "id": "a1-10-07-15",
+      "vi": "Đơn gọi món của bạn gồm một bát súp và cơm với cá.",
+      "en": "Your order is a bowl of soup and rice with fish.",
+      "explanation": "“Your order” là phần món đã gọi; “and” nối các món."
+    },
+    {
+      "id": "a1-10-07-16",
+      "vi": "Đúng rồi, cảm ơn bạn.",
+      "en": "That's right, thank you.",
+      "explanation": "“That's right” xác nhận thông tin vừa được nhắc."
+    },
+    {
+      "id": "a1-10-07-17",
+      "vi": "Món ăn của bạn sẽ có ngay.",
+      "en": "Your food will be ready soon.",
+      "explanation": "“Will be ready soon” báo thức ăn sẽ sớm sẵn sàng."
+    },
+    {
+      "id": "a1-10-07-18",
+      "vi": "Món súp này ngon quá.",
+      "en": "This soup is delicious.",
+      "explanation": "“This” chỉ bát súp đang ăn; “delicious” là ngon."
+    },
+    {
+      "id": "a1-10-07-19",
+      "vi": "Cho tôi xin hóa đơn được không?",
+      "en": "Could I have the bill, please?",
+      "explanation": "“Could I have” là lời yêu cầu lịch sự; “bill” là hóa đơn."
+    },
+    {
+      "id": "a1-10-07-20",
+      "vi": "Cảm ơn, tôi sẽ trả bằng tiền mặt.",
+      "en": "Thank you. I'll pay in cash.",
+      "explanation": "“Pay in cash” là thanh toán bằng tiền mặt."
+    }
+  ]
+}

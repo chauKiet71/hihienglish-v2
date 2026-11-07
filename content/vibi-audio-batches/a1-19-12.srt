@@ -1,0 +1,76 @@
+1
+00:00:00,095 --> 00:00:01,880
+Read the passage about the classroom.
+
+2
+00:00:02,194 --> 00:00:03,720
+Lan sits in front of Binh.
+
+3
+00:00:03,964 --> 00:00:05,240
+Where does Binh sit?
+
+4
+00:00:05,552 --> 00:00:07,160
+Binh sits behind Lan.
+
+5
+00:00:07,574 --> 00:00:09,160
+Minh sits to Lan's left.
+
+6
+00:00:09,393 --> 00:00:11,000
+Hoa sits to Lan's right.
+
+7
+00:00:11,275 --> 00:00:13,160
+Choose the student to Lan's left.
+
+8
+00:00:13,493 --> 00:00:14,040
+It's Minh.
+
+9
+00:00:14,435 --> 00:00:16,280
+Read the sentence about the living room.
+
+10
+00:00:16,582 --> 00:00:22,200
+The sentence says, “The sofa is in front of the television.” Is the television behind the sofa?
+
+11
+00:00:22,645 --> 00:00:25,320
+Yes, the television is behind the sofa.
+
+12
+00:00:25,510 --> 00:00:27,480
+The lamp is to the left of the sofa.
+
+13
+00:00:27,941 --> 00:00:30,040
+The bookshelf is to the right of the sofa.
+
+14
+00:00:30,488 --> 00:00:32,680
+Choose the picture with the lamp on the left.
+
+15
+00:00:33,015 --> 00:00:34,920
+Read the passage about the schoolyard.
+
+16
+00:00:35,206 --> 00:00:36,920
+The gate is in front of the playground.
+
+17
+00:00:37,214 --> 00:00:39,320
+The library is behind the playground.
+
+18
+00:00:39,607 --> 00:00:41,720
+The stairs are to the right of the library.
+
+19
+00:00:42,115 --> 00:00:44,680
+Write down what is to the right of the library.
+

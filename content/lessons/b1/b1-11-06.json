@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-06",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 6,
+  "title": "Phản hồi lịch sự",
+  "sentences": [
+    {"id":"b1-11-06-01","vi":"Một đồng nghiệp nhờ tôi xem bản nháp bài trình bày của cô ấy.","en":"A coworker asked me to review the draft of her presentation.","explanation":"‘Asked me to review’ là nhờ xem và góp ý; ‘draft’ là bản nháp."},
+    {"id":"b1-11-06-02","vi":"Tôi hỏi cô ấy muốn góp ý về nội dung hay cách trình bày trước.","en":"I asked whether she wanted feedback on the content or the layout first.","explanation":"‘Asked whether’ dẫn câu hỏi lựa chọn; ‘feedback on’ là góp ý về."},
+    {"id":"b1-11-06-03","vi":"Cô ấy muốn tôi tập trung vào việc người nghe có dễ hiểu không.","en":"She wanted me to focus on whether the audience could follow the message.","explanation":"‘Focus on whether’ nêu điều cần xem; ‘audience’ là người nghe bài trình bày."},
+    {"id":"b1-11-06-04","vi":"Tôi xem toàn bộ bản nháp trước khi bình luận từng trang.","en":"I looked through the whole draft before commenting on individual slides.","explanation":"‘Looked through’ là xem qua toàn bộ; ‘before commenting’ nêu thứ tự góp ý."},
+    {"id":"b1-11-06-05","vi":"Tôi bắt đầu bằng điểm mạnh: phần mở đầu nêu mục tiêu rất rõ.","en":"I began with a strength: the introduction stated the goal very clearly.","explanation":"‘Began with a strength’ là mở đầu bằng điểm tốt; ‘stated the goal’ nghĩa là nêu mục tiêu."},
+    {"id":"b1-11-06-06","vi":"Tôi nói: 'Mình hiểu ngay bài này muốn giải quyết vấn đề gì.'","en":"I said, 'I understood right away what problem this presentation aims to solve.'","explanation":"‘Right away’ là ngay lập tức; ‘aims to solve’ nêu mục đích của bài trình bày."},
+    {"id":"b1-11-06-07","vi":"Sau đó, tôi chỉ ra một chỗ có thể khiến người nghe bối rối.","en":"Then I pointed out one part that might confuse the audience.","explanation":"‘Pointed out’ là chỉ ra; ‘might confuse’ nói khả năng gây khó hiểu."},
+    {"id":"b1-11-06-08","vi":"Trang thứ ba dùng một từ viết tắt mà chưa giải thích nghĩa.","en":"The third slide used an abbreviation without explaining what it meant.","explanation":"‘Abbreviation’ là từ viết tắt; ‘without explaining’ nêu điều còn thiếu."},
+    {"id":"b1-11-06-09","vi":"Tôi góp ý: 'Có lẽ bạn nên viết đầy đủ từ viết tắt này ở lần xuất hiện đầu tiên.'","en":"I suggested, 'Perhaps you could write out this abbreviation the first time it appears.'","explanation":"‘Perhaps you could’ là cách đề nghị mềm; ‘write out’ là viết đầy đủ."},
+    {"id":"b1-11-06-10","vi":"Tôi giải thích rằng người ngoài nhóm có thể không biết từ viết tắt đó.","en":"I explained that people outside our team might not know that abbreviation.","explanation":"‘People outside our team’ chỉ người ngoài nhóm; ‘might not know’ nêu khả năng."},
+    {"id":"b1-11-06-11","vi":"Một biểu đồ khác có nhãn quá nhỏ khi chiếu lên màn hình.","en":"Another chart had labels that were too small when projected on a screen.","explanation":"‘Labels’ là chữ ghi trên biểu đồ; ‘too small’ diễn tả kích thước gây khó đọc."},
+    {"id":"b1-11-06-12","vi":"Tôi đề nghị tăng cỡ chữ thay vì bỏ biểu đồ.","en":"I suggested increasing the font size instead of removing the chart.","explanation":"‘Suggested increasing’ là đề nghị tăng; ‘instead of removing’ nêu giải pháp thay thế."},
+    {"id":"b1-11-06-13","vi":"Cô ấy nói biểu đồ chứa số liệu quan trọng nên muốn giữ lại.","en":"She said the chart contained important figures, so she wanted to keep it.","explanation":"‘So’ nối lý do với quyết định; ‘important figures’ là số liệu quan trọng."},
+    {"id":"b1-11-06-14","vi":"Tôi đồng ý và nói cách sửa đó sẽ giúp mọi người đọc số liệu dễ hơn.","en":"I agreed and said the change would make the figures easier to read.","explanation":"‘Would make ... easier to read’ nêu tác dụng dự kiến của cách sửa."},
+    {"id":"b1-11-06-15","vi":"Tôi tránh nói 'trang này dở' vì nhận xét đó không chỉ ra cách cải thiện.","en":"I avoided saying 'this slide is bad' because that comment offered no way to improve it.","explanation":"‘Avoided saying’ là tránh nói; ‘because’ giải thích vì sao nhận xét chung không hữu ích."},
+    {"id":"b1-11-06-16","vi":"Tôi dùng những câu như 'Tôi nhận thấy...' để nói rõ góc nhìn của mình.","en":"I used phrases like 'I noticed...' to make my point of view clear.","explanation":"‘Phrases like’ đưa mẫu diễn đạt; ‘point of view’ là góc nhìn cá nhân."},
+    {"id":"b1-11-06-17","vi":"Tôi hỏi cô ấy có muốn tôi xem lại sau khi sửa hay không.","en":"I asked whether she wanted me to review it again after the changes.","explanation":"‘Asked whether’ là hỏi có hoặc không; ‘after the changes’ chỉ thời điểm xem lại."},
+    {"id":"b1-11-06-18","vi":"Cô ấy cảm ơn vì góp ý có ví dụ và giải pháp cụ thể.","en":"She thanked me for feedback that included specific examples and solutions.","explanation":"‘Thanked me for’ là cảm ơn vì; ‘specific examples and solutions’ nêu nội dung góp ý."},
+    {"id":"b1-11-06-19","vi":"Chúng tôi thống nhất cô ấy sẽ gửi bản sửa vào chiều mai.","en":"We agreed that she would send the revised version the following afternoon.","explanation":"‘Agreed that’ nêu điều thống nhất; ‘revised version’ là bản đã sửa."},
+    {"id":"b1-11-06-20","vi":"Phản hồi lịch sự giúp người nghe biết nên sửa gì mà vẫn muốn tiếp tục trao đổi.","en":"Polite feedback helps someone see what to change while keeping the conversation open.","explanation":"‘Helps ... see what to change’ nêu tác dụng; ‘keeping ... open’ là giữ việc trao đổi tiếp diễn."}
+  ]
+}

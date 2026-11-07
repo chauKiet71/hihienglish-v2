@@ -1,0 +1,80 @@
+1
+00:00:00,060 --> 00:00:02,120
+What time does the bus to the harbor leave?
+
+2
+00:00:02,490 --> 00:00:05,080
+The earliest bus leaves at eight forty-five.
+
+3
+00:00:05,355 --> 00:00:06,520
+I can't catch that one.
+
+4
+00:00:06,755 --> 00:00:08,760
+The next one leaves at nine fifteen.
+
+5
+00:00:09,128 --> 00:00:10,440
+That bus works for me.
+
+6
+00:00:10,841 --> 00:00:12,680
+Which stop do we need to get off at?
+
+7
+00:00:13,145 --> 00:00:14,920
+Get off at East Harbor stop.
+
+8
+00:00:15,231 --> 00:00:16,440
+Is that the last stop?
+
+9
+00:00:16,819 --> 00:00:19,160
+No, there are two more stops after it.
+
+10
+00:00:19,488 --> 00:00:21,720
+How long does the bus take to reach the harbor?
+
+11
+00:00:21,989 --> 00:00:24,120
+About thirty-five minutes if traffic is light.
+
+12
+00:00:24,234 --> 00:00:26,120
+Then we'll arrive at about nine fifty.
+
+13
+00:00:26,436 --> 00:00:28,360
+I'll open the map to follow the stops.
+
+14
+00:00:28,748 --> 00:00:30,760
+What is the stop before the harbor called?
+
+15
+00:00:31,135 --> 00:00:32,200
+It's called Fish Market.
+
+16
+00:00:32,689 --> 00:00:35,480
+When I see Fish Market, I'll get ready to get off.
+
+17
+00:00:35,747 --> 00:00:37,400
+Do I need to tell the driver to stop?
+
+18
+00:00:37,779 --> 00:00:40,040
+Yes, press the stop button on the bus.
+
+19
+00:00:40,290 --> 00:00:42,280
+Is the ferry terminal close to the stop?
+
+20
+00:00:42,596 --> 00:00:45,160
+Yes, the entrance is just across the street.
+

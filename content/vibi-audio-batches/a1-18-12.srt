@@ -1,0 +1,80 @@
+1
+00:00:00,098 --> 00:00:01,480
+Read An's shopping list.
+
+2
+00:00:01,725 --> 00:00:03,320
+An wants to buy a T-shirt.
+
+3
+00:00:03,504 --> 00:00:04,840
+What color shirt does An like?
+
+4
+00:00:05,036 --> 00:00:06,360
+The list says a blue shirt.
+
+5
+00:00:06,565 --> 00:00:07,800
+What size does An need?
+
+6
+00:00:08,019 --> 00:00:09,160
+An needs a medium.
+
+7
+00:00:09,402 --> 00:00:10,440
+Choose the right shirt.
+
+8
+00:00:10,579 --> 00:00:12,600
+The blue shirt in medium is the right one.
+
+9
+00:00:12,817 --> 00:00:14,200
+Read Binh's shopping card.
+
+10
+00:00:14,400 --> 00:00:16,040
+Binh wants to buy black shoes.
+
+11
+00:00:16,197 --> 00:00:18,120
+Binh wears size thirty-eight shoes.
+
+12
+00:00:18,335 --> 00:00:19,560
+Are the white shoes right for him?
+
+13
+00:00:19,796 --> 00:00:21,560
+No, Binh wants black shoes.
+
+14
+00:00:21,658 --> 00:00:23,080
+Look at the two shoe labels.
+
+15
+00:00:23,330 --> 00:00:25,560
+The first label says size thirty-seven.
+
+16
+00:00:25,806 --> 00:00:27,880
+The second label says size thirty-eight.
+
+17
+00:00:28,180 --> 00:00:29,480
+Choose the second label.
+
+18
+00:00:29,748 --> 00:00:32,200
+Do An and Binh want to buy the same item?
+
+19
+00:00:32,521 --> 00:00:36,040
+No, An wants a shirt, and Binh wants shoes.
+
+20
+00:00:36,387 --> 00:00:38,280
+Write the color and size of each item.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-12",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Hỏi kích cỡ và Nói mình đang mặc gì",
+  "sentences": [
+    {
+      "id": "a1-09-12-01",
+      "vi": "Hãy đọc nhãn trên chiếc áo này.",
+      "en": "Read the label on this shirt.",
+      "explanation": "“Read” là câu mệnh lệnh; “on this shirt” chỉ nơi có nhãn."
+    },
+    {
+      "id": "a1-09-12-02",
+      "vi": "Nhãn ghi cỡ nhỏ.",
+      "en": "The label says small.",
+      "explanation": "“Says” diễn tả thông tin được ghi trên nhãn."
+    },
+    {
+      "id": "a1-09-12-03",
+      "vi": "Tôi cần một chiếc áo cỡ vừa.",
+      "en": "I need a medium shirt.",
+      "explanation": "“Medium” đứng trước “shirt” để chỉ kích cỡ."
+    },
+    {
+      "id": "a1-09-12-04",
+      "vi": "Chiếc áo nào là cỡ vừa?",
+      "en": "Which shirt is medium?",
+      "explanation": "“Which shirt” hỏi chọn áo phù hợp trong số những chiếc áo."
+    },
+    {
+      "id": "a1-09-12-05",
+      "vi": "Chiếc áo màu trắng là cỡ vừa.",
+      "en": "The white shirt is medium.",
+      "explanation": "“White” đứng trước danh từ; “is medium” nói kích cỡ."
+    },
+    {
+      "id": "a1-09-12-06",
+      "vi": "Hãy xem nhãn trên quần jean.",
+      "en": "Look at the label on the jeans.",
+      "explanation": "“Look at” là nhìn vào; “on the jeans” chỉ vị trí nhãn."
+    },
+    {
+      "id": "a1-09-12-07",
+      "vi": "Nhãn ghi cỡ lớn.",
+      "en": "The label says large.",
+      "explanation": "“Large” là cỡ lớn; “says” chỉ nội dung nhãn."
+    },
+    {
+      "id": "a1-09-12-08",
+      "vi": "Quần jean cỡ lớn có vừa với bạn không?",
+      "en": "Do the large jeans fit you?",
+      "explanation": "“Jeans” số nhiều nên dùng “do” và động từ “fit”."
+    },
+    {
+      "id": "a1-09-12-09",
+      "vi": "Không, tôi mặc cỡ nhỏ.",
+      "en": "No, I wear a small.",
+      "explanation": "“A small” thay cho cỡ nhỏ khi đang nói về quần áo."
+    },
+    {
+      "id": "a1-09-12-10",
+      "vi": "Đọc câu trên tấm thẻ này.",
+      "en": "Read the sentence on this card.",
+      "explanation": "“On this card” chỉ câu được viết trên thẻ."
+    },
+    {
+      "id": "a1-09-12-11",
+      "vi": "Nó ghi: “Tôi đang mặc áo khoác.”",
+      "en": "It says, “I'm wearing a jacket.”",
+      "explanation": "“It says” dẫn lời văn bản; “am wearing” chỉ đang mặc."
+    },
+    {
+      "id": "a1-09-12-12",
+      "vi": "Bạn đang mặc áo khoác à?",
+      "en": "Are you wearing a jacket?",
+      "explanation": "Đảo “are” lên đầu để hỏi về trang phục hiện tại."
+    },
+    {
+      "id": "a1-09-12-13",
+      "vi": "Không, tôi đang mặc áo len.",
+      "en": "No, I'm wearing a sweater.",
+      "explanation": "“I'm wearing” diễn tả trang phục đang mặc."
+    },
+    {
+      "id": "a1-09-12-14",
+      "vi": "Tờ giấy ghi: “Giày cỡ ba mươi tám.”",
+      "en": "The paper says, “Size thirty-eight shoes.”",
+      "explanation": "“The paper says” giới thiệu nội dung in trên giấy."
+    },
+    {
+      "id": "a1-09-12-15",
+      "vi": "Đôi giày nào là cỡ ba mươi tám?",
+      "en": "Which shoes are size thirty-eight?",
+      "explanation": "“Shoes” số nhiều nên đi với “are”."
+    },
+    {
+      "id": "a1-09-12-16",
+      "vi": "Đôi giày màu đen là cỡ ba mươi tám.",
+      "en": "The black shoes are size thirty-eight.",
+      "explanation": "“Black” chỉ màu giày; “are” đi với “shoes”."
+    },
+    {
+      "id": "a1-09-12-17",
+      "vi": "Hãy đọc đoạn văn về Lan.",
+      "en": "Read the passage about Lan.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu người được nói đến."
+    },
+    {
+      "id": "a1-09-12-18",
+      "vi": "Lan đang mặc áo phông đỏ.",
+      "en": "Lan is wearing a red T-shirt.",
+      "explanation": "“Is wearing” chỉ trang phục của Lan lúc này."
+    },
+    {
+      "id": "a1-09-12-19",
+      "vi": "Lan mặc cỡ nào?",
+      "en": "What size does Lan wear?",
+      "explanation": "“Does” đi với chủ ngữ số ít “Lan”; động từ chính giữ dạng “wear”."
+    },
+    {
+      "id": "a1-09-12-20",
+      "vi": "Lan mặc cỡ vừa.",
+      "en": "Lan wears a medium.",
+      "explanation": "“Wears” thêm “s” vì chủ ngữ số ít; “a medium” là cỡ vừa."
+    }
+  ]
+}

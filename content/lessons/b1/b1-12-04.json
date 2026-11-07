@@ -1,0 +1,30 @@
+{
+  "id": "b1-12-04",
+  "level": "B1",
+  "topicNumber": 12,
+  "topic": "Giải quyết vấn đề thường gặp",
+  "lessonNumber": 4,
+  "title": "So sánh ưu nhược điểm",
+  "sentences": [
+    {"id":"b1-12-04-01","vi":"Nhóm tôi phải chọn cách tổ chức buổi trao đổi sách khi trời có thể mưa.","en":"My group had to choose how to hold the book swap when rain was possible.","explanation":"‘Had to choose’ nêu việc cần quyết định; ‘when rain was possible’ nêu hoàn cảnh."},
+    {"id":"b1-12-04-02","vi":"Chúng tôi đặt ba phương án cạnh nhau trong một bảng so sánh.","en":"We put three options side by side in a comparison table.","explanation":"‘Side by side’ nghĩa là đặt cạnh nhau; ‘comparison table’ là bảng so sánh."},
+    {"id":"b1-12-04-03","vi":"Các tiêu chí là chi phí, chỗ ngồi, thời gian chuẩn bị và sự thuận tiện cho khách.","en":"Our criteria were cost, seating, preparation time, and convenience for visitors.","explanation":"‘Criteria’ là các tiêu chí; bốn danh từ nêu điều cần đối chiếu."},
+    {"id":"b1-12-04-04","vi":"Chuyển vào hội trường giúp sách tránh mưa và khách có chỗ ngồi khô ráo.","en":"Moving into the hall would keep the books dry and give visitors dry seats.","explanation":"‘Would keep ... dry’ nêu lợi ích dự kiến; ‘moving into’ là chuyển vào."},
+    {"id":"b1-12-04-05","vi":"Tuy nhiên, hội trường chỉ đủ chỗ cho bốn mươi người.","en":"However, the hall could only hold forty people.","explanation":"‘However’ chuyển sang hạn chế; ‘could only hold’ nêu sức chứa tối đa."},
+    {"id":"b1-12-04-06","vi":"Đã có ba mươi tám người đăng ký, nên chỗ trống còn rất ít.","en":"Thirty-eight people had registered, so very few places were left.","explanation":"‘Had registered’ nêu số người đã ghi danh; ‘so’ dẫn hệ quả về chỗ trống."},
+    {"id":"b1-12-04-07","vi":"Thuê mái bạt giữ được địa điểm ngoài trời mà mọi người đã biết.","en":"Renting a canopy would let us keep the outdoor location people already knew.","explanation":"‘Would let us keep’ nêu lợi ích; ‘already knew’ chỉ địa điểm quen thuộc."},
+    {"id":"b1-12-04-08","vi":"Nhược điểm là tiền thuê bạt cao hơn ngân sách dự kiến.","en":"The disadvantage was that the rental cost exceeded our planned budget.","explanation":"‘Disadvantage’ là nhược điểm; ‘exceeded’ nghĩa là vượt quá."},
+    {"id":"b1-12-04-09","vi":"Mái bạt cũng chỉ che bàn sách, còn khách đứng bên ngoài vẫn có thể ướt.","en":"The canopy would cover only the book tables, so visitors standing outside it could still get wet.","explanation":"‘Only’ giới hạn phần được che; ‘could still get wet’ nêu rủi ro còn lại."},
+    {"id":"b1-12-04-10","vi":"Dời sang Chủ nhật không tốn tiền thuê thêm địa điểm.","en":"Moving the event to Sunday would not add a venue rental cost.","explanation":"‘Would not add’ nêu lợi ích về chi phí; ‘venue’ là địa điểm tổ chức."},
+    {"id":"b1-12-04-11","vi":"Nhưng mười hai người đã đăng ký nói họ không rảnh vào Chủ nhật.","en":"But twelve registered visitors said they were unavailable on Sunday.","explanation":"‘But’ nêu bất lợi; ‘unavailable’ nghĩa là không thể tham gia."},
+    {"id":"b1-12-04-12","vi":"Chúng tôi không muốn một phần ba người tham gia phải bỏ lỡ sự kiện.","en":"We did not want nearly a third of the visitors to miss the event.","explanation":"‘Did not want ... to miss’ nêu điều muốn tránh; ‘nearly a third’ là gần một phần ba."},
+    {"id":"b1-12-04-13","vi":"Tôi đánh dấu ưu điểm và nhược điểm của từng cách bằng hai màu khác nhau.","en":"I marked each option's advantages and disadvantages in two different colors.","explanation":"‘Advantages and disadvantages’ là ưu và nhược điểm; ‘each option's’ chỉ của từng phương án."},
+    {"id":"b1-12-04-14","vi":"Tôi không chỉ chọn theo giá vì chỗ ngồi cũng quan trọng.","en":"I did not choose based on price alone because seating also mattered.","explanation":"‘Based on price alone’ là chỉ xét giá; ‘because’ nêu thêm tiêu chí cần cân nhắc."},
+    {"id":"b1-12-04-15","vi":"Chúng tôi hỏi liệu hội trường có thể kê thêm vài ghế hay không.","en":"We asked whether the hall could fit a few more chairs.","explanation":"‘Asked whether’ dẫn điều cần xác nhận; ‘fit’ nghĩa là đủ chỗ đặt."},
+    {"id":"b1-12-04-16","vi":"Người quản lý nói không thể vượt quá sức chứa bốn mươi người.","en":"The manager said the forty-person capacity could not be exceeded.","explanation":"‘Capacity’ là sức chứa; ‘could not be exceeded’ là không được vượt quá."},
+    {"id":"b1-12-04-17","vi":"Vì thế, nếu chọn hội trường, chúng tôi chỉ có thể nhận thêm hai người.","en":"Therefore, if we chose the hall, we could accept only two more people.","explanation":"‘Therefore’ dẫn hệ quả; ‘only two more’ là số chỗ còn lại sau ba mươi tám đăng ký."},
+    {"id":"b1-12-04-18","vi":"Trong ba cách, hội trường bảo vệ sách và khách tốt nhất với chi phí chấp nhận được.","en":"Of the three options, the hall protected the books and visitors best at an acceptable cost.","explanation":"‘Of the three options’ giới hạn phép so sánh; ‘at an acceptable cost’ nêu mức chi phí."},
+    {"id":"b1-12-04-19","vi":"Nhóm chọn hội trường và thông báo rõ giới hạn chỗ cho người đăng ký.","en":"The group chose the hall and clearly told registrants about the limited space.","explanation":"‘Chose’ nêu quyết định; ‘limited space’ là số chỗ còn giới hạn."},
+    {"id":"b1-12-04-20","vi":"So sánh theo nhiều tiêu chí giúp chúng tôi chọn cách phù hợp thay vì chỉ nhìn vào giá.","en":"Comparing several criteria helped us choose a suitable option instead of looking only at price.","explanation":"‘Helped us choose’ nêu ích lợi; ‘instead of’ đối chiếu cách quyết định."}
+  ]
+}

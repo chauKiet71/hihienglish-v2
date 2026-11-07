@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-11",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên các phòng và Nói ai ở trong nhà",
+  "sentences": [
+    {
+      "id": "a1-11-11-01",
+      "vi": "Tôi nghe thấy từ “kitchen”.",
+      "en": "I hear the word “kitchen”.",
+      "explanation": "“The word” giới thiệu từ được nghe; “kitchen” là nhà bếp."
+    },
+    {
+      "id": "a1-11-11-02",
+      "vi": "Người nói đang ở trong bếp.",
+      "en": "The speaker is in the kitchen.",
+      "explanation": "“In” chỉ người ở bên trong phòng."
+    },
+    {
+      "id": "a1-11-11-03",
+      "vi": "Tôi nghe thấy từ “bedroom”.",
+      "en": "I hear the word “bedroom”.",
+      "explanation": "“Bedroom” nghĩa là phòng ngủ."
+    },
+    {
+      "id": "a1-11-11-04",
+      "vi": "Em gái đang ở trong phòng ngủ.",
+      "en": "The younger sister is in the bedroom.",
+      "explanation": "“Is” đi với chủ ngữ số ít; “in” chỉ trong phòng."
+    },
+    {
+      "id": "a1-11-11-05",
+      "vi": "Tôi nghe thấy cụm “living room”.",
+      "en": "I hear the phrase “living room”.",
+      "explanation": "“Phrase” là cụm từ; “living room” là phòng khách."
+    },
+    {
+      "id": "a1-11-11-06",
+      "vi": "Bố đang ngồi trong phòng khách.",
+      "en": "The father is sitting in the living room.",
+      "explanation": "“Is sitting” chỉ hành động đang diễn ra."
+    },
+    {
+      "id": "a1-11-11-07",
+      "vi": "Tôi nghe thấy từ “bathroom”.",
+      "en": "I hear the word “bathroom”.",
+      "explanation": "“Bathroom” là phòng tắm."
+    },
+    {
+      "id": "a1-11-11-08",
+      "vi": "Mẹ đang ở trong phòng tắm.",
+      "en": "The mother is in the bathroom.",
+      "explanation": "“In the bathroom” chỉ vị trí của mẹ."
+    },
+    {
+      "id": "a1-11-11-09",
+      "vi": "Người nói nhắc đến phòng ăn.",
+      "en": "The speaker mentions the dining room.",
+      "explanation": "“Mentions” là nhắc đến; “dining room” là phòng ăn."
+    },
+    {
+      "id": "a1-11-11-10",
+      "vi": "Ông đang ở trong phòng ăn.",
+      "en": "The grandfather is in the dining room.",
+      "explanation": "“Grandfather” là ông; “in” chỉ vị trí trong phòng."
+    },
+    {
+      "id": "a1-11-11-11",
+      "vi": "Tôi nghe thấy từ “garage”.",
+      "en": "I hear the word “garage”.",
+      "explanation": "“Garage” là nhà để xe."
+    },
+    {
+      "id": "a1-11-11-12",
+      "vi": "Anh trai đang ở trong nhà để xe.",
+      "en": "The older brother is in the garage.",
+      "explanation": "“Older brother” là anh trai; “in” chỉ bên trong."
+    },
+    {
+      "id": "a1-11-11-13",
+      "vi": "Tôi nghe thấy từ “garden”.",
+      "en": "I hear the word “garden”.",
+      "explanation": "“Garden” nghĩa là khu vườn."
+    },
+    {
+      "id": "a1-11-11-14",
+      "vi": "Bà đang ở ngoài vườn.",
+      "en": "The grandmother is in the garden.",
+      "explanation": "“In the garden” chỉ vị trí ngoài vườn."
+    },
+    {
+      "id": "a1-11-11-15",
+      "vi": "Người nói hỏi: “Ai đang ở nhà?”",
+      "en": "The speaker asks, “Who is at home?”",
+      "explanation": "“Who” hỏi người; “asks” giới thiệu câu hỏi được nghe."
+    },
+    {
+      "id": "a1-11-11-16",
+      "vi": "Chị gái đang ở nhà.",
+      "en": "The older sister is at home.",
+      "explanation": "“At home” nghĩa là ở nhà."
+    },
+    {
+      "id": "a1-11-11-17",
+      "vi": "Tôi nghe thấy câu: “Con mèo ở trong bếp.”",
+      "en": "I hear the sentence, “The cat is in the kitchen.”",
+      "explanation": "“The sentence” giới thiệu cả câu được nghe; “in” chỉ vị trí."
+    },
+    {
+      "id": "a1-11-11-18",
+      "vi": "Con mèo ở phòng nào?",
+      "en": "Which room is the cat in?",
+      "explanation": "“Which room” hỏi chọn phòng; giới từ “in” đứng cuối câu hỏi tự nhiên."
+    },
+    {
+      "id": "a1-11-11-19",
+      "vi": "Con mèo ở trong bếp.",
+      "en": "The cat is in the kitchen.",
+      "explanation": "“In the kitchen” trả lời câu hỏi về vị trí."
+    },
+    {
+      "id": "a1-11-11-20",
+      "vi": "Hãy chọn hình có bố ở phòng khách.",
+      "en": "Choose the picture with the father in the living room.",
+      "explanation": "“With” chỉ đặc điểm của hình cần chọn."
+    }
+  ]
+}

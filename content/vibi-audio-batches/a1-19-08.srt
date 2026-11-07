@@ -1,0 +1,80 @@
+1
+00:00:00,060 --> 00:00:00,920
+Look at this map.
+
+2
+00:00:01,162 --> 00:00:03,080
+The school is in the middle of the map.
+
+3
+00:00:03,313 --> 00:00:05,640
+The library is to the left of the school.
+
+4
+00:00:05,766 --> 00:00:07,560
+The park is to the right of the school.
+
+5
+00:00:07,691 --> 00:00:10,120
+The post office is above the park on the map.
+
+6
+00:00:10,395 --> 00:00:12,440
+My house is below the library on the map.
+
+7
+00:00:12,628 --> 00:00:15,080
+The supermarket is between my house and the school.
+
+8
+00:00:15,228 --> 00:00:17,320
+The bus stop is in front of the supermarket.
+
+9
+00:00:17,461 --> 00:00:19,240
+The pharmacy is behind the hospital.
+
+10
+00:00:19,435 --> 00:00:21,800
+The hospital is in the right corner of the map.
+
+11
+00:00:21,986 --> 00:00:23,560
+The market is near the park.
+
+12
+00:00:23,747 --> 00:00:25,720
+The bakery is opposite the market.
+
+13
+00:00:26,160 --> 00:00:28,280
+The main road runs past the school.
+
+14
+00:00:28,747 --> 00:00:31,640
+A small road connects my house to the supermarket.
+
+15
+00:00:32,091 --> 00:00:34,200
+The arrow on the map points north.
+
+16
+00:00:34,630 --> 00:00:36,360
+The park is east of the school.
+
+17
+00:00:36,874 --> 00:00:38,920
+The library is west of the school.
+
+18
+00:00:39,540 --> 00:00:41,400
+I mark my house with a red dot.
+
+19
+00:00:41,876 --> 00:00:44,200
+I draw a line from my house to the library.
+
+20
+00:00:44,399 --> 00:00:46,200
+Now I know where the library is.
+

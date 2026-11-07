@@ -1,0 +1,80 @@
+1
+00:00:00,053 --> 00:00:01,240
+This is Mai's family.
+
+2
+00:00:01,615 --> 00:00:03,560
+There are four people in Mai's family.
+
+3
+00:00:03,790 --> 00:00:05,240
+Mai has an older brother.
+
+4
+00:00:05,467 --> 00:00:07,560
+Mai's older brother is called Huy.
+
+5
+00:00:07,783 --> 00:00:09,480
+Huy is sixteen years old.
+
+6
+00:00:09,681 --> 00:00:11,160
+Mai is twelve years old.
+
+7
+00:00:11,415 --> 00:00:12,040
+Who is older?
+
+8
+00:00:12,218 --> 00:00:13,640
+Huy is older than Mai.
+
+9
+00:00:13,865 --> 00:00:15,320
+Does Mai have a younger sister?
+
+10
+00:00:15,499 --> 00:00:17,640
+No, Mai doesn't have a younger sister.
+
+11
+00:00:17,870 --> 00:00:19,400
+Mai's father is a doctor.
+
+12
+00:00:19,624 --> 00:00:21,000
+Mai's mother is a teacher.
+
+13
+00:00:21,187 --> 00:00:22,600
+Whose older brother is Huy?
+
+14
+00:00:22,752 --> 00:00:24,280
+Huy is Mai's older brother.
+
+15
+00:00:24,465 --> 00:00:26,440
+There are three people in An's family.
+
+16
+00:00:26,760 --> 00:00:28,360
+An is an only child.
+
+17
+00:00:28,670 --> 00:00:30,200
+Does An have any siblings?
+
+18
+00:00:30,507 --> 00:00:32,920
+No, An doesn't have any siblings.
+
+19
+00:00:33,181 --> 00:00:34,360
+Which family is bigger?
+
+20
+00:00:34,586 --> 00:00:35,960
+Mai's family is bigger.
+

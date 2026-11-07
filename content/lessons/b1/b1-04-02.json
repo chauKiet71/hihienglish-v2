@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-02",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 2,
+  "title": "Xác định điểm cần cải thiện",
+  "sentences": [
+    {"id":"b1-04-02-01","vi":"Tôi muốn xác định kỹ năng tiếng Anh nào cần cải thiện trước.","en":"I want to identify which English skill I need to improve first.","explanation":"‘Identify which’ dẫn câu hỏi gián tiếp về kỹ năng cần chọn; ‘first’ nêu thứ tự ưu tiên."},
+    {"id":"b1-04-02-02","vi":"Điểm kiểm tra cho thấy tôi làm phần nghe kém hơn phần đọc.","en":"My test results show that I do worse in listening than in reading.","explanation":"‘Show that’ dẫn kết quả; ‘worse ... than’ so sánh hai kỹ năng."},
+    {"id":"b1-04-02-03","vi":"Tôi thường bỏ lỡ thông tin khi người nói nói quá nhanh.","en":"I often miss information when someone speaks too quickly.","explanation":"‘When’ nêu tình huống gây khó khăn; ‘too quickly’ cho thấy tốc độ vượt khả năng theo kịp."},
+    {"id":"b1-04-02-04","vi":"Tôi nghe được từng từ quen thuộc nhưng khó hiểu cả câu.","en":"I can hear familiar words, but I struggle to understand the whole sentence.","explanation":"‘But’ đối chiếu hai mức độ hiểu; ‘struggle to’ diễn tả việc gặp khó khi làm gì."},
+    {"id":"b1-04-02-05","vi":"Trong cuộc họp, tôi đôi khi cần đồng nghiệp nhắc lại câu hỏi.","en":"In meetings, I sometimes need a colleague to repeat a question.","explanation":"‘Need someone to do something’ diễn tả việc nhờ người khác làm; ‘sometimes’ chỉ tần suất."},
+    {"id":"b1-04-02-06","vi":"Vì vậy, nghe hiểu trong tình huống công việc là ưu tiên của tôi.","en":"Therefore, listening in work situations is my priority.","explanation":"‘Therefore’ nối bằng chứng với kết luận; ‘priority’ là điều cần tập trung trước."},
+    {"id":"b1-04-02-07","vi":"Tôi cũng nhận thấy mình ngập ngừng khi trả lời bất ngờ.","en":"I have also noticed that I hesitate when I have to answer unexpectedly.","explanation":"‘Have noticed’ diễn tả nhận xét tích lũy đến hiện tại; ‘hesitate’ nghĩa là ngập ngừng."},
+    {"id":"b1-04-02-08","vi":"Tôi biết từ cần dùng, nhưng phải mất thời gian để ghép chúng thành câu.","en":"I know the words I need, but it takes time to put them into a sentence.","explanation":"‘It takes time to’ diễn tả việc cần thời gian; ‘put them into a sentence’ nói cách ghép từ."},
+    {"id":"b1-04-02-09","vi":"Điều đó cho thấy tôi cần luyện nói tự nhiên hơn.","en":"That suggests I need to practise speaking more naturally.","explanation":"‘That suggests’ rút ra nhận định từ ví dụ; ‘practise speaking’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-02-10","vi":"Tôi ghi âm một câu trả lời ngắn để nghe lại.","en":"I record a short answer so that I can listen to it again.","explanation":"‘So that’ nêu mục đích ghi âm; ‘listen to it again’ diễn tả việc nghe lại câu trả lời."},
+    {"id":"b1-04-02-11","vi":"Khi nghe bản ghi âm, tôi nhận ra mình phát âm đuôi số nhiều chưa rõ.","en":"When I listen to the recording, I notice that my plural endings are unclear.","explanation":"‘When’ đặt bối cảnh phát hiện lỗi; ‘plural endings’ chỉ âm cuối của danh từ số nhiều."},
+    {"id":"b1-04-02-12","vi":"Tôi nhờ giáo viên chỉ ra những lỗi lặp lại nhiều nhất.","en":"I ask my teacher to point out the mistakes I make most often.","explanation":"‘Ask someone to’ diễn tả lời nhờ; ‘point out’ nghĩa là chỉ ra."},
+    {"id":"b1-04-02-13","vi":"Giáo viên nói tôi thường quên thêm đuôi số nhiều khi nói nhanh.","en":"My teacher says I often forget to use plural endings when I speak quickly.","explanation":"‘Forget to use’ nói hành động cần làm nhưng bị quên; ‘when’ nêu điều kiện lỗi thường xuất hiện."},
+    {"id":"b1-04-02-14","vi":"Tôi sẽ tập trung vào một lỗi phát âm mỗi tuần.","en":"I will focus on one pronunciation problem each week.","explanation":"‘Focus on’ diễn tả sự tập trung; ‘each week’ đặt nhịp luyện tập cụ thể."},
+    {"id":"b1-04-02-15","vi":"Tôi không muốn cố sửa mọi lỗi cùng một lúc.","en":"I do not want to try to correct every mistake at once.","explanation":"‘Try to correct’ nêu nỗ lực sửa lỗi; ‘at once’ nghĩa là cùng một lúc."},
+    {"id":"b1-04-02-16","vi":"Tôi sẽ nghe cùng một đoạn hội thoại hai lần để kiểm tra điều mình đã bỏ lỡ.","en":"I will listen to the same conversation twice to check what I missed.","explanation":"Động từ nguyên mẫu ‘to check’ nêu mục đích; ‘what I missed’ là điều đã nghe sót."},
+    {"id":"b1-04-02-17","vi":"Sau đó, tôi sẽ so câu trả lời của mình với bản chép lời.","en":"After that, I will compare my answer with the transcript.","explanation":"‘After that’ sắp xếp bước tiếp theo; ‘compare ... with’ là so sánh với."},
+    {"id":"b1-04-02-18","vi":"Nếu hiểu sai một cụm từ, tôi sẽ ghi lại cả câu chứa cụm từ ấy.","en":"If I misunderstand a phrase, I will write down the whole sentence that contains it.","explanation":"‘If’ nêu tình huống có thể xảy ra; ‘that contains it’ xác định câu cần ghi lại."},
+    {"id":"b1-04-02-19","vi":"Sau một tháng, tôi sẽ kiểm tra xem mình còn mắc những lỗi đó không.","en":"After a month, I will check whether I still make those mistakes.","explanation":"‘After a month’ đặt mốc đánh giá; ‘whether’ dẫn câu hỏi gián tiếp có hoặc không."},
+    {"id":"b1-04-02-20","vi":"Biết rõ điểm yếu giúp tôi đặt mục tiêu học tập thực tế hơn.","en":"Knowing my weak points helps me set more realistic learning goals.","explanation":"‘Knowing my weak points’ làm chủ ngữ; ‘helps me set’ diễn tả lợi ích của việc tự đánh giá."}
+  ]
+}

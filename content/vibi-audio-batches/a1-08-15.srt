@@ -1,0 +1,80 @@
+1
+00:00:00,102 --> 00:00:01,320
+How do you feel today?
+
+2
+00:00:01,593 --> 00:00:02,760
+I feel a little tired.
+
+3
+00:00:03,032 --> 00:00:04,200
+Can you hear me clearly?
+
+4
+00:00:04,480 --> 00:00:06,600
+Yes, I can hear you clearly.
+
+5
+00:00:06,973 --> 00:00:07,960
+Can you see the board?
+
+6
+00:00:08,224 --> 00:00:10,040
+Yes, I can see the board.
+
+7
+00:00:10,322 --> 00:00:11,880
+Can you see the words on the board?
+
+8
+00:00:12,160 --> 00:00:14,680
+I can see the words, but my eyes are tired.
+
+9
+00:00:14,944 --> 00:00:16,280
+Do you want to sit closer?
+
+10
+00:00:16,443 --> 00:00:18,520
+Yes, I want to sit near the board.
+
+11
+00:00:18,739 --> 00:00:20,120
+Can you smell the flowers?
+
+12
+00:00:20,330 --> 00:00:22,520
+Yes, the flowers smell nice.
+
+13
+00:00:22,755 --> 00:00:23,880
+Would you like some water?
+
+14
+00:00:24,034 --> 00:00:25,800
+Thanks, I'm a little thirsty.
+
+15
+00:00:26,106 --> 00:00:27,880
+The water tastes cool and fresh.
+
+16
+00:00:28,118 --> 00:00:28,920
+Do you feel better?
+
+17
+00:00:29,139 --> 00:00:30,760
+Yes, I feel better now.
+
+18
+00:00:30,941 --> 00:00:32,119
+Let's take a short break.
+
+19
+00:00:32,312 --> 00:00:34,040
+Okay, then we can study again.
+
+20
+00:00:34,256 --> 00:00:35,240
+Thank you for asking.
+

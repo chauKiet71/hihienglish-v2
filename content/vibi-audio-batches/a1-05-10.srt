@@ -1,0 +1,80 @@
+1
+00:00:00,053 --> 00:00:01,400
+Hi Mai, how are you?
+
+2
+00:00:01,667 --> 00:00:02,440
+Are you free today?
+
+3
+00:00:02,664 --> 00:00:04,200
+I'd like to see you after school.
+
+4
+00:00:04,551 --> 00:00:05,640
+Let's go to the library.
+
+5
+00:00:05,846 --> 00:00:07,240
+I'll wait for you at the school gate.
+
+6
+00:00:07,433 --> 00:00:08,760
+I'll be there at four o'clock.
+
+7
+00:00:08,890 --> 00:00:10,440
+If you're busy, text me.
+
+8
+00:00:10,579 --> 00:00:11,560
+I have a book for you.
+
+9
+00:00:11,764 --> 00:00:12,920
+The book is very good.
+
+10
+00:00:13,080 --> 00:00:14,520
+Thanks for lending me your pen.
+
+11
+00:00:14,783 --> 00:00:16,200
+I'll return the pen tomorrow.
+
+12
+00:00:16,411 --> 00:00:17,640
+Good luck with your test!
+
+13
+00:00:17,708 --> 00:00:18,600
+You can do it!
+
+14
+00:00:18,817 --> 00:00:20,120
+I'm not feeling well today.
+
+15
+00:00:20,265 --> 00:00:21,000
+I'll stay home.
+
+16
+00:00:21,250 --> 00:00:22,600
+Can you send me the homework?
+
+17
+00:00:22,784 --> 00:00:24,040
+Thank you for helping me.
+
+18
+00:00:24,191 --> 00:00:25,400
+See you on Monday.
+
+19
+00:00:25,615 --> 00:00:26,440
+Keep in touch.
+
+20
+00:00:26,582 --> 00:00:27,880
+Your friend, Lan.
+

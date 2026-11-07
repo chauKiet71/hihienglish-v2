@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,320
+The book is on the table.
+
+2
+00:00:01,582 --> 00:00:03,240
+The schoolbag is under the table.
+
+3
+00:00:03,546 --> 00:00:05,000
+The lamp is on the shelf.
+
+4
+00:00:05,332 --> 00:00:06,680
+The shoes are under the bed.
+
+5
+00:00:07,051 --> 00:00:08,840
+The cat is sleeping on the sofa.
+
+6
+00:00:09,157 --> 00:00:10,760
+The ball is under the sofa.
+
+7
+00:00:11,046 --> 00:00:12,280
+What is on the table?
+
+8
+00:00:12,588 --> 00:00:14,120
+There is a cup on the table.
+
+9
+00:00:14,480 --> 00:00:15,800
+What is under the table?
+
+10
+00:00:16,151 --> 00:00:18,280
+There is a pair of slippers under the table.
+
+11
+00:00:18,765 --> 00:00:20,360
+I hang a picture above the bed.
+
+12
+00:00:20,756 --> 00:00:22,360
+The bed is below the picture.
+
+13
+00:00:22,724 --> 00:00:24,200
+The clock is above the door.
+
+14
+00:00:24,389 --> 00:00:25,800
+The door is below the clock.
+
+15
+00:00:26,041 --> 00:00:27,240
+My hat is on my head.
+
+16
+00:00:27,515 --> 00:00:28,920
+I put my hat under the chair.
+
+17
+00:00:29,195 --> 00:00:31,000
+The plane flies above the clouds.
+
+18
+00:00:31,277 --> 00:00:32,600
+The clouds are below the plane.
+
+19
+00:00:32,907 --> 00:00:34,200
+Put the notebook on the desk.
+
+20
+00:00:34,404 --> 00:00:35,960
+Don't leave the notebook on the floor.
+

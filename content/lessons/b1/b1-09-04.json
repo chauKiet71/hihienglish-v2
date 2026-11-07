@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-04",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 4,
+  "title": "Theo dõi chi tiêu",
+  "sentences": [
+    {"id":"b1-09-04-01","vi":"Tôi ghi lại các khoản chi mỗi ngày để không phải nhớ cả tháng cùng lúc.","en":"I record my expenses each day so I do not have to remember a whole month at once.","explanation":"‘Record my expenses’ là ghi chi tiêu; ‘so’ nêu mục đích tránh nhớ dồn cuối tháng."},
+    {"id":"b1-09-04-02","vi":"Tôi dùng một bảng đơn giản có cột ngày, số tiền và mục đích.","en":"I use a simple table with columns for the date, amount and purpose.","explanation":"‘With columns for’ giới thiệu các cột; ‘amount’ là số tiền của khoản chi."},
+    {"id":"b1-09-04-03","vi":"Sau khi mua đồ ăn sáng, tôi ghi khoản đó vào mục ăn uống.","en":"After buying breakfast, I enter that expense under food.","explanation":"Sau ‘after’ dùng động từ thêm ‘-ing’; ‘under food’ chỉ nhóm chi ăn uống."},
+    {"id":"b1-09-04-04","vi":"Nếu trả bằng tiền mặt, tôi nhập khoản chi ngay khi còn nhớ rõ.","en":"If I pay in cash, I enter the expense while I still remember it clearly.","explanation":"‘If’ nêu cách thanh toán; ‘while’ chỉ lúc thông tin còn dễ nhớ."},
+    {"id":"b1-09-04-05","vi":"Với khoản trả bằng thẻ, tôi kiểm tra thông báo giao dịch vào buổi tối.","en":"For card payments, I check the transaction alerts in the evening.","explanation":"‘For card payments’ giới hạn trường hợp; ‘transaction alerts’ là thông báo giao dịch."},
+    {"id":"b1-09-04-06","vi":"Tôi giữ hóa đơn của những món cần bảo hành hoặc đổi trả.","en":"I keep receipts for items that may need a warranty claim or a return.","explanation":"‘Keep receipts for’ nêu loại hóa đơn cần giữ; ‘may need’ chỉ khả năng phát sinh."},
+    {"id":"b1-09-04-07","vi":"Những hóa đơn khác giúp tôi đối chiếu nếu số tiền trong bảng bị sai.","en":"Other receipts help me check the figures if an amount in my table is wrong.","explanation":"‘Help me check’ nêu tác dụng; ‘if’ nêu trường hợp cần đối chiếu."},
+    {"id":"b1-09-04-08","vi":"Tôi đánh dấu rõ khoản nào là tiền chuyển giữa hai tài khoản của mình.","en":"I clearly mark any transfer between my own accounts.","explanation":"‘Mark any transfer’ là đánh dấu khoản chuyển; ‘between my own accounts’ xác định hai tài khoản cùng chủ."},
+    {"id":"b1-09-04-09","vi":"Khoản chuyển đó không phải lần mua hàng mới nên tôi không tính hai lần.","en":"That transfer is not a new purchase, so I do not count it twice.","explanation":"‘Not a new purchase’ giải thích cách ghi; ‘count it twice’ là tính trùng hai lần."},
+    {"id":"b1-09-04-10","vi":"Khi chia tiền ăn với bạn, tôi ghi số tiền cuối cùng mình phải trả.","en":"When I split the cost of a meal with a friend, I record the amount I end up paying.","explanation":"‘Split the cost of a meal’ là chia tiền bữa ăn; ‘end up paying’ là số cuối cùng mình trả."},
+    {"id":"b1-09-04-11","vi":"Nếu bạn hoàn lại tiền sau, tôi cập nhật dòng ghi chép liên quan.","en":"If my friend pays me back later, I update the related entry.","explanation":"‘Pays me back’ là hoàn lại tiền; ‘related entry’ là dòng ghi chép của khoản đó."},
+    {"id":"b1-09-04-12","vi":"Mỗi cuối tuần, tôi cộng tiền ăn uống, đi lại và giải trí riêng.","en":"At the end of each week, I add up food, transport and leisure spending separately.","explanation":"‘Add up’ là cộng tổng; ‘separately’ cho biết từng nhóm được tính riêng."},
+    {"id":"b1-09-04-13","vi":"Tôi so sánh các tổng đó với mức mình dự trù từ đầu tháng.","en":"I compare those totals with the amounts I budgeted at the start of the month.","explanation":"‘Compare ... with ...’ là đối chiếu số thực tế với dự trù; ‘at the start’ chỉ thời điểm lập kế hoạch."},
+    {"id":"b1-09-04-14","vi":"Tuần này, tiền đi lại cao hơn vì tôi phải đi taxi một lần.","en":"This week, transport costs are higher because I had to take a taxi once.","explanation":"‘Higher because’ nối mức chi tăng với nguyên nhân; ‘once’ nghĩa là một lần."},
+    {"id":"b1-09-04-15","vi":"Tôi ghi lý do đó để sau này không nhầm khoản chi thêm với thói quen hằng tuần.","en":"I note the reason so I do not mistake the extra cost for a weekly habit later.","explanation":"‘So I do not’ nêu mục đích ghi lý do; ‘mistake ... for’ là nhầm khoản chi thành điều khác."},
+    {"id":"b1-09-04-16","vi":"Một khoản nhỏ riêng lẻ có thể khó thấy, nhưng nhiều khoản giống nhau sẽ cộng lại.","en":"One small purchase may be easy to overlook, but several similar purchases add up.","explanation":"‘May be easy to overlook’ là dễ bỏ qua; ‘add up’ nói nhiều khoản nhỏ thành số đáng kể."},
+    {"id":"b1-09-04-17","vi":"Tôi xem lại những lần mua đồ uống mang đi để hiểu tần suất của mình.","en":"I review how often I buy drinks to take away.","explanation":"‘How often’ hỏi tần suất; ‘drinks to take away’ là đồ uống mua mang đi."},
+    {"id":"b1-09-04-18","vi":"Tôi không ghi chép để tự trách mình về từng món đã mua.","en":"I do not keep this record to blame myself for every purchase.","explanation":"‘To blame myself’ nêu mục đích bị phủ định; ‘every purchase’ là từng món đã mua."},
+    {"id":"b1-09-04-19","vi":"Mục tiêu của tôi là có số liệu đủ rõ để quyết định điều chỉnh khoản nào.","en":"My goal is to have clear enough figures to decide which expenses to adjust.","explanation":"‘Clear enough ... to’ nêu mức độ cần thiết; ‘which expenses to adjust’ là khoản cần đổi."},
+    {"id":"b1-09-04-20","vi":"Theo dõi đều đặn giúp tôi nhận ra thay đổi trong thói quen chi tiêu sớm hơn.","en":"Tracking my spending regularly helps me notice changes in my habits sooner.","explanation":"‘Tracking ... regularly’ làm chủ ngữ; ‘sooner’ nhấn mạnh nhận ra thay đổi sớm hơn."}
+  ]
+}

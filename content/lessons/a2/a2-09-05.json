@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-05",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 5,
+  "title": "Nói yêu cầu ăn kiêng",
+  "sentences": [
+    {
+      "id": "a2-09-05-01",
+      "vi": "Tôi không ăn thịt, bạn có món chay không?",
+      "en": "I don't eat meat. Do you have a vegetarian dish?",
+      "explanation": "“Vegetarian dish” là món chay; câu đầu nêu nhu cầu."
+    },
+    {
+      "id": "a2-09-05-02",
+      "vi": "Chúng tôi có cơm rau và mì xào nấm.",
+      "en": "We have vegetable rice and mushroom noodles.",
+      "explanation": "“Have” nêu hai lựa chọn; “mushroom noodles” là mì nấm."
+    },
+    {
+      "id": "a2-09-05-03",
+      "vi": "Món cơm rau có nước mắm không?",
+      "en": "Does the vegetable rice contain fish sauce?",
+      "explanation": "“Contain” hỏi có thành phần; “fish sauce” là nước mắm."
+    },
+    {
+      "id": "a2-09-05-04",
+      "vi": "Để tôi hỏi bếp trước khi trả lời.",
+      "en": "Let me ask the kitchen before I answer.",
+      "explanation": "“Before I answer” chỉ cần xác minh trước khi trả lời."
+    },
+    {
+      "id": "a2-09-05-05",
+      "vi": "Tôi cần món hoàn toàn không có cá.",
+      "en": "I need a dish with no fish at all.",
+      "explanation": "“No fish at all” nhấn mạnh không có cá."
+    },
+    {
+      "id": "a2-09-05-06",
+      "vi": "Bếp có thể làm món đó không dùng nước mắm.",
+      "en": "The kitchen can make it without fish sauce.",
+      "explanation": "“Without” nghĩa là không dùng; “can” chỉ khả năng."
+    },
+    {
+      "id": "a2-09-05-07",
+      "vi": "Cảm ơn, xin ghi rõ yêu cầu đó.",
+      "en": "Thank you. Please note that request clearly.",
+      "explanation": "“Please note” là xin ghi lại; “clearly” là rõ ràng."
+    },
+    {
+      "id": "a2-09-05-08",
+      "vi": "Tôi cũng không ăn được đậu phộng.",
+      "en": "I also can't eat peanuts.",
+      "explanation": "“Also” thêm một yêu cầu; “peanuts” là đậu phộng."
+    },
+    {
+      "id": "a2-09-05-09",
+      "vi": "Món mì có đậu phộng không?",
+      "en": "Do the noodles contain peanuts?",
+      "explanation": "“Contain” hỏi thành phần có trong món."
+    },
+    {
+      "id": "a2-09-05-10",
+      "vi": "Tôi sẽ kiểm tra nguyên liệu và cách chế biến.",
+      "en": "I'll check the ingredients and how it's prepared.",
+      "explanation": "“How it's prepared” là cách chế biến; “check” là kiểm tra."
+    },
+    {
+      "id": "a2-09-05-11",
+      "vi": "Xin đừng thêm món đó vào đơn của tôi trước khi kiểm tra.",
+      "en": "Please don't add that dish to my order until you've checked.",
+      "explanation": "“Until” nêu mốc cần đợi; “add ... to my order” là thêm vào đơn."
+    },
+    {
+      "id": "a2-09-05-12",
+      "vi": "Tôi muốn chọn món khác nếu không chắc chắn.",
+      "en": "I'd like to choose another dish if you're not sure.",
+      "explanation": "“If” nêu điều kiện; “another dish” là món khác."
+    },
+    {
+      "id": "a2-09-05-13",
+      "vi": "Tôi cần ăn ít muối hôm nay.",
+      "en": "I need a low-salt meal today.",
+      "explanation": "“Low-salt” nghĩa là ít muối; “meal” là bữa ăn."
+    },
+    {
+      "id": "a2-09-05-14",
+      "vi": "Bạn có thể nấu rau mà không thêm muối không?",
+      "en": "Could you cook the vegetables without added salt?",
+      "explanation": "“Without added salt” nghĩa là không thêm muối."
+    },
+    {
+      "id": "a2-09-05-15",
+      "vi": "Tôi sẽ hỏi đầu bếp xem có làm được không.",
+      "en": "I'll ask the chef if that's possible.",
+      "explanation": "“If that's possible” là liệu có thể làm không."
+    },
+    {
+      "id": "a2-09-05-16",
+      "vi": "Tôi muốn nước sốt để riêng.",
+      "en": "I'd like the sauce on the side.",
+      "explanation": "“On the side” trong nhà hàng nghĩa là để riêng."
+    },
+    {
+      "id": "a2-09-05-17",
+      "vi": "Như vậy tôi có thể dùng một ít nếu muốn.",
+      "en": "That way, I can use a little if I want to.",
+      "explanation": "“That way” là bằng cách đó; “a little” là một ít."
+    },
+    {
+      "id": "a2-09-05-18",
+      "vi": "Tôi không uống sữa, xin cho nước lọc.",
+      "en": "I don't drink milk, so water, please.",
+      "explanation": "“So” nêu lựa chọn thay thế; “please” làm yêu cầu lịch sự."
+    },
+    {
+      "id": "a2-09-05-19",
+      "vi": "Bạn có thể nhắc lại các yêu cầu của tôi không?",
+      "en": "Could you repeat my requests?",
+      "explanation": "“Could you” là cách hỏi lịch sự; “requests” là các yêu cầu."
+    },
+    {
+      "id": "a2-09-05-20",
+      "vi": "Cảm ơn bạn đã kiểm tra trước khi xác nhận món.",
+      "en": "Thanks for checking before confirming the order.",
+      "explanation": "Sau “thanks for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

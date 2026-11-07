@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-02",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 2,
+  "title": "Chi phí cơ hội",
+  "sentences": [
+    {
+      "id": "c2-04-02-01",
+      "vi": "Chọn dành tối thứ Sáu để học nghĩa là tôi không thể dùng cùng thời gian đó để gặp bạn.",
+      "en": "Choosing to study on Friday evening means I cannot spend those same hours with friends.",
+      "explanation": "‘Means’ chỉ cơ hội bị bỏ qua do thời gian hữu hạn."
+    },
+    {
+      "id": "c2-04-02-02",
+      "vi": "Chi phí cơ hội ở đây không phải tiền học, mà là buổi gặp tôi đã từ chối.",
+      "en": "The opportunity cost here is not the tuition fee but the evening together I forgo.",
+      "explanation": "‘Not ... but’ phân biệt chi phí trực tiếp và cơ hội mất đi."
+    },
+    {
+      "id": "c2-04-02-03",
+      "vi": "Nếu buổi gặp có thể dời sang thứ Bảy, chi phí ấy nhỏ hơn tôi tưởng.",
+      "en": "If the meeting can move to Saturday, that cost is smaller than I thought.",
+      "explanation": "‘If’ cho thấy chi phí cơ hội phụ thuộc phương án thay thế thực."
+    },
+    {
+      "id": "c2-04-02-04",
+      "vi": "Không phải mọi điều bị bỏ lỡ đều có giá trị ngang nhau.",
+      "en": "Not every forgone alternative carries equal value.",
+      "explanation": "‘Not every’ ngăn cộng mọi phương án bỏ lỡ như nhau."
+    },
+    {
+      "id": "c2-04-02-05",
+      "vi": "Khi quyết định, ta nên so phương án chọn với phương án tốt nhất bị bỏ, không với tất cả phương án cộng lại.",
+      "en": "A decision should be compared with the best forgone alternative, not with every alternative added together.",
+      "explanation": "‘Compared with ... not with’ nêu cách tính chi phí cơ hội."
+    },
+    {
+      "id": "c2-04-02-06",
+      "vi": "Một lời mời làm việc lương cao có thể có chi phí là thời gian chăm sóc gia đình.",
+      "en": "A well-paid job offer may cost the time I could spend caring for family.",
+      "explanation": "‘May cost’ mở rộng chi phí ra ngoài tiền."
+    },
+    {
+      "id": "c2-04-02-07",
+      "vi": "Ngược lại, từ chối công việc ấy có thể khiến gia đình mất sự ổn định tài chính.",
+      "en": "Conversely, declining it may cost the family financial security.",
+      "explanation": "‘Conversely’ xét chi phí của lựa chọn ngược lại."
+    },
+    {
+      "id": "c2-04-02-08",
+      "vi": "Không có con số đơn lẻ nào tự quyết định giá trị của hai mất mát ấy.",
+      "en": "No single figure can settle the value of those two losses by itself.",
+      "explanation": "‘By itself’ giới hạn sức quyết định của số liệu."
+    },
+    {
+      "id": "c2-04-02-09",
+      "vi": "Chi phí cơ hội giúp ta thấy đánh đổi, nhưng không xếp hạng đạo đức mọi mục tiêu.",
+      "en": "Opportunity cost reveals trade-offs, but it does not morally rank every goal.",
+      "explanation": "‘But’ nêu giới hạn của công cụ kinh tế."
+    },
+    {
+      "id": "c2-04-02-10",
+      "vi": "Một thành phố xây bãi đỗ xe trên đất trống cũng từ bỏ khả năng làm công viên.",
+      "en": "A city that builds a car park on vacant land also gives up the possibility of a park.",
+      "explanation": "‘Gives up the possibility’ chỉ phương án công cộng bị bỏ qua."
+    },
+    {
+      "id": "c2-04-02-11",
+      "vi": "Người hưởng lợi từ bãi đỗ và người mất công viên có thể là hai nhóm khác nhau.",
+      "en": "The beneficiaries of the car park and those who lose the park may be different groups.",
+      "explanation": "‘May be’ nêu vấn đề phân phối chi phí."
+    },
+    {
+      "id": "c2-04-02-12",
+      "vi": "Vì vậy, phân tích chi phí cơ hội cần hỏi chi phí của ai.",
+      "en": "An opportunity-cost analysis must therefore ask whose opportunity is being lost.",
+      "explanation": "‘Whose’ chuyển từ tổng lợi ích sang phân phối."
+    },
+    {
+      "id": "c2-04-02-13",
+      "vi": "Nếu mảnh đất không còn trống sau dự án, quyết định ấy có thể khó đảo ngược.",
+      "en": "If the land is no longer available afterwards, the choice may be hard to reverse.",
+      "explanation": "Câu điều kiện đưa tính không thể đảo ngược vào đánh giá."
+    },
+    {
+      "id": "c2-04-02-14",
+      "vi": "Một quyết định khó đảo ngược thường cần cân nhắc nhiều phương án hơn.",
+      "en": "An irreversible decision generally warrants closer comparison of alternatives.",
+      "explanation": "‘Warrants’ nêu mức thận trọng tương ứng."
+    },
+    {
+      "id": "c2-04-02-15",
+      "vi": "Tuy nhiên, phân tích vô hạn cũng có chi phí là thời gian không hành động.",
+      "en": "Endless analysis, however, has its own opportunity cost: time lost to inaction.",
+      "explanation": "Dấu hai chấm làm rõ chi phí cơ hội của việc trì hoãn."
+    },
+    {
+      "id": "c2-04-02-16",
+      "vi": "Nếu cửa sổ cơ hội đóng lại, chờ thêm thông tin có thể thành lựa chọn tệ.",
+      "en": "If the opportunity expires, waiting for more information may be the worse choice.",
+      "explanation": "‘If’ nêu điều kiện khiến trì hoãn có giá."
+    },
+    {
+      "id": "c2-04-02-17",
+      "vi": "Cần đặt thời hạn ra quyết định tương ứng với mức rủi ro và khả năng sửa sau đó.",
+      "en": "We should set a decision deadline in proportion to the risk and the possibility of later revision.",
+      "explanation": "‘In proportion to’ nêu tiêu chí đặt thời hạn."
+    },
+    {
+      "id": "c2-04-02-18",
+      "vi": "Một lựa chọn thử nghiệm nhỏ có thể cho ta thông tin trước khi phải cam kết lớn.",
+      "en": "A small trial choice may yield information before a major commitment is required.",
+      "explanation": "‘Before’ nêu vai trò của thử nghiệm trong giảm chi phí cơ hội."
+    },
+    {
+      "id": "c2-04-02-19",
+      "vi": "Đôi khi cái ta từ bỏ không phải phương án khác mà là quyền tiếp tục trì hoãn.",
+      "en": "Sometimes what we forgo is not another option but the ability to keep postponing.",
+      "explanation": "‘Not ... but’ chỉ một dạng chi phí cơ hội ít thấy."
+    },
+    {
+      "id": "c2-04-02-20",
+      "vi": "Hiểu chi phí cơ hội giúp ta quyết định sáng suốt mà không phải tiếc mọi con đường chưa đi.",
+      "en": "Understanding opportunity cost helps us choose deliberately without mourning every path not taken.",
+      "explanation": "‘Without mourning’ kết luận cân phân tích với chấp nhận lựa chọn."
+    }
+  ]
+}

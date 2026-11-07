@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-15",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 15,
+  "title": "Bảo vệ luận đề mới về: Phản biện luận điểm càng nhiều càng tốt và Viết bài phân tích nghịch lý",
+  "sentences": [
+    {
+      "id": "c2-04-15-01",
+      "vi": "Tôi bảo vệ luận đề rằng lựa chọn tốt không được đo bằng số phương án, mà bằng khả năng dùng chúng để theo đuổi mục tiêu.",
+      "en": "I defend the thesis that good choice is measured not by the number of options but by our ability to use them to pursue our aims.",
+      "explanation": "‘Not by ... but by’ nêu thước đo mới thay cho số lượng."
+    },
+    {
+      "id": "c2-04-15-02",
+      "vi": "Luận đề ấy giải thích vì sao một danh sách dài có thể cùng lúc mở rộng và thu hẹp tự do.",
+      "en": "That thesis explains how a long list can both expand and constrain freedom.",
+      "explanation": "‘Both ... and’ nêu hai tác động của cùng tập lựa chọn."
+    },
+    {
+      "id": "c2-04-15-03",
+      "vi": "Nó mở rộng khi mang đến phương án trước đây không có.",
+      "en": "It expands freedom when it introduces an option that was previously unavailable.",
+      "explanation": "‘When’ xác định trường hợp tăng lựa chọn có ích."
+    },
+    {
+      "id": "c2-04-15-04",
+      "vi": "Nó thu hẹp khi công tìm hiểu khiến người dùng không còn đủ sức nhận ra phương án phù hợp.",
+      "en": "It constrains freedom when the work of comparison obscures the option that actually fits.",
+      "explanation": "‘When’ nêu trường hợp chi phí thông tin làm giảm khả năng chọn."
+    },
+    {
+      "id": "c2-04-15-05",
+      "vi": "Một người phản đối rằng người dùng luôn có thể bỏ qua các phương án dư.",
+      "en": "An objector replies that users can always ignore redundant options.",
+      "explanation": "‘An objector replies’ giới thiệu phản biện về quyền bỏ qua."
+    },
+    {
+      "id": "c2-04-15-06",
+      "vi": "Nhưng nhận ra phương án nào là dư đã đòi thời gian và thông tin.",
+      "en": "Yet identifying which options are redundant already takes time and information.",
+      "explanation": "‘Yet’ chỉ chi phí nằm ngay trong lời phản biện."
+    },
+    {
+      "id": "c2-04-15-07",
+      "vi": "Một người khác lo rằng lọc phương án trao quyền quá lớn cho người thiết kế.",
+      "en": "Another objector worries that filtering hands too much power to designers.",
+      "explanation": "‘Worries that’ nêu phản biện về quyền lực thiết kế."
+    },
+    {
+      "id": "c2-04-15-08",
+      "vi": "Mối lo ấy đúng nếu bộ lọc bị giấu hoặc không thể đổi.",
+      "en": "That concern is justified if filters are hidden or impossible to change.",
+      "explanation": "‘If’ xác định điều kiện làm phản biện có sức nặng."
+    },
+    {
+      "id": "c2-04-15-09",
+      "vi": "Bộ lọc minh bạch, có thể bỏ và cho phép xem toàn bộ danh sách giảm rủi ro đó.",
+      "en": "Transparent, removable filters that allow access to the full list reduce that risk.",
+      "explanation": "Ba đặc điểm nêu cách giữ quyền kiểm soát ở người dùng."
+    },
+    {
+      "id": "c2-04-15-10",
+      "vi": "Luận đề không đòi một giao diện giống nhau cho mọi quyết định.",
+      "en": "The thesis does not demand one interface for every kind of decision.",
+      "explanation": "‘Does not demand’ giới hạn phạm vi áp dụng của nguyên tắc."
+    },
+    {
+      "id": "c2-04-15-11",
+      "vi": "Mua bữa trưa và chọn nơi ở khác nhau về hậu quả, nên cần mức hỗ trợ khác nhau.",
+      "en": "Buying lunch and choosing a home have different consequences and call for different levels of support.",
+      "explanation": "‘Call for’ nối mức hậu quả với mức hỗ trợ."
+    },
+    {
+      "id": "c2-04-15-12",
+      "vi": "Với việc rủi ro thấp, khả năng quyết nhanh có thể là một lợi ích.",
+      "en": "For a low-stakes decision, the ability to choose quickly may be a benefit.",
+      "explanation": "‘May be’ đánh giá lợi ích theo bối cảnh."
+    },
+    {
+      "id": "c2-04-15-13",
+      "vi": "Với việc khó đảo ngược, thông tin so sánh và thời gian suy nghĩ quan trọng hơn.",
+      "en": "For a hard-to-reverse decision, comparative information and reflection matter more.",
+      "explanation": "‘Matter more’ chỉ ưu tiên khác theo rủi ro."
+    },
+    {
+      "id": "c2-04-15-14",
+      "vi": "Trong cả hai trường hợp, người chọn cần biết điều gì đã bị ẩn và cách đưa nó trở lại.",
+      "en": "In both cases, choosers should know what has been hidden and how to restore it.",
+      "explanation": "‘In both cases’ nêu tiêu chuẩn chung của hai tình huống."
+    },
+    {
+      "id": "c2-04-15-15",
+      "vi": "Một thiết kế tốt còn phải xét người không có nhiều tiền, thời gian hoặc kinh nghiệm.",
+      "en": "A good design must also account for people with limited money, time or experience.",
+      "explanation": "‘Account for’ đưa ràng buộc nguồn lực vào luận đề."
+    },
+    {
+      "id": "c2-04-15-16",
+      "vi": "Nếu chỉ người thành thạo tận dụng được lựa chọn, sự mở rộng ấy không đều.",
+      "en": "If only the well-informed can use the options, the expansion of choice is uneven.",
+      "explanation": "Câu điều kiện chỉ bất bình đẳng về khả năng sử dụng."
+    },
+    {
+      "id": "c2-04-15-17",
+      "vi": "Tôi không cho rằng sự hài lòng ngay lập tức là tiêu chí duy nhất.",
+      "en": "I do not take immediate satisfaction to be the sole criterion.",
+      "explanation": "‘Sole criterion’ giới hạn thước đo cảm xúc ngắn hạn."
+    },
+    {
+      "id": "c2-04-15-18",
+      "vi": "Một quyết định khó có thể khiến ta lo lắng nhưng vẫn phục vụ mục tiêu dài hạn.",
+      "en": "A difficult choice may cause anxiety while serving a long-term aim.",
+      "explanation": "‘While’ giữ lo lắng và lợi ích lâu dài cùng tồn tại."
+    },
+    {
+      "id": "c2-04-15-19",
+      "vi": "Luận đề mới đòi ta đánh giá tính khả thi, độ rõ và hậu quả phân phối của từng tập phương án.",
+      "en": "The new thesis asks us to assess feasibility, clarity and distributional effects in each set of options.",
+      "explanation": "Ba danh từ nêu tiêu chí đánh giá có thể áp dụng."
+    },
+    {
+      "id": "c2-04-15-20",
+      "vi": "Lựa chọn có ý nghĩa là lựa chọn người ta có thể hiểu, thực hiện và xét lại khi đời sống thay đổi.",
+      "en": "Meaningful choice is choice that people can understand, act on and revisit as circumstances change.",
+      "explanation": "Ba động từ kết luận nội dung thực chất của quyền lựa chọn."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "contract": "Hihi English product, state, accessibility, motion and viewport constraints are recorded in docs/design-contract.md.",
+  "targetViewports": [
+    "1440x1000",
+    "390x844",
+    "1280x420",
+    "390x380",
+    "320x844",
+    "390x480"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Lighthouse snapshot accessibility scores reached 100 for desktop curriculum, saved sentences and progress, and for mobile practice with its answer explanation open. Keyboard checks verified ArrowRight level-tab selection, visible focus, help-dialog Tab/Escape handling, and mobile drawer focus containment/return. Playwright verified the real reduced-motion media preference disables the floating book animation. Mobile practice action controls measure at least 44px tall. See lighthouse-summary.json and browser.spec.ts. The new standalone study screen was audited separately after improving secondary-text contrast: Lighthouse accessibility 100. Study help returns focus correctly after Escape. See lighthouse-focus-desktop.json."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Library navigation and standalone study screens adapt to desktop/mobile. Study controls use two rows of three at widths up to 760px and a six-button row above that threshold. Checked 320, 360, 390, 430, 600, 760, 761, 1024 and 1440px widths: mobile buttons have equal widths, 44px heights, no label overflow and no horizontal toolbar/page overflow. Earlier sidebar/help/drawer scroll regressions remain recorded separately."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "not-applicable",
+      "reason": "The complete curriculum is bundled locally and rendered synchronously. No remote app-data request or loading transition exists. A system sans-serif fallback is provided while the optional Google Font loads."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "Removing the last saved sentence renders the collection empty state with a working action to return to lessons. Verified manually and in the desktop Playwright test."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Injected a QuotaExceededError from Storage.setItem: the storage warning appeared and the start-lesson button remained usable. Injected a SpeechSynthesis synthesis-failed event: the voice recovery toast appeared. Removed both failure injections by reloading."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "Wrong characters remain hidden in the answer preview. Revealing an answer leaves completion empty. Reloading/resuming an unfinished current sentence restores its draft; Previous/Next clear the departing draft before navigation; revisiting a correct answer clears the input, character preview, revealed explanation and current success message while preserving completion history. Writing the sentence correctly again plays the chime without duplicating progress. Completing only two of ten sentences then finishing the lesson reports 2/10 and leaves the other sentence buttons available."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Completed all ten first-lesson sentences through DOM input events and verified a 10/10 summary, one completed lesson and one study day. Instrumented actual Web Audio oscillator creation: revealing an answer generated four notes, correct completion four more, and changing only case after completion did not duplicate the chime. Saved sentence review and reload persistence passed."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "No account, microphone, external write or browser permission prompt is required. Speech playback and congratulation audio are triggered by the user's own interactions."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "320x844",
+      "artifact": "mobile-toolbar-fixed-320.png",
+      "observation": "The two-row controls remain 8px above the viewport bottom while a long C2 lesson scrolls. Last focused input remains above the toolbar. Content can scroll fully clear of the fixed panel."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-toolbar-fixed-390.png",
+      "observation": "Fixed mobile controls retain their viewport position before/after scroll. Toasts appear above the panel, and help dialogs cover it correctly. Returning to desktop restores a normal-flow toolbar; returning to mobile restores fixed positioning."
+    },
+    {
+      "viewport": "390x480",
+      "artifact": "mobile-toolbar-fixed-short.png",
+      "observation": "At a short viewport height, the toolbar remains fixed and usable, with auto-focused text above it and the notes fully reachable by scrolling. The summary removes the toolbar. No horizontal overflow or page errors were observed."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "practice-no-helper-text-desktop.png",
+      "observation": "Removed the auto-advance instruction beneath the inputs and the footer encouragement, headphone icon and Tab hint. The writing surface and six desktop controls render without the selected helper text."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "practice-no-helper-text-mobile.png",
+      "observation": "The same helper/footer text is absent on mobile, with the 2x3 toolbar still visible. Typing auto-advance and the reset action remain functional; all input aria-describedby references point to the existing hidden typing feedback region."
+    },
+    {
+      "viewport": "320x844",
+      "artifact": "mobile-controls-320.png",
+      "observation": "Six controls fit in two equal rows of three without horizontal scrolling at the narrowest checked width. Visual and DOM order is Trước / Nghe / Nghe chậm, then Lưu / Đáp án / Tiếp. Buttons measure 81px wide and 44px tall."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-controls-390.png",
+      "observation": "All six mobile controls are visible together, with equal widths, 44px heights and 6px gaps. Previous is enabled after navigating to the second sentence. The existing green/gold palette is retained."
+    },
+    {
+      "viewport": "320x844",
+      "artifact": "mobile-controls-320-answer.png",
+      "observation": "The longer Ẩn đáp án state also fits at 320px without text overflow. Saved/listening/result states were checked. Full accessible labels remain available behind short mobile labels."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "mobile-controls-1440.png",
+      "observation": "Desktop retains its six-button single row, full labels and original Answer-before-Save order. Switching between desktop and mobile preserves typed drafts, saved status and revealed answers."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "study-header-no-language-desktop.png",
+      "observation": "Removed the Việt → Anh chip from the standalone lesson header and deleted its unused styles. The progress track expands into the available space; exit, sound and help controls remain aligned."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "study-header-no-language-mobile.png",
+      "observation": "The lesson header contains no language chip in the DOM on mobile. Progress, sound/help controls remain visible and the page has no horizontal overflow."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "sentence-navigation-reset-desktop.png",
+      "observation": "Returning with Previous/Next now shows blank word inputs, zero character-progress bars and no revealed answer, including after leaving a partial draft. The first field receives focus. The saved state and completed-sentence history remain present."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "sentence-navigation-reset-mobile.png",
+      "observation": "The same draft reset works on mobile in regular lessons and two-sentence saved review. Clear state persists after reload. The last-sentence summary action also clears its draft before a retry, while reloading without sentence navigation still restores unfinished text."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "word-centered-reveal-desktop.png",
+      "observation": "Revealed She / walks / to / school. words are vertically and horizontally centered within their cells. Every input placeholder is empty. Measured glyph centers match the input-area centers within 1px on both axes."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "word-centered-reveal-mobile.png",
+      "observation": "The same centering and placeholder removal apply to mobile cells. Refocusing a revealed word does not show Gõ lại từ. Typing after hiding still uses one small text line, now centered without top padding; auto-advance and no duplicate large text remain intact."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "single-word-text-typing-desktop.png",
+      "observation": "The active have cell shows only small editable ha text (12px); its large answer preview is hidden while the character bar is half full. The preceding completed We cell shows only its large word, with the native duplicate input text visually hidden. No matching-letter preview is duplicated above the active input."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "single-word-text-complete-mobile.png",
+      "observation": "After entering have correctly, focus advances to lunch and the finished cell shows only the 19px large word. The native input remains focusable: mouse and ArrowLeft/Tab checks restore small editable text on refocus and return to the large word on leaving. Mobile typing uses 11px text with no horizontal overflow."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "sideburst-fast-preview.gif",
+      "observation": "Actual browser capture at 2x animation speed: green fans, paper travel, rotation, gravity and fade are all accelerated together. The full effect measured 1253ms; desktop/mobile reduced-motion effects measured 1001/1003ms. The transparent frame remains exactly centered on both axes."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "sideburst-animated-desktop-full-launch.png",
+      "observation": "Bright green streamer fans lead the two inward bursts, followed by colored strips, triangles and dots. The transparent 4:3 frame is centered inside the writing card. Paper rotates, slows, falls and fades rather than using the previous evenly falling pastel grid."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "sideburst-animated-desktop-reduced.png",
+      "observation": "Reduced motion visibly moves the 40 particles and includes green streamers. A sampled piece moved 74.9px over 257ms. The canvas/card center differs by 0px on both axes and remains contained, pointer-transparent and transparent at its corners."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "sideburst-animated-mobile-reduced-launch.png",
+      "observation": "The compact frame remains centered inside the mobile question card with clear green side fans. A sampled piece moved 31.5px over 257ms. Resize/scroll preserve the center; no page overflow or page errors occurred, and the effect cleaned up naturally."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "sideburst-preview.gif",
+      "observation": "Historical 1x playback, superseded by the faster preview: Actual animated browser capture, resized to 480x360 for preview: 39 frames with 38 distinct images, 2710ms. The preview loops for review; the website runs one celebration per reveal/completion."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "answer-hide-instant-desktop.png",
+      "observation": "Hiding an answer immediately restores empty input cells and pale bottom tracks, matching the supplied reference. At the first hidden DOM commit all six green fill scales were 0, transition durations were 0s and there were no active word/fill animations. Partial drafts also restore their actual progress instantly."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "answer-hide-instant-mobile.png",
+      "observation": "Reduced-motion mobile also hides answers immediately with no reverse progress animation. An unfinished W draft was preserved at 50% on hide; typing We afterwards restored the active 180ms fill animation and auto-advanced focus. Normal mode retains 320ms typing progress."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "pastel-centered-desktop-full.png",
+      "observation": "Historical pastel effect, superseded by the latest side-burst animation: The latest reference is recreated with chunky yellow/pink strips, lavender circles and blue/coral triangles. Thirty-five pieces fall and rotate within a transparent 500px square centered inside the writing card. The measured canvas center exactly matches the card center on both axes (dx=0, dy=0), and every canvas edge is inside the card."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "pastel-centered-desktop-reduced.png",
+      "observation": "Historical pastel effect, superseded by the latest side-burst animation: Reduced motion uses the same centered 500px square and reference palette with 24 slower pieces. A tracked particle moved 5.6px over approximately 400ms, so reduced motion remains visibly animated. The canvas is a child of the writing card and is pointer-transparent."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "pastel-centered-mobile-reduced.png",
+      "observation": "Historical pastel effect, superseded by the latest side-burst animation: The effect adapts to a 311px square on mobile, with exactly matching horizontal and vertical card centers. Pieces remain within the question box and do not cover the notes or controls. Resize and scroll checks retain exact centering and no horizontal page overflow; the effect removes itself naturally."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "answer-instant-desktop.png",
+      "observation": "Manual answer reveal immediately displays I / go / to / bed / at / ten. in green cells with full green bottom bars. A MutationObserver checked the first committed reveal state: all six fill scales were 1, transition durations were 0s and no word/fill animations were active. Typography and green cell styling match the supplied reference."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "answer-instant-mobile.png",
+      "observation": "Immediate answer reveal also works in reduced motion on mobile. After hiding the answer, character progress still animates at 180ms; normal mode uses 320ms. Automatic explanation opening on sentence completion preserves the final word fill animation. Word cells wrap without horizontal overflow."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "confetti-centered-desktop-reduced.png",
+      "observation": "Historical effect, superseded by the centered pastel reference: Confetti shapes and green streamers use a 1.3 size multiplier. The reduced-motion burst now appears beside the middle of the writing card rather than below it. At the sampled frame the particle centroid was 495.1px, within 3.6px of the visible writing-card midpoint (491.5px)."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "confetti-centered-desktop-full.png",
+      "observation": "Historical effect, superseded by the centered pastel reference: The full-motion effect uses the same writing-card anchor with its existing upward impulse and gravity. Larger paper pieces spread across the lesson, centered on the writing area during the burst rather than using a fixed lower-screen origin. The decorative canvas remains pointer-transparent."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "confetti-centered-mobile-reduced.png",
+      "observation": "Historical effect, superseded by the centered pastel reference: Larger confetti flanks the vertically centered word cells on mobile. The sampled centroid was 387.7px, within 11.8px of the visible card midpoint (376.0px). Scrolling/resizing during the effect produced no page errors or horizontal page overflow, and the canvas removed itself naturally."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "word-progress-desktop.png",
+      "observation": "The correctly typed We tile now uses the exact revealed-answer palette: border rgb(34,141,104), background rgb(237,247,239), and a full green bottom bar. The adjacent have tile has ha typed and a half-filled green bar on a pale mint track. The fill is anchored at the left and animates with a 320ms ease-out transform."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "word-progress-mobile.png",
+      "observation": "Completed and partial word cells show the same colors/proportions on mobile. Reduced motion still has the requested functional fill animation, shortened to 180ms. Browser interpolation was measured between empty and half-full, with transform origin 0px 3px; there is no horizontal page overflow."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "confetti-gif-desktop.png",
+      "observation": "Historical effect, superseded by the centered pastel reference: Motion revised against the linked GIF, rather than only its first frame: fast inward bursts from both edges, short green streamer fans, perspective shrink, initial deceleration, rotation, gravity and fade. Captured around 350ms into the full effect. The effect remains decorative and pointer-transparent."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "confetti-gif-motion-frames.jpg",
+      "observation": "Historical effect, superseded by the centered pastel reference: Five canvas samples at approximately 120, 350, 700, 1150 and 1650ms show the initial inward impulse spreading, slowing, shrinking, falling and disappearing. The latest burst ends after about two seconds rather than looping like the reference GIF."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "confetti-gif-mobile-reduced.png",
+      "observation": "Historical effect, superseded by the centered pastel reference: The connected browser reports prefers-reduced-motion. That mode now uses fewer particles following shorter and slower inward paths with gentle rotation, instead of stationary fading shapes. Actual canvas translations change between frames; the effect cleans itself up within 1.5 seconds."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "confetti-desktop.png",
+      "observation": "Historical first-frame interpretation, superseded by the linked GIF motion: Replaced radial fireworks with colorful paper strips, triangles and circles, matching the user reference. Pieces launch from the left and right edges, rotate and flutter, fall under gravity and fade out in 2.9 seconds. The central prompt remains readable. Canvas pixels are verified in the desktop study flow; the overlay never intercepts pointer events."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "confetti-mobile.png",
+      "observation": "Historical first-frame interpretation, superseded by the linked GIF motion: Confetti is visible on correct sentence completion while celebration audio is muted. The viewport was resized during the effect; the canvas adapted and no horizontal page overflow appeared. Exiting practice removed the effect immediately. Shapes and colors remain visible on the mobile writing surface."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "confetti-reduced.png",
+      "observation": "Historical first-frame interpretation, superseded by the linked GIF motion: Reduced motion retains colorful paper shapes at fixed positions with only a 1.4-second opacity fade. The mobile browser flow checks both the reduced-motion mode and actual nontransparent canvas pixels. Both normal and reduced effects remove themselves naturally."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "focus-layout-desktop.png",
+      "observation": "Standalone lesson layout with exit, continuous green progress, sound/help controls and title/counter above the workspace. The central writing card and right notes panel fit above the equal-width action toolbar. The unrevealed notes panel contains guidance without the answer or explanation. No library sidebar/topbar is rendered."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "focus-layout-desktop-answer.png",
+      "observation": "Answer reveal keeps green word cells in the centered writing card and opens only the grammar explanation in the right notes panel. The explanation is not duplicated in the main card. All six actions remain evenly aligned below both columns."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "focus-layout-mobile.png",
+      "observation": "The isolated mobile lesson places notes beneath the writing card and wraps word cells within the page width. The toolbar remains one horizontally scrollable row with full labels. Page scrolling remains available for the explanation and controls. The study help control retains keyboard focus after dismissing its dialog."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "fireworks-fixed-full.png",
+      "observation": "Historical fireworks design, superseded by the confetti reference: Full-motion fireworks visibly paint after reveal and correct completion. Regression checks read nontransparent canvas pixels rather than merely checking that a canvas exists. Natural cleanup, muted completion, and cleanup on navigation passed."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "fireworks-fixed-reduced.png",
+      "observation": "Historical fireworks design, superseded by the confetti reference: The previous failure was reproduced with prefers-reduced-motion enabled, which removed the canvas and hid it in CSS. Reduced motion now paints fixed starbursts with opacity-only feedback. Reveal and correct completion both paint visible pixels and clean up naturally. Verified in the connected Chrome context with reduced motion actually active."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "fireworks-fixed-mobile.png",
+      "observation": "Historical fireworks design, superseded by the confetti reference: Mobile reduced-motion mode now has visible celebratory feedback while retaining stationary particles. The canvas is decorative and pointer-transparent, so controls and typing remain usable."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "correct-explanation-desktop.png",
+      "observation": "Writing a full correct sentence automatically opens the grammar explanation instead of the former congratulation banner. Exactly one explanation panel is rendered; its hide/reveal control still works after completion."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "correct-explanation-mobile.png",
+      "observation": "The automatic explanation replaces the congratulation panel on mobile and wraps within the writing card. The existing green word cells, unified controls, progress and completion history are preserved."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "fireworks-desktop.png",
+      "observation": "Historical fireworks design, superseded by the confetti reference: Three softly staggered pastel-green/gold/peach fireworks rise and spread on answer reveal. The transparent canvas does not intercept pointer events or change focus. Verified natural cleanup after 2.35 seconds, no burst for wrong input or hiding answers, a fresh burst on correct sentence completion, no duplicate burst for an already-correct edit, cleanup on navigation and visual celebration while muted."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "fireworks-mobile.png",
+      "observation": "Historical fireworks design, superseded by the confetti reference: Fireworks scale to the mobile viewport without horizontal overflow. Reduced motion now uses fixed-position, fading starbursts rather than removing all celebration; both modes are covered by pixel-paint regression checks."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "continuous-progress-desktop.png",
+      "observation": "The segmented sentence indicator is replaced with a continuous rounded mint track and green fill. At sentence 6 of 10, measured fill is 60%. Clicking a sentence and using previous/next update both fill width and accessible progress value correctly."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "continuous-progress-mobile.png",
+      "observation": "The continuous progress bar scales to the mobile content width without horizontal overflow. Its green fill and mint track match the existing site palette, and sentence navigation remains available."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "even-buttons-desktop.png",
+      "observation": "All six buttons are in one row with equal widths, identical 46px heights and equal horizontal gaps. Labels and icons are centered; the sentence counter sits beneath the complete row. At 1440px measured widths are 163px and gaps are 12px; the row also fits without scrolling at 1280px."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "even-buttons-mobile.png",
+      "observation": "Historical single-row mobile toolbar, superseded by the 2x3 layout: The six equal-height, equal-width buttons remain in one horizontally scrollable row on mobile. Verified consistent button y positions, heights and widths at 320px, 390px, 768px, 1024px, 1280px and 1440px, with no horizontal page overflow. Listening status labels also fit within the fixed button widths."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "desktop-final.png",
+      "observation": "Final desktop curriculum: mint CSS 3D book and floating keycaps, all six level controls and the first three lesson start buttons fit in the viewport. Typography and card content do not overlap."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "word-inputs-desktop-empty.png",
+      "observation": "Desktop first sentence with one rounded cell per English word. The first cell is enabled initially; later cells unlock as preceding words become correct. Default cells have green borders and pale green bottom edges, with a stronger green focus border. The unified controls remain below the practice card."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "word-inputs-desktop-answer.png",
+      "observation": "Revealing the answer shows each English word prominently in its corresponding green-bordered cell with a pale green background and solid green bottom edge. Inputs unlock sequentially on correct typing, and the box below contains the grammar explanation. Revealing alone does not complete the sentence."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "auto-advance-mobile.png",
+      "observation": "Typing lowercase i correctly for I automatically unlocks and focuses the second word cell. An incorrect wake attempt stays in that cell with the third cell locked; correcting it advances again. The final word stays focused after sentence completion, and reset returns to the first empty cell. Desktop browser tests also verify auto-advance, space handling, persisted drafts and completion chimes."
+    },
+    {
+      "viewport": "1440x1000",
+      "artifact": "auto-advance-desktop.png",
+      "observation": "The first word is complete and the second word has the green focus border. Later inputs stay disabled until the preceding words are correct; the layout remains consistent with the mobile flow."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-final.png",
+      "observation": "Final mobile curriculum with compact header and horizontally scrollable level selector. The 3D hero and primary start action remain visible without horizontal page scrolling."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-practice-final.png",
+      "observation": "Full-page mobile capture of a long C2 sentence and its explanation. Answer text wraps within the card, all listening/reveal/navigation buttons are 44px tall, and page width stays at 390px. Captured with reduced motion enabled."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "word-inputs-mobile-answer.png",
+      "observation": "Revealed word cells wrap into two columns on mobile without horizontal overflow; the listening/answer/navigation toolbar remains grouped below. Empty and revealed desktop/mobile screenshots were visually inspected. Mobile revealed practice achieved Lighthouse accessibility 100."
+    },
+    {
+      "viewport": "1280x420",
+      "artifact": "scroll-desktop-sidebar.png",
+      "observation": "At a short desktop height, the sidebar has scrolled to its bottom: the full daily-study card and help action are reachable without scrolling the main page or compressing the card."
+    },
+    {
+      "viewport": "390x380",
+      "artifact": "scroll-mobile-help.png",
+      "observation": "At a short mobile height, the help dialog has scrolled to its final instruction and footnote. The underlying page remains locked only while the overlay is open, and resumes normal scrolling after dismissal."
+    }
+  ],
+  "verification": {
+    "unitTests": "8 passed: positional matching, normalization, false positives, calendar streaks, curriculum integrity, legacy/gapped word drafts, per-cell completion and paste overflow preservation.",
+    "browserTests": "7 browser tests passed after fixing the mobile toolbar: desktop/mobile core flows plus sidebar, help/drawer scrolling, background scroll restoration, breakpoint navigation, horizontal level tabs and long saved lists.",
+    "productionBuild": "TypeScript check and Vite build passed.",
+    "console": "No application warnings or errors observed during the final interactive review.",
+    "celebration": "Timing measured from canvas insertion to removal: 1253ms desktop full, 1001ms desktop reduced, 1003ms mobile reduced. All cases showed spatial particle motion and exact card centering, with no page errors. See sideburst-fast-check.json and sideburst-fast-preview.gif. Production build passed.",
+    "wordProgress": "Targeted desktop/mobile browser checks passed for empty, 25%, 50%, 75% and 100% fill; actual intermediate transition frames; left-origin fill; matching typed/revealed colors; incorrect and extra characters; deletion; optional punctuation; reset and completed-sentence revisit. Normal/reduced durations measured 320/180ms. No page errors. See word-progress-check.json.",
+    "celebrationPlacement": "The contained 4:3 canvas matches the writing-card center exactly on both axes (0px deviation) in desktop full, desktop reduced and mobile reduced checks. Pointer transparency and transparent corners passed. Resizing/scrolling retain centering with no horizontal overflow.",
+    "instantAnswer": "Show and hide toggles are instantaneous in both motion modes. Targeted first-commit checks confirmed hide has 0s transitions, no active animations and immediate empty/partial bar values. Partial drafts are preserved, and the next edit resumes animated progress at 320/180ms with auto-advance. See answer-hide-instant-check.json. Production build passed.",
+    "wordTextDisplay": "Desktop/mobile focused checks passed: typing shows only small text; completed, unfocused words show only large canonical text; mouse/keyboard refocus restores editing; editing a word re-locks later cells; reveal/hide preserve single-line display and drafts. Final focused words remain editable, and blurring shows the large canonical word including optional terminal punctuation. Progress still updates correctly; no page errors. See single-word-text-check.json. Production build passed.",
+    "wordAlignment": "Desktop/mobile glyph geometry matches each input-area center within 1px horizontally and vertically. All revealed placeholders are empty, including after refocus. Centered small-text editing, auto-advance and single-line display passed with no page errors. See word-centered-check.json. Production build passed.",
+    "navigationReset": "Targeted desktop/mobile checks passed for both navigation directions, fresh inputs/zero bars/hidden answers/first-field focus on return, persisted clearing after reload, saved review, final-sentence summary retry, and retained saved/completed records. Reload without navigation still restores drafts. No page errors. See sentence-navigation-reset-check.json. Production build passed.",
+    "studyHeader": "Rendered desktop/mobile checks confirmed removal of the language chip, visible progress/sound/help controls and no horizontal overflow. Production build passed.",
+    "mobileControls": "Targeted checks passed across nine widths for row/column positions, equal sizing and no overflow. Tab order matches the mobile layout. Save, reveal/hide, Previous/Next, final result, and resize preserving drafts/state passed. Mocked speech invocation verified 0.9/0.65 rates and compact stop labels. No page errors. See mobile-controls-check.json. Production build passed.",
+    "practiceCopy": "Desktop/mobile rendered checks confirmed removal of all three selected text strings and footer markup. Six controls remain present, typing auto-advances, reset is available, accessible description references are valid, and there is no horizontal page overflow. Production build passed.",
+    "fixedMobileToolbar": "Targeted checks passed at 320x844, 390x844, 760x900 and 390x480: fixed position before/after scroll, readable last content, unobscured auto-focused inputs, toast placement, help dismissal, desktop/mobile transitions and toolbar removal on summary. Safe-area insets are handled in CSS. See mobile-toolbar-fixed-check.json. Production build passed."
+  },
+  "limitations": [
+    "Practice matches one canonical translation, rather than grading all semantically valid translations.",
+    "Storage is browser-local; no backend, login or cross-device sync is implemented.",
+    "English voices depend on the device. Browser API invocation, language and rates were verified; physical speaker audibility was not measured.",
+    "CEFR grouping is illustrative sample content, not an accredited curriculum."
+  ],
+  "motionReference": {
+    "attachment": "codex-clipboard-79a55c85-b018-4230-8495-ff0d1f92f0e8.png",
+    "inspection": "Reference uses slender colorful paper, dots, triangles and prominent bright green streamer fans. Recreated with a timed inward impulse, rotation, drag, gravity and fade in a centered transparent frame."
+  }
+}

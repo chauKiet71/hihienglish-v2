@@ -1,0 +1,80 @@
+1
+00:00:00,122 --> 00:00:02,680
+Yesterday I took a bus to visit my aunt.
+
+2
+00:00:02,917 --> 00:00:05,240
+I got to the bus station at eight in the morning.
+
+3
+00:00:05,558 --> 00:00:07,960
+I bought a ticket at the counter near the entrance.
+
+4
+00:00:08,146 --> 00:00:10,280
+The clerk showed me the bus at gate four.
+
+5
+00:00:10,519 --> 00:00:12,760
+I got on and found a seat by the window.
+
+6
+00:00:12,966 --> 00:00:14,520
+The bus left at eight twenty.
+
+7
+00:00:14,885 --> 00:00:17,400
+At first, the city streets were quite busy.
+
+8
+00:00:17,655 --> 00:00:19,960
+After half an hour, we left the city.
+
+9
+00:00:20,251 --> 00:00:22,040
+I looked at the fields through the window.
+
+10
+00:00:22,249 --> 00:00:24,840
+A child sitting next to me asked for the time.
+
+11
+00:00:25,095 --> 00:00:27,080
+I told the child it was ten to nine.
+
+12
+00:00:27,365 --> 00:00:29,240
+The bus made a stop along the way.
+
+13
+00:00:29,516 --> 00:00:31,080
+A few passengers got on there.
+
+14
+00:00:31,269 --> 00:00:33,560
+The journey lasted about an hour and a half.
+
+15
+00:00:33,955 --> 00:00:36,520
+I got off at the last stop near my aunt's house.
+
+16
+00:00:36,716 --> 00:00:39,000
+My aunt waited for me outside the bus station.
+
+17
+00:00:39,211 --> 00:00:41,240
+We walked to her house in ten minutes.
+
+18
+00:00:41,514 --> 00:00:43,400
+My aunt was cooking lunch when I arrived.
+
+19
+00:00:43,726 --> 00:00:45,320
+I told her about the bus ride.
+
+20
+00:00:45,567 --> 00:00:47,640
+It was a simple and pleasant trip.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-06",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 6,
+  "title": "Bất đồng giữa chuyên gia",
+  "sentences": [
+    {
+      "id": "c2-03-06-01",
+      "vi": "Hai chuyên gia đọc cùng một bộ dữ liệu nhưng bất đồng về mức rủi ro chấp nhận được.",
+      "en": "Two experts read the same dataset but disagree about the level of acceptable risk.",
+      "explanation": "‘But’ đặt dữ liệu chung cạnh phán đoán giá trị khác nhau."
+    },
+    {
+      "id": "c2-03-06-02",
+      "vi": "Bất đồng ấy không nhất thiết có nghĩa một người không hiểu số liệu.",
+      "en": "Their disagreement does not necessarily mean that one has misunderstood the figures.",
+      "explanation": "‘Does not necessarily’ ngăn quy lỗi năng lực từ bất đồng."
+    },
+    {
+      "id": "c2-03-06-03",
+      "vi": "Một người ưu tiên tránh báo động giả; người kia ưu tiên không bỏ sót nguy cơ hiếm.",
+      "en": "One prioritises avoiding false alarms; the other prioritises not missing a rare danger.",
+      "explanation": "Cấu trúc đối xứng chỉ hai mục tiêu đánh giá khác nhau."
+    },
+    {
+      "id": "c2-03-06-04",
+      "vi": "Nếu chỉ nghe kết luận, công chúng có thể tưởng họ tranh cãi về một sự thật đơn giản.",
+      "en": "If the public hears only the conclusions, it may mistake a value dispute for a simple factual disagreement.",
+      "explanation": "Câu điều kiện chỉ nguy cơ hiểu nhầm khi thiếu lý do."
+    },
+    {
+      "id": "c2-03-06-05",
+      "vi": "Chuyên gia nên nói rõ giả định và ngưỡng quyết định nằm sau lời khuyên.",
+      "en": "Experts should state the assumptions and decision thresholds behind their advice.",
+      "explanation": "‘Behind’ nêu các tiền đề không hiện trên bề mặt kết luận."
+    },
+    {
+      "id": "c2-03-06-06",
+      "vi": "Khi một chuyên gia viện dẫn mô hình, cần biết mô hình ấy được kiểm tra trên nhóm nào.",
+      "en": "When an expert cites a model, we need to know the population on which it was tested.",
+      "explanation": "Mệnh đề quan hệ ‘on which’ xác định phạm vi kiểm định mô hình."
+    },
+    {
+      "id": "c2-03-06-07",
+      "vi": "Một mô hình tốt với thành phố lớn có thể hoạt động kém ở vùng nông thôn.",
+      "en": "A model that works well in a large city may perform poorly in a rural area.",
+      "explanation": "‘May’ nêu giới hạn chuyển áp dụng giữa bối cảnh."
+    },
+    {
+      "id": "c2-03-06-08",
+      "vi": "Bất đồng về ngoại suy khác với bất đồng về dữ liệu gốc.",
+      "en": "Disagreement about extrapolation differs from disagreement about the original data.",
+      "explanation": "‘Differs from’ tách hai tầng tranh luận chuyên môn."
+    },
+    {
+      "id": "c2-03-06-09",
+      "vi": "Nếu các chuyên gia dùng những định nghĩa khác nhau của 'hiệu quả', họ nên giải thích trước khi so kết quả.",
+      "en": "If experts use different definitions of 'effective', they should clarify them before comparing results.",
+      "explanation": "‘Before’ chỉ thứ tự hợp lý khi so kết quả."
+    },
+    {
+      "id": "c2-03-06-10",
+      "vi": "Một cuộc tranh luận mở có thể nâng chất lượng hiểu biết hơn một tuyên bố đồng thuận vội.",
+      "en": "An open dispute can improve understanding more than a premature statement of consensus.",
+      "explanation": "‘More than’ so lợi ích của bất đồng minh bạch với đồng thuận sớm."
+    },
+    {
+      "id": "c2-03-06-11",
+      "vi": "Tuy nhiên, tranh luận công khai không nên biến mọi ý kiến thành ngang giá nếu bằng chứng chênh lệch rõ.",
+      "en": "Public debate should not, however, give equal weight to every view when the evidence is uneven.",
+      "explanation": "‘When’ đặt giới hạn cho nguyên tắc đa tiếng nói."
+    },
+    {
+      "id": "c2-03-06-12",
+      "vi": "Người dẫn chương trình cần phân biệt bất đồng giữa hai chuyên gia có chuyên môn liên quan với ý kiến thiếu căn cứ.",
+      "en": "A moderator should distinguish a dispute between relevant specialists from an unsupported opinion.",
+      "explanation": "‘Distinguish ... from’ xác định tiêu chí trình bày tranh luận."
+    },
+    {
+      "id": "c2-03-06-13",
+      "vi": "Xung đột lợi ích cần công bố, nhưng nó không tự động làm sai mọi phân tích.",
+      "en": "Conflicts of interest should be disclosed, but they do not automatically invalidate every analysis.",
+      "explanation": "‘But ... not automatically’ tách rủi ro thiên lệch khỏi kết luận về độ đúng."
+    },
+    {
+      "id": "c2-03-06-14",
+      "vi": "Công bố giúp người đọc đặt câu hỏi đúng về phương pháp và nguồn tài trợ.",
+      "en": "Disclosure helps readers ask the right questions about methods and funding.",
+      "explanation": "‘Helps’ nêu chức năng của minh bạch, không xem là phán quyết."
+    },
+    {
+      "id": "c2-03-06-15",
+      "vi": "Một chuyên gia có thể thay đổi quan điểm khi dữ liệu mới xuất hiện mà không mất uy tín.",
+      "en": "An expert can revise a position in response to new data without forfeiting credibility.",
+      "explanation": "‘Without forfeiting’ bác cách nhìn đổi ý là yếu kém."
+    },
+    {
+      "id": "c2-03-06-16",
+      "vi": "Trên thực tế, giải thích vì sao mình đổi ý có thể tăng độ tin cậy.",
+      "en": "Indeed, explaining why one changed one's mind may increase trust.",
+      "explanation": "‘Why’ chỉ lý do cần trình bày khi sửa quan điểm."
+    },
+    {
+      "id": "c2-03-06-17",
+      "vi": "Khi chuyên gia bất đồng, người dân vẫn cần quyết định trước khi tranh luận kết thúc.",
+      "en": "When experts disagree, citizens may still need to decide before the dispute is settled.",
+      "explanation": "‘Before’ chỉ áp lực ra quyết định trong điều kiện bất định."
+    },
+    {
+      "id": "c2-03-06-18",
+      "vi": "Quyết định có thể dựa trên phương án ít hối tiếc hơn nếu dự báo sai.",
+      "en": "A decision can favour the option with fewer regrets if the forecast proves wrong.",
+      "explanation": "‘If’ nêu cách cân hậu quả theo kịch bản sai."
+    },
+    {
+      "id": "c2-03-06-19",
+      "vi": "Điều quan trọng là cho người dân biết bất đồng nằm ở dữ kiện, mô hình hay giá trị.",
+      "en": "What matters is telling the public whether the dispute concerns facts, models or values.",
+      "explanation": "‘Whether ... or’ phân loại nguồn bất đồng để công chúng hiểu."
+    },
+    {
+      "id": "c2-03-06-20",
+      "vi": "Sự bất đồng được trình bày rõ có thể là dấu hiệu khoa học đang tự sửa, không phải đang thất bại.",
+      "en": "Clearly explained disagreement can be a sign of science correcting itself rather than failing.",
+      "explanation": "‘Rather than’ kết luận về giá trị của bất đồng minh bạch."
+    }
+  ]
+}

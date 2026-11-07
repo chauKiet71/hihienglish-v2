@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-15",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Tìm đồ vật bị mất và Hướng dẫn bạn tìm một nơi",
+  "sentences": [
+    {
+      "id": "a1-19-15-01",
+      "vi": "Tôi không tìm thấy chiếc cặp của mình.",
+      "en": "I can't find my schoolbag.",
+      "explanation": "“Can't find” nghĩa là không tìm thấy."
+    },
+    {
+      "id": "a1-19-15-02",
+      "vi": "Bạn đã để nó ở đâu lần cuối?",
+      "en": "Where did you last leave it?",
+      "explanation": "“Did ... leave” hỏi nơi đã để trong quá khứ; “last” là lần cuối."
+    },
+    {
+      "id": "a1-19-15-03",
+      "vi": "Tôi nghĩ tôi để nó trong thư viện.",
+      "en": "I think I left it in the library.",
+      "explanation": "“Left” là quá khứ của “leave”; “in” chỉ trong thư viện."
+    },
+    {
+      "id": "a1-19-15-04",
+      "vi": "Bạn có thể chỉ tôi đường đến thư viện không?",
+      "en": "Can you show me the way to the library?",
+      "explanation": "“Show me the way to” là chỉ đường đến nơi nào."
+    },
+    {
+      "id": "a1-19-15-05",
+      "vi": "Được, hãy đi thẳng theo hành lang.",
+      "en": "Sure, go straight down the hallway.",
+      "explanation": "“Go straight down” là đi thẳng dọc theo hành lang."
+    },
+    {
+      "id": "a1-19-15-06",
+      "vi": "Sau đó rẽ trái ở cầu thang.",
+      "en": "Then turn left at the stairs.",
+      "explanation": "“Then” chỉ bước tiếp; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a1-19-15-07",
+      "vi": "Thư viện ở phía bên phải.",
+      "en": "The library is on the right.",
+      "explanation": "“On the right” chỉ phía bên phải."
+    },
+    {
+      "id": "a1-19-15-08",
+      "vi": "Tôi có cần lên tầng trên không?",
+      "en": "Do I need to go upstairs?",
+      "explanation": "“Need to” là cần; “upstairs” chỉ tầng trên."
+    },
+    {
+      "id": "a1-19-15-09",
+      "vi": "Không, thư viện ở tầng này.",
+      "en": "No, the library is on this floor.",
+      "explanation": "“On this floor” nghĩa là ở tầng này."
+    },
+    {
+      "id": "a1-19-15-10",
+      "vi": "Cảm ơn bạn, tôi sẽ đi xem.",
+      "en": "Thanks, I'll go and check.",
+      "explanation": "“I'll” nói dự định; “go and check” là đi kiểm tra."
+    },
+    {
+      "id": "a1-19-15-11",
+      "vi": "Tôi thấy chiếc cặp ở cạnh bàn đọc.",
+      "en": "I see my schoolbag next to a reading table.",
+      "explanation": "“Next to” nghĩa là ở cạnh; “reading table” là bàn đọc sách."
+    },
+    {
+      "id": "a1-19-15-12",
+      "vi": "Nó có ở dưới chiếc ghế không?",
+      "en": "Is it under the chair?",
+      "explanation": "Đảo “is” để hỏi vị trí; “under” là dưới."
+    },
+    {
+      "id": "a1-19-15-13",
+      "vi": "Không, nó ở trên ghế.",
+      "en": "No, it's on the chair.",
+      "explanation": "“On the chair” chỉ cặp nằm trên ghế."
+    },
+    {
+      "id": "a1-19-15-14",
+      "vi": "Sách của tôi vẫn ở trong cặp.",
+      "en": "My books are still in the bag.",
+      "explanation": "“Still” nghĩa là vẫn; “in” chỉ bên trong cặp."
+    },
+    {
+      "id": "a1-19-15-15",
+      "vi": "Nhưng tôi không thấy chiếc bút.",
+      "en": "But I can't see my pen.",
+      "explanation": "“But” chuyển sang vấn đề khác; “can't see” là không thấy."
+    },
+    {
+      "id": "a1-19-15-16",
+      "vi": "Hãy nhìn dưới bàn đọc.",
+      "en": "Look under the reading table.",
+      "explanation": "“Under” chỉ vị trí phía dưới bàn."
+    },
+    {
+      "id": "a1-19-15-17",
+      "vi": "Chiếc bút ở bên trái chân bàn.",
+      "en": "The pen is to the left of the table leg.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-19-15-18",
+      "vi": "Đúng rồi, đó là bút của tôi.",
+      "en": "Yes, that's my pen.",
+      "explanation": "“That's” chỉ vật vừa thấy; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-19-15-19",
+      "vi": "Bây giờ tôi đã tìm được cả hai món.",
+      "en": "Now I've found both items.",
+      "explanation": "“Both items” nghĩa là cả hai món; “I've found” nói đã tìm thấy."
+    },
+    {
+      "id": "a1-19-15-20",
+      "vi": "Cảm ơn bạn đã chỉ đường và giúp tôi tìm đồ.",
+      "en": "Thank you for showing me the way and helping me look.",
+      "explanation": "Sau “for” dùng dạng “-ing”: “showing” và “helping”."
+    }
+  ]
+}

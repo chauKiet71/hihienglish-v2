@@ -1,0 +1,84 @@
+1
+00:00:00,095 --> 00:00:03,560
+I listen to a short interview about how people use their time at work.
+
+2
+00:00:03,722 --> 00:00:07,560
+The interviewee says he used to feel busy all day but get very little done.
+
+3
+00:00:07,809 --> 00:00:11,480
+He began recording how much time he spent on each activity for a week.
+
+4
+00:00:11,672 --> 00:00:15,080
+The results showed that he opened his inbox more often than he thought.
+
+5
+00:00:15,322 --> 00:00:19,960
+Each time he read an email, he needed extra time to return to his original task.
+
+6
+00:00:20,092 --> 00:00:23,320
+He also noticed that many meetings had no clear purpose.
+
+7
+00:00:23,593 --> 00:00:27,080
+However, he did not call every meeting a waste of time.
+
+8
+00:00:27,331 --> 00:00:31,400
+He explains that a necessary meeting can help the whole team avoid mistakes.
+
+9
+00:00:31,657 --> 00:00:35,240
+Then the host asks how he chooses which tasks to prioritize.
+
+10
+00:00:35,511 --> 00:00:40,600
+He says an urgent task needs to be done soon, while an important task has a meaningful result.
+
+11
+00:00:40,739 --> 00:00:45,080
+Some tasks are both urgent and important, so they need attention soon.
+
+12
+00:00:45,259 --> 00:00:48,920
+A shopping reminder can feel urgent without supporting any of your goals.
+
+13
+00:00:49,075 --> 00:00:52,280
+I replay this part to separate the main point from the example.
+
+14
+00:00:52,401 --> 00:00:54,520
+In my notes, I write two headings:
+
+15
+00:00:54,733 --> 00:00:56,440
+'lost time' and 'priority'.
+
+16
+00:00:56,687 --> 00:01:01,800
+Under the first heading, I note constant email checking and meetings without a clear purpose.
+
+17
+00:01:02,065 --> 00:01:07,480
+Under the second heading, I note the difference between an approaching deadline and the value of the result.
+
+18
+00:01:07,772 --> 00:01:12,440
+When I summarize the interview, I do not repeat every sentence the interviewee said.
+
+19
+00:01:12,572 --> 00:01:16,040
+I say that he identified time wasters by tracking his habits.
+
+20
+00:01:16,274 --> 00:01:20,920
+I add that he prioritizes tasks based on both their deadlines and their value.
+
+21
+00:01:21,113 --> 00:01:25,800
+My summary keeps the two main ideas and just one example so it is easy to follow.
+

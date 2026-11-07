@@ -1,0 +1,84 @@
+1
+00:00:00,103 --> 00:00:02,600
+Hello, I'm looking for a room this weekend.
+
+2
+00:00:02,919 --> 00:00:04,840
+How many people are traveling with you?
+
+3
+00:00:05,152 --> 00:00:06,760
+I'm traveling with one friend.
+
+4
+00:00:07,034 --> 00:00:09,240
+Would you like one bed or two separate beds?
+
+5
+00:00:09,533 --> 00:00:11,080
+We'd like two single beds.
+
+6
+00:00:11,331 --> 00:00:12,680
+Then I'll look for a twin room.
+
+7
+00:00:12,865 --> 00:00:14,840
+Is a twin room available on Saturday night?
+
+8
+00:00:15,079 --> 00:00:17,560
+Yes, we have one left on the fourth floor.
+
+9
+00:00:17,764 --> 00:00:18,840
+How much is it per night?
+
+10
+00:00:19,049 --> 00:00:21,080
+It's five hundred thousand dong per night.
+
+11
+00:00:21,268 --> 00:00:22,600
+Does that include breakfast?
+
+12
+00:00:22,842 --> 00:00:25,160
+No, breakfast costs extra.
+
+13
+00:00:25,357 --> 00:00:27,720
+How much is breakfast per person, then?
+
+14
+00:00:28,088 --> 00:00:30,680
+Breakfast is fifty thousand dong per person.
+
+15
+00:00:30,973 --> 00:00:34,200
+Breakfast for two will cost an extra hundred thousand dong.
+
+16
+00:00:34,406 --> 00:00:36,600
+Can I choose not to have breakfast at the hotel?
+
+17
+00:00:36,843 --> 00:00:37,480
+Of course.
+
+18
+00:00:37,698 --> 00:00:38,760
+Breakfast is optional.
+
+19
+00:00:39,080 --> 00:00:40,920
+Does the room have a private bathroom?
+
+20
+00:00:41,149 --> 00:00:43,320
+Yes, the bathroom is inside the room.
+
+21
+00:00:43,595 --> 00:00:44,680
+I'll take that twin room.
+

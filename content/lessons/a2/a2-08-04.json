@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-04",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 4,
+  "title": "Nói số khách",
+  "sentences": [
+    {
+      "id": "a2-08-04-01",
+      "vi": "Đoàn của bạn có bao nhiêu người?",
+      "en": "How many people are in your group?",
+      "explanation": "“How many people” hỏi số người; “group” là đoàn."
+    },
+    {
+      "id": "a2-08-04-02",
+      "vi": "Chúng tôi có ba người lớn và một trẻ em.",
+      "en": "There are three adults and one child in our group.",
+      "explanation": "“There are” dùng để nêu thành phần nhóm."
+    },
+    {
+      "id": "a2-08-04-03",
+      "vi": "Đứa trẻ mấy tuổi?",
+      "en": "How old is the child?",
+      "explanation": "“How old” hỏi tuổi; “child” là trẻ em."
+    },
+    {
+      "id": "a2-08-04-04",
+      "vi": "Cháu mới năm tuổi.",
+      "en": "The child is five years old.",
+      "explanation": "“Five years old” là năm tuổi."
+    },
+    {
+      "id": "a2-08-04-05",
+      "vi": "Bạn muốn ở chung một phòng không?",
+      "en": "Would you like to stay in one room together?",
+      "explanation": "“Would you like to” hỏi mong muốn lịch sự; “together” là chung."
+    },
+    {
+      "id": "a2-08-04-06",
+      "vi": "Chúng tôi thích hai phòng gần nhau hơn.",
+      "en": "We'd prefer two rooms close to each other.",
+      "explanation": "“We'd prefer” là thích hơn; “close to each other” là gần nhau."
+    },
+    {
+      "id": "a2-08-04-07",
+      "vi": "Một phòng cho hai người lớn được không?",
+      "en": "Could we have one room for two adults?",
+      "explanation": "“Could we have” yêu cầu lịch sự; “for two adults” nêu số khách."
+    },
+    {
+      "id": "a2-08-04-08",
+      "vi": "Phòng kia dành cho một người lớn và trẻ em.",
+      "en": "The other room is for one adult and the child.",
+      "explanation": "“The other room” là phòng còn lại; “for” chỉ người ở."
+    },
+    {
+      "id": "a2-08-04-09",
+      "vi": "Tôi sẽ kiểm tra phòng liền kề.",
+      "en": "I'll check for rooms next to each other.",
+      "explanation": "“Next to each other” nghĩa là sát nhau."
+    },
+    {
+      "id": "a2-08-04-10",
+      "vi": "Chúng tôi đi cùng ông bà nữa.",
+      "en": "My grandparents are coming with us too.",
+      "explanation": "“Coming with us” là đi cùng; “too” là thêm nữa."
+    },
+    {
+      "id": "a2-08-04-11",
+      "vi": "Vậy tổng cộng có sáu người.",
+      "en": "That makes six people in total.",
+      "explanation": "“In total” là tổng cộng; cộng thêm hai ông bà."
+    },
+    {
+      "id": "a2-08-04-12",
+      "vi": "Chúng ta cần cập nhật số khách trên đơn đặt phòng.",
+      "en": "We need to update the number of guests on the booking.",
+      "explanation": "“Number of guests” là số khách; “booking” là đơn đặt."
+    },
+    {
+      "id": "a2-08-04-13",
+      "vi": "Bạn muốn thêm phòng cho ông bà chứ?",
+      "en": "Would you like another room for your grandparents?",
+      "explanation": "“Another room” là thêm một phòng; “would you like” hỏi lịch sự."
+    },
+    {
+      "id": "a2-08-04-14",
+      "vi": "Có, xin cho ông bà một phòng yên tĩnh.",
+      "en": "Yes, please give them a quiet room.",
+      "explanation": "“Please” làm yêu cầu lịch sự; “them” thay cho ông bà."
+    },
+    {
+      "id": "a2-08-04-15",
+      "vi": "Ông tôi đi lại hơi khó khăn.",
+      "en": "My grandfather has some trouble walking.",
+      "explanation": "“Has trouble walking” nghĩa là đi lại khó khăn."
+    },
+    {
+      "id": "a2-08-04-16",
+      "vi": "Phòng ông bà có thể ở tầng trệt không?",
+      "en": "Could their room be on the ground floor?",
+      "explanation": "“Could” hỏi khả năng; “ground floor” là tầng trệt."
+    },
+    {
+      "id": "a2-08-04-17",
+      "vi": "Được, hiện còn một phòng tầng trệt.",
+      "en": "Yes, one ground-floor room is still available.",
+      "explanation": "“Still available” là vẫn còn trống."
+    },
+    {
+      "id": "a2-08-04-18",
+      "vi": "Chúng tôi sẽ ghi đủ tên sáu người khi đặt phòng.",
+      "en": "We'll enter all six names when we book.",
+      "explanation": "“When we book” chỉ lúc đặt; “all six names” là đủ sáu tên."
+    },
+    {
+      "id": "a2-08-04-19",
+      "vi": "Có cần thêm giường cho trẻ không?",
+      "en": "Do you need an extra bed for the child?",
+      "explanation": "“Extra bed” là giường thêm; “for the child” nêu người dùng."
+    },
+    {
+      "id": "a2-08-04-20",
+      "vi": "Không, cháu sẽ ngủ chung giường với mẹ.",
+      "en": "No, the child will share a bed with her mother.",
+      "explanation": "“Share a bed with” là ngủ chung giường với ai."
+    }
+  ]
+}

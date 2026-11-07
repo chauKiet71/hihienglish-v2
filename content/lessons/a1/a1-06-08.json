@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-08",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 8,
+  "title": "Nói đồ vật thuộc về ai",
+  "sentences": [
+    {
+      "id": "a1-06-08-01",
+      "vi": "Đây là bút của tôi.",
+      "en": "This is my pen.",
+      "explanation": "“My” là tính từ sở hữu, đứng trước danh từ “pen”."
+    },
+    {
+      "id": "a1-06-08-02",
+      "vi": "Cây bút đó là của bạn à?",
+      "en": "Is that pen yours?",
+      "explanation": "“Yours” là đại từ sở hữu, không cần danh từ theo sau."
+    },
+    {
+      "id": "a1-06-08-03",
+      "vi": "Vâng, nó là của tôi.",
+      "en": "Yes, it's mine.",
+      "explanation": "“Mine” là đại từ sở hữu thay cho “my pen”."
+    },
+    {
+      "id": "a1-06-08-04",
+      "vi": "Không, nó không phải của tôi.",
+      "en": "No, it isn't mine.",
+      "explanation": "“Isn't” là “is not”; “mine” chỉ sự sở hữu của người nói."
+    },
+    {
+      "id": "a1-06-08-05",
+      "vi": "Quyển vở này của ai?",
+      "en": "Whose notebook is this?",
+      "explanation": "“Whose” hỏi chủ sở hữu; “notebook” là vật được hỏi."
+    },
+    {
+      "id": "a1-06-08-06",
+      "vi": "Nó là của Lan.",
+      "en": "It's Lan's.",
+      "explanation": "Dấu sở hữu “'s” sau tên riêng thay cho cụm “Lan's notebook”."
+    },
+    {
+      "id": "a1-06-08-07",
+      "vi": "Đây có phải cặp của An không?",
+      "en": "Is this An's bag?",
+      "explanation": "“An's” là sở hữu cách; câu hỏi với “be” đảo “is” lên trước."
+    },
+    {
+      "id": "a1-06-08-08",
+      "vi": "Đúng, đây là cặp của An.",
+      "en": "Yes, this is An's bag.",
+      "explanation": "Dấu “'s” sau “An” chỉ cặp thuộc về An."
+    },
+    {
+      "id": "a1-06-08-09",
+      "vi": "Tôi tìm thấy bút chì của bạn.",
+      "en": "I found your pencil.",
+      "explanation": "“Found” là quá khứ của “find”; “your” chỉ bút chì của người nghe."
+    },
+    {
+      "id": "a1-06-08-10",
+      "vi": "Đây là thước của cô giáo.",
+      "en": "This is the teacher's ruler.",
+      "explanation": "“Teacher's” là sở hữu cách của một giáo viên."
+    },
+    {
+      "id": "a1-06-08-11",
+      "vi": "Sách của chúng tôi ở trên bàn.",
+      "en": "Our books are on the desk.",
+      "explanation": "“Our” chỉ sách của chúng tôi; “books” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-06-08-12",
+      "vi": "Những chiếc cặp của họ ở gần cửa.",
+      "en": "Their bags are near the door.",
+      "explanation": "“Their” chỉ sở hữu của họ; “bags” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-06-08-13",
+      "vi": "Đây là hộp bút của bạn ấy.",
+      "en": "This is her pencil case.",
+      "explanation": "“Her” là tính từ sở hữu của một bạn nữ, đứng trước “pencil case”."
+    },
+    {
+      "id": "a1-06-08-14",
+      "vi": "Đó là máy tính của anh ấy.",
+      "en": "That is his computer.",
+      "explanation": "“His” chỉ sở hữu của người nam; “that” chỉ vật ở xa hơn."
+    },
+    {
+      "id": "a1-06-08-15",
+      "vi": "Cây bút màu đỏ thuộc về ai?",
+      "en": "Who does the red pen belong to?",
+      "explanation": "“Belong to” nghĩa là thuộc về; câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-06-08-16",
+      "vi": "Cây bút màu đỏ thuộc về Mai.",
+      "en": "The red pen belongs to Mai.",
+      "explanation": "“The red pen” số ít nên “belong” thêm “s”; “to” nêu chủ sở hữu."
+    },
+    {
+      "id": "a1-06-08-17",
+      "vi": "Cây bút màu xanh là của tôi.",
+      "en": "The blue pen is mine.",
+      "explanation": "“Mine” là đại từ sở hữu, đứng một mình sau “is”."
+    },
+    {
+      "id": "a1-06-08-18",
+      "vi": "Hai quyển sách này là của chúng tôi.",
+      "en": "These two books are ours.",
+      "explanation": "“Ours” là đại từ sở hữu của “we”; “books” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-06-08-19",
+      "vi": "Xin đừng lấy vở của tôi.",
+      "en": "Please don't take my notebook.",
+      "explanation": "“Don't + động từ nguyên mẫu” là câu mệnh lệnh phủ định."
+    },
+    {
+      "id": "a1-06-08-20",
+      "vi": "Tôi sẽ trả sách cho bạn.",
+      "en": "I'll give your book back.",
+      "explanation": "“Give ... back” nghĩa là trả lại; “I'll” là “I will”."
+    }
+  ]
+}

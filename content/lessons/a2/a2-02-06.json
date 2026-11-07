@@ -1,0 +1,130 @@
+{
+  "id": "a2-02-06",
+  "level": "A2",
+  "topicNumber": 2,
+  "topic": "Thói quen và sở thích",
+  "lessonNumber": 6,
+  "title": "Nói thay đổi thói quen",
+  "sentences": [
+    {
+      "id": "a2-02-06-01",
+      "vi": "Trước đây tôi thường ngủ muộn.",
+      "en": "I used to go to bed late.",
+      "explanation": "“Used to” nói thói quen trong quá khứ nay đã đổi."
+    },
+    {
+      "id": "a2-02-06-02",
+      "vi": "Bây giờ tôi cố gắng ngủ trước mười giờ.",
+      "en": "Now I try to go to bed before ten.",
+      "explanation": "“Try to” diễn tả cố gắng; “before ten” chỉ thời điểm."
+    },
+    {
+      "id": "a2-02-06-03",
+      "vi": "Tôi đặt báo thức sớm hơn mười lăm phút.",
+      "en": "I set my alarm fifteen minutes earlier.",
+      "explanation": "“Earlier” so sánh thời điểm; “fifteen minutes” là mười lăm phút."
+    },
+    {
+      "id": "a2-02-06-04",
+      "vi": "Buổi sáng tôi có thêm thời gian ăn sáng.",
+      "en": "I have more time for breakfast in the morning.",
+      "explanation": "“More time for” nghĩa là có thêm thời gian cho việc gì."
+    },
+    {
+      "id": "a2-02-06-05",
+      "vi": "Trước đây tôi bỏ bữa sáng khá thường xuyên.",
+      "en": "I often skipped breakfast before.",
+      "explanation": "“Skipped breakfast” là đã bỏ bữa sáng; “before” là trước đây."
+    },
+    {
+      "id": "a2-02-06-06",
+      "vi": "Giờ tôi luôn ăn một chút trước khi ra ngoài.",
+      "en": "Now I always eat something before going out.",
+      "explanation": "“Always” nghĩa là luôn; “before going out” chỉ thứ tự."
+    },
+    {
+      "id": "a2-02-06-07",
+      "vi": "Tôi cũng thay đổi cách đến trường.",
+      "en": "I also changed how I get to school.",
+      "explanation": "“Changed” là đã thay đổi; “how” chỉ cách đi."
+    },
+    {
+      "id": "a2-02-06-08",
+      "vi": "Tôi từng đi xe buýt mỗi ngày.",
+      "en": "I used to take the bus every day.",
+      "explanation": "“Used to” nói thói quen cũ; “take the bus” là đi xe buýt."
+    },
+    {
+      "id": "a2-02-06-09",
+      "vi": "Hiện nay tôi đi bộ nếu thời tiết đẹp.",
+      "en": "These days, I walk if the weather is nice.",
+      "explanation": "“These days” nghĩa là hiện nay; “if” nêu điều kiện."
+    },
+    {
+      "id": "a2-02-06-10",
+      "vi": "Đi bộ giúp tôi vận động nhiều hơn.",
+      "en": "Walking helps me get more exercise.",
+      "explanation": "Cụm “Walking” làm chủ ngữ; “more exercise” là vận động nhiều hơn."
+    },
+    {
+      "id": "a2-02-06-11",
+      "vi": "Tôi không thay đổi tất cả mọi thứ cùng lúc.",
+      "en": "I didn't change everything at once.",
+      "explanation": "“At once” ở đây là cùng lúc; “didn't” phủ định quá khứ."
+    },
+    {
+      "id": "a2-02-06-12",
+      "vi": "Tôi bắt đầu bằng một việc nhỏ mỗi tuần.",
+      "en": "I started with one small change each week.",
+      "explanation": "“Started with” nghĩa là bắt đầu bằng; “each week” là mỗi tuần."
+    },
+    {
+      "id": "a2-02-06-13",
+      "vi": "Tuần đầu tiên, tôi uống thêm nước.",
+      "en": "In the first week, I drank more water.",
+      "explanation": "“Drank” là quá khứ của “drink”; “more” là nhiều hơn."
+    },
+    {
+      "id": "a2-02-06-14",
+      "vi": "Tuần tiếp theo, tôi bớt dùng điện thoại trước khi ngủ.",
+      "en": "The next week, I used my phone less before bed.",
+      "explanation": "“Less” nghĩa là ít hơn; “before bed” là trước khi ngủ."
+    },
+    {
+      "id": "a2-02-06-15",
+      "vi": "Lúc đầu việc đó hơi khó.",
+      "en": "It was a little difficult at first.",
+      "explanation": "“At first” nghĩa là lúc đầu; “a little” là hơi."
+    },
+    {
+      "id": "a2-02-06-16",
+      "vi": "Sau vài tuần, tôi đã quen với lịch mới.",
+      "en": "After a few weeks, I got used to the new routine.",
+      "explanation": "“Got used to” nghĩa là đã quen với điều gì."
+    },
+    {
+      "id": "a2-02-06-17",
+      "vi": "Bây giờ tôi thấy tỉnh táo hơn trong lớp.",
+      "en": "Now I feel more alert in class.",
+      "explanation": "“More alert” là tỉnh táo hơn; “in class” là trong giờ học."
+    },
+    {
+      "id": "a2-02-06-18",
+      "vi": "Bạn có muốn thay đổi thói quen nào không?",
+      "en": "Is there a habit you want to change?",
+      "explanation": "“There is” dùng để hỏi có thói quen nào; “want to change” là muốn đổi."
+    },
+    {
+      "id": "a2-02-06-19",
+      "vi": "Tôi muốn đọc sách thường xuyên hơn.",
+      "en": "I want to read more often.",
+      "explanation": "“More often” so sánh tần suất đọc."
+    },
+    {
+      "id": "a2-02-06-20",
+      "vi": "Tôi sẽ đọc mười phút mỗi tối để bắt đầu.",
+      "en": "I'll start by reading for ten minutes every evening.",
+      "explanation": "“Start by reading” là bắt đầu bằng việc đọc; “for” chỉ thời lượng."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+1
+00:00:00,086 --> 00:00:01,400
+Read today's weather chart.
+
+2
+00:00:01,630 --> 00:00:03,400
+The chart says it's cool in the morning.
+
+3
+00:00:03,584 --> 00:00:05,160
+What is the weather like in the morning?
+
+4
+00:00:05,346 --> 00:00:06,600
+It's cool in the morning.
+
+5
+00:00:06,815 --> 00:00:09,000
+By noon, the temperature rises.
+
+6
+00:00:09,218 --> 00:00:10,200
+It's hot at noon.
+
+7
+00:00:10,442 --> 00:00:11,480
+Which time is hotter?
+
+8
+00:00:11,665 --> 00:00:13,240
+Noon is hotter than the morning.
+
+9
+00:00:13,505 --> 00:00:15,080
+Read the sentence about the evening.
+
+10
+00:00:15,358 --> 00:00:19,320
+The sentence says, “It's cold in the evening.” Is it warm in the evening?
+
+11
+00:00:19,632 --> 00:00:21,560
+No, it's cold in the evening.
+
+12
+00:00:21,662 --> 00:00:23,800
+Choose the picture that matches the noon weather.
+
+13
+00:00:23,988 --> 00:00:25,640
+The picture with the sun matches.
+
+14
+00:00:25,914 --> 00:00:27,160
+When do you need a coat?
+
+15
+00:00:27,394 --> 00:00:28,840
+I need a coat in the evening.
+
+16
+00:00:29,086 --> 00:00:30,600
+Read the temperature on the chart.
+
+17
+00:00:30,796 --> 00:00:32,280
+It's thirty degrees at noon.
+
+18
+00:00:32,473 --> 00:00:34,200
+It's eighteen degrees in the evening.
+
+19
+00:00:34,555 --> 00:00:35,880
+Choose the coldest time.
+

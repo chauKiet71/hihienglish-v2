@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,960
+Do you like circles or squares?
+
+2
+00:00:02,257 --> 00:00:03,400
+I prefer circles.
+
+3
+00:00:03,674 --> 00:00:04,760
+What color do you like?
+
+4
+00:00:05,063 --> 00:00:05,880
+I like blue.
+
+5
+00:00:06,031 --> 00:00:07,240
+Find the blue circle.
+
+6
+00:00:07,519 --> 00:00:08,760
+Where is the blue circle?
+
+7
+00:00:09,033 --> 00:00:09,880
+It's on the left.
+
+8
+00:00:10,022 --> 00:00:11,400
+Can you see the red square?
+
+9
+00:00:11,561 --> 00:00:13,000
+Yes, it's in the middle.
+
+10
+00:00:13,148 --> 00:00:14,360
+Which shape do you choose?
+
+11
+00:00:14,561 --> 00:00:15,960
+I choose the blue circle.
+
+12
+00:00:16,151 --> 00:00:17,480
+Why do you choose that shape?
+
+13
+00:00:17,676 --> 00:00:18,760
+Because I like blue.
+
+14
+00:00:19,058 --> 00:00:20,920
+Do you want a big shape or a small one?
+
+15
+00:00:21,213 --> 00:00:22,200
+I want a small one.
+
+16
+00:00:22,396 --> 00:00:23,720
+Which shape is lighter?
+
+17
+00:00:23,868 --> 00:00:25,000
+The circle is lighter.
+
+18
+00:00:25,226 --> 00:00:26,600
+Do you like this red square?
+
+19
+00:00:26,839 --> 00:00:28,920
+No, I prefer the yellow square.
+
+20
+00:00:29,216 --> 00:00:30,680
+We choose different shapes.
+

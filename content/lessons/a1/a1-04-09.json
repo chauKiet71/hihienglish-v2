@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-09",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 9,
+  "title": "Đọc sơ đồ gia đình",
+  "sentences": [
+    {
+      "id": "a1-04-09-01",
+      "vi": "Đây là sơ đồ gia đình của tôi.",
+      "en": "This is my family tree.",
+      "explanation": "“Family tree” là sơ đồ quan hệ gia đình; “this is” giới thiệu hình đang xem."
+    },
+    {
+      "id": "a1-04-09-02",
+      "vi": "An ở giữa sơ đồ.",
+      "en": "An is in the middle of the tree.",
+      "explanation": "“In the middle of” chỉ vị trí giữa; tên riêng “An” đi với “is”."
+    },
+    {
+      "id": "a1-04-09-03",
+      "vi": "Mai là mẹ của An.",
+      "en": "Mai is An's mother.",
+      "explanation": "Dấu sở hữu “'s” sau “An” diễn tả mẹ của An."
+    },
+    {
+      "id": "a1-04-09-04",
+      "vi": "Nam là bố của An.",
+      "en": "Nam is An's father.",
+      "explanation": "“An's father” là cụm sở hữu; “father” nghĩa là bố."
+    },
+    {
+      "id": "a1-04-09-05",
+      "vi": "Mai và Nam là bố mẹ của An.",
+      "en": "Mai and Nam are An's parents.",
+      "explanation": "Hai tên nối bằng “and” tạo chủ ngữ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-04-09-06",
+      "vi": "Lan là chị gái của An.",
+      "en": "Lan is An's older sister.",
+      "explanation": "“Older sister” là chị gái; “An's” cho biết quan hệ với An."
+    },
+    {
+      "id": "a1-04-09-07",
+      "vi": "Huy là em trai của An.",
+      "en": "Huy is An's younger brother.",
+      "explanation": "“Younger brother” là em trai; “is” đi với tên riêng số ít."
+    },
+    {
+      "id": "a1-04-09-08",
+      "vi": "Lan và Huy là anh chị em của An.",
+      "en": "Lan and Huy are An's siblings.",
+      "explanation": "“Siblings” là anh chị em; hai người nối bằng “and” đi với “are”."
+    },
+    {
+      "id": "a1-04-09-09",
+      "vi": "Bình là ông của An.",
+      "en": "Binh is An's grandfather.",
+      "explanation": "“Grandfather” là ông; “An's” là sở hữu cách."
+    },
+    {
+      "id": "a1-04-09-10",
+      "vi": "Hoa là bà của An.",
+      "en": "Hoa is An's grandmother.",
+      "explanation": "“Grandmother” là bà; câu dùng “is” với tên riêng số ít."
+    },
+    {
+      "id": "a1-04-09-11",
+      "vi": "Bình và Hoa là ông bà của An.",
+      "en": "Binh and Hoa are An's grandparents.",
+      "explanation": "“Grandparents” là số nhiều; chủ ngữ gồm hai người dùng “are”."
+    },
+    {
+      "id": "a1-04-09-12",
+      "vi": "Mai là con gái của Bình.",
+      "en": "Mai is Binh's daughter.",
+      "explanation": "“Daughter” là con gái; “Binh's” xác định người bố."
+    },
+    {
+      "id": "a1-04-09-13",
+      "vi": "Nam là con trai của Minh.",
+      "en": "Nam is Minh's son.",
+      "explanation": "“Son” là con trai; dấu “'s” chỉ quan hệ gia đình."
+    },
+    {
+      "id": "a1-04-09-14",
+      "vi": "Minh là ông của An.",
+      "en": "Minh is An's grandfather.",
+      "explanation": "“An's grandfather” diễn tả ông của An; “is” đi với “Minh”."
+    },
+    {
+      "id": "a1-04-09-15",
+      "vi": "Hai người ở trên cùng là ông bà.",
+      "en": "The two people at the top are the grandparents.",
+      "explanation": "“The two people” là số nhiều nên đi với “are”; “at the top” chỉ vị trí trên cùng."
+    },
+    {
+      "id": "a1-04-09-16",
+      "vi": "Người ở dưới Mai là An.",
+      "en": "The person below Mai is An.",
+      "explanation": "“Below” chỉ vị trí thấp hơn trên sơ đồ; “the person” số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-09-17",
+      "vi": "Ai là chị gái của An?",
+      "en": "Who is An's older sister?",
+      "explanation": "“Who” hỏi người; “older sister” nêu quan hệ cần tìm."
+    },
+    {
+      "id": "a1-04-09-18",
+      "vi": "Lan đứng bên trái An trên sơ đồ.",
+      "en": "Lan is to the left of An on the tree.",
+      "explanation": "“To the left of” chỉ vị trí bên trái; “on the tree” nói vị trí trên sơ đồ."
+    },
+    {
+      "id": "a1-04-09-19",
+      "vi": "An có bao nhiêu anh chị em?",
+      "en": "How many siblings does An have?",
+      "explanation": "“An” số ít nên câu hỏi hiện tại đơn dùng “does”; sau “does” dùng “have”."
+    },
+    {
+      "id": "a1-04-09-20",
+      "vi": "An có hai anh chị em.",
+      "en": "An has two siblings.",
+      "explanation": "“An” số ít nên “have” đổi thành “has”; “siblings” số nhiều sau “two”."
+    }
+  ]
+}

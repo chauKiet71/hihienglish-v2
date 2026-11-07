@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,480
+This is my grandfather.
+
+2
+00:00:01,882 --> 00:00:03,640
+What is your grandfather's name?
+
+3
+00:00:04,065 --> 00:00:06,120
+My grandfather's name is Hai.
+
+4
+00:00:06,582 --> 00:00:08,280
+How old is your grandfather?
+
+5
+00:00:08,673 --> 00:00:11,080
+My grandfather is seventy-four years old.
+
+6
+00:00:11,399 --> 00:00:13,080
+Where does your grandfather live?
+
+7
+00:00:13,483 --> 00:00:15,240
+My grandfather lives in Hue.
+
+8
+00:00:15,566 --> 00:00:16,920
+This is my grandmother.
+
+9
+00:00:17,258 --> 00:00:18,840
+What is your grandmother's name?
+
+10
+00:00:19,169 --> 00:00:21,000
+My grandmother's name is Lan.
+
+11
+00:00:21,273 --> 00:00:22,920
+How old is your grandmother?
+
+12
+00:00:23,176 --> 00:00:25,240
+My grandmother is seventy years old.
+
+13
+00:00:25,428 --> 00:00:28,440
+My grandmother is four years younger than my grandfather.
+
+14
+00:00:28,783 --> 00:00:30,600
+Do your grandparents live together?
+
+15
+00:00:30,912 --> 00:00:32,600
+Yes, they live together.
+
+16
+00:00:33,048 --> 00:00:34,840
+Do you often visit your grandparents?
+
+17
+00:00:35,069 --> 00:00:37,160
+I visit my grandparents every Sunday.
+
+18
+00:00:37,470 --> 00:00:39,160
+What do your grandparents like doing?
+
+19
+00:00:39,480 --> 00:00:41,240
+My grandfather likes reading books.
+
+20
+00:00:41,491 --> 00:00:43,640
+My grandmother likes taking care of plants.
+

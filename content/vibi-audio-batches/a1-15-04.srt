@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:01,080
+This is soccer.
+
+2
+00:00:01,330 --> 00:00:02,760
+We play soccer on the field.
+
+3
+00:00:02,952 --> 00:00:04,040
+This is basketball.
+
+4
+00:00:04,300 --> 00:00:06,040
+Basketball uses a large ball.
+
+5
+00:00:06,198 --> 00:00:07,160
+This is volleyball.
+
+6
+00:00:07,405 --> 00:00:08,680
+Two teams play volleyball.
+
+7
+00:00:08,904 --> 00:00:09,720
+This is tennis.
+
+8
+00:00:09,942 --> 00:00:11,320
+Tennis players use rackets.
+
+9
+00:00:11,546 --> 00:00:12,520
+This is badminton.
+
+10
+00:00:12,823 --> 00:00:14,760
+I play badminton in the sports hall.
+
+11
+00:00:14,846 --> 00:00:16,040
+This is table tennis.
+
+12
+00:00:16,329 --> 00:00:18,200
+Table tennis uses a small table.
+
+13
+00:00:18,281 --> 00:00:19,080
+This is swimming.
+
+14
+00:00:19,312 --> 00:00:20,280
+We swim in the pool.
+
+15
+00:00:20,511 --> 00:00:21,240
+This is running.
+
+16
+00:00:21,478 --> 00:00:22,440
+I run in the park.
+
+17
+00:00:22,519 --> 00:00:23,400
+This is cycling.
+
+18
+00:00:23,523 --> 00:00:25,880
+My younger brother wears a helmet when cycling.
+
+19
+00:00:26,324 --> 00:00:27,720
+What other sports do you know?
+
+20
+00:00:28,021 --> 00:00:31,000
+I know soccer, swimming, and badminton.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,080 --> 00:00:01,800
+Should we take the bus or the train?
+
+2
+00:00:02,110 --> 00:00:05,080
+The train station is closer to the hotel than the bus station.
+
+3
+00:00:05,351 --> 00:00:07,960
+But the train ticket is more expensive than the bus ticket.
+
+4
+00:00:08,171 --> 00:00:09,640
+How long does the bus take?
+
+5
+00:00:09,827 --> 00:00:11,240
+About an hour and a half.
+
+6
+00:00:11,431 --> 00:00:13,000
+The train takes about an hour.
+
+7
+00:00:13,214 --> 00:00:15,480
+If we're in a hurry, we should take the train.
+
+8
+00:00:15,640 --> 00:00:17,960
+We don't need to arrive very early today.
+
+9
+00:00:18,142 --> 00:00:20,040
+Then the bus seems like a better choice.
+
+10
+00:00:20,166 --> 00:00:21,800
+Does the bus stop near the museum?
+
+11
+00:00:22,151 --> 00:00:24,840
+Yes, the last stop is opposite the museum.
+
+12
+00:00:25,066 --> 00:00:26,760
+The train stops in the city center.
+
+13
+00:00:26,954 --> 00:00:29,160
+From the station, we'd still have to walk.
+
+14
+00:00:29,337 --> 00:00:31,320
+The bus takes us closer to the museum.
+
+15
+00:00:31,614 --> 00:00:33,320
+Would you like to buy bus tickets online?
+
+16
+00:00:33,621 --> 00:00:35,560
+Yes, I'll check the next departure.
+
+17
+00:00:35,829 --> 00:00:37,560
+The bus leaves at nine fifteen.
+
+18
+00:00:37,803 --> 00:00:39,640
+We should be at the station before nine.
+
+19
+00:00:39,850 --> 00:00:41,640
+I'll book two seats next to each other.
+
+20
+00:00:41,901 --> 00:00:43,640
+Okay, we'll take the bus today.
+

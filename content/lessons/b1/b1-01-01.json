@@ -1,0 +1,30 @@
+{
+  "id": "b1-01-01",
+  "level": "B1",
+  "topicNumber": 1,
+  "topic": "Những trải nghiệm đáng nhớ",
+  "lessonNumber": 1,
+  "title": "Kể một lần đầu tiên",
+  "sentences": [
+    {"id":"b1-01-01-01","vi":"Tôi vẫn nhớ lần đầu tiên đi tàu một mình.","en":"I still remember the first time I took a train on my own.","explanation":"“The first time” giới thiệu trải nghiệm đầu tiên; “on my own” nhấn mạnh việc tự đi một mình."},
+    {"id":"b1-01-01-02","vi":"Lúc đó tôi vừa tròn mười sáu tuổi.","en":"I had just turned sixteen at the time.","explanation":"“Had just turned sixteen” diễn tả việc vừa bước sang tuổi mười sáu trước chuyến đi được kể."},
+    {"id":"b1-01-01-03","vi":"Tôi muốn đến thăm dì ở một thành phố gần đó.","en":"I wanted to visit my aunt in a nearby city.","explanation":"“Wanted to visit” nêu mục đích trong quá khứ; “nearby” bổ nghĩa cho thành phố ở gần."},
+    {"id":"b1-01-01-04","vi":"Bố mẹ đã giúp tôi mua vé từ tối hôm trước.","en":"My parents had helped me buy the ticket the night before.","explanation":"Quá khứ hoàn thành “had helped” cho thấy việc mua vé xảy ra trước ngày lên tàu."},
+    {"id":"b1-01-01-05","vi":"Dù đã chuẩn bị kỹ, tôi vẫn hơi lo lắng.","en":"Although I had prepared carefully, I was still a little nervous.","explanation":"“Although” nối sự chuẩn bị với cảm giác lo lắng trái dự đoán; “had prepared” chỉ hành động có trước."},
+    {"id":"b1-01-01-06","vi":"Tôi đến ga sớm hơn giờ khởi hành nửa tiếng.","en":"I arrived at the station half an hour before departure.","explanation":"“Arrived at” dùng với địa điểm cụ thể; “before departure” xác định mốc thời gian trước khi tàu chạy."},
+    {"id":"b1-01-01-07","vi":"Sân ga đông hơn tôi tưởng.","en":"The platform was more crowded than I had expected.","explanation":"So sánh hơn “more crowded than” đối chiếu thực tế với điều người kể dự đoán trước đó."},
+    {"id":"b1-01-01-08","vi":"Tôi kiểm tra số tàu trên vé hai lần.","en":"I checked the train number on my ticket twice.","explanation":"“Checked” diễn tả việc xác nhận thông tin; “twice” nói rõ số lần."},
+    {"id":"b1-01-01-09","vi":"Khi tàu đến, tôi hỏi nhân viên xem mình có lên đúng toa không.","en":"When the train arrived, I asked a member of staff whether I was boarding the right carriage.","explanation":"“When” mở đầu mốc sự kiện; “whether” dẫn câu hỏi gián tiếp dạng có hoặc không."},
+    {"id":"b1-01-01-10","vi":"Cô ấy mỉm cười và chỉ chỗ ngồi cho tôi.","en":"She smiled and showed me where my seat was.","explanation":"“Showed me where” dẫn mệnh đề chỉ vị trí; trật tự “my seat was” là trật tự câu kể trong câu hỏi gián tiếp."},
+    {"id":"b1-01-01-11","vi":"Tôi cảm thấy nhẹ nhõm ngay khi tìm được chỗ.","en":"I felt relieved as soon as I found my seat.","explanation":"“As soon as” nối hai việc xảy ra sát nhau; “relieved” diễn tả cảm giác bớt lo."},
+    {"id":"b1-01-01-12","vi":"Người ngồi cạnh kể cho tôi nghe về những nơi tàu sẽ đi qua.","en":"The passenger next to me told me about the places we would pass.","explanation":"“Would pass” là tương lai nhìn từ thời điểm quá khứ; “next to me” xác định người ngồi cạnh."},
+    {"id":"b1-01-01-13","vi":"Nhờ vậy, chuyến đi không còn đáng sợ như tôi nghĩ.","en":"Because of that, the journey no longer seemed as frightening as I had thought.","explanation":"“Because of that” chỉ nguyên nhân; “not as ... as” so sánh cảm nhận thực tế với suy nghĩ trước đó."},
+    {"id":"b1-01-01-14","vi":"Tôi nhìn ra cửa sổ suốt phần lớn hành trình.","en":"I looked out of the window for most of the journey.","explanation":"“Looked out of the window” là cách nói tự nhiên khi ngắm cảnh từ trên tàu; “for most of” chỉ phần lớn thời gian."},
+    {"id":"b1-01-01-15","vi":"Trước khi đến nơi, tôi nhắn tin báo cho dì.","en":"Before we arrived, I sent my aunt a message.","explanation":"“Before” sắp xếp trình tự hai hành động; “sent my aunt a message” dùng tân ngữ chỉ người nhận trước vật được gửi."},
+    {"id":"b1-01-01-16","vi":"Dì đã đợi tôi ngay bên ngoài nhà ga.","en":"My aunt was waiting for me just outside the station.","explanation":"Quá khứ tiếp diễn “was waiting” cho thấy dì đang đợi vào lúc người kể đến."},
+    {"id":"b1-01-01-17","vi":"Tôi tự hào vì mình đã đi hết chặng đường mà không bị lạc.","en":"I was proud that I had completed the journey without getting lost.","explanation":"“Was proud that” nêu lý do tự hào; “without getting lost” dùng động từ thêm -ing sau “without”."},
+    {"id":"b1-01-01-18","vi":"Chuyến đi ấy giúp tôi tin tưởng bản thân hơn.","en":"That trip helped me feel more confident in myself.","explanation":"“Helped me feel” diễn tả tác động của chuyến đi; “more confident” nói sự tự tin tăng lên."},
+    {"id":"b1-01-01-19","vi":"Từ đó, tôi sẵn sàng thử những việc mới một mình.","en":"Since then, I have been more willing to try new things on my own.","explanation":"“Since then” nối quá khứ với hiện tại nên dùng hiện tại hoàn thành “have been”."},
+    {"id":"b1-01-01-20","vi":"Nếu được kể lại trải nghiệm đó, tôi sẽ bắt đầu bằng cảm giác hồi hộp ở sân ga.","en":"If I were to tell that story again, I would begin with how nervous I felt on the platform.","explanation":"“If I were to ... I would ...” nêu tình huống giả định; “how nervous I felt” diễn tả mức độ cảm xúc trong quá khứ."}
+  ]
+}

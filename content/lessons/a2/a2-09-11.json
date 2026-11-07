@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-11",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Đọc thực đơn và Hỏi món đặc biệt",
+  "sentences": [
+    {
+      "id": "a2-09-11-01",
+      "vi": "Bạn có thể cho chúng tôi xem thực đơn không?",
+      "en": "Could we see the menu, please?",
+      "explanation": "“Could we” là lời nhờ lịch sự; “menu” là thực đơn."
+    },
+    {
+      "id": "a2-09-11-02",
+      "vi": "Đây là thực đơn món ăn và đồ uống.",
+      "en": "Here are the food and drinks menus.",
+      "explanation": "“Here are” dùng với hai thực đơn; “drinks” là đồ uống."
+    },
+    {
+      "id": "a2-09-11-03",
+      "vi": "Món chính nằm ở trang nào?",
+      "en": "Which page has the main courses?",
+      "explanation": "“Which page” hỏi trang; “main courses” là món chính."
+    },
+    {
+      "id": "a2-09-11-04",
+      "vi": "Các món chính ở trang hai.",
+      "en": "The main courses are on page two.",
+      "explanation": "“On page two” chỉ vị trí trong thực đơn."
+    },
+    {
+      "id": "a2-09-11-05",
+      "vi": "Tôi thấy món cơm gà và mì rau.",
+      "en": "I can see chicken rice and vegetable noodles.",
+      "explanation": "“Can see” là nhìn thấy; liệt kê hai món."
+    },
+    {
+      "id": "a2-09-11-06",
+      "vi": "Món nào nhẹ hơn?",
+      "en": "Which dish is lighter?",
+      "explanation": "“Which dish” hỏi chọn món; “lighter” là nhẹ bụng hơn."
+    },
+    {
+      "id": "a2-09-11-07",
+      "vi": "Mì rau thường nhẹ hơn cơm gà.",
+      "en": "The vegetable noodles are usually lighter than the chicken rice.",
+      "explanation": "“Lighter than” so sánh cảm giác ăn."
+    },
+    {
+      "id": "a2-09-11-08",
+      "vi": "Hôm nay có món đặc biệt nào?",
+      "en": "Do you have a special today?",
+      "explanation": "“Special” là món đặc biệt trong ngày."
+    },
+    {
+      "id": "a2-09-11-09",
+      "vi": "Có, hôm nay chúng tôi có súp nấm.",
+      "en": "Yes, today's special is mushroom soup.",
+      "explanation": "“Today's special” là món đặc biệt hôm nay."
+    },
+    {
+      "id": "a2-09-11-10",
+      "vi": "Món súp có ghi trong thực đơn không?",
+      "en": "Is the soup on the menu?",
+      "explanation": "“On the menu” nghĩa là được ghi trong thực đơn."
+    },
+    {
+      "id": "a2-09-11-11",
+      "vi": "Không, đó là món chỉ làm hôm nay.",
+      "en": "No, we're only making it today.",
+      "explanation": "“Only” nhấn mạnh chỉ hôm nay."
+    },
+    {
+      "id": "a2-09-11-12",
+      "vi": "Súp nấm có ăn kèm bánh mì không?",
+      "en": "Does the mushroom soup come with bread?",
+      "explanation": "“Come with” hỏi món có đi kèm gì."
+    },
+    {
+      "id": "a2-09-11-13",
+      "vi": "Có, mỗi bát có hai lát bánh mì.",
+      "en": "Yes, each bowl comes with two slices of bread.",
+      "explanation": "“Two slices of” là hai lát; “comes with” là kèm."
+    },
+    {
+      "id": "a2-09-11-14",
+      "vi": "Món đó giá bao nhiêu?",
+      "en": "How much is it?",
+      "explanation": "“How much” hỏi giá; “it” thay cho súp."
+    },
+    {
+      "id": "a2-09-11-15",
+      "vi": "Một bát giá bốn mươi lăm nghìn đồng.",
+      "en": "A bowl is forty-five thousand dong.",
+      "explanation": "“A bowl” là một bát; “is” nối với giá."
+    },
+    {
+      "id": "a2-09-11-16",
+      "vi": "Tôi có thể xin súp không cho hành không?",
+      "en": "Could I have the soup without onions?",
+      "explanation": "“Without” nghĩa là không có; “could I” hỏi lịch sự."
+    },
+    {
+      "id": "a2-09-11-17",
+      "vi": "Được, đầu bếp có thể bỏ hành ra.",
+      "en": "Yes, the chef can leave out the onions.",
+      "explanation": "“Leave out” là bỏ nguyên liệu khỏi món."
+    },
+    {
+      "id": "a2-09-11-18",
+      "vi": "Vậy tôi sẽ gọi một bát súp nấm.",
+      "en": "Then I'll have a bowl of mushroom soup.",
+      "explanation": "“I'll have” là cách gọi món tự nhiên."
+    },
+    {
+      "id": "a2-09-11-19",
+      "vi": "Bạn tôi muốn gọi món mì rau trong thực đơn.",
+      "en": "My friend would like the vegetable noodles from the menu.",
+      "explanation": "“Would like” là muốn gọi; “from the menu” chỉ món có sẵn."
+    },
+    {
+      "id": "a2-09-11-20",
+      "vi": "Tôi sẽ nhắc lại cả hai món trước khi gửi bếp.",
+      "en": "I'll repeat both orders before sending them to the kitchen.",
+      "explanation": "“Both orders” là hai món vừa gọi; “before” chỉ thứ tự."
+    }
+  ]
+}

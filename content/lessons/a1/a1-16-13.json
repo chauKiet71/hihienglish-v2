@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-13",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Chọn quần áo theo thời tiết và Nói mùa yêu thích",
+  "sentences": [
+    {
+      "id": "a1-16-13-01",
+      "vi": "Hôm nay trời lạnh phải không?",
+      "en": "It's cold today, isn't it?",
+      "explanation": "Câu hỏi đuôi “isn't it?” dùng để xác nhận thời tiết."
+    },
+    {
+      "id": "a1-16-13-02",
+      "vi": "Đúng, tôi sẽ mặc áo khoác.",
+      "en": "Yes, I'll wear a coat.",
+      "explanation": "“I'll” nói quyết định; “wear a coat” là mặc áo khoác."
+    },
+    {
+      "id": "a1-16-13-03",
+      "vi": "Bạn có cần khăn quàng cổ không?",
+      "en": "Do you need a scarf?",
+      "explanation": "“Do you need” hỏi nhu cầu; “a scarf” là khăn quàng cổ."
+    },
+    {
+      "id": "a1-16-13-04",
+      "vi": "Có, buổi sáng rất lạnh.",
+      "en": "Yes, it's very cold in the morning.",
+      "explanation": "“Very” tăng mức độ của “cold”."
+    },
+    {
+      "id": "a1-16-13-05",
+      "vi": "Buổi chiều có thể ấm hơn.",
+      "en": "It may be warmer in the afternoon.",
+      "explanation": "“May be” chỉ khả năng; “warmer” là ấm hơn."
+    },
+    {
+      "id": "a1-16-13-06",
+      "vi": "Tôi sẽ mang theo áo khoác nhẹ.",
+      "en": "I'll bring a light jacket.",
+      "explanation": "“Bring” là mang theo; “light jacket” là áo khoác mỏng."
+    },
+    {
+      "id": "a1-16-13-07",
+      "vi": "Ngày mai trời nắng, bạn sẽ mặc gì?",
+      "en": "It'll be sunny tomorrow. What will you wear?",
+      "explanation": "“Will” hỏi lựa chọn trang phục trong tương lai."
+    },
+    {
+      "id": "a1-16-13-08",
+      "vi": "Tôi sẽ mặc áo phông và đội mũ.",
+      "en": "I'll wear a T-shirt and a hat.",
+      "explanation": "“And” nối hai món; “wear a hat” là đội mũ."
+    },
+    {
+      "id": "a1-16-13-09",
+      "vi": "Bạn thích mùa nào nhất?",
+      "en": "Which season do you like best?",
+      "explanation": "“Which season” hỏi chọn một mùa; “best” là thích nhất."
+    },
+    {
+      "id": "a1-16-13-10",
+      "vi": "Tôi thích mùa xuân.",
+      "en": "I like spring best.",
+      "explanation": "“Best” nhấn mạnh đây là mùa thích nhất."
+    },
+    {
+      "id": "a1-16-13-11",
+      "vi": "Vì sao bạn thích mùa xuân?",
+      "en": "Why do you like spring?",
+      "explanation": "“Why” hỏi lý do yêu thích."
+    },
+    {
+      "id": "a1-16-13-12",
+      "vi": "Vì trời ấm và hoa nở.",
+      "en": "Because it's warm and the flowers bloom.",
+      "explanation": "“Because” nêu lý do; “and” nối hai ý."
+    },
+    {
+      "id": "a1-16-13-13",
+      "vi": "Tôi thích mùa hè hơn.",
+      "en": "I prefer summer.",
+      "explanation": "“Prefer” nghĩa là thích hơn trong ngữ cảnh so sánh."
+    },
+    {
+      "id": "a1-16-13-14",
+      "vi": "Bạn làm gì vào mùa hè?",
+      "en": "What do you do in summer?",
+      "explanation": "“In summer” chỉ mùa; “do” hỏi hoạt động."
+    },
+    {
+      "id": "a1-16-13-15",
+      "vi": "Tôi đi bơi khi trời nóng.",
+      "en": "I go swimming when it's hot.",
+      "explanation": "“When” chỉ lúc trời nóng; “go swimming” là đi bơi."
+    },
+    {
+      "id": "a1-16-13-16",
+      "vi": "Bạn mặc gì khi đi bơi?",
+      "en": "What do you wear when you go swimming?",
+      "explanation": "“When” chỉ tình huống; “wear” là mặc."
+    },
+    {
+      "id": "a1-16-13-17",
+      "vi": "Tôi mặc đồ bơi.",
+      "en": "I wear a swimsuit.",
+      "explanation": "“A swimsuit” là một bộ đồ bơi."
+    },
+    {
+      "id": "a1-16-13-18",
+      "vi": "Mùa thu bạn có cần áo len không?",
+      "en": "Do you need a sweater in autumn?",
+      "explanation": "“In autumn” chỉ mùa; “need” hỏi có cần không."
+    },
+    {
+      "id": "a1-16-13-19",
+      "vi": "Đôi khi tôi cần áo len mỏng.",
+      "en": "Sometimes I need a light sweater.",
+      "explanation": "“Sometimes” là đôi khi; “light sweater” là áo len mỏng."
+    },
+    {
+      "id": "a1-16-13-20",
+      "vi": "Chúng ta chọn quần áo theo thời tiết từng mùa.",
+      "en": "We choose clothes for each season's weather.",
+      "explanation": "“Each season's” chỉ thời tiết của từng mùa."
+    }
+  ]
+}

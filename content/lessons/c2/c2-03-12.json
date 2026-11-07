@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-12",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 12,
+  "title": "Đánh giá các cách diễn giải về: Niềm tin có lợi cho bản thân và Lời chứng và độ tin cậy",
+  "sentences": [
+    {
+      "id": "c2-03-12-01",
+      "vi": "Một cách đọc cho rằng người quản lý nói thật vì lời giải thích của họ nghe nhất quán.",
+      "en": "One reading trusts the manager because their explanation sounds consistent.",
+      "explanation": "‘Because’ nêu cơ sở của cách diễn giải thứ nhất."
+    },
+    {
+      "id": "c2-03-12-02",
+      "vi": "Sự nhất quán có giá trị, nhưng một câu chuyện chuẩn bị kỹ cũng có thể nhất quán.",
+      "en": "Consistency matters, but a carefully rehearsed story may be consistent too.",
+      "explanation": "‘But ... too’ chỉ giới hạn của tiêu chí nhất quán."
+    },
+    {
+      "id": "c2-03-12-03",
+      "vi": "Cách đọc khác bác toàn bộ lời kể vì người quản lý được lợi nếu nó được tin.",
+      "en": "Another reading rejects the account entirely because the manager benefits if it is believed.",
+      "explanation": "‘Because’ nêu nguy cơ quy kết từ lợi ích đến sai lầm."
+    },
+    {
+      "id": "c2-03-12-04",
+      "vi": "Lợi ích riêng là lý do cần kiểm tra, không phải chứng cứ đủ để bác bỏ.",
+      "en": "Self-interest is a reason for scrutiny, not sufficient evidence for rejection.",
+      "explanation": "‘Not sufficient’ tách động cơ tiềm tàng khỏi kết luận."
+    },
+    {
+      "id": "c2-03-12-05",
+      "vi": "Một nhân viên cũng có thể có lợi ích riêng, nhưng lời chứng của họ vẫn cần được nghe.",
+      "en": "An employee may have interests too, yet their testimony still deserves attention.",
+      "explanation": "‘Yet ... still’ giữ tiêu chuẩn đối xứng cho hai nguồn."
+    },
+    {
+      "id": "c2-03-12-06",
+      "vi": "Cách đánh giá tốt hơn hỏi mỗi người trực tiếp biết phần nào của sự việc.",
+      "en": "A better assessment asks which parts of the event each person knows firsthand.",
+      "explanation": "‘Which parts’ xác định phạm vi tri thức trực tiếp."
+    },
+    {
+      "id": "c2-03-12-07",
+      "vi": "Nếu quản lý không có mặt tại cuộc họp, lời kể về giọng điệu trong phòng là lời nghe lại.",
+      "en": "If the manager was absent, their account of the room's tone is second-hand.",
+      "explanation": "Câu điều kiện chỉ giới hạn chứng cứ theo vị trí quan sát."
+    },
+    {
+      "id": "c2-03-12-08",
+      "vi": "Nếu nhân viên chỉ nghe đoạn cuối, lời kể về toàn bộ cuộc họp cũng có khoảng trống.",
+      "en": "If the employee heard only the ending, their account of the whole meeting has a gap too.",
+      "explanation": "Câu điều kiện áp tiêu chuẩn tương tự cho nguồn đối lập."
+    },
+    {
+      "id": "c2-03-12-09",
+      "vi": "Một cách diễn giải cho rằng lời kể xúc động là đáng tin vì cảm xúc khó giả.",
+      "en": "One interpretation treats emotional testimony as credible because emotion is hard to feign.",
+      "explanation": "‘Treats ... as’ nêu tiêu chí cảm xúc của cách đọc."
+    },
+    {
+      "id": "c2-03-12-10",
+      "vi": "Cách khác cho rằng cảm xúc làm ký ức kém tin cậy.",
+      "en": "Another holds that emotion makes memory unreliable.",
+      "explanation": "‘Holds that’ giới thiệu luận điểm đối nghịch."
+    },
+    {
+      "id": "c2-03-12-11",
+      "vi": "Cả hai đều quá rộng: cảm xúc có thể cho thấy tầm quan trọng nhưng không xác định độ đúng của từng chi tiết.",
+      "en": "Both are too broad: emotion may show significance without settling the accuracy of each detail.",
+      "explanation": "‘Without settling’ tách ý nghĩa trải nghiệm khỏi đúng sai chi tiết."
+    },
+    {
+      "id": "c2-03-12-12",
+      "vi": "Ta có thể tôn trọng người kể mà vẫn kiểm tra ngày và trình tự sự kiện.",
+      "en": "We can respect the speaker while checking dates and sequence.",
+      "explanation": "‘While’ kết hợp tôn trọng với kiểm chứng."
+    },
+    {
+      "id": "c2-03-12-13",
+      "vi": "Một bản email viết ngay sau cuộc họp có thể hỗ trợ lời chứng về thời gian.",
+      "en": "An email sent just after the meeting may support testimony about timing.",
+      "explanation": "‘May support’ đánh giá giá trị giới hạn của tài liệu gần thời điểm."
+    },
+    {
+      "id": "c2-03-12-14",
+      "vi": "Nó chưa chắc cho biết người trong phòng đã hiểu lời nói theo cách nào.",
+      "en": "It may not reveal how people in the room understood the words.",
+      "explanation": "‘May not’ nêu điều tài liệu không giải quyết được."
+    },
+    {
+      "id": "c2-03-12-15",
+      "vi": "Khi hai lời kể mâu thuẫn, cần xem họ có dùng cùng nghĩa cho từ 'đe dọa' hay không.",
+      "en": "When accounts conflict, we should ask whether they use 'threat' in the same sense.",
+      "explanation": "‘Whether’ kiểm tra bất đồng có thể bắt nguồn từ định nghĩa."
+    },
+    {
+      "id": "c2-03-12-16",
+      "vi": "Một người có thể nói về lời đe dọa trực tiếp; người kia nói về không khí khiến họ sợ.",
+      "en": "One may mean an explicit threat; the other may mean an atmosphere that made them afraid.",
+      "explanation": "Dấu chấm phẩy đặt hai cách hiểu cạnh nhau."
+    },
+    {
+      "id": "c2-03-12-17",
+      "vi": "Hai trải nghiệm ấy có thể cùng tồn tại mà không làm mọi chi tiết đều đúng.",
+      "en": "Both experiences may coexist without making every factual detail correct.",
+      "explanation": "‘Without making’ giữ khả năng cùng đúng nhưng không bỏ kiểm chứng."
+    },
+    {
+      "id": "c2-03-12-18",
+      "vi": "Đánh giá cách diễn giải đòi cùng một mức cẩn trọng với nguồn có lợi và nguồn bất lợi cho ta.",
+      "en": "Evaluating readings requires the same care with favourable and unfavourable sources.",
+      "explanation": "‘The same care’ nêu nguyên tắc nhất quán chống niềm tin có lợi."
+    },
+    {
+      "id": "c2-03-12-19",
+      "vi": "Phán đoán tốt có thể giữ kết luận tạm thời khi chứng cứ chưa phân xử được.",
+      "en": "A sound judgement may remain provisional when the evidence cannot decide between accounts.",
+      "explanation": "‘When’ chỉ điều kiện cho kết luận tạm thời."
+    },
+    {
+      "id": "c2-03-12-20",
+      "vi": "Kết luận tạm thời vẫn có thể chỉ rõ cần thêm tài liệu hoặc nhân chứng nào.",
+      "en": "A provisional conclusion can still specify which records or witnesses are needed next.",
+      "explanation": "‘Which’ biến bất định thành kế hoạch kiểm tra cụ thể."
+    }
+  ]
+}

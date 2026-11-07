@@ -1,0 +1,80 @@
+1
+00:00:00,043 --> 00:00:02,760
+Could you give me some advice on my one-year study plan?
+
+2
+00:00:03,011 --> 00:00:04,680
+Which skill should I start with?
+
+3
+00:00:05,060 --> 00:00:08,039
+Do you think this goal is realistic within six months?
+
+4
+00:00:08,450 --> 00:00:13,000
+If I am free only three times a week, how should I organize my schedule?
+
+5
+00:00:13,117 --> 00:00:16,440
+What difficulties did you face when you worked toward a similar goal?
+
+6
+00:00:16,653 --> 00:00:19,160
+How did you get through a period of low motivation?
+
+7
+00:00:19,357 --> 00:00:21,880
+Would you recommend tracking my progress every week?
+
+8
+00:00:22,013 --> 00:00:24,360
+Should I take one full day off each week?
+
+9
+00:00:24,542 --> 00:00:27,480
+How long do you think it will take me to get used to the new schedule?
+
+10
+00:00:27,641 --> 00:00:30,200
+Which resource helped you most when you first started?
+
+11
+00:00:30,432 --> 00:00:33,480
+Do you know of any courses that suit people who work full-time?
+
+12
+00:00:33,635 --> 00:00:37,800
+If I fall a month behind, should I change my goal or my study schedule?
+
+13
+00:00:37,925 --> 00:00:40,120
+Could you explain why that approach worked for you?
+
+14
+00:00:40,322 --> 00:00:43,400
+I would also like to hear what you would do differently if you started again.
+
+15
+00:00:43,608 --> 00:00:46,440
+Who should I ask when I have a problem with pronunciation?
+
+16
+00:00:46,629 --> 00:00:49,400
+Do you think finding a study partner would help me stay consistent?
+
+17
+00:00:49,564 --> 00:00:51,960
+Could I ask you to give me feedback on this plan?
+
+18
+00:00:52,251 --> 00:00:54,840
+Which part of the plan do you think needs to be clearer?
+
+19
+00:00:55,097 --> 00:00:57,639
+Thank you for sharing your practical experience.
+
+20
+00:00:57,872 --> 00:01:00,520
+I will try your advice and let you know how it goes.
+

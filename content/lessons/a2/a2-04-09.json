@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-09",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 9,
+  "title": "Nhắc lại thông tin hẹn",
+  "sentences": [
+    {
+      "id": "a2-04-09-01",
+      "vi": "Tôi nhắn lại để nhắc về cuộc hẹn ngày mai.",
+      "en": "I'm texting to remind you about our meeting tomorrow.",
+      "explanation": "“To remind” nêu mục đích nhắn tin; “about” chỉ cuộc hẹn."
+    },
+    {
+      "id": "a2-04-09-02",
+      "vi": "Chúng ta sẽ gặp nhau vào sáng thứ Bảy.",
+      "en": "We're meeting on Saturday morning.",
+      "explanation": "“Are meeting” nói cuộc hẹn đã sắp xếp; “on” chỉ ngày."
+    },
+    {
+      "id": "a2-04-09-03",
+      "vi": "Giờ gặp là chín giờ ba mươi.",
+      "en": "The meeting time is nine thirty.",
+      "explanation": "“Meeting time” là giờ gặp; “is” nối với giờ cụ thể."
+    },
+    {
+      "id": "a2-04-09-04",
+      "vi": "Điểm hẹn là cổng phía đông của công viên.",
+      "en": "The meeting place is the east gate of the park.",
+      "explanation": "“East gate” là cổng phía đông; “of” nối với công viên."
+    },
+    {
+      "id": "a2-04-09-05",
+      "vi": "Bạn có nhớ đường đến cổng đó không?",
+      "en": "Do you remember the way to that gate?",
+      "explanation": "“Remember the way” là nhớ đường đi."
+    },
+    {
+      "id": "a2-04-09-06",
+      "vi": "Có, cổng đó ở cạnh hiệu thuốc.",
+      "en": "Yes, it's next to the pharmacy.",
+      "explanation": "“Next to” nghĩa là ở ngay bên cạnh."
+    },
+    {
+      "id": "a2-04-09-07",
+      "vi": "Chúng ta sẽ mang theo bữa trưa phải không?",
+      "en": "We're bringing lunch, aren't we?",
+      "explanation": "Đuôi hỏi “aren't we?” dùng để xác nhận điều vừa nói."
+    },
+    {
+      "id": "a2-04-09-08",
+      "vi": "Đúng, mỗi người mang đồ ăn của mình.",
+      "en": "Yes, everyone is bringing their own food.",
+      "explanation": "“Their own” là đồ ăn của riêng mỗi người."
+    },
+    {
+      "id": "a2-04-09-09",
+      "vi": "Tôi sẽ mang một chai nước lớn.",
+      "en": "I'll bring a large bottle of water.",
+      "explanation": "“A bottle of” chỉ đơn vị nước; “I'll” nói kế hoạch."
+    },
+    {
+      "id": "a2-04-09-10",
+      "vi": "Đừng quên mũ và kem chống nắng.",
+      "en": "Don't forget your hat and sunscreen.",
+      "explanation": "“Don't forget” là lời nhắc đừng quên."
+    },
+    {
+      "id": "a2-04-09-11",
+      "vi": "Theo dự báo, trời sẽ nắng.",
+      "en": "The forecast says it will be sunny.",
+      "explanation": "“Will be sunny” là dự đoán thời tiết."
+    },
+    {
+      "id": "a2-04-09-12",
+      "vi": "Chúng ta sẽ đi dạo trước khi ăn trưa.",
+      "en": "We'll take a walk before lunch.",
+      "explanation": "“Before lunch” chỉ việc đi dạo diễn ra trước bữa trưa."
+    },
+    {
+      "id": "a2-04-09-13",
+      "vi": "Lan cũng sẽ tham gia cùng chúng ta.",
+      "en": "Lan will join us too.",
+      "explanation": "“Join us” là tham gia cùng; “too” là cũng."
+    },
+    {
+      "id": "a2-04-09-14",
+      "vi": "Tôi đã gửi cho Lan giờ và địa điểm.",
+      "en": "I sent Lan the time and place.",
+      "explanation": "“Sent someone something” là gửi thông tin cho ai."
+    },
+    {
+      "id": "a2-04-09-15",
+      "vi": "Nếu trời mưa, chúng ta sẽ nhắn lại.",
+      "en": "If it rains, we'll message each other again.",
+      "explanation": "“If” nêu điều kiện; “each other” là cho nhau."
+    },
+    {
+      "id": "a2-04-09-16",
+      "vi": "Số điện thoại của tôi vẫn như cũ.",
+      "en": "My phone number is still the same.",
+      "explanation": "“Still the same” nghĩa là vẫn không thay đổi."
+    },
+    {
+      "id": "a2-04-09-17",
+      "vi": "Tôi sẽ đến sớm để tìm chỗ ngồi.",
+      "en": "I'll arrive early to find a place to sit.",
+      "explanation": "“To find” nêu mục đích đến sớm."
+    },
+    {
+      "id": "a2-04-09-18",
+      "vi": "Bạn có thể gọi nếu không thấy tôi.",
+      "en": "You can call if you can't see me.",
+      "explanation": "“If” nêu tình huống cần gọi điện."
+    },
+    {
+      "id": "a2-04-09-19",
+      "vi": "Vậy là chín giờ ba mươi ở cổng phía đông.",
+      "en": "So it's nine thirty at the east gate.",
+      "explanation": "“So” tóm lại giờ và nơi gặp."
+    },
+    {
+      "id": "a2-04-09-20",
+      "vi": "Đúng rồi, hẹn gặp bạn ngày mai.",
+      "en": "That's right. See you tomorrow.",
+      "explanation": "“That's right” xác nhận; “see you” là lời hẹn."
+    }
+  ]
+}

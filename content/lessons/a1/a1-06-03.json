@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-03",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 3,
+  "title": "Nói màu đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-03-01",
+      "vi": "Cây bút này màu xanh dương.",
+      "en": "This pen is blue.",
+      "explanation": "“Blue” là tính từ màu sắc đứng sau “is” khi mô tả đồ vật."
+    },
+    {
+      "id": "a1-06-03-02",
+      "vi": "Quyển vở đó màu đỏ.",
+      "en": "That notebook is red.",
+      "explanation": "“That” chỉ vật ở xa hơn; “red” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-06-03-03",
+      "vi": "Cái thước của tôi màu vàng.",
+      "en": "My ruler is yellow.",
+      "explanation": "“My” chỉ sở hữu; “yellow” nêu màu của thước."
+    },
+    {
+      "id": "a1-06-03-04",
+      "vi": "Cặp sách của bạn màu gì?",
+      "en": "What color is your school bag?",
+      "explanation": "“What color” hỏi màu; “your school bag” số ít dùng “is”."
+    },
+    {
+      "id": "a1-06-03-05",
+      "vi": "Cặp sách của tôi màu đen.",
+      "en": "My school bag is black.",
+      "explanation": "“My school bag” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-06-03-06",
+      "vi": "Cái bảng màu trắng.",
+      "en": "The board is white.",
+      "explanation": "“The board” chỉ cái bảng đã biết; “white” là màu trắng."
+    },
+    {
+      "id": "a1-06-03-07",
+      "vi": "Đây là một cây bút chì màu xanh lá.",
+      "en": "This is a green pencil.",
+      "explanation": "Tính từ màu “green” đứng trước danh từ “pencil”."
+    },
+    {
+      "id": "a1-06-03-08",
+      "vi": "Tôi có một cục tẩy màu hồng.",
+      "en": "I have a pink eraser.",
+      "explanation": "“Pink” đứng trước “eraser”; mạo từ “a” đứng trước âm /p/ của “pink”."
+    },
+    {
+      "id": "a1-06-03-09",
+      "vi": "Hộp bút màu tím ở trên bàn.",
+      "en": "The purple pencil case is on the desk.",
+      "explanation": "“Purple” đứng trước danh từ “pencil case”; “on” chỉ vị trí trên bàn."
+    },
+    {
+      "id": "a1-06-03-10",
+      "vi": "Cái kéo màu xám ở trong ngăn kéo.",
+      "en": "The grey scissors are in the drawer.",
+      "explanation": "“Scissors” là danh từ số nhiều nên dùng “are”; “grey” đứng trước nó."
+    },
+    {
+      "id": "a1-06-03-11",
+      "vi": "Quyển sách này có bìa màu cam.",
+      "en": "This book has an orange cover.",
+      "explanation": "“Has” đi với chủ ngữ số ít; “an” đứng trước âm nguyên âm đầu của “orange”."
+    },
+    {
+      "id": "a1-06-03-12",
+      "vi": "Bút đánh dấu của tôi màu vàng.",
+      "en": "My highlighter is yellow.",
+      "explanation": "“My highlighter” số ít đi với “is”; “yellow” là tính từ chỉ màu."
+    },
+    {
+      "id": "a1-06-03-13",
+      "vi": "Hai cây bút này màu xanh dương.",
+      "en": "These two pens are blue.",
+      "explanation": "“These two pens” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-06-03-14",
+      "vi": "Ba quyển vở đó màu nâu.",
+      "en": "Those three notebooks are brown.",
+      "explanation": "“Those” chỉ nhiều vật ở xa; “notebooks” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-06-03-15",
+      "vi": "Tôi thích cây bút màu đỏ.",
+      "en": "I like the red pen.",
+      "explanation": "“Red” đứng trước danh từ “pen”; “the” chỉ cây bút cụ thể."
+    },
+    {
+      "id": "a1-06-03-16",
+      "vi": "Bạn muốn quyển vở màu xanh lá không?",
+      "en": "Do you want the green notebook?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”; “green” đứng trước “notebook”."
+    },
+    {
+      "id": "a1-06-03-17",
+      "vi": "Không, tôi muốn quyển màu trắng.",
+      "en": "No, I want the white one.",
+      "explanation": "“One” thay cho “notebook” để tránh lặp; “white” đứng trước “one”."
+    },
+    {
+      "id": "a1-06-03-18",
+      "vi": "Cây bút nào là của bạn?",
+      "en": "Which pen is yours?",
+      "explanation": "“Which” hỏi chọn cây bút; “yours” là đại từ sở hữu."
+    },
+    {
+      "id": "a1-06-03-19",
+      "vi": "Cây bút màu đen là của tôi.",
+      "en": "The black pen is mine.",
+      "explanation": "“Mine” là đại từ sở hữu, không cần danh từ theo sau."
+    },
+    {
+      "id": "a1-06-03-20",
+      "vi": "Màu của cặp sách và hộp bút giống nhau.",
+      "en": "The school bag and pencil case are the same color.",
+      "explanation": "Hai đồ vật nối bằng “and” là chủ ngữ số nhiều nên dùng “are”."
+    }
+  ]
+}

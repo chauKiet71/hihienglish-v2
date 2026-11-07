@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:01,240
+Are you free this weekend?
+
+2
+00:00:01,580 --> 00:00:04,600
+I'm busy on Saturday morning but free in the afternoon.
+
+3
+00:00:04,872 --> 00:00:06,360
+What time will you be free?
+
+4
+00:00:06,736 --> 00:00:08,119
+I'm free from two o'clock.
+
+5
+00:00:08,439 --> 00:00:09,480
+Can you meet me at three?
+
+6
+00:00:09,785 --> 00:00:12,520
+Three works, but I have to be home before six.
+
+7
+00:00:12,657 --> 00:00:14,200
+So we have about three hours.
+
+8
+00:00:14,341 --> 00:00:15,720
+Do you have any plans for Sunday?
+
+9
+00:00:16,015 --> 00:00:18,120
+I'm going to visit my grandparents in the morning.
+
+10
+00:00:18,410 --> 00:00:20,600
+I don't have plans for Sunday afternoon yet.
+
+11
+00:00:20,761 --> 00:00:22,440
+When would you like to go to the museum?
+
+12
+00:00:22,749 --> 00:00:24,440
+I'd prefer Saturday afternoon.
+
+13
+00:00:24,787 --> 00:00:26,680
+What time does the museum close?
+
+14
+00:00:26,850 --> 00:00:28,360
+It closes at five o'clock.
+
+15
+00:00:28,550 --> 00:00:31,000
+If we meet at three, we'll have two hours.
+
+16
+00:00:31,169 --> 00:00:33,320
+Is two hours enough to see the exhibition?
+
+17
+00:00:33,574 --> 00:00:35,400
+Probably, if we go straight there.
+
+18
+00:00:35,690 --> 00:00:37,400
+I'll buy the tickets online first.
+
+19
+00:00:37,628 --> 00:00:39,160
+I'll wait for you at the main entrance.
+
+20
+00:00:39,373 --> 00:00:41,480
+See you at three on Saturday afternoon.
+

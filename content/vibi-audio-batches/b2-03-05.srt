@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:03,400
+A good assessment should measure what learners have been asked to practise.
+
+2
+00:00:03,652 --> 00:00:08,600
+If the goal is argumentation, questions that only test definitions will not be enough.
+
+3
+00:00:08,795 --> 00:00:12,440
+Both classroom and online courses can make that design mistake.
+
+4
+00:00:12,698 --> 00:00:16,840
+Some argue that online exams make it difficult to verify independent work.
+
+5
+00:00:17,039 --> 00:00:21,480
+That concern deserves attention, but more surveillance is not the only solution.
+
+6
+00:00:21,683 --> 00:00:25,400
+Teachers can ask students to apply knowledge to a new situation.
+
+7
+00:00:25,835 --> 00:00:29,960
+They can also ask learners to explain why they chose a particular approach.
+
+8
+00:00:30,305 --> 00:00:33,800
+However, complex tasks need clear marking criteria.
+
+9
+00:00:34,188 --> 00:00:38,520
+If the criteria are vague, two markers may judge the same work differently.
+
+10
+00:00:38,923 --> 00:00:42,200
+I want students to see the criteria before they start the task.
+
+11
+00:00:42,422 --> 00:00:46,120
+Feedback matters as much as the grade because it shows how to improve.
+
+12
+00:00:46,408 --> 00:00:49,720
+A high grade alone does not show which arguments were convincing.
+
+13
+00:00:50,085 --> 00:00:55,480
+In an online course, spoken feedback may clarify points that brief written comments cannot.
+
+14
+00:00:55,650 --> 00:01:00,840
+In a classroom course, a meeting after marking offers a chance to ask follow-up questions.
+
+15
+00:01:01,045 --> 00:01:06,200
+Either approach is useful only if learners have time to apply the feedback to a later task.
+
+16
+00:01:06,450 --> 00:01:09,960
+I also want to ask whether the assessment works on different devices.
+
+17
+00:01:10,138 --> 00:01:13,960
+A failed upload should not be treated as evidence of poor understanding.
+
+18
+00:01:14,107 --> 00:01:18,280
+A procedure for technical problems should be published before the submission date.
+
+19
+00:01:18,466 --> 00:01:24,120
+To judge quality, I would examine the goals, marking criteria and usefulness of the feedback.
+
+20
+00:01:24,315 --> 00:01:29,240
+The exam format matters, but its design and the use of its results matter even more.
+

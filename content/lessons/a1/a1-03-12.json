@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-12",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói số điện thoại và Hỏi và nói ngày tháng",
+  "sentences": [
+    {
+      "id": "a1-03-12-01",
+      "vi": "Số điện thoại trên tờ giấy là 555-0123.",
+      "en": "The phone number on the paper is 555-0123.",
+      "explanation": "“The phone number” là chủ ngữ số ít nên đi với “is”; “on the paper” chỉ nơi ghi số."
+    },
+    {
+      "id": "a1-03-12-02",
+      "vi": "Ba chữ số đầu là 555.",
+      "en": "The first three digits are 555.",
+      "explanation": "“Digits” số nhiều nên dùng “are”; “first” chỉ nhóm đầu."
+    },
+    {
+      "id": "a1-03-12-03",
+      "vi": "Bốn chữ số cuối là 0123.",
+      "en": "The last four digits are 0123.",
+      "explanation": "“The last four digits” là cụm danh từ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-03-12-04",
+      "vi": "Số này có bảy chữ số.",
+      "en": "This number has seven digits.",
+      "explanation": "“This number” số ít nên “have” đổi thành “has”."
+    },
+    {
+      "id": "a1-03-12-05",
+      "vi": "Số của An kết thúc bằng 23.",
+      "en": "An's number ends in 23.",
+      "explanation": "“An's” là sở hữu cách; “ends in” chỉ các chữ số cuối."
+    },
+    {
+      "id": "a1-03-12-06",
+      "vi": "Tôi thấy một số điện thoại trên thiệp.",
+      "en": "I see a phone number on the card.",
+      "explanation": "“A phone number” là một số chưa xác định; “on the card” chỉ nơi ghi."
+    },
+    {
+      "id": "a1-03-12-07",
+      "vi": "Địa chỉ của Mai có số nhà 18.",
+      "en": "Mai's address has the house number 18.",
+      "explanation": "“Mai's” là sở hữu cách; “has” đi với “address” số ít."
+    },
+    {
+      "id": "a1-03-12-08",
+      "vi": "Ngày trên thiệp là 10 tháng 5.",
+      "en": "The date on the card is 10 May.",
+      "explanation": "“The date” số ít đi với “is”; “May” là tên tháng viết hoa."
+    },
+    {
+      "id": "a1-03-12-09",
+      "vi": "Buổi gặp diễn ra vào ngày 10 tháng 5.",
+      "en": "The meeting is on 10 May.",
+      "explanation": "“On” dùng trước ngày cụ thể; “meeting” là cuộc gặp."
+    },
+    {
+      "id": "a1-03-12-10",
+      "vi": "Hôm nay là ngày 9 tháng 5.",
+      "en": "Today is 9 May.",
+      "explanation": "Trong cách viết Anh-Anh, ngày đứng trước tháng."
+    },
+    {
+      "id": "a1-03-12-11",
+      "vi": "Ngày mai là ngày 10 tháng 5.",
+      "en": "Tomorrow is 10 May.",
+      "explanation": "“Tomorrow” chỉ ngày mai; “May” viết hoa."
+    },
+    {
+      "id": "a1-03-12-12",
+      "vi": "Ngày sinh trên biểu mẫu là 12 tháng 8.",
+      "en": "The date of birth on the form is 12 August.",
+      "explanation": "“Date of birth” nghĩa là ngày sinh; “on the form” chỉ nơi ghi."
+    },
+    {
+      "id": "a1-03-12-13",
+      "vi": "Tên tháng này là gì?",
+      "en": "What is the name of this month?",
+      "explanation": "“What” hỏi thông tin; “the name” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-03-12-14",
+      "vi": "Tháng này là tháng 8.",
+      "en": "This month is August.",
+      "explanation": "“This month” số ít đi với “is”; tên tháng viết hoa."
+    },
+    {
+      "id": "a1-03-12-15",
+      "vi": "Ngày học đầu tiên là 1 tháng 9.",
+      "en": "The first school day is 1 September.",
+      "explanation": "“First” là số thứ tự; “the first school day” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-12-16",
+      "vi": "Trên lịch có một cuộc hẹn vào ngày 3 tháng 11.",
+      "en": "There is an appointment on the calendar for 3 November.",
+      "explanation": "“There is” giới thiệu một cuộc hẹn; “for” nêu ngày được đặt hẹn."
+    },
+    {
+      "id": "a1-03-12-17",
+      "vi": "Tháng 2 đứng trước tháng 3.",
+      "en": "February comes before March.",
+      "explanation": "“Comes before” nói thứ tự các tháng; tên tháng viết hoa."
+    },
+    {
+      "id": "a1-03-12-18",
+      "vi": "Ngày 15 là thứ Sáu.",
+      "en": "The fifteenth is a Friday.",
+      "explanation": "“The fifteenth” chỉ ngày 15; “a Friday” nói ngày đó rơi vào một thứ Sáu."
+    },
+    {
+      "id": "a1-03-12-19",
+      "vi": "Số điện thoại và ngày hẹn đều ở trên thiệp.",
+      "en": "The phone number and the date are both on the card.",
+      "explanation": "Hai chủ ngữ nối bằng “and” nên dùng “are”; “both” nghĩa là cả hai."
+    },
+    {
+      "id": "a1-03-12-20",
+      "vi": "Xin hãy kiểm tra số và ngày.",
+      "en": "Please check the number and the date.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự; “and” nối hai thông tin cần kiểm tra."
+    }
+  ]
+}

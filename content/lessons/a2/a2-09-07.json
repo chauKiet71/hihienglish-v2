@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-07",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 7,
+  "title": "Hỏi khi món đến chậm",
+  "sentences": [
+    {
+      "id": "a2-09-07-01",
+      "vi": "Xin lỗi, chúng tôi gọi món khá lâu rồi mà vẫn chưa thấy món.",
+      "en": "Excuse me, we ordered a while ago, but our food isn't here yet.",
+      "explanation": "“A while ago” là khá lâu trước đó; “yet” là vẫn chưa."
+    },
+    {
+      "id": "a2-09-07-02",
+      "vi": "Bạn có thể kiểm tra đơn của chúng tôi không?",
+      "en": "Could you check our order, please?",
+      "explanation": "“Could you” nhờ lịch sự; “order” là đơn gọi món."
+    },
+    {
+      "id": "a2-09-07-03",
+      "vi": "Chúng tôi gọi món lúc mười hai giờ mười.",
+      "en": "We ordered at twelve ten.",
+      "explanation": "“Ordered” là đã gọi; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-09-07-04",
+      "vi": "Bây giờ đã gần mười hai giờ bốn mươi.",
+      "en": "It's almost twelve forty now.",
+      "explanation": "“Almost” nghĩa là gần đến; “now” là hiện tại."
+    },
+    {
+      "id": "a2-09-07-05",
+      "vi": "Món cơm gà của tôi đã làm xong chưa?",
+      "en": "Is my chicken rice ready yet?",
+      "explanation": "“Ready yet” hỏi đã sẵn sàng chưa."
+    },
+    {
+      "id": "a2-09-07-06",
+      "vi": "Tôi sẽ hỏi bếp ngay.",
+      "en": "I'll ask the kitchen right away.",
+      "explanation": "“Right away” là ngay; “ask the kitchen” là hỏi bếp."
+    },
+    {
+      "id": "a2-09-07-07",
+      "vi": "Đầu bếp nói món sẽ xong sau năm phút nữa.",
+      "en": "The chef says it'll be ready in five minutes.",
+      "explanation": "“In five minutes” nghĩa là năm phút nữa."
+    },
+    {
+      "id": "a2-09-07-08",
+      "vi": "Bạn của tôi cũng đang chờ món mì.",
+      "en": "My friend is waiting for her noodles too.",
+      "explanation": "“Waiting for” là đang đợi; “too” là cũng."
+    },
+    {
+      "id": "a2-09-07-09",
+      "vi": "Hai món có thể được mang ra cùng lúc không?",
+      "en": "Can both dishes be served together?",
+      "explanation": "“Both dishes” là cả hai món; “together” là cùng lúc."
+    },
+    {
+      "id": "a2-09-07-10",
+      "vi": "Tôi sẽ nhờ bếp mang ra cùng nhau.",
+      "en": "I'll ask the kitchen to bring them out together.",
+      "explanation": "“Ask ... to” là nhờ; “bring ... out” là mang món ra."
+    },
+    {
+      "id": "a2-09-07-11",
+      "vi": "Chúng tôi có chuyến xe lúc một giờ mười lăm.",
+      "en": "We have a bus to catch at one fifteen.",
+      "explanation": "“A bus to catch” là chuyến xe cần kịp."
+    },
+    {
+      "id": "a2-09-07-12",
+      "vi": "Vậy chúng tôi cần ăn khá nhanh.",
+      "en": "So we need to eat fairly quickly.",
+      "explanation": "“So” nêu kết quả; “fairly quickly” là khá nhanh."
+    },
+    {
+      "id": "a2-09-07-13",
+      "vi": "Tôi xin lỗi vì món đến chậm.",
+      "en": "I'm sorry your food is taking so long.",
+      "explanation": "“Taking so long” nghĩa là mất nhiều thời gian."
+    },
+    {
+      "id": "a2-09-07-14",
+      "vi": "Cảm ơn bạn đã kiểm tra giúp.",
+      "en": "Thank you for checking for us.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-09-07-15",
+      "vi": "Đây là hai món của các bạn.",
+      "en": "Here are your two dishes.",
+      "explanation": "“Here are” dùng với hai món số nhiều."
+    },
+    {
+      "id": "a2-09-07-16",
+      "vi": "Cơm gà này là của tôi.",
+      "en": "This chicken rice is mine.",
+      "explanation": "“Mine” nghĩa là của tôi, không cần danh từ sau."
+    },
+    {
+      "id": "a2-09-07-17",
+      "vi": "Món mì là của bạn tôi.",
+      "en": "The noodles are my friend's.",
+      "explanation": "“Friend's” chỉ sở hữu; “noodles” dùng “are”."
+    },
+    {
+      "id": "a2-09-07-18",
+      "vi": "Món ăn vẫn còn nóng.",
+      "en": "The food is still hot.",
+      "explanation": "“Still” nghĩa là vẫn; “hot” là nóng."
+    },
+    {
+      "id": "a2-09-07-19",
+      "vi": "Chúng tôi vẫn kịp chuyến xe.",
+      "en": "We still have time to catch the bus.",
+      "explanation": "“Still have time to” là vẫn đủ thời gian để."
+    },
+    {
+      "id": "a2-09-07-20",
+      "vi": "Lần sau tôi sẽ hỏi trước món mất bao lâu.",
+      "en": "Next time, I'll ask how long the food will take.",
+      "explanation": "“How long ... will take” hỏi thời gian chuẩn bị món."
+    }
+  ]
+}

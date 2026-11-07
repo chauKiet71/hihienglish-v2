@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-13",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Hỏi giờ nhận phòng và Yêu cầu tiện nghi",
+  "sentences": [
+    {
+      "id": "a2-08-13-01",
+      "vi": "Tôi có thể nhận phòng lúc mấy giờ?",
+      "en": "What time can I check in?",
+      "explanation": "“Check in” là nhận phòng; “what time” hỏi giờ."
+    },
+    {
+      "id": "a2-08-13-02",
+      "vi": "Bạn có thể nhận phòng từ ba giờ chiều.",
+      "en": "You can check in from three in the afternoon.",
+      "explanation": "“From three” chỉ giờ bắt đầu được nhận phòng."
+    },
+    {
+      "id": "a2-08-13-03",
+      "vi": "Chuyến tàu của tôi đến lúc một giờ.",
+      "en": "My train arrives at one o'clock.",
+      "explanation": "Thì hiện tại diễn tả lịch tàu đã định."
+    },
+    {
+      "id": "a2-08-13-04",
+      "vi": "Tôi có thể đến khách sạn trước giờ nhận phòng không?",
+      "en": "Can I come to the hotel before check-in time?",
+      "explanation": "“Before check-in time” là trước giờ nhận phòng."
+    },
+    {
+      "id": "a2-08-13-05",
+      "vi": "Có, chúng tôi có thể giữ hành lý cho bạn.",
+      "en": "Yes, we can store your luggage.",
+      "explanation": "“Store your luggage” là giữ hành lý."
+    },
+    {
+      "id": "a2-08-13-06",
+      "vi": "Tôi có thể ngồi đợi ở sảnh không?",
+      "en": "Can I wait in the lobby?",
+      "explanation": "“In the lobby” là trong sảnh; “can I” hỏi khả năng."
+    },
+    {
+      "id": "a2-08-13-07",
+      "vi": "Tất nhiên, sảnh có ghế và nước uống.",
+      "en": "Of course. The lobby has seats and drinking water.",
+      "explanation": "“Has” nêu tiện nghi ở sảnh."
+    },
+    {
+      "id": "a2-08-13-08",
+      "vi": "Tôi muốn hỏi phòng có Wi-Fi miễn phí không.",
+      "en": "I'd like to know if the room has free Wi-Fi.",
+      "explanation": "“I'd like to know if” mở câu hỏi lịch sự."
+    },
+    {
+      "id": "a2-08-13-09",
+      "vi": "Có, mật khẩu được ghi trên thẻ phòng.",
+      "en": "Yes, the password is on the room card.",
+      "explanation": "“On the room card” là trên thẻ phòng."
+    },
+    {
+      "id": "a2-08-13-10",
+      "vi": "Phòng có bàn để tôi làm việc chứ?",
+      "en": "Is there a desk in the room for work?",
+      "explanation": "“Is there” hỏi có; “for work” nêu mục đích."
+    },
+    {
+      "id": "a2-08-13-11",
+      "vi": "Có một chiếc bàn nhỏ cạnh cửa sổ.",
+      "en": "There's a small desk beside the window.",
+      "explanation": "“Beside” nghĩa là bên cạnh; “there's” là có."
+    },
+    {
+      "id": "a2-08-13-12",
+      "vi": "Tôi cũng cần một chiếc đèn đọc sách.",
+      "en": "I also need a reading lamp.",
+      "explanation": "“Also” là cũng; “reading lamp” là đèn đọc sách."
+    },
+    {
+      "id": "a2-08-13-13",
+      "vi": "Chiếc đèn nằm trên bàn đầu giường.",
+      "en": "The lamp is on the bedside table.",
+      "explanation": "“Bedside table” là bàn đầu giường; “on” là ở trên."
+    },
+    {
+      "id": "a2-08-13-14",
+      "vi": "Tôi có thể xin thêm một chiếc chăn không?",
+      "en": "Could I have an extra blanket?",
+      "explanation": "“Could I have” là yêu cầu lịch sự; “extra” là thêm."
+    },
+    {
+      "id": "a2-08-13-15",
+      "vi": "Được, chúng tôi sẽ mang lên phòng.",
+      "en": "Sure, we'll bring one up to your room.",
+      "explanation": "“Bring one up” là mang một chiếc lên phòng."
+    },
+    {
+      "id": "a2-08-13-16",
+      "vi": "Khách sạn có thang máy lên tầng năm không?",
+      "en": "Is there a lift to the fifth floor?",
+      "explanation": "“Lift” là thang máy; “to the fifth floor” chỉ tầng đến."
+    },
+    {
+      "id": "a2-08-13-17",
+      "vi": "Có, thang máy ở bên trái quầy lễ tân.",
+      "en": "Yes, the lift is to the left of the front desk.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a2-08-13-18",
+      "vi": "Tôi sẽ nhận phòng lúc ba giờ sau khi ăn trưa.",
+      "en": "I'll check in at three after lunch.",
+      "explanation": "“At three” chỉ giờ; “after lunch” là sau bữa trưa."
+    },
+    {
+      "id": "a2-08-13-19",
+      "vi": "Chúng tôi sẽ chuẩn bị phòng sẵn cho bạn.",
+      "en": "We'll have the room ready for you.",
+      "explanation": "“Have ... ready” là chuẩn bị sẵn."
+    },
+    {
+      "id": "a2-08-13-20",
+      "vi": "Cảm ơn bạn đã giải thích giờ và tiện nghi.",
+      "en": "Thank you for explaining the time and facilities.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

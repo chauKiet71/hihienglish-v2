@@ -1,0 +1,76 @@
+1
+00:00:00,088 --> 00:00:01,080
+Read An's card.
+
+2
+00:00:01,364 --> 00:00:05,560
+The card says, “I'm in class 5A.” Which class is An in?
+
+3
+00:00:05,872 --> 00:00:07,800
+An is in class 5A.
+
+4
+00:00:08,294 --> 00:00:09,800
+Look at An's timetable.
+
+5
+00:00:10,120 --> 00:00:12,200
+The first class starts at seven thirty.
+
+6
+00:00:12,513 --> 00:00:14,360
+What time does the first class start?
+
+7
+00:00:14,686 --> 00:00:16,760
+Class 5A starts at seven thirty.
+
+8
+00:00:17,041 --> 00:00:18,760
+Read Binh's information chart.
+
+9
+00:00:19,044 --> 00:00:20,600
+Binh is in class 4B.
+
+10
+00:00:20,821 --> 00:00:22,280
+Is Binh in class 5A?
+
+11
+00:00:22,609 --> 00:00:24,680
+No, Binh is in class 4B.
+
+12
+00:00:24,924 --> 00:00:26,360
+Binh's class starts at eight.
+
+13
+00:00:26,587 --> 00:00:28,440
+Choose the start time for Binh's class.
+
+14
+00:00:28,631 --> 00:00:30,520
+The correct answer is eight o'clock.
+
+15
+00:00:30,850 --> 00:00:32,439
+There are two classes in the chart.
+
+16
+00:00:32,705 --> 00:00:35,400
+Class 4B starts later than class 5A.
+
+17
+00:00:35,613 --> 00:00:37,320
+Class 5A starts earlier.
+
+18
+00:00:37,549 --> 00:00:39,400
+Write An's class and start time.
+
+19
+00:00:39,790 --> 00:00:43,480
+An is in class 5A, and classes start at seven thirty.
+

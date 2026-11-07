@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,000
+This is rice.
+
+2
+00:00:01,148 --> 00:00:02,440
+I eat rice for lunch.
+
+3
+00:00:02,585 --> 00:00:03,400
+This is bread.
+
+4
+00:00:03,626 --> 00:00:05,000
+I'd like a slice of bread.
+
+5
+00:00:05,250 --> 00:00:06,440
+My mother makes soup.
+
+6
+00:00:06,586 --> 00:00:07,800
+This soup is hot.
+
+7
+00:00:07,926 --> 00:00:08,840
+I like eggs.
+
+8
+00:00:09,010 --> 00:00:10,360
+I eat an egg in the morning.
+
+9
+00:00:10,512 --> 00:00:11,320
+This is chicken.
+
+10
+00:00:11,618 --> 00:00:12,920
+The chicken tastes good.
+
+11
+00:00:13,176 --> 00:00:14,680
+We eat fish on Fridays.
+
+12
+00:00:14,935 --> 00:00:16,120
+These are vegetables.
+
+13
+00:00:16,357 --> 00:00:17,320
+I like carrots.
+
+14
+00:00:17,691 --> 00:00:19,800
+My younger sibling doesn't like onions.
+
+15
+00:00:20,097 --> 00:00:21,560
+I eat an apple after lunch.
+
+16
+00:00:21,889 --> 00:00:23,240
+These bananas are ripe.
+
+17
+00:00:23,573 --> 00:00:24,920
+I'd like a bowl of noodles.
+
+18
+00:00:25,151 --> 00:00:26,680
+These noodles have vegetables.
+
+19
+00:00:26,921 --> 00:00:27,880
+This is a cake.
+
+20
+00:00:28,167 --> 00:00:29,800
+We eat cake on birthdays.
+

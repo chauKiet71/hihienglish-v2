@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:01,480
+How should we get to the new market?
+
+2
+00:00:01,770 --> 00:00:03,880
+There's a metro line and a bus route.
+
+3
+00:00:04,072 --> 00:00:06,120
+Does the metro go directly to the market?
+
+4
+00:00:06,498 --> 00:00:10,120
+No, the nearest station is a ten-minute walk from the market.
+
+5
+00:00:10,316 --> 00:00:12,360
+The bus stops right in front of the market.
+
+6
+00:00:12,502 --> 00:00:13,800
+Then we should take the bus.
+
+7
+00:00:13,934 --> 00:00:15,400
+Which bus number do we need?
+
+8
+00:00:15,546 --> 00:00:17,320
+Bus number six goes to the market.
+
+9
+00:00:17,544 --> 00:00:18,840
+Does it stop at this station?
+
+10
+00:00:19,071 --> 00:00:20,760
+Yes, look at the route board here.
+
+11
+00:00:20,923 --> 00:00:22,920
+The first stop is East Station.
+
+12
+00:00:23,194 --> 00:00:24,360
+We're at the second stop.
+
+13
+00:00:24,630 --> 00:00:26,200
+New Market is the fifth stop.
+
+14
+00:00:26,399 --> 00:00:28,760
+So we'll ride for three stops after getting on.
+
+15
+00:00:28,960 --> 00:00:30,840
+The third stop is Hoa Hospital.
+
+16
+00:00:31,115 --> 00:00:32,759
+The fourth stop is River Park.
+
+17
+00:00:32,957 --> 00:00:34,920
+Get off at the stop right after the park.
+
+18
+00:00:35,093 --> 00:00:36,920
+I'll watch the display inside the bus.
+
+19
+00:00:37,172 --> 00:00:39,640
+If we miss our stop, we'll get off at the next one.
+
+20
+00:00:39,874 --> 00:00:42,200
+Good, I remember the route and where to get off.
+

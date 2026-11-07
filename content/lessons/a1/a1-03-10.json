@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-10",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 10,
+  "title": "Sắp xếp thời gian gặp mặt",
+  "sentences": [
+    {
+      "id": "a1-03-10-01",
+      "vi": "Bạn rảnh lúc nào?",
+      "en": "When are you free?",
+      "explanation": "“When” hỏi thời gian; câu hỏi với “be” đảo “are” trước “you”."
+    },
+    {
+      "id": "a1-03-10-02",
+      "vi": "Tôi rảnh vào thứ Sáu.",
+      "en": "I'm free on Friday.",
+      "explanation": "“On” dùng trước thứ trong tuần; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-03-10-03",
+      "vi": "Chúng ta gặp nhau lúc mấy giờ?",
+      "en": "What time shall we meet?",
+      "explanation": "“Shall we” là cách đề nghị cùng quyết định giờ gặp."
+    },
+    {
+      "id": "a1-03-10-04",
+      "vi": "Chúng ta gặp lúc ba giờ nhé.",
+      "en": "Let's meet at three o'clock.",
+      "explanation": "“Let's + động từ nguyên mẫu” là lời đề nghị; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-03-10-05",
+      "vi": "Ba giờ có được không?",
+      "en": "Is three o'clock okay?",
+      "explanation": "“Three o'clock” là chủ ngữ chỉ thời điểm; “okay” hỏi có phù hợp không."
+    },
+    {
+      "id": "a1-03-10-06",
+      "vi": "Tôi bận lúc ba giờ.",
+      "en": "I'm busy at three o'clock.",
+      "explanation": "“At” dùng trước giờ cụ thể; “busy” là tính từ sau “am”."
+    },
+    {
+      "id": "a1-03-10-07",
+      "vi": "Bốn giờ thì sao?",
+      "en": "How about four o'clock?",
+      "explanation": "“How about” dùng để đề xuất một lựa chọn khác."
+    },
+    {
+      "id": "a1-03-10-08",
+      "vi": "Bốn giờ phù hợp với tôi.",
+      "en": "Four o'clock works for me.",
+      "explanation": "“Works for me” nghĩa là thời gian đó phù hợp với tôi."
+    },
+    {
+      "id": "a1-03-10-09",
+      "vi": "Chúng ta gặp vào thứ Bảy nhé.",
+      "en": "Let's meet on Saturday.",
+      "explanation": "“On” dùng trước ngày trong tuần; “let's” đưa ra lời hẹn."
+    },
+    {
+      "id": "a1-03-10-10",
+      "vi": "Tôi không rảnh vào thứ Bảy.",
+      "en": "I'm not free on Saturday.",
+      "explanation": "“Not” đặt sau “am” để phủ định; “on” đi với thứ."
+    },
+    {
+      "id": "a1-03-10-11",
+      "vi": "Chủ nhật bạn có rảnh không?",
+      "en": "Are you free on Sunday?",
+      "explanation": "Câu hỏi với “be” đặt “are” trước “you”."
+    },
+    {
+      "id": "a1-03-10-12",
+      "vi": "Tôi rảnh vào buổi sáng.",
+      "en": "I'm free in the morning.",
+      "explanation": "“In the morning” chỉ khoảng thời gian buổi sáng."
+    },
+    {
+      "id": "a1-03-10-13",
+      "vi": "Chúng ta gặp lúc mười giờ sáng nhé.",
+      "en": "Let's meet at ten a.m.",
+      "explanation": "“At” dùng trước giờ; “a.m.” chỉ buổi sáng."
+    },
+    {
+      "id": "a1-03-10-14",
+      "vi": "Địa điểm gặp là ở đâu?",
+      "en": "Where shall we meet?",
+      "explanation": "“Where” hỏi địa điểm; “shall we” dùng khi cùng sắp xếp kế hoạch."
+    },
+    {
+      "id": "a1-03-10-15",
+      "vi": "Chúng ta gặp trước thư viện.",
+      "en": "Let's meet in front of the library.",
+      "explanation": "“In front of” chỉ vị trí phía trước; “the library” là thư viện đã biết."
+    },
+    {
+      "id": "a1-03-10-16",
+      "vi": "Cuộc hẹn của chúng ta là Chủ nhật lúc mười giờ.",
+      "en": "Our meeting is on Sunday at ten o'clock.",
+      "explanation": "“On” dùng với ngày và “at” dùng với giờ cụ thể."
+    },
+    {
+      "id": "a1-03-10-17",
+      "vi": "Tôi sẽ đến sớm năm phút.",
+      "en": "I'll arrive five minutes early.",
+      "explanation": "“I'll” là “I will”; “five minutes early” là sớm năm phút."
+    },
+    {
+      "id": "a1-03-10-18",
+      "vi": "Nếu muộn, tôi sẽ nhắn tin.",
+      "en": "If I'm late, I'll text you.",
+      "explanation": "“If” đưa ra điều kiện; “I'll” nói việc sẽ làm nếu đến muộn."
+    },
+    {
+      "id": "a1-03-10-19",
+      "vi": "Bạn có thể xác nhận giờ hẹn không?",
+      "en": "Can you confirm the time?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “confirm”."
+    },
+    {
+      "id": "a1-03-10-20",
+      "vi": "Vâng, hẹn gặp bạn lúc mười giờ.",
+      "en": "Yes, see you at ten o'clock.",
+      "explanation": "“See you” là lời chào khi đã hẹn; “at” nêu giờ gặp."
+    }
+  ]
+}

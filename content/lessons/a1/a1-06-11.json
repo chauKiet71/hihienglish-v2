@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-11",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên đồ dùng học tập và Hỏi tên một đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-11-01",
+      "vi": "Người nói đang cầm vật gì?",
+      "en": "What is the speaker holding?",
+      "explanation": "“What” hỏi đồ vật; hiện tại tiếp diễn “is holding” nói hành động đang diễn ra."
+    },
+    {
+      "id": "a1-06-11-02",
+      "vi": "Người nói đang cầm một cây bút.",
+      "en": "The speaker is holding a pen.",
+      "explanation": "“Is holding” mô tả hành động lúc nói; “a pen” là một cây bút."
+    },
+    {
+      "id": "a1-06-11-03",
+      "vi": "Đó là bút mực hay bút chì?",
+      "en": "Is it a pen or a pencil?",
+      "explanation": "“Or” đưa ra hai lựa chọn; câu hỏi với “be” bắt đầu bằng “is”."
+    },
+    {
+      "id": "a1-06-11-04",
+      "vi": "Đó là một cây bút chì.",
+      "en": "It's a pencil.",
+      "explanation": "“It's” là “it is”; “a pencil” là một cây bút chì."
+    },
+    {
+      "id": "a1-06-11-05",
+      "vi": "Tôi nghe thấy từ “notebook”.",
+      "en": "I hear the word “notebook”.",
+      "explanation": "“Hear” nói về từ nghe được; “notebook” là quyển vở."
+    },
+    {
+      "id": "a1-06-11-06",
+      "vi": "Vật đó là một quyển vở.",
+      "en": "That object is a notebook.",
+      "explanation": "“That object” số ít dùng “is”; “a notebook” nêu tên vật."
+    },
+    {
+      "id": "a1-06-11-07",
+      "vi": "Người nói hỏi: “Đây là cái gì?”",
+      "en": "The speaker asks, “What is this?”",
+      "explanation": "“Asks” đi với chủ ngữ số ít; dấu ngoặc kép đánh dấu lời nói trực tiếp."
+    },
+    {
+      "id": "a1-06-11-08",
+      "vi": "Bạn ấy trả lời: “Đây là một cái thước.”",
+      "en": "She answers, “This is a ruler.”",
+      "explanation": "“Answers” đi với “she”; câu trong ngoặc kép là lời đáp trực tiếp."
+    },
+    {
+      "id": "a1-06-11-09",
+      "vi": "Cái thước ở đâu?",
+      "en": "Where is the ruler?",
+      "explanation": "“Where” hỏi vị trí; “the ruler” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-11-10",
+      "vi": "Cái thước ở trên bàn.",
+      "en": "The ruler is on the desk.",
+      "explanation": "“On” chỉ vị trí trên bề mặt bàn."
+    },
+    {
+      "id": "a1-06-11-11",
+      "vi": "Tôi nghe thấy từ “eraser”.",
+      "en": "I hear the word “eraser”.",
+      "explanation": "“Eraser” là cục tẩy; “the word” xác định từ nghe được."
+    },
+    {
+      "id": "a1-06-11-12",
+      "vi": "Cục tẩy ở trong cặp.",
+      "en": "The eraser is in the bag.",
+      "explanation": "“In” chỉ vị trí bên trong; “the eraser” là vật đã biết."
+    },
+    {
+      "id": "a1-06-11-13",
+      "vi": "Có bao nhiêu quyển sách?",
+      "en": "How many books are there?",
+      "explanation": "“How many” hỏi số lượng; “books” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-06-11-14",
+      "vi": "Có hai quyển sách.",
+      "en": "There are two books.",
+      "explanation": "“There are” dùng với danh từ số nhiều “books”."
+    },
+    {
+      "id": "a1-06-11-15",
+      "vi": "Người nói có một hộp bút không?",
+      "en": "Does the speaker have a pencil case?",
+      "explanation": "“The speaker” số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-06-11-16",
+      "vi": "Có, bạn ấy có một hộp bút.",
+      "en": "Yes, she has a pencil case.",
+      "explanation": "“She” đi với “has”; “a pencil case” là một hộp bút."
+    },
+    {
+      "id": "a1-06-11-17",
+      "vi": "Hộp bút màu gì?",
+      "en": "What color is the pencil case?",
+      "explanation": "“What color” hỏi màu; “pencil case” số ít dùng “is”."
+    },
+    {
+      "id": "a1-06-11-18",
+      "vi": "Hộp bút màu xanh dương.",
+      "en": "The pencil case is blue.",
+      "explanation": "“Blue” là tính từ màu sắc đứng sau “is”."
+    },
+    {
+      "id": "a1-06-11-19",
+      "vi": "Hãy chọn đồ vật bạn nghe thấy.",
+      "en": "Choose the object you hear.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Choose”; “you hear” xác định đồ vật cần chọn."
+    },
+    {
+      "id": "a1-06-11-20",
+      "vi": "Tôi chọn bút chì.",
+      "en": "I choose the pencil.",
+      "explanation": "“The pencil” chỉ bút chì được nhận diện trong tình huống."
+    }
+  ]
+}

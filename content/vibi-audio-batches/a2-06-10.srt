@@ -1,0 +1,84 @@
+1
+00:00:00,101 --> 00:00:02,360
+Excuse me, could you help me find my way?
+
+2
+00:00:02,753 --> 00:00:04,440
+I want to get to the sports center.
+
+3
+00:00:04,624 --> 00:00:06,040
+Which way should I go from here?
+
+4
+00:00:06,403 --> 00:00:08,039
+Do I need to cross the street?
+
+5
+00:00:08,392 --> 00:00:10,920
+Should I turn at the first or second intersection?
+
+6
+00:00:11,390 --> 00:00:13,000
+Could you speak a little more slowly?
+
+7
+00:00:13,574 --> 00:00:15,160
+I didn't catch the street name.
+
+8
+00:00:15,551 --> 00:00:17,160
+How do you spell that street name?
+
+9
+00:00:17,443 --> 00:00:19,480
+Is there an easy-to-spot building nearby?
+
+10
+00:00:19,839 --> 00:00:21,800
+I can see a supermarket on my left.
+
+11
+00:00:21,923 --> 00:00:24,040
+I go past the supermarket, right?
+
+12
+00:00:24,374 --> 00:00:25,800
+What do I do after that?
+
+13
+00:00:25,981 --> 00:00:27,000
+Is it far from there?
+
+14
+00:00:27,298 --> 00:00:28,920
+How long will it take me on foot?
+
+15
+00:00:29,319 --> 00:00:31,400
+Can I take a bus instead of walking?
+
+16
+00:00:31,596 --> 00:00:33,240
+Where is the nearest bus stop?
+
+17
+00:00:33,430 --> 00:00:35,240
+Which bus goes to the sports center?
+
+18
+00:00:35,418 --> 00:00:37,000
+Could you show me the route on my map?
+
+19
+00:00:37,176 --> 00:00:39,320
+Let me repeat it to make sure I understood.
+
+20
+00:00:39,486 --> 00:00:40,120
+Thank you.
+
+21
+00:00:40,374 --> 00:00:41,400
+Now I know where to go.
+

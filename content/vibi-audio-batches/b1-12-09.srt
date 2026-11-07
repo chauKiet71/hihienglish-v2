@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:05,720
+After a maintenance worker fixed the pipe under the sink, I wanted to know whether the problem was fully resolved.
+
+2
+00:00:06,016 --> 00:00:08,200
+He said a loose washer had been replaced.
+
+3
+00:00:08,615 --> 00:00:13,000
+I dried the cabinet and floor so I could spot any new water if the leak continued.
+
+4
+00:00:13,429 --> 00:00:17,720
+I ran the tap for five minutes, as I had done when I first noticed the dripping.
+
+5
+00:00:18,047 --> 00:00:20,920
+This time, no drops appeared inside the cabinet.
+
+6
+00:00:21,120 --> 00:00:25,080
+However, I did not conclude that it was fixed after just one test.
+
+7
+00:00:25,391 --> 00:00:28,920
+For the next three days, I checked the floor after washing dishes.
+
+8
+00:00:29,229 --> 00:00:33,480
+I also touched a paper towel placed below the former leak to see whether it was damp.
+
+9
+00:00:33,749 --> 00:00:36,360
+The paper towel stayed dry on all three days.
+
+10
+00:00:36,667 --> 00:00:40,120
+I recorded the results in a small table instead of relying on memory.
+
+11
+00:00:40,325 --> 00:00:45,480
+The table listed the date, how often I used the tap, and the cabinet's condition afterward.
+
+12
+00:00:45,901 --> 00:00:51,160
+I compared this with the situation before the repair, when water appeared after only a few minutes.
+
+13
+00:00:51,526 --> 00:00:54,520
+The difference showed that the repair had worked during my tests.
+
+14
+00:00:54,727 --> 00:00:58,760
+I kept checking for another week because small leaks can sometimes return.
+
+15
+00:00:58,927 --> 00:01:03,160
+After a week, the floor and cabinet were still dry during normal use.
+
+16
+00:01:03,397 --> 00:01:07,800
+I told the building manager that I had not seen any more water leaking since the repair.
+
+17
+00:01:08,040 --> 00:01:11,320
+I sent my tracking table so they could see how long I had monitored it.
+
+18
+00:01:11,495 --> 00:01:15,480
+I did not claim the pipe would never leak again because I could not know that for certain.
+
+19
+00:01:15,674 --> 00:01:19,480
+I judged the result to be good based on my tests and daily checks.
+
+20
+00:01:19,965 --> 00:01:24,920
+Evaluating a result requires evidence and a clear account of what you cannot know for sure.
+

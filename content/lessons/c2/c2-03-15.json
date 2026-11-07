@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-15",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 15,
+  "title": "Bảo vệ luận đề mới về: Phê bình một lập luận nhận thức và Viết bài đối thoại triết học",
+  "sentences": [
+    {
+      "id": "c2-03-15-01",
+      "vi": "Tôi đề xuất rằng tri thức đáng tin là khả năng nêu được cách một niềm tin có thể bị sửa.",
+      "en": "I propose that reliable knowledge includes an ability to say how a belief could be corrected.",
+      "explanation": "‘I propose that’ nêu luận đề; ‘could be corrected’ nhấn khả năng sửa."
+    },
+    {
+      "id": "c2-03-15-02",
+      "vi": "Luận đề này không đòi người biết phải nghi ngờ mọi điều vào mọi lúc.",
+      "en": "The thesis does not require a knower to doubt everything all the time.",
+      "explanation": "‘Does not require’ giới hạn cách hiểu về tính có thể sửa."
+    },
+    {
+      "id": "c2-03-15-03",
+      "vi": "Nó đòi người ấy nhận ra loại chứng cứ nào sẽ khiến họ đổi ý.",
+      "en": "It asks them to identify what kind of evidence would change their mind.",
+      "explanation": "‘What kind of’ làm tiêu chí sửa niềm tin trở nên cụ thể."
+    },
+    {
+      "id": "c2-03-15-04",
+      "vi": "Nếu không có chứng cứ nào có thể thay đổi kết luận, ta cần hỏi kết luận ấy còn là nhận định kiểm tra được không.",
+      "en": "If no evidence could alter the conclusion, we must ask whether it remains a testable claim.",
+      "explanation": "Câu điều kiện nêu phép thử cho nhận định đóng kín."
+    },
+    {
+      "id": "c2-03-15-05",
+      "vi": "Một người phản đối rằng tri thức không thể phụ thuộc vào sự sẵn lòng đổi ý.",
+      "en": "An objector argues that knowledge cannot depend on a person's willingness to revise.",
+      "explanation": "‘An objector argues’ mở phản biện về thái độ chủ thể."
+    },
+    {
+      "id": "c2-03-15-06",
+      "vi": "Người ấy đúng rằng một người cứng đầu vẫn có thể tình cờ nói sự thật.",
+      "en": "They are right that a stubborn person may happen to speak the truth.",
+      "explanation": "‘Are right that’ công nhận phần phản biện có lý."
+    },
+    {
+      "id": "c2-03-15-07",
+      "vi": "Nhưng lời đúng tình cờ chưa đủ giải thích vì sao ta nên tin họ lần sau.",
+      "en": "But an accidentally true statement does not explain why we should trust the speaker next time.",
+      "explanation": "‘Why’ chuyển từ đúng lần này sang độ tin cậy lâu dài."
+    },
+    {
+      "id": "c2-03-15-08",
+      "vi": "Tôi quan tâm đến khả năng duy trì tri thức khi điều kiện thay đổi, không chỉ một kết quả đúng.",
+      "en": "I am concerned with sustaining knowledge as conditions change, not just with one correct result.",
+      "explanation": "‘Not just’ xác định phạm vi luận đề mới."
+    },
+    {
+      "id": "c2-03-15-09",
+      "vi": "Một phản đối khác nói rằng không phải mọi niềm tin đều có phép thử rõ ràng.",
+      "en": "A second objection says that not every belief has an obvious test.",
+      "explanation": "‘Not every’ nêu giới hạn của yêu cầu kiểm tra."
+    },
+    {
+      "id": "c2-03-15-10",
+      "vi": "Phán đoán về tình bạn chẳng hạn khó được xác minh như nhiệt độ nước.",
+      "en": "A judgement about friendship, for example, is harder to verify than water temperature.",
+      "explanation": "‘Harder ... than’ so mức dễ kiểm chứng của hai loại nhận định."
+    },
+    {
+      "id": "c2-03-15-11",
+      "vi": "Tôi đồng ý, nhưng người nói vẫn có thể nêu những hành vi nào sẽ khiến họ xem lại phán đoán.",
+      "en": "I agree, yet the speaker can still name behaviours that would prompt reconsideration.",
+      "explanation": "‘Yet ... still’ đáp phản biện mà không đòi phép đo máy móc."
+    },
+    {
+      "id": "c2-03-15-12",
+      "vi": "Khả năng sửa ở đây là một thái độ đối với lý do, không phải một công thức thí nghiệm.",
+      "en": "Revisability here is an attitude towards reasons, not an experimental formula.",
+      "explanation": "‘Not’ phân biệt thái độ nhận thức với kỹ thuật phòng thí nghiệm."
+    },
+    {
+      "id": "c2-03-15-13",
+      "vi": "Trong đối thoại, người kia có thể chỉ ra một sự kiện ta đã bỏ qua.",
+      "en": "In dialogue, another person may point to an event we overlooked.",
+      "explanation": "‘May point to’ cho ví dụ chứng cứ xã hội mở rộng góc nhìn."
+    },
+    {
+      "id": "c2-03-15-14",
+      "vi": "Nếu ta lắng nghe, lời phản biện có thể cải thiện niềm tin mà không xóa toàn bộ kinh nghiệm cũ.",
+      "en": "If we listen, the objection can improve a belief without erasing earlier experience.",
+      "explanation": "‘Without erasing’ nêu cách sửa từng phần thay vì phủ nhận hết."
+    },
+    {
+      "id": "c2-03-15-15",
+      "vi": "Luận đề cũng giúp phân biệt sự khiêm tốn thật với câu nói 'có thể tôi sai' chỉ để lấy lòng.",
+      "en": "The thesis also distinguishes genuine humility from saying 'I could be wrong' merely to sound agreeable.",
+      "explanation": "‘Distinguishes ... from’ tách thái độ và lời xã giao."
+    },
+    {
+      "id": "c2-03-15-16",
+      "vi": "Sự khiêm tốn thật chỉ ra điều gì sẽ được kiểm tra tiếp.",
+      "en": "Genuine humility identifies what will be checked next.",
+      "explanation": "‘What’ biến khiêm tốn thành cam kết thực hành."
+    },
+    {
+      "id": "c2-03-15-17",
+      "vi": "Một đối thoại triết học có ích khi mỗi bên trình bày điều gì có thể làm luận điểm của mình yếu đi.",
+      "en": "A philosophical dialogue is fruitful when each side states what could weaken its own position.",
+      "explanation": "‘When’ nêu tiêu chí cho đối thoại cởi mở."
+    },
+    {
+      "id": "c2-03-15-18",
+      "vi": "Cách ấy không bảo đảm đồng thuận, nhưng khiến bất đồng có nội dung rõ.",
+      "en": "That practice does not guarantee agreement, but it makes the disagreement precise.",
+      "explanation": "‘But’ giới hạn và xác định lợi ích của cách thảo luận."
+    },
+    {
+      "id": "c2-03-15-19",
+      "vi": "Tôi không xem mọi sự sửa niềm tin là tiến bộ; sự sửa ấy phải đáp lại lý do tốt.",
+      "en": "I do not count every revision as progress; it must respond to good reasons.",
+      "explanation": "Dấu chấm phẩy nêu điều kiện chất lượng của việc đổi ý."
+    },
+    {
+      "id": "c2-03-15-20",
+      "vi": "Một niềm tin đáng giữ là niềm tin có thể đứng vững sau kiểm tra và vẫn sẵn sàng được kiểm tra lại.",
+      "en": "A belief worth keeping can withstand scrutiny while remaining open to further scrutiny.",
+      "explanation": "‘While remaining’ kết luận kết hợp độ vững với khả năng sửa."
+    }
+  ]
+}

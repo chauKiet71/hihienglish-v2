@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-02",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 2,
+  "title": "Nói phương tiện di chuyển",
+  "sentences": [
+    {
+      "id": "a2-05-02-01",
+      "vi": "Bạn đã đi đến Huế bằng phương tiện gì?",
+      "en": "How did you travel to Hue?",
+      "explanation": "“How did you travel” hỏi cách di chuyển trong quá khứ."
+    },
+    {
+      "id": "a2-05-02-02",
+      "vi": "Tôi đi tàu hỏa cùng bố mẹ.",
+      "en": "I went by train with my parents.",
+      "explanation": "“By train” chỉ phương tiện; “went” là đã đi."
+    },
+    {
+      "id": "a2-05-02-03",
+      "vi": "Chuyến tàu khởi hành lúc bảy giờ tối.",
+      "en": "The train left at seven in the evening.",
+      "explanation": "“Left” là đã khởi hành; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a2-05-02-04",
+      "vi": "Chúng tôi đến ga sớm nửa tiếng.",
+      "en": "We arrived at the station half an hour early.",
+      "explanation": "“Arrived at” dùng với địa điểm; “early” là sớm."
+    },
+    {
+      "id": "a2-05-02-05",
+      "vi": "Tôi mang theo một chiếc túi nhỏ.",
+      "en": "I carried a small bag with me.",
+      "explanation": "“Carried ... with me” là mang theo bên mình."
+    },
+    {
+      "id": "a2-05-02-06",
+      "vi": "Bố tôi kiểm tra số toa trên vé.",
+      "en": "My father checked the carriage number on the tickets.",
+      "explanation": "“Checked” là đã kiểm tra; “carriage number” là số toa."
+    },
+    {
+      "id": "a2-05-02-07",
+      "vi": "Chúng tôi tìm ghế gần cửa sổ.",
+      "en": "We found seats near the window.",
+      "explanation": "“Found” là đã tìm thấy; “near the window” là gần cửa sổ."
+    },
+    {
+      "id": "a2-05-02-08",
+      "vi": "Tôi nhìn những ngôi nhà khi tàu rời thành phố.",
+      "en": "I watched the houses as the train left the city.",
+      "explanation": "“As” chỉ hai việc xảy ra cùng lúc."
+    },
+    {
+      "id": "a2-05-02-09",
+      "vi": "Tôi ngủ một lúc trên đường đi.",
+      "en": "I slept for a while during the journey.",
+      "explanation": "“For a while” là một lúc; “during the journey” là trong chuyến đi."
+    },
+    {
+      "id": "a2-05-02-10",
+      "vi": "Sáng hôm sau chúng tôi đến Huế.",
+      "en": "The next morning, we arrived in Hue.",
+      "explanation": "“Arrived in” dùng với thành phố; “the next morning” là sáng hôm sau."
+    },
+    {
+      "id": "a2-05-02-11",
+      "vi": "Từ ga, chúng tôi đi taxi đến khách sạn.",
+      "en": "From the station, we took a taxi to the hotel.",
+      "explanation": "“Took a taxi” là đã đi taxi; “from ... to” chỉ lộ trình."
+    },
+    {
+      "id": "a2-05-02-12",
+      "vi": "Chuyến taxi mất khoảng mười lăm phút.",
+      "en": "The taxi ride took about fifteen minutes.",
+      "explanation": "“Took” nói thời gian chuyến đi cần."
+    },
+    {
+      "id": "a2-05-02-13",
+      "vi": "Chúng tôi chọn taxi vì có nhiều hành lý.",
+      "en": "We chose a taxi because we had a lot of luggage.",
+      "explanation": "“Because” nêu lý do; “luggage” là hành lý."
+    },
+    {
+      "id": "a2-05-02-14",
+      "vi": "Ngày hôm sau, chúng tôi thuê xe đạp.",
+      "en": "The following day, we rented bicycles.",
+      "explanation": "“Rented” nghĩa là đã thuê; “the following day” là ngày kế tiếp."
+    },
+    {
+      "id": "a2-05-02-15",
+      "vi": "Đạp xe giúp tôi ngắm thành phố chậm rãi.",
+      "en": "Cycling let me see the city at a slower pace.",
+      "explanation": "“Let me see” là cho phép tôi ngắm; “slower pace” là nhịp chậm hơn."
+    },
+    {
+      "id": "a2-05-02-16",
+      "vi": "Chúng tôi dừng lại ở một quán ven đường.",
+      "en": "We stopped at a roadside café.",
+      "explanation": "“Stopped at” là đã dừng ở; “roadside” là ven đường."
+    },
+    {
+      "id": "a2-05-02-17",
+      "vi": "Trời nóng nên tôi uống nước lạnh.",
+      "en": "It was hot, so I had a cold drink.",
+      "explanation": "“So” nêu kết quả; “had a cold drink” là đã uống nước lạnh."
+    },
+    {
+      "id": "a2-05-02-18",
+      "vi": "Khi về nhà, chúng tôi lại đi tàu.",
+      "en": "We took the train again on the way home.",
+      "explanation": "“Again” là lần nữa; “on the way home” là trên đường về."
+    },
+    {
+      "id": "a2-05-02-19",
+      "vi": "Tôi thích tàu vì có thể ngắm cảnh.",
+      "en": "I like trains because I can enjoy the view.",
+      "explanation": "“Because” nêu lý do; “enjoy the view” là ngắm cảnh."
+    },
+    {
+      "id": "a2-05-02-20",
+      "vi": "Lần tới tôi muốn thử đi máy bay.",
+      "en": "Next time, I'd like to try flying.",
+      "explanation": "“I'd like to” là muốn; “try flying” là thử đi máy bay."
+    }
+  ]
+}

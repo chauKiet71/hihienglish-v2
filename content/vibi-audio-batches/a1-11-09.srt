@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,560
+I live in a small house.
+
+2
+00:00:01,683 --> 00:00:03,240
+My house is near the school.
+
+3
+00:00:03,521 --> 00:00:05,080
+The house has two floors.
+
+4
+00:00:05,347 --> 00:00:06,600
+The front door is green.
+
+5
+00:00:06,893 --> 00:00:09,160
+There is a small garden in front of the house.
+
+6
+00:00:09,358 --> 00:00:11,480
+My father grows flowers in the garden.
+
+7
+00:00:11,620 --> 00:00:13,240
+The living room is downstairs.
+
+8
+00:00:13,436 --> 00:00:15,000
+My family sits there together.
+
+9
+00:00:15,143 --> 00:00:16,920
+The kitchen is next to the living room.
+
+10
+00:00:17,185 --> 00:00:18,120
+We eat in the kitchen.
+
+11
+00:00:18,319 --> 00:00:19,880
+There is a bathroom downstairs.
+
+12
+00:00:20,079 --> 00:00:21,720
+The two bedrooms are upstairs.
+
+13
+00:00:21,897 --> 00:00:23,320
+My bedroom is on the left.
+
+14
+00:00:23,579 --> 00:00:25,160
+My parents' room is on the right.
+
+15
+00:00:25,535 --> 00:00:26,920
+I have a desk in my room.
+
+16
+00:00:27,231 --> 00:00:29,000
+Our house also has a garage.
+
+17
+00:00:29,285 --> 00:00:30,760
+My bicycle is in the garage.
+
+18
+00:00:31,029 --> 00:00:33,320
+My house isn't big, but it's cozy.
+
+19
+00:00:33,656 --> 00:00:35,320
+My friends like visiting my house.
+
+20
+00:00:35,584 --> 00:00:37,320
+I love my home very much.
+

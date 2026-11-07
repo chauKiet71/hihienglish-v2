@@ -1,0 +1,80 @@
+1
+00:00:00,083 --> 00:00:01,480
+This is my family tree.
+
+2
+00:00:01,716 --> 00:00:03,320
+An is in the middle of the tree.
+
+3
+00:00:03,638 --> 00:00:05,160
+Mai is An's mother.
+
+4
+00:00:05,481 --> 00:00:07,000
+Nam is An's father.
+
+5
+00:00:07,422 --> 00:00:09,640
+Mai and Nam are An's parents.
+
+6
+00:00:10,014 --> 00:00:11,960
+Lan is An's older sister.
+
+7
+00:00:12,302 --> 00:00:13,960
+Huy is An's younger brother.
+
+8
+00:00:14,384 --> 00:00:16,600
+Lan and Huy are An's siblings.
+
+9
+00:00:16,940 --> 00:00:18,440
+Binh is An's grandfather.
+
+10
+00:00:18,804 --> 00:00:20,360
+Hoa is An's grandmother.
+
+11
+00:00:20,760 --> 00:00:22,840
+Binh and Hoa are An's grandparents.
+
+12
+00:00:23,195 --> 00:00:24,680
+Mai is Binh's daughter.
+
+13
+00:00:24,983 --> 00:00:26,200
+Nam is Minh's son.
+
+14
+00:00:26,505 --> 00:00:27,960
+Minh is An's grandfather.
+
+15
+00:00:28,112 --> 00:00:30,440
+The two people at the top are the grandparents.
+
+16
+00:00:30,685 --> 00:00:32,280
+The person below Mai is An.
+
+17
+00:00:32,534 --> 00:00:33,960
+Who is An's older sister?
+
+18
+00:00:34,171 --> 00:00:36,040
+Lan is to the left of An on the tree.
+
+19
+00:00:36,404 --> 00:00:38,200
+How many siblings does An have?
+
+20
+00:00:38,483 --> 00:00:39,880
+An has two siblings.
+

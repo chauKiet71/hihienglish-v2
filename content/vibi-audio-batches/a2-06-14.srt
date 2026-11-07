@@ -1,0 +1,76 @@
+1
+00:00:00,112 --> 00:00:03,000
+Yesterday I got lost while looking for my friend's house.
+
+2
+00:00:03,242 --> 00:00:05,240
+I turned into the wrong small street.
+
+3
+00:00:05,491 --> 00:00:07,240
+I stopped in front of a grocery shop.
+
+4
+00:00:07,505 --> 00:00:09,640
+I called my friend to ask for directions.
+
+5
+00:00:09,838 --> 00:00:11,960
+My friend asked which building I could see.
+
+6
+00:00:12,162 --> 00:00:14,200
+I said there was a pharmacy across the street.
+
+7
+00:00:14,464 --> 00:00:17,320
+My friend said I was on Hoa Street, not Mai Street.
+
+8
+00:00:17,643 --> 00:00:19,720
+I needed to go back to the first intersection.
+
+9
+00:00:19,936 --> 00:00:21,880
+I asked if I should turn left there.
+
+10
+00:00:22,157 --> 00:00:24,200
+My friend said I had to turn right.
+
+11
+00:00:24,449 --> 00:00:29,800
+I repeated, “Go back, then turn right.” My friend confirmed that I was right.
+
+12
+00:00:30,208 --> 00:00:33,240
+After turning, I needed to go past a bookshop.
+
+13
+00:00:33,623 --> 00:00:35,880
+I asked which side of the street it was on.
+
+14
+00:00:36,263 --> 00:00:37,960
+My friend said it was on my left.
+
+15
+00:00:38,272 --> 00:00:40,920
+I walked slowly and looked for the shop sign.
+
+16
+00:00:41,344 --> 00:00:44,120
+When I saw it, I knew I was on the right road.
+
+17
+00:00:44,277 --> 00:00:46,600
+My friend's house was one more block away.
+
+18
+00:00:46,948 --> 00:00:49,800
+I arrived and thanked my friend for the directions.
+
+19
+00:00:50,050 --> 00:00:52,760
+Next time, I'll check the street name before turning.
+

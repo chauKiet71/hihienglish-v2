@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-09",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 9,
+  "title": "Đọc bản đồ đơn giản",
+  "sentences": [
+    {
+      "id": "a1-17-09-01",
+      "vi": "Hãy xem bản đồ khu phố.",
+      "en": "Look at the neighborhood map.",
+      "explanation": "“Look at” là xem; “neighborhood map” là bản đồ khu phố."
+    },
+    {
+      "id": "a1-17-09-02",
+      "vi": "Trường học ở giữa bản đồ.",
+      "en": "The school is in the middle of the map.",
+      "explanation": "“In the middle of” chỉ vị trí ở giữa."
+    },
+    {
+      "id": "a1-17-09-03",
+      "vi": "Thư viện ở bên trái trường.",
+      "en": "The library is to the left of the school.",
+      "explanation": "“To the left of” nghĩa là ở bên trái."
+    },
+    {
+      "id": "a1-17-09-04",
+      "vi": "Công viên ở bên phải trường.",
+      "en": "The park is to the right of the school.",
+      "explanation": "“To the right of” nghĩa là ở bên phải."
+    },
+    {
+      "id": "a1-17-09-05",
+      "vi": "Nhà bạn nằm ở đâu trên bản đồ?",
+      "en": "Where is your house on the map?",
+      "explanation": "“Where” hỏi vị trí; “on the map” là trên bản đồ."
+    },
+    {
+      "id": "a1-17-09-06",
+      "vi": "Nhà tôi ở phía dưới công viên.",
+      "en": "My house is below the park on the map.",
+      "explanation": "“Below” chỉ vị trí phía dưới trong bản đồ."
+    },
+    {
+      "id": "a1-17-09-07",
+      "vi": "Bưu điện ở phía trên thư viện.",
+      "en": "The post office is above the library on the map.",
+      "explanation": "“Above” chỉ vị trí phía trên trên bản đồ."
+    },
+    {
+      "id": "a1-17-09-08",
+      "vi": "Có đường nối trường với công viên.",
+      "en": "A road connects the school and the park.",
+      "explanation": "“Connects” nghĩa là nối hai địa điểm."
+    },
+    {
+      "id": "a1-17-09-09",
+      "vi": "Hãy đi theo đường từ nhà đến trường.",
+      "en": "Follow the road from my house to the school.",
+      "explanation": "“From ... to ...” chỉ điểm đầu và điểm đến."
+    },
+    {
+      "id": "a1-17-09-10",
+      "vi": "Tôi đi thẳng đến ngã tư.",
+      "en": "I go straight to the intersection.",
+      "explanation": "“Go straight” là đi thẳng; “intersection” là ngã tư."
+    },
+    {
+      "id": "a1-17-09-11",
+      "vi": "Sau đó tôi rẽ trái.",
+      "en": "Then I turn left.",
+      "explanation": "“Then” chỉ bước tiếp theo; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a1-17-09-12",
+      "vi": "Tôi đi qua thư viện.",
+      "en": "I pass the library.",
+      "explanation": "“Pass” nghĩa là đi ngang qua."
+    },
+    {
+      "id": "a1-17-09-13",
+      "vi": "Trường ở sau thư viện một con phố.",
+      "en": "The school is one block past the library.",
+      "explanation": "“One block past” là cách một dãy phố sau khi đi qua."
+    },
+    {
+      "id": "a1-17-09-14",
+      "vi": "Hãy tìm bệnh viện trên bản đồ.",
+      "en": "Find the hospital on the map.",
+      "explanation": "“Find” là tìm; “on the map” chỉ nơi tìm."
+    },
+    {
+      "id": "a1-17-09-15",
+      "vi": "Bệnh viện ở gần siêu thị.",
+      "en": "The hospital is near the supermarket.",
+      "explanation": "“Near” nghĩa là gần."
+    },
+    {
+      "id": "a1-17-09-16",
+      "vi": "Trạm xe buýt nằm giữa hai nơi đó.",
+      "en": "The bus stop is between the two places.",
+      "explanation": "“Between” chỉ ở giữa hai nơi."
+    },
+    {
+      "id": "a1-17-09-17",
+      "vi": "Mũi tên màu xanh chỉ hướng bắc.",
+      "en": "The blue arrow points north.",
+      "explanation": "“Points north” nghĩa là chỉ hướng bắc."
+    },
+    {
+      "id": "a1-17-09-18",
+      "vi": "Chợ nằm phía nam công viên.",
+      "en": "The market is south of the park.",
+      "explanation": "“South of” chỉ vị trí về phía nam."
+    },
+    {
+      "id": "a1-17-09-19",
+      "vi": "Bản đồ giúp tôi tìm đường.",
+      "en": "The map helps me find my way.",
+      "explanation": "“Helps me find” nghĩa là giúp tôi tìm."
+    },
+    {
+      "id": "a1-17-09-20",
+      "vi": "Tôi đánh dấu nhà mình bằng một ngôi sao.",
+      "en": "I mark my house with a star.",
+      "explanation": "“Mark ... with” là đánh dấu bằng một ký hiệu."
+    }
+  ]
+}

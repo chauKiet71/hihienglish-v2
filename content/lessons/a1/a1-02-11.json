@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-11",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Nhận biết chữ cái và Phát âm nguyên âm",
+  "sentences": [
+    {
+      "id": "a1-02-11-01",
+      "vi": "Tôi nghe thấy chữ A.",
+      "en": "I hear the letter A.",
+      "explanation": "“Hear” dùng cho điều nghe được; “the letter A” gọi tên chữ cái."
+    },
+    {
+      "id": "a1-02-11-02",
+      "vi": "Chữ A là một chữ cái nguyên âm.",
+      "en": "A is a vowel letter.",
+      "explanation": "“A vowel letter” là cụm danh từ số ít; “a” đứng trước âm /v/ của “vowel”."
+    },
+    {
+      "id": "a1-02-11-03",
+      "vi": "Tôi nghe thấy chữ E.",
+      "en": "I hear the letter E.",
+      "explanation": "“The letter E” xác định chữ cái đang được nghe."
+    },
+    {
+      "id": "a1-02-11-04",
+      "vi": "Chữ E đứng sau chữ D.",
+      "en": "E comes after D.",
+      "explanation": "“Comes after” diễn tả thứ tự trong bảng chữ cái; chủ ngữ số ít làm “come” thêm “s”."
+    },
+    {
+      "id": "a1-02-11-05",
+      "vi": "Tôi nghe thấy chữ I.",
+      "en": "I hear the letter I.",
+      "explanation": "“Hear” nói về việc nhận biết tên chữ cái qua âm thanh."
+    },
+    {
+      "id": "a1-02-11-06",
+      "vi": "Chữ I đứng trước chữ J.",
+      "en": "The letter I comes before J.",
+      "explanation": "“The letter I” là chủ ngữ số ít nên dùng “comes before” để nói thứ tự."
+    },
+    {
+      "id": "a1-02-11-07",
+      "vi": "Tôi nghe thấy chữ O.",
+      "en": "I hear the letter O.",
+      "explanation": "“The letter O” phân biệt tên chữ cái với một âm trong từ."
+    },
+    {
+      "id": "a1-02-11-08",
+      "vi": "Chữ O là một chữ cái nguyên âm.",
+      "en": "O is a vowel letter.",
+      "explanation": "“Is” đi với một chữ cái được xem là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-11-09",
+      "vi": "Tôi nghe thấy chữ U.",
+      "en": "I hear the letter U.",
+      "explanation": "Câu hiện tại đơn với “I” dùng “hear”, không thêm “s”."
+    },
+    {
+      "id": "a1-02-11-10",
+      "vi": "Chữ U đứng sau chữ T.",
+      "en": "U comes after T.",
+      "explanation": "“After” nêu thứ tự; “comes” đi với chủ ngữ là một chữ cái."
+    },
+    {
+      "id": "a1-02-11-11",
+      "vi": "Bạn nghe thấy chữ B hay D?",
+      "en": "Do you hear B or D?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”; “or” đưa ra hai lựa chọn."
+    },
+    {
+      "id": "a1-02-11-12",
+      "vi": "Tôi nghe thấy chữ B.",
+      "en": "I hear B.",
+      "explanation": "Câu đáp ngắn có thể bỏ “the letter” khi hai người đã biết đang nói về chữ cái."
+    },
+    {
+      "id": "a1-02-11-13",
+      "vi": "Xin hãy nói lại chữ cuối.",
+      "en": "Please say the last letter again.",
+      "explanation": "“Again” yêu cầu lặp lại; “the last letter” là chữ ở vị trí cuối."
+    },
+    {
+      "id": "a1-02-11-14",
+      "vi": "Chữ cuối là chữ E.",
+      "en": "The last letter is E.",
+      "explanation": "“The last letter” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-02-11-15",
+      "vi": "Bạn có thể đọc chậm không?",
+      "en": "Can you say it slowly?",
+      "explanation": "Sau “can” dùng “say” nguyên mẫu; “slowly” bổ nghĩa cho cách nói."
+    },
+    {
+      "id": "a1-02-11-16",
+      "vi": "Tôi nghe rõ hơn rồi.",
+      "en": "I can hear it better now.",
+      "explanation": "“Better” là dạng so sánh hơn của “well”; “now” nhấn mạnh thời điểm hiện tại."
+    },
+    {
+      "id": "a1-02-11-17",
+      "vi": "Chữ này giống chữ nào?",
+      "en": "Which letter does this sound like?",
+      "explanation": "Câu hỏi với chủ ngữ số ít “this” dùng “does”; “sound like” hỏi âm nghe giống chữ nào."
+    },
+    {
+      "id": "a1-02-11-18",
+      "vi": "Nó nghe giống chữ G.",
+      "en": "It sounds like G.",
+      "explanation": "“It” là ngôi thứ ba số ít nên “sound” thêm “s”."
+    },
+    {
+      "id": "a1-02-11-19",
+      "vi": "Hãy chọn chữ cái bạn nghe thấy.",
+      "en": "Choose the letter you hear.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Choose”; mệnh đề “you hear” xác định chữ cần chọn."
+    },
+    {
+      "id": "a1-02-11-20",
+      "vi": "Tôi chọn chữ E.",
+      "en": "I choose E.",
+      "explanation": "“Choose” ở hiện tại đơn với “I” không thêm “s”; chữ E là lựa chọn."
+    }
+  ]
+}

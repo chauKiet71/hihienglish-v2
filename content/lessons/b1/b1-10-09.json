@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-09",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 9,
+  "title": "Viết thư cảm ơn",
+  "sentences": [
+    {"id":"b1-10-09-01","vi":"Sau buổi phỏng vấn, tôi viết email cảm ơn người đã dành thời gian gặp mình.","en":"After the interview, I wrote a thank-you email to the person who had taken the time to meet me.","explanation":"‘After the interview’ nêu thời điểm; ‘had taken the time’ nhấn mạnh thời gian người đó đã dành trước lúc viết."},
+    {"id":"b1-10-09-02","vi":"Tôi gửi email trong ngày hôm sau, khi cuộc trò chuyện còn mới trong trí nhớ.","en":"I sent it the next day, while the conversation was still fresh in my mind.","explanation":"‘The next day’ chỉ ngày kế tiếp; ‘fresh in my mind’ nghĩa là còn nhớ rõ."},
+    {"id":"b1-10-09-03","vi":"Tôi chọn dòng chủ đề đơn giản: 'Cảm ơn về buổi phỏng vấn hôm qua'.","en":"I chose a simple subject line: 'Thank you for yesterday's interview.'","explanation":"‘Subject line’ là dòng chủ đề email; ‘yesterday's’ dùng sở hữu cách để chỉ buổi phỏng vấn hôm qua."},
+    {"id":"b1-10-09-04","vi":"Tôi kiểm tra cách viết tên người phỏng vấn trước khi mở đầu thư.","en":"I checked the interviewer's name before writing the greeting.","explanation":"Sở hữu cách ‘interviewer's name’ chỉ tên người phỏng vấn; ‘before writing’ nêu thứ tự."},
+    {"id":"b1-10-09-05","vi":"Câu đầu thư cảm ơn họ đã trao đổi với tôi về vị trí trợ lý thiết kế.","en":"The first sentence thanked them for speaking with me about the design assistant role.","explanation":"‘Thanked them for’ là cảm ơn vì việc gì; ‘role’ chỉ vị trí công việc."},
+    {"id":"b1-10-09-06","vi":"Tôi viết: 'Cảm ơn anh chị đã dành thời gian gặp tôi vào chiều hôm qua.'","en":"I wrote, 'Thank you for taking the time to meet with me yesterday afternoon.'","explanation":"‘Thank you for taking the time’ là cách cảm ơn lịch sự; sau ‘for’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-10-09-07","vi":"Sau đó, tôi nhắc đến một chi tiết cụ thể trong cuộc trò chuyện.","en":"Then I mentioned one specific detail from our conversation.","explanation":"‘Then’ chuyển ý; ‘specific detail’ là chi tiết cụ thể, giúp thư mang tính cá nhân."},
+    {"id":"b1-10-09-08","vi":"Tôi rất thích khi nghe về cách nhóm cùng xem bản nháp mỗi tuần.","en":"I enjoyed hearing how the team reviewed drafts together each week.","explanation":"‘Enjoyed hearing’ diễn tả điều thích nghe; ‘each week’ nêu tần suất làm việc."},
+    {"id":"b1-10-09-09","vi":"Tôi nói rằng cách góp ý đó phù hợp với cách mình học hỏi.","en":"I said that this way of sharing feedback suited how I learned.","explanation":"‘Sharing feedback’ là trao đổi góp ý; ‘suited’ nghĩa là phù hợp."},
+    {"id":"b1-10-09-10","vi":"Tôi giữ lời cảm ơn chân thành và không viết những lời khen quá mức.","en":"I kept my thanks sincere and avoided exaggerated praise.","explanation":"‘Sincere’ là chân thành; ‘avoided exaggerated praise’ nghĩa là tránh khen quá lời."},
+    {"id":"b1-10-09-11","vi":"Tôi nói thêm rằng mình càng quan tâm đến công việc sau khi hiểu rõ hơn về nhóm.","en":"I added that I was even more interested in the job after learning more about the team.","explanation":"‘I added that’ là nói thêm; ‘even more interested in’ diễn tả sự quan tâm tăng lên."},
+    {"id":"b1-10-09-12","vi":"Tôi không yêu cầu họ trả lời ngay vì quy trình tuyển dụng cần thời gian.","en":"I did not ask for an immediate reply because the hiring process takes time.","explanation":"‘Immediate reply’ là phản hồi ngay; ‘because’ giải thích vì sao không thúc giục."},
+    {"id":"b1-10-09-13","vi":"Nếu họ cần thêm thông tin, tôi sẵn sàng gửi các mẫu thiết kế khác.","en":"If they need more information, I can send additional design samples.","explanation":"‘If’ nêu điều kiện; ‘additional design samples’ là các mẫu thiết kế bổ sung."},
+    {"id":"b1-10-09-14","vi":"Tôi đưa lời đề nghị đó vào một câu ngắn gần cuối thư.","en":"I put that offer in a short sentence near the end of the email.","explanation":"‘That offer’ chỉ lời đề nghị cung cấp thêm; ‘near the end’ chỉ vị trí trong thư."},
+    {"id":"b1-10-09-15","vi":"Tôi kết thư bằng lời cảm ơn lần nữa và một câu chào lịch sự.","en":"I ended the email with another thank-you and a polite closing.","explanation":"‘Ended ... with’ chỉ cách kết thư; ‘polite closing’ là lời chào cuối thư lịch sự."},
+    {"id":"b1-10-09-16","vi":"Tôi ký tên đầy đủ để người nhận dễ nhận ra mình.","en":"I signed with my full name so the recipient could recognize me easily.","explanation":"‘Signed with my full name’ là ký họ tên đầy đủ; ‘so’ nêu mục đích."},
+    {"id":"b1-10-09-17","vi":"Trước khi gửi, tôi đọc lại email để sửa câu dài và lỗi chính tả.","en":"Before sending it, I reread the email to fix long sentences and spelling mistakes.","explanation":"‘Before sending it’ nêu bước kiểm tra; ‘to fix’ chỉ mục đích đọc lại."},
+    {"id":"b1-10-09-18","vi":"Tôi kiểm tra địa chỉ email để chắc thư được gửi đúng người.","en":"I checked the email address to make sure the message went to the right person.","explanation":"‘To make sure’ là để chắc chắn; ‘the right person’ là đúng người nhận."},
+    {"id":"b1-10-09-19","vi":"Bức thư chỉ dài hai đoạn ngắn nhưng nhắc đúng điều chúng tôi đã bàn.","en":"The email was only two short paragraphs long, but it referred to what we had discussed.","explanation":"‘Two short paragraphs long’ nêu độ dài; ‘had discussed’ chỉ nội dung đã trao đổi trước đó."},
+    {"id":"b1-10-09-20","vi":"Viết thư cảm ơn giúp tôi thể hiện sự trân trọng và tiếp tục trao đổi một cách chuyên nghiệp.","en":"Writing a thank-you email helped me show appreciation and continue the conversation professionally.","explanation":"‘Writing ... helped me’ nêu lợi ích của việc viết; ‘show appreciation’ là thể hiện sự trân trọng."}
+  ]
+}

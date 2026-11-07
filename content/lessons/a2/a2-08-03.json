@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-03",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 3,
+  "title": "Hỏi ngày còn phòng",
+  "sentences": [
+    {
+      "id": "a2-08-03-01",
+      "vi": "Khách sạn còn phòng vào cuối tuần này không?",
+      "en": "Do you have any rooms available this weekend?",
+      "explanation": "“Rooms available” là phòng còn trống; “this weekend” chỉ thời gian."
+    },
+    {
+      "id": "a2-08-03-02",
+      "vi": "Chúng tôi muốn ở từ thứ Sáu đến Chủ nhật.",
+      "en": "We'd like to stay from Friday to Sunday.",
+      "explanation": "“From ... to” nêu khoảng ngày lưu trú."
+    },
+    {
+      "id": "a2-08-03-03",
+      "vi": "Bạn cần phòng cho mấy đêm?",
+      "en": "How many nights do you need a room for?",
+      "explanation": "“How many nights” hỏi số đêm; “for” chỉ thời lượng."
+    },
+    {
+      "id": "a2-08-03-04",
+      "vi": "Chúng tôi cần phòng cho hai đêm.",
+      "en": "We need a room for two nights.",
+      "explanation": "“For two nights” nêu thời gian đặt phòng."
+    },
+    {
+      "id": "a2-08-03-05",
+      "vi": "Tối thứ Sáu vẫn còn phòng đôi.",
+      "en": "A double room is still available on Friday night.",
+      "explanation": "“Still available” là vẫn còn trống; “on” đi với đêm cụ thể."
+    },
+    {
+      "id": "a2-08-03-06",
+      "vi": "Tối thứ Bảy khách sạn đã kín phòng.",
+      "en": "The hotel is fully booked on Saturday night.",
+      "explanation": "“Fully booked” nghĩa là hết phòng."
+    },
+    {
+      "id": "a2-08-03-07",
+      "vi": "Vậy tôi có thể ở tối thứ Năm và thứ Sáu không?",
+      "en": "Could I stay on Thursday and Friday nights instead?",
+      "explanation": "“Instead” đưa phương án ngày khác; “could I” hỏi lịch sự."
+    },
+    {
+      "id": "a2-08-03-08",
+      "vi": "Để tôi kiểm tra hai đêm đó.",
+      "en": "Let me check those two nights.",
+      "explanation": "“Let me check” là để tôi kiểm tra; “those two nights” chỉ hai đêm."
+    },
+    {
+      "id": "a2-08-03-09",
+      "vi": "Cả hai đêm đều còn phòng.",
+      "en": "We have rooms available on both nights.",
+      "explanation": "“Both nights” là cả hai đêm; “available” là còn phòng."
+    },
+    {
+      "id": "a2-08-03-10",
+      "vi": "Bạn có phòng hai giường đơn không?",
+      "en": "Do you have a twin room?",
+      "explanation": "“Twin room” là phòng có hai giường đơn."
+    },
+    {
+      "id": "a2-08-03-11",
+      "vi": "Có một phòng hai giường đơn ở tầng ba.",
+      "en": "There is one twin room on the third floor.",
+      "explanation": "“There is” chỉ còn một phòng; “on” đi với tầng."
+    },
+    {
+      "id": "a2-08-03-12",
+      "vi": "Tôi có thể đặt phòng đó ngay bây giờ không?",
+      "en": "Can I book that room now?",
+      "explanation": "“Book” là đặt trước; “now” là ngay bây giờ."
+    },
+    {
+      "id": "a2-08-03-13",
+      "vi": "Bạn định nhận phòng ngày nào?",
+      "en": "What date would you like to check in?",
+      "explanation": "“Check in” là nhận phòng; “what date” hỏi ngày cụ thể."
+    },
+    {
+      "id": "a2-08-03-14",
+      "vi": "Tôi sẽ nhận phòng vào thứ Năm ngày mười hai.",
+      "en": "I'll check in on Thursday the twelfth.",
+      "explanation": "“On” đi với ngày; “the twelfth” là ngày mười hai."
+    },
+    {
+      "id": "a2-08-03-15",
+      "vi": "Bạn sẽ trả phòng vào thứ Bảy ngày mười bốn phải không?",
+      "en": "You'll check out on Saturday the fourteenth, right?",
+      "explanation": "“Check out” là trả phòng; “right?” xin xác nhận."
+    },
+    {
+      "id": "a2-08-03-16",
+      "vi": "Đúng, chúng tôi ở đúng hai đêm.",
+      "en": "Yes, we're staying for exactly two nights.",
+      "explanation": "“Exactly” nhấn mạnh đúng hai đêm."
+    },
+    {
+      "id": "a2-08-03-17",
+      "vi": "Tháng sau còn phòng vào các ngày tương tự không?",
+      "en": "Are there rooms available on similar dates next month?",
+      "explanation": "“Similar dates” là những ngày tương tự; “next month” là tháng sau."
+    },
+    {
+      "id": "a2-08-03-18",
+      "vi": "Bạn có thể xem lịch phòng trống trên trang web.",
+      "en": "You can check availability on the website.",
+      "explanation": "“Availability” là tình trạng còn phòng."
+    },
+    {
+      "id": "a2-08-03-19",
+      "vi": "Tôi sẽ lưu ngày nhận và trả phòng vào lịch.",
+      "en": "I'll save the check-in and check-out dates in my calendar.",
+      "explanation": "“Check-in” và “check-out” chỉ ngày nhận, trả phòng."
+    },
+    {
+      "id": "a2-08-03-20",
+      "vi": "Cảm ơn bạn đã giúp tôi tìm ngày còn phòng.",
+      "en": "Thank you for helping me find available dates.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

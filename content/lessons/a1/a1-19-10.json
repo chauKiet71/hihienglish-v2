@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-10",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 10,
+  "title": "Hướng dẫn bạn tìm một nơi",
+  "sentences": [
+    {
+      "id": "a1-19-10-01",
+      "vi": "Bạn có thể chỉ tôi đến thư viện không?",
+      "en": "Can you show me the way to the library?",
+      "explanation": "“Show me the way to” là chỉ đường đến nơi nào."
+    },
+    {
+      "id": "a1-19-10-02",
+      "vi": "Được, hãy đi thẳng theo hành lang.",
+      "en": "Sure, go straight down the hallway.",
+      "explanation": "“Go straight down” là đi thẳng dọc theo; “hallway” là hành lang."
+    },
+    {
+      "id": "a1-19-10-03",
+      "vi": "Sau đó rẽ trái ở cầu thang.",
+      "en": "Then turn left at the stairs.",
+      "explanation": "“Then” chỉ bước tiếp; “at the stairs” là mốc rẽ."
+    },
+    {
+      "id": "a1-19-10-04",
+      "vi": "Thư viện ở bên phải bạn.",
+      "en": "The library is on your right.",
+      "explanation": "“On your right” chỉ phía phải của người đi."
+    },
+    {
+      "id": "a1-19-10-05",
+      "vi": "Nó ở cạnh phòng học à?",
+      "en": "Is it next to the classroom?",
+      "explanation": "“Next to” hỏi hai phòng có ở cạnh nhau không."
+    },
+    {
+      "id": "a1-19-10-06",
+      "vi": "Đúng, nó ở ngay cạnh phòng học.",
+      "en": "Yes, it's right next to the classroom.",
+      "explanation": "“Right next to” nghĩa là ngay bên cạnh."
+    },
+    {
+      "id": "a1-19-10-07",
+      "vi": "Tôi muốn tìm phòng học nhạc.",
+      "en": "I want to find the music room.",
+      "explanation": "“Want to find” là muốn tìm; “music room” là phòng học nhạc."
+    },
+    {
+      "id": "a1-19-10-08",
+      "vi": "Phòng đó ở tầng trên.",
+      "en": "It's upstairs.",
+      "explanation": "“Upstairs” nghĩa là ở tầng trên."
+    },
+    {
+      "id": "a1-19-10-09",
+      "vi": "Tôi đi cầu thang ở đâu?",
+      "en": "Where can I take the stairs?",
+      "explanation": "“Where can I” hỏi vị trí có thể làm việc gì."
+    },
+    {
+      "id": "a1-19-10-10",
+      "vi": "Cầu thang ở sau văn phòng.",
+      "en": "The stairs are behind the office.",
+      "explanation": "“Stairs” số nhiều đi với “are”; “behind” là sau."
+    },
+    {
+      "id": "a1-19-10-11",
+      "vi": "Hãy đi lên một tầng.",
+      "en": "Go up one floor.",
+      "explanation": "“Go up” là đi lên; “one floor” là một tầng."
+    },
+    {
+      "id": "a1-19-10-12",
+      "vi": "Phòng học nhạc ở cuối hành lang.",
+      "en": "The music room is at the end of the hallway.",
+      "explanation": "“At the end of” chỉ ở cuối hành lang."
+    },
+    {
+      "id": "a1-19-10-13",
+      "vi": "Bạn có thể chỉ tôi nhà vệ sinh không?",
+      "en": "Can you show me where the restroom is?",
+      "explanation": "Trong câu hỏi gián tiếp, “where the restroom is” giữ trật tự câu kể."
+    },
+    {
+      "id": "a1-19-10-14",
+      "vi": "Nhà vệ sinh ở bên trái thang máy.",
+      "en": "The restroom is to the left of the elevator.",
+      "explanation": "“To the left of” chỉ phía trái của thang máy."
+    },
+    {
+      "id": "a1-19-10-15",
+      "vi": "Tôi có cần đi qua phòng học nhạc không?",
+      "en": "Do I need to pass the music room?",
+      "explanation": "“Need to pass” là cần đi ngang qua."
+    },
+    {
+      "id": "a1-19-10-16",
+      "vi": "Không, nhà vệ sinh ở trước phòng đó.",
+      "en": "No, the restroom is before that room.",
+      "explanation": "“Before that room” chỉ gặp nhà vệ sinh trước khi đến phòng ấy."
+    },
+    {
+      "id": "a1-19-10-17",
+      "vi": "Biển màu xanh chỉ đường đến đó.",
+      "en": "The blue sign points the way there.",
+      "explanation": "“Points the way” nghĩa là chỉ hướng; “there” thay cho nhà vệ sinh."
+    },
+    {
+      "id": "a1-19-10-18",
+      "vi": "Cảm ơn bạn, tôi hiểu đường rồi.",
+      "en": "Thanks, I know the way now.",
+      "explanation": "“Know the way” là biết đường; “now” là bây giờ."
+    },
+    {
+      "id": "a1-19-10-19",
+      "vi": "Nếu cần, cứ hỏi tôi lần nữa.",
+      "en": "Ask me again if you need help.",
+      "explanation": "“If” nêu điều kiện; “again” là lần nữa."
+    },
+    {
+      "id": "a1-19-10-20",
+      "vi": "Tôi sẽ đi theo biển chỉ dẫn.",
+      "en": "I'll follow the signs.",
+      "explanation": "“Follow the signs” là đi theo các biển chỉ dẫn."
+    }
+  ]
+}

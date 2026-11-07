@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-09",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 9,
+  "title": "Tìm đồ vật bị mất",
+  "sentences": [
+    {
+      "id": "a1-19-09-01",
+      "vi": "Tôi không tìm thấy chìa khóa.",
+      "en": "I can't find my keys.",
+      "explanation": "“Can't find” nghĩa là không tìm thấy; “keys” là chìa khóa số nhiều."
+    },
+    {
+      "id": "a1-19-09-02",
+      "vi": "Bạn đã nhìn trong túi chưa?",
+      "en": "Have you looked in your bag?",
+      "explanation": "“Have you looked” hỏi đã kiểm tra chưa; “in” chỉ bên trong túi."
+    },
+    {
+      "id": "a1-19-09-03",
+      "vi": "Rồi, chìa khóa không ở đó.",
+      "en": "Yes, the keys aren't there.",
+      "explanation": "“Aren't” phủ định với “keys” số nhiều; “there” là ở đó."
+    },
+    {
+      "id": "a1-19-09-04",
+      "vi": "Hãy xem trên bàn bếp.",
+      "en": "Look on the kitchen table.",
+      "explanation": "“Look on” là tìm trên bề mặt bàn."
+    },
+    {
+      "id": "a1-19-09-05",
+      "vi": "Tôi chỉ thấy một chiếc cốc.",
+      "en": "I can only see a cup.",
+      "explanation": "“Only” giới hạn thứ nhìn thấy; “a cup” là một chiếc cốc."
+    },
+    {
+      "id": "a1-19-09-06",
+      "vi": "Chìa khóa có ở dưới cốc không?",
+      "en": "Are the keys under the cup?",
+      "explanation": "“Under” chỉ phía dưới; “keys” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-19-09-07",
+      "vi": "Không, chúng không ở dưới cốc.",
+      "en": "No, they aren't under the cup.",
+      "explanation": "“They” thay cho chìa khóa; “aren't” là phủ định."
+    },
+    {
+      "id": "a1-19-09-08",
+      "vi": "Tôi nhớ đã để chúng gần cửa.",
+      "en": "I remember putting them near the door.",
+      "explanation": "“Remember putting” là nhớ việc đã đặt; “near” là gần."
+    },
+    {
+      "id": "a1-19-09-09",
+      "vi": "Hãy xem trên kệ cạnh cửa.",
+      "en": "Check the shelf by the door.",
+      "explanation": "“By the door” nghĩa là cạnh cửa; “check” là kiểm tra."
+    },
+    {
+      "id": "a1-19-09-10",
+      "vi": "Đúng rồi, chìa khóa ở trên kệ.",
+      "en": "There they are, on the shelf.",
+      "explanation": "“There they are” dùng khi tìm thấy; “on” chỉ trên kệ."
+    },
+    {
+      "id": "a1-19-09-11",
+      "vi": "Em trai tôi cũng mất một chiếc bút.",
+      "en": "My younger brother has lost a pen too.",
+      "explanation": "“Has lost” diễn tả mất đồ và hiện chưa tìm thấy."
+    },
+    {
+      "id": "a1-19-09-12",
+      "vi": "Chiếc bút màu gì?",
+      "en": "What color is the pen?",
+      "explanation": "“What color” hỏi màu; “the pen” chỉ bút đã nhắc."
+    },
+    {
+      "id": "a1-19-09-13",
+      "vi": "Nó màu xanh lá.",
+      "en": "It's green.",
+      "explanation": "“It's” thay cho bút; “green” là màu xanh lá."
+    },
+    {
+      "id": "a1-19-09-14",
+      "vi": "Em ấy đã tìm trong cặp chưa?",
+      "en": "Has he looked in his schoolbag?",
+      "explanation": "“Has he looked” hỏi đã kiểm tra chưa; “in” là bên trong."
+    },
+    {
+      "id": "a1-19-09-15",
+      "vi": "Rồi, bút không ở trong cặp.",
+      "en": "Yes, the pen isn't in his bag.",
+      "explanation": "“Isn't” phủ định với “the pen” số ít."
+    },
+    {
+      "id": "a1-19-09-16",
+      "vi": "Hãy xem dưới bàn học.",
+      "en": "Look under the desk.",
+      "explanation": "“Under” chỉ phía dưới bàn học."
+    },
+    {
+      "id": "a1-19-09-17",
+      "vi": "Tôi thấy một chiếc bút ở cạnh chân bàn.",
+      "en": "I see a pen next to the desk leg.",
+      "explanation": "“Next to” nghĩa là ở cạnh; “desk leg” là chân bàn."
+    },
+    {
+      "id": "a1-19-09-18",
+      "vi": "Đó đúng là chiếc bút màu xanh.",
+      "en": "That's the green pen.",
+      "explanation": "“That's” chỉ món vừa phát hiện; “the” chỉ bút đã biết."
+    },
+    {
+      "id": "a1-19-09-19",
+      "vi": "Bây giờ cả hai chúng tôi đều tìm thấy đồ.",
+      "en": "Now we've both found our things.",
+      "explanation": "“Both” chỉ cả hai; “have found” nói đã tìm thấy."
+    },
+    {
+      "id": "a1-19-09-20",
+      "vi": "Tôi sẽ cất chìa khóa vào một chỗ cố định.",
+      "en": "I'll keep my keys in one place.",
+      "explanation": "“Keep ... in one place” là cất ở một chỗ; “I'll” nói dự định."
+    }
+  ]
+}

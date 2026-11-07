@@ -1,0 +1,80 @@
+1
+00:00:00,083 --> 00:00:01,560
+I can't find my schoolbag.
+
+2
+00:00:01,899 --> 00:00:03,320
+Where did you last leave it?
+
+3
+00:00:03,725 --> 00:00:05,640
+I think I left it in the library.
+
+4
+00:00:06,199 --> 00:00:08,119
+Can you show me the way to the library?
+
+5
+00:00:08,549 --> 00:00:10,680
+Sure, go straight down the hallway.
+
+6
+00:00:11,034 --> 00:00:12,520
+Then turn left at the stairs.
+
+7
+00:00:12,757 --> 00:00:14,040
+The library is on the right.
+
+8
+00:00:14,338 --> 00:00:15,720
+Do I need to go upstairs?
+
+9
+00:00:16,041 --> 00:00:18,360
+No, the library is on this floor.
+
+10
+00:00:18,560 --> 00:00:20,040
+Thanks, I'll go and check.
+
+11
+00:00:20,275 --> 00:00:22,360
+I see my schoolbag next to a reading table.
+
+12
+00:00:22,661 --> 00:00:23,560
+Is it under the chair?
+
+13
+00:00:23,736 --> 00:00:25,160
+No, it's on the chair.
+
+14
+00:00:25,342 --> 00:00:26,840
+My books are still in the bag.
+
+15
+00:00:27,182 --> 00:00:28,520
+But I can't see my pen.
+
+16
+00:00:28,977 --> 00:00:30,520
+Look under the reading table.
+
+17
+00:00:30,900 --> 00:00:33,160
+The pen is to the left of the table leg.
+
+18
+00:00:33,575 --> 00:00:35,240
+Yes, that's my pen.
+
+19
+00:00:35,692 --> 00:00:37,240
+Now I've found both items.
+
+20
+00:00:37,691 --> 00:00:40,200
+Thank you for showing me the way and helping me look.
+

@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-10",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 10,
+  "title": "Trình bày phương pháp cá nhân",
+  "sentences": [
+    {"id":"b1-08-10-01","vi":"Tôi muốn chia sẻ cách mình sắp xếp công việc mỗi ngày.","en":"I would like to share how I organize my work each day.","explanation":"‘Would like to share’ mở đầu phần trình bày lịch sự; ‘how I organize’ giới thiệu phương pháp."},
+    {"id":"b1-08-10-02","vi":"Tôi dùng một cuốn sổ nhỏ vì có thể xem lịch mà không mở điện thoại.","en":"I use a small notebook because I can check my schedule without opening my phone.","explanation":"‘Because’ nêu lý do chọn sổ; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-10-03","vi":"Mỗi tối, tôi viết ra những việc cần làm vào ngày hôm sau.","en":"Every evening, I write down the tasks I need to do the next day.","explanation":"‘Every evening’ chỉ thói quen; ‘write down’ nghĩa là ghi ra để nhớ."},
+    {"id":"b1-08-10-04","vi":"Tôi chọn ba việc quan trọng nhất và đặt chúng ở đầu trang.","en":"I choose the three most important tasks and put them at the top of the page.","explanation":"‘The three most important’ dùng so sánh nhất; ‘at the top of the page’ chỉ vị trí ưu tiên."},
+    {"id":"b1-08-10-05","vi":"Tôi không thêm việc mới vào danh sách chính khi chưa xem thời gian còn trống.","en":"I do not add a new task to the main list before checking how much free time I have.","explanation":"‘Before checking’ chỉ bước cần làm trước; ‘how much free time I have’ hỏi quỹ thời gian còn lại."},
+    {"id":"b1-08-10-06","vi":"Nếu một nhiệm vụ quá lớn, tôi chia nó thành những bước có thể hoàn thành trong một buổi.","en":"If a task is too large, I divide it into steps I can finish in one session.","explanation":"‘If’ nêu tình huống; ‘divide ... into’ là chia một việc thành các bước nhỏ."},
+    {"id":"b1-08-10-07","vi":"Ví dụ, 'làm báo cáo' trở thành 'viết phần mở đầu' và 'kiểm tra số liệu'.","en":"For example, 'write the report' becomes 'draft the introduction' and 'check the figures'.","explanation":"‘For example’ dẫn ví dụ; ‘becomes’ cho thấy việc lớn được cụ thể hóa thành hai bước."},
+    {"id":"b1-08-10-08","vi":"Sáng hôm sau, tôi xem lại danh sách trước khi trả lời thư điện tử.","en":"The next morning, I review the list before replying to emails.","explanation":"‘The next morning’ nối với tối hôm trước; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-10-09","vi":"Tôi làm một việc quan trọng khi mình tỉnh táo nhất.","en":"I tackle an important task when I feel most alert.","explanation":"‘Tackle a task’ là bắt tay xử lý việc; ‘most alert’ chỉ lúc tỉnh táo nhất."},
+    {"id":"b1-08-10-10","vi":"Tôi dành riêng một khung giờ để đọc và trả lời thư.","en":"I set aside a time slot for reading and answering emails.","explanation":"‘Set aside’ nghĩa là dành riêng; sau ‘for’ dùng hai động từ thêm ‘-ing’."},
+    {"id":"b1-08-10-11","vi":"Nhờ vậy, hộp thư không làm gián đoạn từng phần việc nhỏ.","en":"That way, my inbox does not interrupt every small task.","explanation":"‘That way’ nêu lợi ích của khung giờ riêng; ‘does not interrupt’ là không làm gián đoạn."},
+    {"id":"b1-08-10-12","vi":"Tôi chừa khoảng trống giữa hai cuộc hẹn để xử lý việc phát sinh.","en":"I leave some time between appointments to deal with unexpected tasks.","explanation":"‘Between appointments’ chỉ khoảng giữa các cuộc hẹn; ‘to deal with’ nêu mục đích chừa thời gian."},
+    {"id":"b1-08-10-13","vi":"Khi có việc gấp, tôi xem việc nào có thể dời mà không ảnh hưởng đến người khác.","en":"When something urgent comes up, I check which task I can move without affecting others.","explanation":"‘Comes up’ nghĩa là phát sinh; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-10-14","vi":"Tôi báo sớm cho người liên quan nếu thời hạn cần thay đổi.","en":"I let the people involved know early if a deadline needs to change.","explanation":"‘Let ... know’ là báo cho ai biết; ‘if’ nêu trường hợp cần đổi hạn."},
+    {"id":"b1-08-10-15","vi":"Sau khi hoàn thành mỗi việc, tôi gạch nó khỏi danh sách.","en":"After finishing each task, I cross it off my list.","explanation":"‘After finishing’ chỉ việc làm trước; ‘cross it off’ là gạch một mục đã xong khỏi danh sách."},
+    {"id":"b1-08-10-16","vi":"Việc đó giúp tôi nhìn rõ mình đã tiến được bao xa.","en":"That helps me see how much progress I have made.","explanation":"‘How much progress’ nêu mức tiến bộ; ‘have made’ nhấn mạnh kết quả đến hiện tại."},
+    {"id":"b1-08-10-17","vi":"Cuối ngày, tôi chuyển những việc chưa xong sang ngày phù hợp hơn.","en":"At the end of the day, I move unfinished tasks to a more suitable day.","explanation":"‘At the end of the day’ nêu thời điểm rà soát; ‘more suitable’ so sánh ngày phù hợp hơn."},
+    {"id":"b1-08-10-18","vi":"Tôi ghi thêm lý do nếu một việc bị dời nhiều lần.","en":"I also note the reason if a task has been moved several times.","explanation":"‘If’ nêu điều kiện; ‘has been moved’ chỉ việc đã nhiều lần bị dời."},
+    {"id":"b1-08-10-19","vi":"Cách này đơn giản, nhưng nó giúp tôi bớt quên việc và chủ động hơn.","en":"This method is simple, but it helps me forget fewer tasks and plan ahead.","explanation":"‘But’ nối sự đơn giản với lợi ích; ‘plan ahead’ nghĩa là chuẩn bị trước."},
+    {"id":"b1-08-10-20","vi":"Tôi vẫn điều chỉnh phương pháp khi lịch làm việc hoặc trách nhiệm của mình thay đổi.","en":"I still adjust the method when my schedule or responsibilities change.","explanation":"‘Still adjust’ cho thấy phương pháp không cố định; ‘when’ nêu hoàn cảnh cần thay đổi."}
+  ]
+}

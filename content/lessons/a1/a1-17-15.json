@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-15",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Đọc bản đồ đơn giản và Giới thiệu khu phố của mình",
+  "sentences": [
+    {
+      "id": "a1-17-15-01",
+      "vi": "Đây là bản đồ khu phố của tôi.",
+      "en": "This is a map of my neighborhood.",
+      "explanation": "“A map of” là bản đồ của; “my neighborhood” là khu phố tôi."
+    },
+    {
+      "id": "a1-17-15-02",
+      "vi": "Nhà bạn ở đâu trên bản đồ?",
+      "en": "Where is your house on the map?",
+      "explanation": "“Where” hỏi vị trí; “on the map” chỉ trên bản đồ."
+    },
+    {
+      "id": "a1-17-15-03",
+      "vi": "Nhà tôi ở cạnh công viên.",
+      "en": "My house is next to the park.",
+      "explanation": "“Next to” nghĩa là ở cạnh."
+    },
+    {
+      "id": "a1-17-15-04",
+      "vi": "Công viên có lớn không?",
+      "en": "Is the park big?",
+      "explanation": "Đảo “is” lên đầu để hỏi đặc điểm."
+    },
+    {
+      "id": "a1-17-15-05",
+      "vi": "Có, công viên có một sân chơi.",
+      "en": "Yes, the park has a playground.",
+      "explanation": "“Has” đi với “the park” số ít; “playground” là sân chơi."
+    },
+    {
+      "id": "a1-17-15-06",
+      "vi": "Thư viện ở đâu?",
+      "en": "Where is the library?",
+      "explanation": "“Where” hỏi vị trí của thư viện."
+    },
+    {
+      "id": "a1-17-15-07",
+      "vi": "Nó ở đối diện cổng công viên.",
+      "en": "It's opposite the park gate.",
+      "explanation": "“Opposite” nghĩa là đối diện; “it” thay cho thư viện."
+    },
+    {
+      "id": "a1-17-15-08",
+      "vi": "Bạn có thể chỉ tôi đường từ đây không?",
+      "en": "Can you show me the way from here?",
+      "explanation": "“Show me the way” là chỉ đường cho tôi; “from here” là từ đây."
+    },
+    {
+      "id": "a1-17-15-09",
+      "vi": "Đầu tiên, đi thẳng một con phố.",
+      "en": "First, go straight for one block.",
+      "explanation": "“First” chỉ bước đầu; “one block” là một dãy phố."
+    },
+    {
+      "id": "a1-17-15-10",
+      "vi": "Sau đó rẽ phải ở hiệu sách.",
+      "en": "Then turn right at the bookstore.",
+      "explanation": "“Then” chỉ bước tiếp; “at the bookstore” là mốc rẽ."
+    },
+    {
+      "id": "a1-17-15-11",
+      "vi": "Thư viện sẽ ở bên trái.",
+      "en": "The library will be on the left.",
+      "explanation": "“On the left” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-17-15-12",
+      "vi": "Khu phố bạn có siêu thị không?",
+      "en": "Is there a supermarket in your neighborhood?",
+      "explanation": "“Is there” hỏi có một nơi hay không."
+    },
+    {
+      "id": "a1-17-15-13",
+      "vi": "Có, siêu thị ở gần nhà ga.",
+      "en": "Yes, the supermarket is near the train station.",
+      "explanation": "“Near” chỉ vị trí gần."
+    },
+    {
+      "id": "a1-17-15-14",
+      "vi": "Tiệm bánh ở đâu trên bản đồ?",
+      "en": "Where is the bakery on the map?",
+      "explanation": "“On the map” giới hạn nơi tìm vị trí."
+    },
+    {
+      "id": "a1-17-15-15",
+      "vi": "Tiệm bánh ở giữa siêu thị và bưu điện.",
+      "en": "The bakery is between the supermarket and the post office.",
+      "explanation": "“Between” chỉ ở giữa hai địa điểm."
+    },
+    {
+      "id": "a1-17-15-16",
+      "vi": "Bạn thường đến tiệm bánh không?",
+      "en": "Do you often go to the bakery?",
+      "explanation": "“Often” hỏi tần suất; “do you go” là thói quen."
+    },
+    {
+      "id": "a1-17-15-17",
+      "vi": "Có, tôi mua bánh mì ở đó mỗi sáng.",
+      "en": "Yes, I buy bread there every morning.",
+      "explanation": "“There” thay cho tiệm bánh; “every morning” là mỗi sáng."
+    },
+    {
+      "id": "a1-17-15-18",
+      "vi": "Trạm xe buýt nằm ở đâu?",
+      "en": "Where is the bus stop?",
+      "explanation": "“Where” hỏi vị trí của trạm xe buýt."
+    },
+    {
+      "id": "a1-17-15-19",
+      "vi": "Nó ở trước nhà tôi.",
+      "en": "It's in front of my house.",
+      "explanation": "“In front of” nghĩa là ở phía trước."
+    },
+    {
+      "id": "a1-17-15-20",
+      "vi": "Khu phố của bạn thật tiện lợi.",
+      "en": "Your neighborhood is very convenient.",
+      "explanation": "“Convenient” nghĩa là thuận tiện; “your” chỉ khu phố của người nghe."
+    }
+  ]
+}

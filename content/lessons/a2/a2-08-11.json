@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-11",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Tìm loại phòng và Hỏi giá phòng",
+  "sentences": [
+    {
+      "id": "a2-08-11-01",
+      "vi": "Xin chào, tôi đang tìm phòng cho cuối tuần này.",
+      "en": "Hello, I'm looking for a room this weekend.",
+      "explanation": "“Looking for” là đang tìm; “this weekend” là cuối tuần này."
+    },
+    {
+      "id": "a2-08-11-02",
+      "vi": "Bạn đi cùng bao nhiêu người?",
+      "en": "How many people are traveling with you?",
+      "explanation": "“How many” hỏi số lượng; “traveling with you” là đi cùng."
+    },
+    {
+      "id": "a2-08-11-03",
+      "vi": "Tôi đi cùng một người bạn.",
+      "en": "I'm traveling with one friend.",
+      "explanation": "“With one friend” nêu người đi cùng."
+    },
+    {
+      "id": "a2-08-11-04",
+      "vi": "Hai bạn muốn chung một giường hay mỗi người một giường?",
+      "en": "Would you like one bed or two separate beds?",
+      "explanation": "“Would you like” hỏi lựa chọn lịch sự; “separate” là riêng."
+    },
+    {
+      "id": "a2-08-11-05",
+      "vi": "Chúng tôi muốn hai giường đơn.",
+      "en": "We'd like two single beds.",
+      "explanation": "“We'd like” là chúng tôi muốn; “single beds” là giường đơn."
+    },
+    {
+      "id": "a2-08-11-06",
+      "vi": "Vậy tôi sẽ tìm phòng hai giường đơn.",
+      "en": "Then I'll look for a twin room.",
+      "explanation": "“Twin room” là phòng hai giường đơn; “then” nối kết luận."
+    },
+    {
+      "id": "a2-08-11-07",
+      "vi": "Phòng đó còn trống vào tối thứ Bảy không?",
+      "en": "Is a twin room available on Saturday night?",
+      "explanation": "“Available” nghĩa là còn phòng; “on” đi với tối thứ Bảy."
+    },
+    {
+      "id": "a2-08-11-08",
+      "vi": "Có, chúng tôi còn một phòng ở tầng bốn.",
+      "en": "Yes, we have one left on the fourth floor.",
+      "explanation": "“One left” là còn một phòng; “on” đi với tầng."
+    },
+    {
+      "id": "a2-08-11-09",
+      "vi": "Phòng đó có giá bao nhiêu một đêm?",
+      "en": "How much is it per night?",
+      "explanation": "“Per night” là mỗi đêm; “how much” hỏi giá."
+    },
+    {
+      "id": "a2-08-11-10",
+      "vi": "Giá là năm trăm nghìn đồng một đêm.",
+      "en": "It's five hundred thousand dong per night.",
+      "explanation": "“Per night” xác định đơn vị giá."
+    },
+    {
+      "id": "a2-08-11-11",
+      "vi": "Giá đó bao gồm bữa sáng không?",
+      "en": "Does that include breakfast?",
+      "explanation": "“Does ... include” hỏi giá có gồm bữa sáng."
+    },
+    {
+      "id": "a2-08-11-12",
+      "vi": "Không, bữa sáng tính riêng.",
+      "en": "No, breakfast costs extra.",
+      "explanation": "“Costs extra” nghĩa là tính thêm tiền."
+    },
+    {
+      "id": "a2-08-11-13",
+      "vi": "Vậy bữa sáng giá bao nhiêu mỗi người?",
+      "en": "How much is breakfast per person, then?",
+      "explanation": "“Per person” là mỗi người; “then” hỏi tiếp."
+    },
+    {
+      "id": "a2-08-11-14",
+      "vi": "Bữa sáng giá năm mươi nghìn đồng một người.",
+      "en": "Breakfast is fifty thousand dong per person.",
+      "explanation": "“Per person” xác định mức giá cho từng khách."
+    },
+    {
+      "id": "a2-08-11-15",
+      "vi": "Hai người ăn sáng sẽ tốn thêm một trăm nghìn đồng.",
+      "en": "Breakfast for two will cost an extra hundred thousand dong.",
+      "explanation": "“An extra” là thêm; hai suất nhân giá mỗi suất."
+    },
+    {
+      "id": "a2-08-11-16",
+      "vi": "Tôi có thể chọn không ăn sáng ở khách sạn chứ?",
+      "en": "Can I choose not to have breakfast at the hotel?",
+      "explanation": "“Choose not to” là chọn không làm; “at the hotel” chỉ nơi."
+    },
+    {
+      "id": "a2-08-11-17",
+      "vi": "Tất nhiên, bữa sáng là tùy chọn.",
+      "en": "Of course. Breakfast is optional.",
+      "explanation": "“Optional” nghĩa là không bắt buộc."
+    },
+    {
+      "id": "a2-08-11-18",
+      "vi": "Phòng có phòng tắm riêng không?",
+      "en": "Does the room have a private bathroom?",
+      "explanation": "“Private bathroom” là phòng tắm riêng."
+    },
+    {
+      "id": "a2-08-11-19",
+      "vi": "Có, phòng tắm nằm ngay trong phòng.",
+      "en": "Yes, the bathroom is inside the room.",
+      "explanation": "“Inside” nghĩa là bên trong; xác nhận phòng tắm riêng."
+    },
+    {
+      "id": "a2-08-11-20",
+      "vi": "Tôi sẽ chọn phòng hai giường đơn đó.",
+      "en": "I'll take that twin room.",
+      "explanation": "“I'll take” dùng để chốt lựa chọn; “that” chỉ phòng vừa nói."
+    }
+  ]
+}

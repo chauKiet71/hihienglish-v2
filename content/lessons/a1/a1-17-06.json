@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-06",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 6,
+  "title": "Hỏi nhà vệ sinh ở đâu",
+  "sentences": [
+    {
+      "id": "a1-17-06-01",
+      "vi": "Xin lỗi, nhà vệ sinh ở đâu ạ?",
+      "en": "Excuse me, where is the restroom?",
+      "explanation": "“Excuse me” mở lời lịch sự; “where” hỏi vị trí."
+    },
+    {
+      "id": "a1-17-06-02",
+      "vi": "Nhà vệ sinh ở cuối hành lang.",
+      "en": "The restroom is at the end of the hallway.",
+      "explanation": "“At the end of” chỉ cuối hành lang."
+    },
+    {
+      "id": "a1-17-06-03",
+      "vi": "Tôi có cần rẽ trái không?",
+      "en": "Do I need to turn left?",
+      "explanation": "“Need to” là cần làm; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a1-17-06-04",
+      "vi": "Không, cứ đi thẳng.",
+      "en": "No, just go straight.",
+      "explanation": "“Just” nghĩa là cứ; “go straight” là đi thẳng."
+    },
+    {
+      "id": "a1-17-06-05",
+      "vi": "Nhà vệ sinh ở bên phải.",
+      "en": "The restroom is on the right.",
+      "explanation": "“On the right” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-17-06-06",
+      "vi": "Nó ở cạnh thang máy à?",
+      "en": "Is it next to the elevator?",
+      "explanation": "“Next to” nghĩa là ở cạnh; “it” thay cho nhà vệ sinh."
+    },
+    {
+      "id": "a1-17-06-07",
+      "vi": "Đúng, nó ở cạnh thang máy.",
+      "en": "Yes, it's next to the elevator.",
+      "explanation": "“It's” là “it is”; “next to” chỉ vị trí."
+    },
+    {
+      "id": "a1-17-06-08",
+      "vi": "Cảm ơn bạn đã chỉ đường.",
+      "en": "Thank you for the directions.",
+      "explanation": "“Thank you for” là cảm ơn vì điều gì; “directions” là lời chỉ đường."
+    },
+    {
+      "id": "a1-17-06-09",
+      "vi": "Cho hỏi nhà vệ sinh trong thư viện ở đâu?",
+      "en": "Where is the restroom in the library, please?",
+      "explanation": "“In the library” giới hạn nơi tìm; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-17-06-10",
+      "vi": "Nó ở tầng hai.",
+      "en": "It's on the second floor.",
+      "explanation": "“On the second floor” chỉ vị trí tầng hai."
+    },
+    {
+      "id": "a1-17-06-11",
+      "vi": "Tôi có thể đi cầu thang không?",
+      "en": "Can I take the stairs?",
+      "explanation": "“Can I” hỏi có thể làm gì; “take the stairs” là đi cầu thang."
+    },
+    {
+      "id": "a1-17-06-12",
+      "vi": "Được, cầu thang ở phía kia.",
+      "en": "Yes, the stairs are over there.",
+      "explanation": "“Stairs” số nhiều đi với “are”; “over there” chỉ phía kia."
+    },
+    {
+      "id": "a1-17-06-13",
+      "vi": "Nhà vệ sinh ở gần cầu thang.",
+      "en": "The restroom is near the stairs.",
+      "explanation": "“Near” nghĩa là gần; “stairs” là cầu thang."
+    },
+    {
+      "id": "a1-17-06-14",
+      "vi": "Biển nhà vệ sinh màu xanh.",
+      "en": "The restroom sign is blue.",
+      "explanation": "“Restroom sign” là biển chỉ nhà vệ sinh; “is blue” nêu màu."
+    },
+    {
+      "id": "a1-17-06-15",
+      "vi": "Xin lỗi, ở công viên có nhà vệ sinh không?",
+      "en": "Excuse me, is there a restroom in the park?",
+      "explanation": "“Is there” hỏi có một nơi hay không; “in the park” chỉ địa điểm."
+    },
+    {
+      "id": "a1-17-06-16",
+      "vi": "Có, nó ở gần cổng phía bắc.",
+      "en": "Yes, it's near the north gate.",
+      "explanation": "“Near” chỉ ở gần; “north gate” là cổng phía bắc."
+    },
+    {
+      "id": "a1-17-06-17",
+      "vi": "Từ đây đi bộ mất bao lâu?",
+      "en": "How long does it take to walk there from here?",
+      "explanation": "“How long” hỏi thời gian; “from here” là từ đây."
+    },
+    {
+      "id": "a1-17-06-18",
+      "vi": "Khoảng hai phút.",
+      "en": "About two minutes.",
+      "explanation": "“About” nghĩa là khoảng; “two minutes” là hai phút."
+    },
+    {
+      "id": "a1-17-06-19",
+      "vi": "Bạn sẽ thấy biển chỉ dẫn.",
+      "en": "You'll see a sign.",
+      "explanation": "“You'll” là “you will”; “a sign” là biển chỉ dẫn."
+    },
+    {
+      "id": "a1-17-06-20",
+      "vi": "Cảm ơn, tôi tìm được rồi.",
+      "en": "Thanks, I found it.",
+      "explanation": "“Found” là quá khứ của “find”, nghĩa là đã tìm thấy."
+    }
+  ]
+}

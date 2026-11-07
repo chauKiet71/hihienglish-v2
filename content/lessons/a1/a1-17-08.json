@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-08",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 8,
+  "title": "Chọn địa điểm gặp bạn",
+  "sentences": [
+    {
+      "id": "a1-17-08-01",
+      "vi": "Chiều nay bạn muốn gặp ở đâu?",
+      "en": "Where would you like to meet this afternoon?",
+      "explanation": "“Where” hỏi nơi gặp; “would you like” là cách hỏi lịch sự."
+    },
+    {
+      "id": "a1-17-08-02",
+      "vi": "Chúng ta gặp ở thư viện nhé.",
+      "en": "Let's meet at the library.",
+      "explanation": "“Let's” đề nghị cùng làm; “at the library” chỉ nơi."
+    },
+    {
+      "id": "a1-17-08-03",
+      "vi": "Thư viện có ở gần nhà bạn không?",
+      "en": "Is the library near your home?",
+      "explanation": "Đảo “is” để hỏi; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-17-08-04",
+      "vi": "Có, tôi đi bộ đến đó trong năm phút.",
+      "en": "Yes, I can walk there in five minutes.",
+      "explanation": "“In five minutes” chỉ thời gian cần để đến nơi."
+    },
+    {
+      "id": "a1-17-08-05",
+      "vi": "Bạn muốn gặp ở cửa nào?",
+      "en": "Which entrance should we meet at?",
+      "explanation": "“Which entrance” hỏi lối vào cụ thể; “at” ở cuối câu tự nhiên."
+    },
+    {
+      "id": "a1-17-08-06",
+      "vi": "Hãy gặp ở cửa chính.",
+      "en": "Let's meet at the main entrance.",
+      "explanation": "“Main entrance” là cửa chính; “at” chỉ vị trí gặp."
+    },
+    {
+      "id": "a1-17-08-07",
+      "vi": "Thư viện đóng cửa lúc mấy giờ?",
+      "en": "What time does the library close?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “close”."
+    },
+    {
+      "id": "a1-17-08-08",
+      "vi": "Thư viện đóng cửa lúc năm giờ.",
+      "en": "The library closes at five.",
+      "explanation": "“Closes” đi với chủ ngữ số ít; “at five” chỉ giờ."
+    },
+    {
+      "id": "a1-17-08-09",
+      "vi": "Vậy hãy gặp ở công viên sau đó.",
+      "en": "Then let's meet at the park afterward.",
+      "explanation": "“Afterward” là sau đó; “then” chuyển sang lựa chọn mới."
+    },
+    {
+      "id": "a1-17-08-10",
+      "vi": "Công viên có nhiều ghế dài.",
+      "en": "The park has many benches.",
+      "explanation": "“Has” đi với “the park” số ít; “benches” là ghế dài."
+    },
+    {
+      "id": "a1-17-08-11",
+      "vi": "Chúng ta ngồi gần hồ nhé.",
+      "en": "Let's sit near the lake.",
+      "explanation": "“Let's” là lời đề nghị; “near” là gần."
+    },
+    {
+      "id": "a1-17-08-12",
+      "vi": "Nếu trời mưa thì sao?",
+      "en": "What if it rains?",
+      "explanation": "“What if” hỏi phương án trong một tình huống có thể xảy ra."
+    },
+    {
+      "id": "a1-17-08-13",
+      "vi": "Nếu mưa, chúng ta gặp ở quán cà phê.",
+      "en": "If it rains, let's meet at the café.",
+      "explanation": "“If it rains” nêu điều kiện; “at” chỉ nơi gặp."
+    },
+    {
+      "id": "a1-17-08-14",
+      "vi": "Quán cà phê ở đối diện công viên.",
+      "en": "The café is opposite the park.",
+      "explanation": "“Opposite” là ở đối diện."
+    },
+    {
+      "id": "a1-17-08-15",
+      "vi": "Tôi biết quán đó.",
+      "en": "I know that café.",
+      "explanation": "“That café” chỉ quán vừa được nhắc."
+    },
+    {
+      "id": "a1-17-08-16",
+      "vi": "Bạn có muốn gặp ở trạm xe buýt không?",
+      "en": "Would you like to meet at the bus stop?",
+      "explanation": "“Would you like to” hỏi ý muốn; “at the bus stop” là ở trạm xe buýt."
+    },
+    {
+      "id": "a1-17-08-17",
+      "vi": "Không, ở đó khá ồn.",
+      "en": "No, it's quite noisy there.",
+      "explanation": "“Quite noisy” là khá ồn; “there” thay cho trạm."
+    },
+    {
+      "id": "a1-17-08-18",
+      "vi": "Vậy chúng ta chọn thư viện.",
+      "en": "Then let's choose the library.",
+      "explanation": "“Then” nêu quyết định tiếp theo; “choose” là chọn."
+    },
+    {
+      "id": "a1-17-08-19",
+      "vi": "Hẹn gặp bạn lúc bốn giờ ở cửa chính.",
+      "en": "See you at four at the main entrance.",
+      "explanation": "Hai cụm “at” lần lượt chỉ giờ và địa điểm."
+    },
+    {
+      "id": "a1-17-08-20",
+      "vi": "Tôi sẽ đến đúng giờ.",
+      "en": "I'll be there on time.",
+      "explanation": "“On time” nghĩa là đúng giờ; “I'll” nói kế hoạch."
+    }
+  ]
+}

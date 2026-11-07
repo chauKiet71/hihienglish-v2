@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-08",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 8,
+  "title": "Nói hoạt động ngày mưa",
+  "sentences": [
+    {
+      "id": "a1-16-08-01",
+      "vi": "Hôm nay trời mưa.",
+      "en": "It's raining today.",
+      "explanation": "“Is raining” diễn tả mưa đang diễn ra."
+    },
+    {
+      "id": "a1-16-08-02",
+      "vi": "Tôi ở trong nhà khi mưa lớn.",
+      "en": "I stay indoors when it rains heavily.",
+      "explanation": "“When” chỉ lúc mưa lớn; “indoors” là trong nhà."
+    },
+    {
+      "id": "a1-16-08-03",
+      "vi": "Tôi thích đọc sách vào ngày mưa.",
+      "en": "I like reading on rainy days.",
+      "explanation": "“On rainy days” chỉ những ngày có mưa."
+    },
+    {
+      "id": "a1-16-08-04",
+      "vi": "Em trai tôi vẽ tranh ở bàn.",
+      "en": "My younger brother draws at the table.",
+      "explanation": "“Draws” đi với chủ ngữ số ít; “at the table” chỉ nơi."
+    },
+    {
+      "id": "a1-16-08-05",
+      "vi": "Chúng tôi chơi cờ cùng nhau.",
+      "en": "We play chess together.",
+      "explanation": "“Together” là cùng nhau; “play chess” là chơi cờ."
+    },
+    {
+      "id": "a1-16-08-06",
+      "vi": "Mẹ tôi pha trà nóng.",
+      "en": "My mother makes hot tea.",
+      "explanation": "“Makes tea” là pha trà; “hot” đứng trước danh từ."
+    },
+    {
+      "id": "a1-16-08-07",
+      "vi": "Tôi ngồi gần cửa sổ và nghe mưa.",
+      "en": "I sit by the window and listen to the rain.",
+      "explanation": "“By the window” nghĩa là gần cửa sổ; “listen to” là lắng nghe."
+    },
+    {
+      "id": "a1-16-08-08",
+      "vi": "Bạn làm gì khi trời mưa?",
+      "en": "What do you do when it rains?",
+      "explanation": "“When it rains” hỏi hoạt động trong lúc mưa."
+    },
+    {
+      "id": "a1-16-08-09",
+      "vi": "Tôi thường xem phim với gia đình.",
+      "en": "I usually watch a movie with my family.",
+      "explanation": "“Usually” chỉ thói quen; “with” chỉ người cùng xem."
+    },
+    {
+      "id": "a1-16-08-10",
+      "vi": "Tôi không chơi bóng đá ngoài trời.",
+      "en": "I don't play soccer outside.",
+      "explanation": "“Don't play” phủ định hoạt động; “outside” là ngoài trời."
+    },
+    {
+      "id": "a1-16-08-11",
+      "vi": "Chúng tôi có thể tập thể dục trong nhà.",
+      "en": "We can exercise indoors.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “exercise”."
+    },
+    {
+      "id": "a1-16-08-12",
+      "vi": "Tôi giúp bố nấu bữa trưa.",
+      "en": "I help my father make lunch.",
+      "explanation": "“Help ... make” là giúp ai chuẩn bị món ăn."
+    },
+    {
+      "id": "a1-16-08-13",
+      "vi": "Buổi chiều tôi làm bài tập.",
+      "en": "In the afternoon, I do my homework.",
+      "explanation": "“In the afternoon” chỉ buổi chiều; “do homework” là làm bài tập."
+    },
+    {
+      "id": "a1-16-08-14",
+      "vi": "Nếu mưa nhỏ, tôi mặc áo mưa ra ngoài.",
+      "en": "If it rains lightly, I put on a raincoat and go out.",
+      "explanation": "“If” nêu điều kiện; “put on” là mặc vào."
+    },
+    {
+      "id": "a1-16-08-15",
+      "vi": "Tôi đi ủng để chân không bị ướt.",
+      "en": "I wear boots to keep my feet dry.",
+      "explanation": "“To keep” nêu mục đích; “my feet dry” là chân khô."
+    },
+    {
+      "id": "a1-16-08-16",
+      "vi": "Tôi mang ô khi đi đến cửa hàng.",
+      "en": "I take an umbrella when I go to the store.",
+      "explanation": "“When” chỉ lúc đi cửa hàng; “take an umbrella” là mang ô."
+    },
+    {
+      "id": "a1-16-08-17",
+      "vi": "Trở về nhà, tôi lau khô đôi giày.",
+      "en": "When I get home, I dry my shoes.",
+      "explanation": "“When I get home” chỉ lúc về nhà; “dry” ở đây là lau cho khô."
+    },
+    {
+      "id": "a1-16-08-18",
+      "vi": "Chúng tôi nghe nhạc trong lúc chờ hết mưa.",
+      "en": "We listen to music while we wait for the rain to stop.",
+      "explanation": "“While” chỉ hai việc diễn ra cùng lúc."
+    },
+    {
+      "id": "a1-16-08-19",
+      "vi": "Mưa tạnh rồi, chúng tôi ra vườn.",
+      "en": "The rain has stopped, so we go into the garden.",
+      "explanation": "“Has stopped” nói mưa đã tạnh; “so” chỉ kết quả."
+    },
+    {
+      "id": "a1-16-08-20",
+      "vi": "Tôi thích những ngày mưa yên tĩnh.",
+      "en": "I like quiet rainy days.",
+      "explanation": "“Quiet” và “rainy” cùng bổ nghĩa cho “days”."
+    }
+  ]
+}

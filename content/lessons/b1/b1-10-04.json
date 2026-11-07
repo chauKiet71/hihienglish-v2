@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-04",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 4,
+  "title": "Viết hồ sơ ngắn",
+  "sentences": [
+    {"id":"b1-10-04-01","vi":"Tôi cần viết một hồ sơ ngắn cho vị trí trợ lý thiết kế.","en":"I need to write a short profile for a design assistant position.","explanation":"‘Need to write’ nêu việc cần làm; ‘for a ... position’ chỉ vị trí ứng tuyển."},
+    {"id":"b1-10-04-02","vi":"Trước tiên, tôi đọc lại tin tuyển dụng và ghi ra ba kỹ năng chính.","en":"First, I reread the job listing and noted three key skills.","explanation":"‘Reread’ là đọc lại; ‘key skills’ chỉ những kỹ năng quan trọng trong tin."},
+    {"id":"b1-10-04-03","vi":"Tôi muốn đoạn mở đầu cho thấy rõ mình có thể đóng góp gì.","en":"I want the opening paragraph to show clearly what I can contribute.","explanation":"‘Want ... to show’ nêu mục đích của đoạn mở đầu; ‘contribute’ là đóng góp."},
+    {"id":"b1-10-04-04","vi":"Tôi viết: 'Tôi là nhà thiết kế mới vào nghề, có kinh nghiệm tạo hình ảnh cho mạng xã hội.'","en":"I write: 'I am a junior designer with experience creating images for social media.'","explanation":"‘Junior designer’ chỉ người mới vào nghề; ‘with experience creating’ nêu kinh nghiệm thực tế."},
+    {"id":"b1-10-04-05","vi":"Tôi tránh gọi mình là chuyên gia vì tôi mới hoàn thành khóa học.","en":"I avoid calling myself an expert because I have only just finished my course.","explanation":"‘Avoid calling myself’ là tránh tự xưng; ‘because’ giải thích lý do cần mô tả trung thực."},
+    {"id":"b1-10-04-06","vi":"Ở phần học vấn, tôi ghi tên khóa học và tháng hoàn thành.","en":"In the education section, I include the course name and the month I completed it.","explanation":"‘Education section’ là phần học vấn; ‘include’ nêu thông tin cần ghi."},
+    {"id":"b1-10-04-07","vi":"Tôi nêu hai dự án trong khóa học có liên quan đến công việc này.","en":"I mention two course projects that are relevant to this job.","explanation":"‘Mention’ nghĩa là nêu; ‘that are relevant’ bổ nghĩa cho hai dự án liên quan."},
+    {"id":"b1-10-04-08","vi":"Với dự án đầu tiên, tôi thiết kế sáu hình ảnh cho một sự kiện ở địa phương.","en":"For the first project, I designed six images for a local event.","explanation":"‘For the first project’ xác định dự án; ‘designed’ nêu công việc cụ thể đã làm."},
+    {"id":"b1-10-04-09","vi":"Tôi ghi rõ mình đã nhận góp ý và sửa thiết kế trước hạn.","en":"I explain that I received feedback and revised the designs before the deadline.","explanation":"‘Explain that’ dẫn chi tiết công việc; ‘revised’ là chỉnh sửa, ‘before the deadline’ là trước hạn."},
+    {"id":"b1-10-04-10","vi":"Với dự án thứ hai, tôi cùng ba bạn làm một áp phích quảng bá.","en":"For the second project, I worked with three classmates on a promotional poster.","explanation":"‘Worked with ... on’ nêu người cộng tác và sản phẩm; ‘promotional poster’ là áp phích quảng bá."},
+    {"id":"b1-10-04-11","vi":"Tôi mô tả phần việc của mình thay vì nhận công của cả nhóm.","en":"I describe my own contribution instead of taking credit for the whole team's work.","explanation":"‘Instead of’ nêu cách làm thay thế; ‘take credit for’ là nhận công về mình."},
+    {"id":"b1-10-04-12","vi":"Tôi chỉ liệt kê những phần mềm mình thực sự biết dùng.","en":"I list only the software I can actually use.","explanation":"‘List only’ giới hạn nội dung; ‘actually’ nhấn mạnh kỹ năng có thật."},
+    {"id":"b1-10-04-13","vi":"Bên cạnh mỗi kỹ năng, tôi thêm một ví dụ ngắn nếu có thể.","en":"Next to each skill, I add a brief example when possible.","explanation":"‘Next to each skill’ chỉ vị trí trình bày; ‘when possible’ nghĩa là khi có thể."},
+    {"id":"b1-10-04-14","vi":"Tôi đặt kinh nghiệm liên quan nhất lên trước để người đọc dễ thấy.","en":"I put my most relevant experience first so it is easy to find.","explanation":"‘Most relevant’ là liên quan nhất; ‘so’ nêu mục đích sắp xếp."},
+    {"id":"b1-10-04-15","vi":"Tôi dùng các gạch đầu dòng ngắn thay cho những đoạn văn quá dài.","en":"I use short bullet points instead of long paragraphs.","explanation":"‘Bullet points’ là các gạch đầu dòng; ‘instead of’ nêu cách trình bày được chọn."},
+    {"id":"b1-10-04-16","vi":"Phần thông tin liên lạc chỉ gồm email và số điện thoại tôi đang dùng.","en":"The contact section includes only the email address and phone number I currently use.","explanation":"‘Contact section’ là phần liên lạc; ‘currently use’ làm rõ hai thông tin còn dùng được."},
+    {"id":"b1-10-04-17","vi":"Tôi kiểm tra lại cách viết tên công ty trước khi lưu hồ sơ.","en":"I check the spelling of the company name before saving the profile.","explanation":"‘Check the spelling of’ là kiểm tra cách viết; ‘before saving’ nêu thứ tự thao tác."},
+    {"id":"b1-10-04-18","vi":"Tôi nhờ một người bạn đọc để tìm lỗi chính tả hoặc câu khó hiểu.","en":"I ask a friend to read it and look for spelling mistakes or unclear sentences.","explanation":"‘Ask a friend to’ là nhờ bạn làm việc gì; ‘look for’ nghĩa là tìm lỗi."},
+    {"id":"b1-10-04-19","vi":"Sau khi sửa, tôi lưu hồ sơ thành tệp PDF với tên tệp rõ ràng.","en":"After making corrections, I save the profile as a PDF with a clear filename.","explanation":"‘After making corrections’ nêu bước chỉnh sửa; ‘save ... as a PDF’ là lưu dưới dạng PDF."},
+    {"id":"b1-10-04-20","vi":"Hồ sơ ngắn của tôi cho thấy kinh nghiệm phù hợp mà không phóng đại khả năng.","en":"My short profile shows relevant experience without exaggerating my abilities.","explanation":"‘Relevant experience’ là kinh nghiệm phù hợp; ‘without exaggerating’ nêu cách viết trung thực."}
+  ]
+}

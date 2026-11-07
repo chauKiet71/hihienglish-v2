@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-13",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói môn mình chơi và Nói chơi thể thao ở đâu",
+  "sentences": [
+    {
+      "id": "a1-15-13-01",
+      "vi": "Bạn chơi môn thể thao nào?",
+      "en": "What sport do you play?",
+      "explanation": "“What sport” hỏi môn; “do you play” hỏi thói quen."
+    },
+    {
+      "id": "a1-15-13-02",
+      "vi": "Tôi chơi bóng đá.",
+      "en": "I play soccer.",
+      "explanation": "“Play soccer” là chơi bóng đá."
+    },
+    {
+      "id": "a1-15-13-03",
+      "vi": "Bạn chơi ở đâu?",
+      "en": "Where do you play?",
+      "explanation": "“Where” hỏi địa điểm; “do” tạo câu hỏi hiện tại đơn."
+    },
+    {
+      "id": "a1-15-13-04",
+      "vi": "Tôi chơi ở sân trường.",
+      "en": "I play on the school field.",
+      "explanation": "“On the field” chỉ vị trí trên sân."
+    },
+    {
+      "id": "a1-15-13-05",
+      "vi": "Bạn chơi bóng đá với ai?",
+      "en": "Who do you play soccer with?",
+      "explanation": "“Who ... with” hỏi người cùng chơi; giới từ “with” ở cuối câu tự nhiên."
+    },
+    {
+      "id": "a1-15-13-06",
+      "vi": "Tôi chơi với các bạn cùng lớp.",
+      "en": "I play with my classmates.",
+      "explanation": "“With my classmates” chỉ người cùng chơi."
+    },
+    {
+      "id": "a1-15-13-07",
+      "vi": "Còn bạn chơi môn gì?",
+      "en": "And what sport do you play?",
+      "explanation": "“And” chuyển lượt hỏi sang người đối thoại."
+    },
+    {
+      "id": "a1-15-13-08",
+      "vi": "Tôi chơi cầu lông.",
+      "en": "I play badminton.",
+      "explanation": "“Play badminton” là chơi cầu lông."
+    },
+    {
+      "id": "a1-15-13-09",
+      "vi": "Bạn chơi cầu lông ở đâu?",
+      "en": "Where do you play badminton?",
+      "explanation": "“Where” hỏi nơi chơi cầu lông."
+    },
+    {
+      "id": "a1-15-13-10",
+      "vi": "Tôi chơi trong nhà thi đấu.",
+      "en": "I play in the sports hall.",
+      "explanation": "“In the sports hall” chỉ trong nhà thi đấu."
+    },
+    {
+      "id": "a1-15-13-11",
+      "vi": "Bạn có chơi môn thể thao nào khác không?",
+      "en": "Do you play any other sports?",
+      "explanation": "“Any other sports” hỏi thêm môn khác trong câu hỏi."
+    },
+    {
+      "id": "a1-15-13-12",
+      "vi": "Có, tôi cũng bơi.",
+      "en": "Yes, I also swim.",
+      "explanation": "“Also” nghĩa là cũng; “swim” là bơi."
+    },
+    {
+      "id": "a1-15-13-13",
+      "vi": "Bạn bơi ở hồ nào?",
+      "en": "Which pool do you swim at?",
+      "explanation": "“Which pool” hỏi hồ cụ thể; “at” ở cuối câu hỏi tự nhiên."
+    },
+    {
+      "id": "a1-15-13-14",
+      "vi": "Tôi bơi ở hồ gần công viên.",
+      "en": "I swim at the pool near the park.",
+      "explanation": "“Near the park” xác định hồ bơi nào."
+    },
+    {
+      "id": "a1-15-13-15",
+      "vi": "Chúng ta có thể cùng chạy bộ không?",
+      "en": "Can we go running together?",
+      "explanation": "“Can we” hỏi khả năng hoặc đề nghị; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-15-13-16",
+      "vi": "Được, có đường chạy quanh hồ.",
+      "en": "Sure, there's a path around the lake.",
+      "explanation": "“There's” nói có một đường; “around” là quanh."
+    },
+    {
+      "id": "a1-15-13-17",
+      "vi": "Bạn chạy bộ vào lúc nào?",
+      "en": "When do you go running?",
+      "explanation": "“When” hỏi thời gian; “go running” là đi chạy bộ."
+    },
+    {
+      "id": "a1-15-13-18",
+      "vi": "Tôi chạy vào sáng Chủ nhật.",
+      "en": "I run on Sunday mornings.",
+      "explanation": "“On Sunday mornings” chỉ các sáng Chủ nhật."
+    },
+    {
+      "id": "a1-15-13-19",
+      "vi": "Tôi sẽ gặp bạn ở cổng công viên.",
+      "en": "I'll meet you at the park gate.",
+      "explanation": "“I'll” nói kế hoạch; “at” chỉ nơi gặp."
+    },
+    {
+      "id": "a1-15-13-20",
+      "vi": "Tôi sẽ mang nước cho cả hai.",
+      "en": "I'll bring water for both of us.",
+      "explanation": "“Both of us” nghĩa là cả hai chúng ta."
+    }
+  ]
+}

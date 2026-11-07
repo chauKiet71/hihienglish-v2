@@ -1,0 +1,88 @@
+1
+00:00:00,101 --> 00:00:02,600
+Excuse me, I need to get to the nearby clinic.
+
+2
+00:00:02,872 --> 00:00:04,120
+Which road should I take?
+
+3
+00:00:04,350 --> 00:00:07,160
+Normally, you can go straight across the small bridge.
+
+4
+00:00:07,363 --> 00:00:09,480
+But the bridge is closed for repairs today.
+
+5
+00:00:09,683 --> 00:00:11,160
+Is there another way, then?
+
+6
+00:00:11,439 --> 00:00:13,240
+Yes, you can go around the market.
+
+7
+00:00:13,518 --> 00:00:15,160
+Where do I turn to get to the market?
+
+8
+00:00:15,327 --> 00:00:16,680
+Turn left at the pharmacy.
+
+9
+00:00:16,897 --> 00:00:19,000
+How far should I go before the next turn?
+
+10
+00:00:19,290 --> 00:00:21,320
+Go about two hundred meters to the market gate.
+
+11
+00:00:21,494 --> 00:00:22,920
+Do I need to go into the market?
+
+12
+00:00:23,147 --> 00:00:25,560
+No, follow the road to the right of the market.
+
+13
+00:00:25,847 --> 00:00:27,560
+Does that road lead to the clinic?
+
+14
+00:00:27,841 --> 00:00:30,600
+Yes, the clinic is next to the primary school.
+
+15
+00:00:30,890 --> 00:00:32,439
+Is the detour much longer?
+
+16
+00:00:32,782 --> 00:00:35,000
+It's only about five minutes longer on foot.
+
+17
+00:00:35,309 --> 00:00:36,120
+Let me repeat:
+
+18
+00:00:36,411 --> 00:00:37,800
+turn left at the pharmacy.
+
+19
+00:00:37,992 --> 00:00:40,520
+Then follow the road to the right of the market to the school.
+
+20
+00:00:40,619 --> 00:00:41,160
+That's right.
+
+21
+00:00:41,340 --> 00:00:43,080
+The clinic is right beside the school.
+
+22
+00:00:43,403 --> 00:00:45,000
+Thank you for showing me another way.
+

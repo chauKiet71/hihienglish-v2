@@ -1,0 +1,130 @@
+{
+  "id": "a2-02-12",
+  "level": "A2",
+  "topicNumber": 2,
+  "topic": "Thói quen và sở thích",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Giải thích vì sao thích và Hỏi bạn thường làm gì",
+  "sentences": [
+    {
+      "id": "a2-02-12-01",
+      "vi": "Hãy đọc câu chuyện về sở thích của Hoa và Bình.",
+      "en": "Read the story about Hoa and Binh's hobbies.",
+      "explanation": "“About” nêu chủ đề câu chuyện; “hobbies” là các sở thích."
+    },
+    {
+      "id": "a2-02-12-02",
+      "vi": "Hoa thường đến trung tâm thể thao sau giờ học.",
+      "en": "Hoa often goes to the sports center after school.",
+      "explanation": "“Often” chỉ tần suất; “after school” là sau giờ học."
+    },
+    {
+      "id": "a2-02-12-03",
+      "vi": "Bạn ấy tập cầu lông vào thứ Hai và thứ Tư.",
+      "en": "She plays badminton on Mondays and Wednesdays.",
+      "explanation": "Dạng số nhiều của ngày chỉ hoạt động lặp lại hằng tuần."
+    },
+    {
+      "id": "a2-02-12-04",
+      "vi": "Hoa thích môn đó vì có thể chơi cùng bạn.",
+      "en": "Hoa likes it because she can play with her friends.",
+      "explanation": "“Because” nêu lý do; “it” thay cho cầu lông."
+    },
+    {
+      "id": "a2-02-12-05",
+      "vi": "Bạn ấy cũng thấy khỏe hơn sau khi chơi.",
+      "en": "She also feels healthier after playing.",
+      "explanation": "“Healthier” là khỏe hơn; “after playing” chỉ thời điểm."
+    },
+    {
+      "id": "a2-02-12-06",
+      "vi": "Bình thường mang theo một quyển sách.",
+      "en": "Binh usually carries a book.",
+      "explanation": "“Usually” chỉ thói quen; “carries” đi với Bình số ít."
+    },
+    {
+      "id": "a2-02-12-07",
+      "vi": "Cậu ấy đọc trên xe buýt mỗi sáng.",
+      "en": "He reads on the bus every morning.",
+      "explanation": "“Every morning” nói việc làm mỗi sáng."
+    },
+    {
+      "id": "a2-02-12-08",
+      "vi": "Bình thích truyện phiêu lưu vì chúng thú vị.",
+      "en": "Binh enjoys adventure stories because they are exciting.",
+      "explanation": "“Because” giải thích sở thích; “they” thay cho các truyện."
+    },
+    {
+      "id": "a2-02-12-09",
+      "vi": "Vào giờ nghỉ, Hoa hỏi Bình đang đọc cuốn nào.",
+      "en": "At break time, Hoa asks Binh which book he is reading.",
+      "explanation": "“Which book” hỏi cuốn cụ thể; “is reading” là đang đọc."
+    },
+    {
+      "id": "a2-02-12-10",
+      "vi": "Bình cho Hoa xem bìa sách.",
+      "en": "Binh shows Hoa the book cover.",
+      "explanation": "“Shows ... the book cover” là cho xem bìa sách."
+    },
+    {
+      "id": "a2-02-12-11",
+      "vi": "Hoa hỏi Bình thường đọc bao lâu mỗi ngày.",
+      "en": "Hoa asks how long Binh usually reads each day.",
+      "explanation": "“How long” hỏi thời lượng; “each day” là mỗi ngày."
+    },
+    {
+      "id": "a2-02-12-12",
+      "vi": "Bình nói cậu đọc khoảng hai mươi phút.",
+      "en": "Binh says he reads for about twenty minutes.",
+      "explanation": "“For about twenty minutes” chỉ khoảng thời gian đọc."
+    },
+    {
+      "id": "a2-02-12-13",
+      "vi": "Bình hỏi Hoa có tập môn thể thao nào khác không.",
+      "en": "Binh asks if Hoa plays any other sports.",
+      "explanation": "“Asks if” dẫn câu hỏi có hoặc không; “any other” là môn khác."
+    },
+    {
+      "id": "a2-02-12-14",
+      "vi": "Hoa nói thỉnh thoảng bạn ấy đi bơi.",
+      "en": "Hoa says she sometimes goes swimming.",
+      "explanation": "“Sometimes” chỉ thỉnh thoảng; “goes swimming” là đi bơi."
+    },
+    {
+      "id": "a2-02-12-15",
+      "vi": "Hoa thích bơi vì nước giúp bạn ấy thư giãn.",
+      "en": "Hoa likes swimming because the water helps her relax.",
+      "explanation": "“Helps her relax” là giúp cô ấy thư giãn."
+    },
+    {
+      "id": "a2-02-12-16",
+      "vi": "Bình chưa từng thử chơi cầu lông.",
+      "en": "Binh has never tried badminton.",
+      "explanation": "“Has never tried” nói chưa từng thử tính đến hiện tại."
+    },
+    {
+      "id": "a2-02-12-17",
+      "vi": "Hoa rủ Bình đến chơi vào thứ Tư.",
+      "en": "Hoa invites Binh to play on Wednesday.",
+      "explanation": "“Invites ... to play” là rủ ai chơi; “on” đi với thứ."
+    },
+    {
+      "id": "a2-02-12-18",
+      "vi": "Bình đồng ý vì muốn thử điều mới.",
+      "en": "Binh agrees because he wants to try something new.",
+      "explanation": "“Because” giải thích lý do đồng ý."
+    },
+    {
+      "id": "a2-02-12-19",
+      "vi": "Hai bạn dự định gặp nhau lúc bốn giờ.",
+      "en": "They plan to meet at four o'clock.",
+      "explanation": "“Plan to meet” nói dự định gặp; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-02-12-20",
+      "vi": "Bình sẽ mang sách để đọc trên đường đến đó.",
+      "en": "Binh will bring his book to read on the way there.",
+      "explanation": "“To read” nêu mục đích mang sách; “on the way” là trên đường."
+    }
+  ]
+}

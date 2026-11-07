@@ -1,0 +1,80 @@
+1
+00:00:00,051 --> 00:00:01,400
+Look at my daily schedule.
+
+2
+00:00:01,661 --> 00:00:02,680
+I wake up at six.
+
+3
+00:00:02,960 --> 00:00:04,520
+I brush my teeth at six ten.
+
+4
+00:00:04,799 --> 00:00:06,200
+I have breakfast at six thirty.
+
+5
+00:00:06,453 --> 00:00:07,960
+What happens before breakfast?
+
+6
+00:00:08,123 --> 00:00:09,960
+I brush my teeth before breakfast.
+
+7
+00:00:10,233 --> 00:00:11,240
+I leave home at seven.
+
+8
+00:00:11,375 --> 00:00:13,080
+I get to school at seven fifteen.
+
+9
+00:00:13,360 --> 00:00:14,360
+I have lunch at twelve.
+
+10
+00:00:14,565 --> 00:00:15,640
+I get home at three.
+
+11
+00:00:15,926 --> 00:00:17,160
+I do my homework at four.
+
+12
+00:00:17,364 --> 00:00:18,520
+What happens after I get home?
+
+13
+00:00:18,651 --> 00:00:20,280
+I do my homework after I get home.
+
+14
+00:00:20,416 --> 00:00:21,640
+I play ball at five.
+
+15
+00:00:21,833 --> 00:00:23,240
+I have dinner at six.
+
+16
+00:00:23,466 --> 00:00:25,000
+I take a shower at seven.
+
+17
+00:00:25,291 --> 00:00:26,440
+I read a book at eight.
+
+18
+00:00:26,814 --> 00:00:28,120
+I go to bed at nine.
+
+19
+00:00:28,279 --> 00:00:30,760
+Put the activities in order from morning to night.
+
+20
+00:00:31,252 --> 00:00:34,120
+Going to bed is the last activity on the schedule.
+

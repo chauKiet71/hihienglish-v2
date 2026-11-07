@@ -1,0 +1,80 @@
+1
+00:00:00,080 --> 00:00:01,240
+This is my best friend.
+
+2
+00:00:01,502 --> 00:00:02,520
+Her name is Linh.
+
+3
+00:00:02,827 --> 00:00:04,520
+We are in the same class.
+
+4
+00:00:04,661 --> 00:00:05,640
+We met at school.
+
+5
+00:00:05,859 --> 00:00:07,320
+Linh lives near my house.
+
+6
+00:00:07,539 --> 00:00:09,000
+She is thirteen years old.
+
+7
+00:00:09,220 --> 00:00:10,520
+She is very friendly.
+
+8
+00:00:10,656 --> 00:00:11,720
+She often helps me.
+
+9
+00:00:11,928 --> 00:00:13,240
+Linh likes reading books.
+
+10
+00:00:13,370 --> 00:00:14,680
+I like reading books too.
+
+11
+00:00:14,873 --> 00:00:16,280
+We play badminton together.
+
+12
+00:00:16,521 --> 00:00:17,640
+We talk after school.
+
+13
+00:00:17,854 --> 00:00:18,920
+She is a good listener.
+
+14
+00:00:19,116 --> 00:00:20,040
+I trust Linh.
+
+15
+00:00:20,381 --> 00:00:21,800
+We help each other with homework.
+
+16
+00:00:21,995 --> 00:00:23,880
+Linh always remembers my birthday.
+
+17
+00:00:24,093 --> 00:00:25,480
+I like spending time with her.
+
+18
+00:00:25,864 --> 00:00:27,480
+We sometimes go to the park.
+
+19
+00:00:27,626 --> 00:00:29,000
+Linh is a good friend.
+
+20
+00:00:29,307 --> 00:00:30,920
+I'm glad to have her as a friend.
+

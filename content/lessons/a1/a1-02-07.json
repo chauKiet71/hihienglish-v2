@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-07",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 7,
+  "title": "Nhận biết chữ viết hoa",
+  "sentences": [
+    {
+      "id": "a1-02-07-01",
+      "vi": "Đây là chữ A viết hoa.",
+      "en": "This is a capital A.",
+      "explanation": "“A capital A” chỉ chữ A viết hoa; “this is” dùng để chỉ chữ đang nhìn thấy."
+    },
+    {
+      "id": "a1-02-07-02",
+      "vi": "Đây là chữ a viết thường.",
+      "en": "This is a lowercase a.",
+      "explanation": "“Lowercase” nghĩa là viết thường; “a” đứng trước âm phụ âm đầu của “lowercase”."
+    },
+    {
+      "id": "a1-02-07-03",
+      "vi": "Tên của tôi bắt đầu bằng chữ viết hoa.",
+      "en": "My name starts with a capital letter.",
+      "explanation": "“My name” số ít nên “start” thêm “s”; tên riêng bắt đầu bằng chữ hoa."
+    },
+    {
+      "id": "a1-02-07-04",
+      "vi": "Chữ M trong “Mai” được viết hoa.",
+      "en": "The M in “Mai” is capitalized.",
+      "explanation": "“Is capitalized” diễn tả chữ được viết hoa; “the M” xác định chữ M cụ thể."
+    },
+    {
+      "id": "a1-02-07-05",
+      "vi": "Chữ a trong “Mai” được viết thường.",
+      "en": "The a in “Mai” is lowercase.",
+      "explanation": "“Lowercase” là tính từ sau “is”; chữ a ở giữa tên không viết hoa."
+    },
+    {
+      "id": "a1-02-07-06",
+      "vi": "Hãy viết hoa chữ đầu tiên.",
+      "en": "Capitalize the first letter.",
+      "explanation": "“Capitalize” ở đầu là động từ mệnh lệnh nghĩa là viết hoa."
+    },
+    {
+      "id": "a1-02-07-07",
+      "vi": "Hãy viết tên bạn bằng chữ hoa đầu từ.",
+      "en": "Write your name with an initial capital.",
+      "explanation": "“An initial capital” là chữ hoa ở đầu; “write” là mệnh lệnh."
+    },
+    {
+      "id": "a1-02-07-08",
+      "vi": "Tôi viết chữ B hoa ở đây.",
+      "en": "I write a capital B here.",
+      "explanation": "“A capital B” là một chữ B viết hoa; “here” chỉ vị trí."
+    },
+    {
+      "id": "a1-02-07-09",
+      "vi": "Bạn có thể viết chữ b thường không?",
+      "en": "Can you write a lowercase b?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “write”."
+    },
+    {
+      "id": "a1-02-07-10",
+      "vi": "Chữ C hoa lớn hơn chữ c thường.",
+      "en": "A capital C is bigger than a lowercase c.",
+      "explanation": "“Bigger than” là dạng so sánh hơn; “a” dùng trước từng chữ được mô tả."
+    },
+    {
+      "id": "a1-02-07-11",
+      "vi": "Chữ đầu của câu được viết hoa.",
+      "en": "The first letter of a sentence is capitalized.",
+      "explanation": "“Is capitalized” là dạng bị động; chữ đầu câu được viết hoa."
+    },
+    {
+      "id": "a1-02-07-12",
+      "vi": "Từ “English” bắt đầu bằng chữ E viết hoa.",
+      "en": "“English” starts with a capital E.",
+      "explanation": "Tên ngôn ngữ “English” viết hoa; chủ ngữ số ít đi với “starts”."
+    },
+    {
+      "id": "a1-02-07-13",
+      "vi": "Từ “Vietnam” bắt đầu bằng chữ V viết hoa.",
+      "en": "“Vietnam” starts with a capital V.",
+      "explanation": "Tên quốc gia viết hoa chữ đầu; “starts with” chỉ ký tự mở đầu."
+    },
+    {
+      "id": "a1-02-07-14",
+      "vi": "Đại từ “I” luôn viết hoa.",
+      "en": "The pronoun “I” is always capitalized.",
+      "explanation": "“Always” đứng trước động từ bị động “is capitalized” để nêu quy tắc thường xuyên."
+    },
+    {
+      "id": "a1-02-07-15",
+      "vi": "Trong câu này, chữ t viết thường.",
+      "en": "In this sentence, the t is lowercase.",
+      "explanation": "“In this sentence” nêu ngữ cảnh; “lowercase” mô tả chữ t."
+    },
+    {
+      "id": "a1-02-07-16",
+      "vi": "Tôi quên viết hoa tên bạn.",
+      "en": "I forgot to capitalize your name.",
+      "explanation": "“Forgot to + động từ nguyên mẫu” nói đã quên làm việc gì."
+    },
+    {
+      "id": "a1-02-07-17",
+      "vi": "Xin hãy sửa chữ viết hoa.",
+      "en": "Please fix the capital letter.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự; “fix” nghĩa là sửa."
+    },
+    {
+      "id": "a1-02-07-18",
+      "vi": "Hai chữ cái này trông khác nhau.",
+      "en": "These two letters look different.",
+      "explanation": "“These” đi với danh từ số nhiều “letters”; “look” không thêm “s”."
+    },
+    {
+      "id": "a1-02-07-19",
+      "vi": "Chữ đầu tiên là chữ hoa.",
+      "en": "The first letter is uppercase.",
+      "explanation": "“Uppercase” là cách nói khác của “capital” khi mô tả chữ viết hoa."
+    },
+    {
+      "id": "a1-02-07-20",
+      "vi": "Các chữ còn lại được viết thường.",
+      "en": "The other letters are lowercase.",
+      "explanation": "“Letters” số nhiều nên đi với “are”; “lowercase” mô tả dạng chữ."
+    }
+  ]
+}

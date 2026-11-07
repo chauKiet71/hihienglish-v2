@@ -1,0 +1,80 @@
+1
+00:00:00,098 --> 00:00:01,560
+What is your favorite color?
+
+2
+00:00:01,681 --> 00:00:03,320
+My favorite color is blue.
+
+3
+00:00:03,466 --> 00:00:04,360
+Do you like red?
+
+4
+00:00:04,580 --> 00:00:06,680
+Yes, I like red very much.
+
+5
+00:00:06,867 --> 00:00:08,520
+Do you prefer green or yellow?
+
+6
+00:00:08,651 --> 00:00:09,560
+I prefer green.
+
+7
+00:00:09,732 --> 00:00:10,840
+Why do you like green?
+
+8
+00:00:10,980 --> 00:00:12,600
+Because it makes me think of trees.
+
+9
+00:00:12,849 --> 00:00:14,600
+Do you like light or dark colors?
+
+10
+00:00:14,835 --> 00:00:16,040
+I like light colors.
+
+11
+00:00:16,204 --> 00:00:18,200
+What color does your younger sister like?
+
+12
+00:00:18,310 --> 00:00:20,040
+My younger sister likes pink.
+
+13
+00:00:20,132 --> 00:00:21,480
+Does your mother like purple?
+
+14
+00:00:21,626 --> 00:00:23,480
+No, my mother likes blue.
+
+15
+00:00:23,592 --> 00:00:25,720
+What color clothes do you usually choose?
+
+16
+00:00:25,984 --> 00:00:27,400
+I usually choose black.
+
+17
+00:00:27,595 --> 00:00:28,680
+Which color suits you?
+
+18
+00:00:28,926 --> 00:00:30,280
+I think blue suits me.
+
+19
+00:00:30,485 --> 00:00:32,200
+We have the same favorite color.
+
+20
+00:00:32,362 --> 00:00:33,960
+It's nice that we both like blue.
+

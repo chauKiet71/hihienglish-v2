@@ -1,0 +1,76 @@
+1
+00:00:00,093 --> 00:00:01,480
+I hear the word “spring”.
+
+2
+00:00:01,768 --> 00:00:03,720
+The speaker likes spring flowers.
+
+3
+00:00:03,927 --> 00:00:05,240
+I hear the word “summer”.
+
+4
+00:00:05,499 --> 00:00:07,160
+The speaker goes swimming in summer.
+
+5
+00:00:07,317 --> 00:00:08,520
+I hear the word “autumn”.
+
+6
+00:00:08,726 --> 00:00:10,360
+The speaker says autumn is cool.
+
+7
+00:00:10,561 --> 00:00:11,800
+I hear the word “winter”.
+
+8
+00:00:12,021 --> 00:00:13,720
+The speaker wears a coat in winter.
+
+9
+00:00:13,841 --> 00:00:15,160
+I hear the word “sunny”.
+
+10
+00:00:15,381 --> 00:00:16,360
+It's sunny today.
+
+11
+00:00:16,544 --> 00:00:17,880
+I hear the word “rainy”.
+
+12
+00:00:18,094 --> 00:00:19,480
+It may be rainy tomorrow.
+
+13
+00:00:19,683 --> 00:00:21,160
+The speaker mentions an umbrella.
+
+14
+00:00:21,321 --> 00:00:23,400
+The umbrella is used on rainy days.
+
+15
+00:00:23,707 --> 00:00:28,200
+I hear the sentence, “It's raining.” The speaker stays indoors when it rains.
+
+16
+00:00:28,550 --> 00:00:33,320
+I hear the sentence, “It's sunny today.” Choose the picture of a sunny sky.
+
+17
+00:00:33,820 --> 00:00:35,640
+Write the name of the season mentioned.
+
+18
+00:00:36,131 --> 00:00:37,480
+I hear two seasons:
+
+19
+00:00:37,696 --> 00:00:38,840
+spring and summer.
+

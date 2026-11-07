@@ -1,0 +1,130 @@
+{
+  "id": "c2-02-09",
+  "level": "C2",
+  "topicNumber": 2,
+  "topic": "Quyền lực của ngôn ngữ và cách diễn đạt",
+  "lessonNumber": 9,
+  "title": "Phân tích diễn ngôn quyền lực",
+  "sentences": [
+    {
+      "id": "c2-02-09-01",
+      "vi": "Bài phát biểu mở bằng 'chúng ta', nhưng những người phản đối chỉ xuất hiện dưới tên gọi 'họ'.",
+      "en": "The speech begins with 'we', while dissenters appear only as 'they'.",
+      "explanation": "‘While’ đối chiếu hai đại từ để chỉ ranh giới cộng đồng."
+    },
+    {
+      "id": "c2-02-09-02",
+      "vi": "Cách chia đại từ ấy ngầm quyết định ai được tính là thành viên của công chúng.",
+      "en": "That pronoun divide implicitly decides who counts as part of the public.",
+      "explanation": "‘Who counts as’ nêu hàm ý về quyền thuộc về."
+    },
+    {
+      "id": "c2-02-09-03",
+      "vi": "Người nói lặp từ 'ổn định' sáu lần mà không giải thích ổn định cho ai.",
+      "en": "The speaker repeats 'stability' six times without specifying stability for whom.",
+      "explanation": "‘Without specifying’ chỉ phần lợi ích bị bỏ trống."
+    },
+    {
+      "id": "c2-02-09-04",
+      "vi": "Sự lặp lại khiến mục tiêu nghe có vẻ hiển nhiên trước khi nó được tranh luận.",
+      "en": "Repetition makes the goal sound self-evident before it has been debated.",
+      "explanation": "‘Before’ nêu trật tự tu từ đi trước kiểm chứng."
+    },
+    {
+      "id": "c2-02-09-05",
+      "vi": "Trong đoạn tiếp theo, cơ quan là chủ ngữ của các thành công, còn thất bại được viết ở thể bị động.",
+      "en": "In the next passage, the agency is the agent of each success, while failures are described in the passive voice.",
+      "explanation": "‘While’ cho thấy chủ thể được phân bố khác nhau theo kết quả."
+    },
+    {
+      "id": "c2-02-09-06",
+      "vi": "Sự bất cân xứng ấy đáng chú ý hơn bất kỳ câu bị động riêng lẻ nào.",
+      "en": "That asymmetry is more telling than any single passive sentence.",
+      "explanation": "‘More telling than’ đánh giá mẫu hình quan trọng hơn từng ví dụ."
+    },
+    {
+      "id": "c2-02-09-07",
+      "vi": "Bản báo cáo gọi phản hồi của cư dân là 'quan ngại' dù nhiều người đưa ra số liệu cụ thể.",
+      "en": "The report calls residents' evidence 'concerns' even though many supplied specific figures.",
+      "explanation": "‘Even though’ đặt nhãn cảm xúc cạnh dữ liệu người dân cung cấp."
+    },
+    {
+      "id": "c2-02-09-08",
+      "vi": "Từ đó chuyển vị thế của họ từ người cung cấp thông tin sang người bày tỏ cảm giác.",
+      "en": "The label shifts their position from contributors of evidence to people expressing feelings.",
+      "explanation": "‘Shifts ... from ... to’ chỉ thay đổi tư cách do từ ngữ tạo ra."
+    },
+    {
+      "id": "c2-02-09-09",
+      "vi": "Phân tích diễn ngôn cần xem ai có quyền định nghĩa vấn đề trước khi giải pháp được đưa ra.",
+      "en": "Discourse analysis asks who gets to define the problem before solutions are offered.",
+      "explanation": "‘Who gets to’ hỏi về quyền định nghĩa, không chỉ nội dung."
+    },
+    {
+      "id": "c2-02-09-10",
+      "vi": "Nếu vấn đề được gọi là 'thiếu kỷ luật', giải pháp kiểm soát sẽ có vẻ tự nhiên.",
+      "en": "If the problem is framed as 'a lack of discipline', tighter control will appear natural.",
+      "explanation": "Câu điều kiện nối cách đóng khung với giải pháp được ưu tiên."
+    },
+    {
+      "id": "c2-02-09-11",
+      "vi": "Nếu nó được gọi là 'thiếu nguồn lực', hướng giải quyết lại khác.",
+      "en": "If it is framed as 'a lack of resources', a different response follows.",
+      "explanation": "Lặp cấu trúc điều kiện để so tác động của nhãn thay thế."
+    },
+    {
+      "id": "c2-02-09-12",
+      "vi": "Không cách gọi nào tự chứng minh đúng; cả hai cần dữ kiện kiểm tra.",
+      "en": "Neither framing proves itself correct; both require evidence.",
+      "explanation": "‘Neither ... both’ tránh coi phân tích ngôn ngữ là thay cho kiểm chứng."
+    },
+    {
+      "id": "c2-02-09-13",
+      "vi": "Người phát biểu trích một chuyên gia nhưng không nêu rằng chuyên gia ấy làm việc cho tổ chức được lợi.",
+      "en": "The speaker cites an expert without disclosing that the expert works for a beneficiary of the policy.",
+      "explanation": "‘Without disclosing’ chỉ quan hệ lợi ích bị giấu."
+    },
+    {
+      "id": "c2-02-09-14",
+      "vi": "Nguồn trích dẫn có thể vẫn đúng, song việc thiếu thông tin khiến người nghe khó đánh giá.",
+      "en": "The quotation may still be accurate, yet the omission makes it harder to assess.",
+      "explanation": "‘May ... yet’ tách độ đúng của lời trích khỏi tính minh bạch của nguồn."
+    },
+    {
+      "id": "c2-02-09-15",
+      "vi": "Phần hỏi đáp chỉ chọn câu hỏi có thể trả lời bằng 'có' hoặc 'không'.",
+      "en": "The question period permits only questions answerable with 'yes' or 'no'.",
+      "explanation": "‘Answerable with’ chỉ khuôn thể loại hạn chế mức phản biện."
+    },
+    {
+      "id": "c2-02-09-16",
+      "vi": "Giới hạn hình thức ấy ngăn người dân trình bày nguyên nhân phức tạp của bất đồng.",
+      "en": "That formal restriction prevents residents from explaining the complex reasons for their disagreement.",
+      "explanation": "‘Prevents ... from’ nêu hệ quả của thiết kế cuộc họp."
+    },
+    {
+      "id": "c2-02-09-17",
+      "vi": "Dẫu vậy, phân tích quyền lực không nên suy đoán ác ý từ mọi chi tiết tu từ.",
+      "en": "Even so, an analysis of power should not infer malice from every rhetorical choice.",
+      "explanation": "‘Should not infer’ đặt giới hạn cho việc kết luận về động cơ."
+    },
+    {
+      "id": "c2-02-09-18",
+      "vi": "Nó thuyết phục nhất khi nêu được mẫu lặp và hậu quả có thể quan sát.",
+      "en": "It is strongest when it identifies recurring patterns and observable consequences.",
+      "explanation": "‘When’ đặt tiêu chí chứng cứ cho phân tích."
+    },
+    {
+      "id": "c2-02-09-19",
+      "vi": "Một bản diễn giải tốt hỏi ai được nghe, ai được gọi tên và ai bị buộc phải tự chứng minh.",
+      "en": "A good reading asks who is heard, who is named and who must prove themselves.",
+      "explanation": "Ba mệnh đề ‘who’ tổng hợp các chiều quyền lực của diễn ngôn."
+    },
+    {
+      "id": "c2-02-09-20",
+      "vi": "Từ ngữ không tự tạo ra mọi bất bình đẳng, nhưng chúng có thể giúp bất bình đẳng trông như lẽ thường.",
+      "en": "Words do not create every inequality, but they can make inequality appear natural.",
+      "explanation": "‘But’ kết luận vai trò làm bình thường hóa của ngôn ngữ."
+    }
+  ]
+}

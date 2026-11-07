@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:04,360
+The first article argues that employees should take a short break every ninety minutes.
+
+2
+00:00:04,596 --> 00:00:08,280
+The writer draws on the experience of a small team at a design company.
+
+3
+00:00:08,693 --> 00:00:12,360
+Team members said they focused better when they could get up and move around.
+
+4
+00:00:12,752 --> 00:00:16,680
+However, the article does not say how long the team tracked its results.
+
+5
+00:00:16,981 --> 00:00:19,880
+It is therefore hard to tell whether the improvement lasted.
+
+6
+00:00:20,033 --> 00:00:24,040
+The second article focuses on the ability to disconnect after working hours.
+
+7
+00:00:24,221 --> 00:00:27,880
+Its writer quotes staff from several departments about evening messages.
+
+8
+00:00:28,089 --> 00:00:31,720
+Some felt pressure to reply even when the messages were not urgent.
+
+9
+00:00:31,904 --> 00:00:35,720
+The article recommends that managers clarify expected response times.
+
+10
+00:00:35,972 --> 00:00:39,960
+It also proposes a separate channel for genuinely urgent situations.
+
+11
+00:00:39,992 --> 00:00:43,240
+Both articles treat rest time as something worth protecting.
+
+12
+00:00:43,524 --> 00:00:48,680
+The first discusses breaks during the day, whereas the second deals with time after work.
+
+13
+00:00:48,986 --> 00:00:52,680
+These two kinds of time should not be treated as a single category.
+
+14
+00:00:52,816 --> 00:00:56,440
+A good lunch break may not make up for being on email duty all evening.
+
+15
+00:00:56,809 --> 00:01:01,000
+To evaluate the first article, I would ask whether there was a comparison group.
+
+16
+00:01:01,356 --> 00:01:04,760
+For the second, I would ask whether shift workers were interviewed.
+
+17
+00:01:05,215 --> 00:01:08,840
+Their schedules may create different work boundaries from those of office staff.
+
+18
+00:01:09,279 --> 00:01:13,480
+Both articles offer useful ideas, although the evidence presented is limited.
+
+19
+00:01:13,626 --> 00:01:17,160
+I would test a small change before recommending it across the company.
+
+20
+00:01:17,498 --> 00:01:21,960
+A reliable conclusion needs to distinguish personal accounts from measured outcomes.
+

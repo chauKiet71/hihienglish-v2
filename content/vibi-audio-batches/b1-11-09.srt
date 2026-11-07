@@ -1,0 +1,80 @@
+1
+00:00:00,058 --> 00:00:04,040
+I need to email the team about a room change for Thursday's training session.
+
+2
+00:00:04,307 --> 00:00:08,440
+Room A is being repaired, so the training session will move to Room B.
+
+3
+00:00:08,671 --> 00:00:12,920
+I confirmed with reception that Room B was available at two in the afternoon.
+
+4
+00:00:13,163 --> 00:00:16,760
+I chose the subject line 'Room change for Thursday's training session'.
+
+5
+00:00:17,045 --> 00:00:20,440
+A clear subject line helps recipients see what the email is about.
+
+6
+00:00:20,566 --> 00:00:23,960
+I begin with a group greeting because the email is for the whole team.
+
+7
+00:00:24,245 --> 00:00:28,920
+The first sentence says right away that the room has changed but the time has stayed the same.
+
+8
+00:00:29,282 --> 00:00:35,880
+I write, 'Thursday's training session will still start at 2 p.m., but it will take place in Room B.' In the next sentence,
+
+9
+00:00:36,105 --> 00:00:38,680
+I briefly explain that Room A is being repaired.
+
+10
+00:00:38,843 --> 00:00:43,080
+I add directions to Room B because some new staff do not know the building yet.
+
+11
+00:00:43,298 --> 00:00:46,680
+Room B is on the second floor, next to the east staircase.
+
+12
+00:00:46,948 --> 00:00:51,160
+I leave out details about the repairs because the team only needs the meeting location.
+
+13
+00:00:51,285 --> 00:00:54,280
+I ask everyone to let me know if they need help finding the room.
+
+14
+00:00:54,632 --> 00:00:58,520
+I end the email by thanking everyone for being flexible about the change.
+
+15
+00:00:58,896 --> 00:01:03,160
+I sign my name and include my extension number so coworkers can reach me easily.
+
+16
+00:01:03,596 --> 00:01:07,640
+Before sending it, I check whether the recipient list includes the whole team.
+
+17
+00:01:08,154 --> 00:01:13,000
+I reread the date, time, and room number to avoid giving incorrect information.
+
+18
+00:01:13,211 --> 00:01:16,440
+I also check for sentences that are too long or unclear.
+
+19
+00:01:16,863 --> 00:01:21,160
+After sending the email, I update the calendar invitation to show Room B.
+
+20
+00:01:21,783 --> 00:01:25,880
+The brief email and updated invitation help everyone arrive at the right place.
+

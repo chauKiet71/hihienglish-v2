@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,160
+This is light blue.
+
+2
+00:00:01,366 --> 00:00:02,600
+That is dark blue.
+
+3
+00:00:02,871 --> 00:00:04,440
+My shirt is light blue.
+
+4
+00:00:04,700 --> 00:00:06,280
+Your shirt is dark blue.
+
+5
+00:00:06,555 --> 00:00:08,039
+This cup is light pink.
+
+6
+00:00:08,237 --> 00:00:09,720
+That cup is dark pink.
+
+7
+00:00:09,957 --> 00:00:11,800
+My room's walls are light yellow.
+
+8
+00:00:12,013 --> 00:00:13,640
+The door is dark brown.
+
+9
+00:00:13,843 --> 00:00:15,640
+The sky is light blue today.
+
+10
+00:00:15,849 --> 00:00:17,640
+The evening sky is dark blue.
+
+11
+00:00:17,924 --> 00:00:19,080
+Which one is lighter?
+
+12
+00:00:19,332 --> 00:00:20,440
+This one is lighter.
+
+13
+00:00:20,657 --> 00:00:21,880
+Which one is darker?
+
+14
+00:00:22,020 --> 00:00:23,160
+That one is darker.
+
+15
+00:00:23,391 --> 00:00:24,680
+I like light green.
+
+16
+00:00:24,822 --> 00:00:26,200
+She likes dark green.
+
+17
+00:00:26,276 --> 00:00:29,160
+The two shirts are both blue, but in different shades.
+
+18
+00:00:29,358 --> 00:00:31,160
+The shirt on the left is lighter.
+
+19
+00:00:31,359 --> 00:00:33,160
+The shirt on the right is darker.
+
+20
+00:00:33,344 --> 00:00:34,920
+Choose a light color for the wall.
+

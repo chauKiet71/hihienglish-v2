@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-06",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 6,
+  "title": "Đổi món đã gọi",
+  "sentences": [
+    {
+      "id": "a2-09-06-01",
+      "vi": "Xin lỗi, tôi muốn đổi món vừa gọi.",
+      "en": "Excuse me, I'd like to change my order.",
+      "explanation": "“I'd like to” là yêu cầu lịch sự; “change my order” là đổi món."
+    },
+    {
+      "id": "a2-09-06-02",
+      "vi": "Bạn đã gọi món cơm cá phải không?",
+      "en": "You ordered the fish and rice, right?",
+      "explanation": "“Right?” xin xác nhận; “ordered” là đã gọi."
+    },
+    {
+      "id": "a2-09-06-03",
+      "vi": "Đúng, nhưng tôi muốn ăn món nhẹ hơn.",
+      "en": "Yes, but I'd prefer something lighter.",
+      "explanation": "“But” nêu thay đổi; “lighter” là nhẹ bụng hơn."
+    },
+    {
+      "id": "a2-09-06-04",
+      "vi": "Bếp đã bắt đầu làm món đó chưa?",
+      "en": "Has the kitchen started preparing it?",
+      "explanation": "“Has ... started” hỏi việc đã bắt đầu chưa; “it” thay cho món."
+    },
+    {
+      "id": "a2-09-06-05",
+      "vi": "Để tôi kiểm tra cho bạn.",
+      "en": "Let me check for you.",
+      "explanation": "“Let me check” nghĩa là để tôi kiểm tra."
+    },
+    {
+      "id": "a2-09-06-06",
+      "vi": "Đầu bếp chưa bắt đầu nấu.",
+      "en": "The chef hasn't started cooking yet.",
+      "explanation": "“Hasn't ... yet” nghĩa là đến giờ vẫn chưa."
+    },
+    {
+      "id": "a2-09-06-07",
+      "vi": "Tôi có thể đổi sang súp rau không?",
+      "en": "Could I change it to vegetable soup?",
+      "explanation": "“Could I” hỏi lịch sự; “change it to” là đổi thành."
+    },
+    {
+      "id": "a2-09-06-08",
+      "vi": "Được, tôi sẽ sửa đơn gọi món.",
+      "en": "Yes, I'll change your order.",
+      "explanation": "“I'll change” là sẽ sửa; “order” là đơn gọi món."
+    },
+    {
+      "id": "a2-09-06-09",
+      "vi": "Món súp có bánh mì ăn kèm không?",
+      "en": "Does the soup come with bread?",
+      "explanation": "“Come with” hỏi món có kèm theo gì."
+    },
+    {
+      "id": "a2-09-06-10",
+      "vi": "Có, món đó có một lát bánh mì.",
+      "en": "Yes, it comes with a slice of bread.",
+      "explanation": "“A slice of” chỉ một lát; “comes with” là kèm."
+    },
+    {
+      "id": "a2-09-06-11",
+      "vi": "Tôi cũng muốn đổi đồ uống.",
+      "en": "I'd like to change my drink too.",
+      "explanation": "“Too” là cũng; “drink” là đồ uống."
+    },
+    {
+      "id": "a2-09-06-12",
+      "vi": "Tôi đã gọi trà đá nhưng muốn nước chanh.",
+      "en": "I ordered iced tea, but I'd like lemonade.",
+      "explanation": "“But” nối đồ uống cũ và lựa chọn mới."
+    },
+    {
+      "id": "a2-09-06-13",
+      "vi": "Ly trà đá đã sẵn sàng chưa?",
+      "en": "Is the iced tea ready yet?",
+      "explanation": "“Ready yet” hỏi đồ uống đã chuẩn bị xong chưa."
+    },
+    {
+      "id": "a2-09-06-14",
+      "vi": "Chưa, chúng tôi có thể đổi được.",
+      "en": "Not yet. We can change it.",
+      "explanation": "“Not yet” là chưa; “can change” là có thể đổi."
+    },
+    {
+      "id": "a2-09-06-15",
+      "vi": "Nước chanh đắt hơn trà đá không?",
+      "en": "Is lemonade more expensive than iced tea?",
+      "explanation": "“More expensive than” so sánh giá hai đồ uống."
+    },
+    {
+      "id": "a2-09-06-16",
+      "vi": "Đúng, nước chanh đắt hơn mười nghìn đồng.",
+      "en": "Yes, lemonade costs ten thousand dong more.",
+      "explanation": "“Costs ... more” nêu mức chênh giá."
+    },
+    {
+      "id": "a2-09-06-17",
+      "vi": "Tôi đồng ý với khoản chênh đó.",
+      "en": "That's fine with me.",
+      "explanation": "“That's fine with me” nghĩa là tôi đồng ý."
+    },
+    {
+      "id": "a2-09-06-18",
+      "vi": "Xin nhắc lại đơn mới giúp tôi.",
+      "en": "Could you repeat my new order, please?",
+      "explanation": "“Could you” nhờ lịch sự; “new order” là đơn sau đổi."
+    },
+    {
+      "id": "a2-09-06-19",
+      "vi": "Một súp rau và một nước chanh.",
+      "en": "One vegetable soup and one lemonade.",
+      "explanation": "Hai món được liệt kê trong lời xác nhận đơn."
+    },
+    {
+      "id": "a2-09-06-20",
+      "vi": "Đúng rồi, cảm ơn bạn đã giúp đổi món.",
+      "en": "That's right. Thanks for changing it for me.",
+      "explanation": "“Thanks for” theo sau bởi động từ thêm “-ing”."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-12",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Giới thiệu tên và Hỏi tên người khác",
+  "sentences": [
+    {
+      "id": "a1-01-12-01",
+      "vi": "Tôi là Kim.",
+      "en": "I'm Kim.",
+      "explanation": "“I'm” là dạng rút gọn của “I am”, dùng để tự giới thiệu tên."
+    },
+    {
+      "id": "a1-01-12-02",
+      "vi": "Tên tôi là Kim.",
+      "en": "My name is Kim.",
+      "explanation": "Chủ ngữ “my name” số ít nên đi với động từ “is”."
+    },
+    {
+      "id": "a1-01-12-03",
+      "vi": "Bạn tên là gì?",
+      "en": "What's your name?",
+      "explanation": "“What's” rút gọn từ “What is”; dùng để hỏi tên người đối thoại."
+    },
+    {
+      "id": "a1-01-12-04",
+      "vi": "Bạn ấy tên là Ben.",
+      "en": "His name is Ben.",
+      "explanation": "“His” chỉ người nam; “his name” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-12-05",
+      "vi": "Cô ấy tên là Amy.",
+      "en": "Her name is Amy.",
+      "explanation": "“Her” chỉ người nữ; tên riêng “Amy” viết hoa."
+    },
+    {
+      "id": "a1-01-12-06",
+      "vi": "Đây là bạn tôi, Lily.",
+      "en": "This is my friend Lily.",
+      "explanation": "“This is” dùng để giới thiệu người đang ở gần; “my” chỉ quan hệ với người nói."
+    },
+    {
+      "id": "a1-01-12-07",
+      "vi": "Bạn có thể gọi tôi là Tom.",
+      "en": "You can call me Tom.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “call”."
+    },
+    {
+      "id": "a1-01-12-08",
+      "vi": "Biệt danh của tôi là Jo.",
+      "en": "My nickname is Jo.",
+      "explanation": "“Nickname” là biệt danh; chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-01-12-09",
+      "vi": "Bạn ấy muốn được gọi là Sam.",
+      "en": "She likes to be called Sam.",
+      "explanation": "“To be called” là dạng bị động, diễn tả tên mà người ấy muốn được gọi."
+    },
+    {
+      "id": "a1-01-12-10",
+      "vi": "Tên của bạn có phải là Mai không?",
+      "en": "Is your name Mai?",
+      "explanation": "Câu hỏi với “to be” đảo “is” lên trước chủ ngữ “your name”."
+    },
+    {
+      "id": "a1-01-12-11",
+      "vi": "Vâng, tên tôi là Mai.",
+      "en": "Yes, my name is Mai.",
+      "explanation": "“Yes” trả lời khẳng định; dấu phẩy tách lời đáp khỏi câu giải thích."
+    },
+    {
+      "id": "a1-01-12-12",
+      "vi": "Không, tên tôi là Lan.",
+      "en": "No, my name is Lan.",
+      "explanation": "“No” phủ định giả định trước đó; câu sau cho biết tên đúng."
+    },
+    {
+      "id": "a1-01-12-13",
+      "vi": "Tên bạn viết thế nào?",
+      "en": "How do you spell your name?",
+      "explanation": "“How” hỏi cách làm; “do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-01-12-14",
+      "vi": "Tên tôi viết là A-N.",
+      "en": "My name is spelled A-N.",
+      "explanation": "“Is spelled” nói cách viết tên; từng chữ cái tách bằng dấu gạch nối."
+    },
+    {
+      "id": "a1-01-12-15",
+      "vi": "Tên đầy đủ của anh ấy là Trần Văn Nam.",
+      "en": "His full name is Tran Van Nam.",
+      "explanation": "“Full name” chỉ họ và tên; “his” xác định người nam được nói tới."
+    },
+    {
+      "id": "a1-01-12-16",
+      "vi": "Tên riêng của bạn là gì?",
+      "en": "What is your first name?",
+      "explanation": "“First name” là mục hỏi tên riêng trong biểu mẫu; câu dùng “is” với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-01-12-17",
+      "vi": "Họ của tôi là Nguyễn.",
+      "en": "My last name is Nguyen.",
+      "explanation": "“Last name” là họ trong biểu mẫu tiếng Anh; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-01-12-18",
+      "vi": "Tôi chưa biết tên bạn.",
+      "en": "I don't know your name yet.",
+      "explanation": "“Don't know” phủ định hiện tại đơn với “I”; “yet” nhấn mạnh chưa biết lúc này."
+    },
+    {
+      "id": "a1-01-12-19",
+      "vi": "Xin hãy nhắc lại tên bạn.",
+      "en": "Please say your name again.",
+      "explanation": "“Please” làm câu yêu cầu lịch sự; “again” nghĩa là một lần nữa."
+    },
+    {
+      "id": "a1-01-12-20",
+      "vi": "Rất vui được gặp bạn, Mia.",
+      "en": "Nice to meet you, Mia.",
+      "explanation": "Đây là lời chào khi gặp lần đầu; dấu phẩy tách tên người được nói tới."
+    }
+  ]
+}

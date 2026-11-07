@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:02,120
+Read the passage about Binh's morning.
+
+2
+00:00:02,326 --> 00:00:03,880
+Binh wakes up at six.
+
+3
+00:00:04,119 --> 00:00:06,040
+What time does Binh have breakfast?
+
+4
+00:00:06,298 --> 00:00:08,360
+Binh has breakfast at six thirty.
+
+5
+00:00:08,585 --> 00:00:10,520
+Choose what Binh eats for breakfast.
+
+6
+00:00:10,730 --> 00:00:12,200
+Binh has bread and eggs.
+
+7
+00:00:12,478 --> 00:00:13,800
+How does Binh get to school?
+
+8
+00:00:14,158 --> 00:00:15,400
+Binh walks to school.
+
+9
+00:00:15,679 --> 00:00:17,560
+Read Binh's mother's information card.
+
+10
+00:00:17,778 --> 00:00:19,640
+Binh's mother goes to work by bus.
+
+11
+00:00:19,926 --> 00:00:21,720
+What time does Binh's mother leave home?
+
+12
+00:00:21,920 --> 00:00:23,160
+She leaves home at seven.
+
+13
+00:00:23,368 --> 00:00:24,760
+Who leaves home first?
+
+14
+00:00:24,914 --> 00:00:26,760
+Binh leaves home before his mother.
+
+15
+00:00:26,998 --> 00:00:29,320
+Find what Binh does after he wakes up.
+
+16
+00:00:29,526 --> 00:00:32,280
+Binh washes his face and then brushes his teeth.
+
+17
+00:00:32,572 --> 00:00:34,840
+Choose the time Binh's mother gets to work.
+
+18
+00:00:35,051 --> 00:00:36,680
+She gets to work at seven thirty.
+
+19
+00:00:36,919 --> 00:00:38,200
+Do they both take the bus?
+
+20
+00:00:38,383 --> 00:00:41,320
+No, Binh walks, and his mother takes the bus.
+

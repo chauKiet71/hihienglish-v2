@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-08",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 8,
+  "title": "Mô tả một người",
+  "sentences": [
+    {
+      "id": "a1-08-08-01",
+      "vi": "Đây là bạn tôi, Lan.",
+      "en": "This is my friend Lan.",
+      "explanation": "“This is” dùng để giới thiệu người; “my friend” nêu quan hệ."
+    },
+    {
+      "id": "a1-08-08-02",
+      "vi": "Lan mười ba tuổi.",
+      "en": "Lan is thirteen years old.",
+      "explanation": "Tuổi dùng mẫu “be + số tuổi + years old”."
+    },
+    {
+      "id": "a1-08-08-03",
+      "vi": "Bạn ấy khá cao.",
+      "en": "She is quite tall.",
+      "explanation": "“Quite” đứng trước tính từ “tall” để chỉ mức độ khá."
+    },
+    {
+      "id": "a1-08-08-04",
+      "vi": "Bạn ấy có tóc dài.",
+      "en": "She has long hair.",
+      "explanation": "“She” đi với “has”; “long” đứng trước “hair”."
+    },
+    {
+      "id": "a1-08-08-05",
+      "vi": "Tóc bạn ấy màu đen.",
+      "en": "Her hair is black.",
+      "explanation": "“Hair” thường là danh từ không đếm được nên dùng “is”."
+    },
+    {
+      "id": "a1-08-08-06",
+      "vi": "Bạn ấy có mắt nâu.",
+      "en": "She has brown eyes.",
+      "explanation": "“Eyes” số nhiều; “brown” đứng trước danh từ."
+    },
+    {
+      "id": "a1-08-08-07",
+      "vi": "Lan có khuôn mặt tròn.",
+      "en": "Lan has a round face.",
+      "explanation": "“Round” là tính từ đứng trước danh từ “face”."
+    },
+    {
+      "id": "a1-08-08-08",
+      "vi": "Bạn ấy đeo kính.",
+      "en": "She wears glasses.",
+      "explanation": "“She” làm “wear” thêm “s”; “glasses” là kính đeo mắt."
+    },
+    {
+      "id": "a1-08-08-09",
+      "vi": "Hôm nay bạn ấy mặc áo trắng.",
+      "en": "She is wearing a white shirt today.",
+      "explanation": "“Is wearing” mô tả trang phục hôm nay; “white” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-08-08-10",
+      "vi": "Đây là anh trai bạn ấy, Nam.",
+      "en": "This is her older brother, Nam.",
+      "explanation": "“Older brother” là anh trai; dấu phẩy tách tên khỏi quan hệ."
+    },
+    {
+      "id": "a1-08-08-11",
+      "vi": "Nam cao hơn Lan.",
+      "en": "Nam is taller than Lan.",
+      "explanation": "“Taller than” là dạng so sánh hơn về chiều cao."
+    },
+    {
+      "id": "a1-08-08-12",
+      "vi": "Nam có tóc ngắn.",
+      "en": "Nam has short hair.",
+      "explanation": "Tên riêng số ít đi với “has”; “short” mô tả tóc."
+    },
+    {
+      "id": "a1-08-08-13",
+      "vi": "Mắt Nam màu nâu sẫm.",
+      "en": "Nam's eyes are dark brown.",
+      "explanation": "“Nam's” là sở hữu cách; “eyes” số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-08-08-14",
+      "vi": "Nam không đeo kính.",
+      "en": "Nam doesn't wear glasses.",
+      "explanation": "“Doesn't” phủ định hiện tại đơn với tên riêng số ít; sau đó dùng “wear”."
+    },
+    {
+      "id": "a1-08-08-15",
+      "vi": "Anh ấy có một nụ cười lớn.",
+      "en": "He has a big smile.",
+      "explanation": "“A big smile” là cụm danh từ số ít; “big” đứng trước “smile”."
+    },
+    {
+      "id": "a1-08-08-16",
+      "vi": "Hôm nay anh ấy mặc áo xanh.",
+      "en": "He is wearing a blue shirt today.",
+      "explanation": "“Is wearing” nói trang phục đang mặc; “blue” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-08-08-17",
+      "vi": "Hai anh em đều có tóc đen.",
+      "en": "Both siblings have black hair.",
+      "explanation": "“Both” chỉ hai người; chủ ngữ số nhiều dùng “have”."
+    },
+    {
+      "id": "a1-08-08-18",
+      "vi": "Lan thấp hơn Nam.",
+      "en": "Lan is shorter than Nam.",
+      "explanation": "“Shorter than” là so sánh hơn về chiều cao."
+    },
+    {
+      "id": "a1-08-08-19",
+      "vi": "Tôi dễ nhận ra Lan nhờ chiếc kính.",
+      "en": "I recognize Lan by her glasses.",
+      "explanation": "“By her glasses” nêu đặc điểm giúp nhận ra Lan."
+    },
+    {
+      "id": "a1-08-08-20",
+      "vi": "Tôi dễ nhận ra Nam nhờ chiếc áo xanh.",
+      "en": "I recognize Nam by his blue shirt.",
+      "explanation": "“His” chỉ áo của Nam; “blue” đứng trước “shirt”."
+    }
+  ]
+}

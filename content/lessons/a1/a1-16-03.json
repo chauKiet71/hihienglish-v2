@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-03",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 3,
+  "title": "Nói trời nóng hay lạnh",
+  "sentences": [
+    {
+      "id": "a1-16-03-01",
+      "vi": "Hôm nay trời nóng.",
+      "en": "It's hot today.",
+      "explanation": "“It” là chủ ngữ giả khi nói thời tiết; “hot” là nóng."
+    },
+    {
+      "id": "a1-16-03-02",
+      "vi": "Buổi trưa trời rất nóng.",
+      "en": "It's very hot at noon.",
+      "explanation": "“Very” tăng mức độ của “hot”; “at noon” là buổi trưa."
+    },
+    {
+      "id": "a1-16-03-03",
+      "vi": "Tôi uống nhiều nước khi trời nóng.",
+      "en": "I drink plenty of water when it's hot.",
+      "explanation": "“When” chỉ lúc trời nóng; “plenty of water” là nhiều nước."
+    },
+    {
+      "id": "a1-16-03-04",
+      "vi": "Đừng đứng lâu dưới nắng.",
+      "en": "Don't stand in the sun for too long.",
+      "explanation": "“Don't” mở đầu lời khuyên; “for too long” là quá lâu."
+    },
+    {
+      "id": "a1-16-03-05",
+      "vi": "Hôm nay không nóng lắm.",
+      "en": "It isn't very hot today.",
+      "explanation": "“Isn't very hot” phủ định mức độ nóng nhiều."
+    },
+    {
+      "id": "a1-16-03-06",
+      "vi": "Buổi sáng trời mát.",
+      "en": "It's cool in the morning.",
+      "explanation": "“Cool” là mát; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a1-16-03-07",
+      "vi": "Chiều nay trời ấm.",
+      "en": "It's warm this afternoon.",
+      "explanation": "“Warm” là ấm; “this afternoon” chỉ chiều nay."
+    },
+    {
+      "id": "a1-16-03-08",
+      "vi": "Hôm qua trời lạnh.",
+      "en": "It was cold yesterday.",
+      "explanation": "“Was” là quá khứ của “is”; “yesterday” là hôm qua."
+    },
+    {
+      "id": "a1-16-03-09",
+      "vi": "Đêm nay trời có thể lạnh.",
+      "en": "It may be cold tonight.",
+      "explanation": "Sau “may” dùng “be” nguyên mẫu; “tonight” là đêm nay."
+    },
+    {
+      "id": "a1-16-03-10",
+      "vi": "Tôi đóng cửa sổ khi trời lạnh.",
+      "en": "I close the window when it's cold.",
+      "explanation": "“When” chỉ lúc trời lạnh; “close” là đóng."
+    },
+    {
+      "id": "a1-16-03-11",
+      "vi": "Em tôi mặc áo len vì trời lạnh.",
+      "en": "My younger sibling wears a sweater because it's cold.",
+      "explanation": "“Because” nêu lý do mặc áo len."
+    },
+    {
+      "id": "a1-16-03-12",
+      "vi": "Bạn thấy lạnh không?",
+      "en": "Do you feel cold?",
+      "explanation": "“Feel cold” diễn tả cảm giác lạnh của người."
+    },
+    {
+      "id": "a1-16-03-13",
+      "vi": "Có, tay tôi lạnh.",
+      "en": "Yes, my hands are cold.",
+      "explanation": "“Hands” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-16-03-14",
+      "vi": "Bạn thấy nóng không?",
+      "en": "Do you feel hot?",
+      "explanation": "“Feel hot” hỏi cảm giác nóng của người."
+    },
+    {
+      "id": "a1-16-03-15",
+      "vi": "Không, tôi thấy dễ chịu.",
+      "en": "No, I feel comfortable.",
+      "explanation": "“Comfortable” nghĩa là dễ chịu; “feel” nói cảm giác."
+    },
+    {
+      "id": "a1-16-03-16",
+      "vi": "Ngoài trời nóng hơn trong nhà.",
+      "en": "It's hotter outside than inside.",
+      "explanation": "“Hotter than” là nóng hơn khi so hai nơi."
+    },
+    {
+      "id": "a1-16-03-17",
+      "vi": "Phòng này mát hơn nhà bếp.",
+      "en": "This room is cooler than the kitchen.",
+      "explanation": "“Cooler than” là mát hơn."
+    },
+    {
+      "id": "a1-16-03-18",
+      "vi": "Buổi tối thường mát hơn buổi chiều.",
+      "en": "Evenings are often cooler than afternoons.",
+      "explanation": "“Often” chỉ thường xảy ra; “cooler than” là mát hơn."
+    },
+    {
+      "id": "a1-16-03-19",
+      "vi": "Mùa đông có thể rất lạnh ở đây.",
+      "en": "Winter can be very cold here.",
+      "explanation": "“Can be” chỉ khả năng; “here” giới hạn nơi nói đến."
+    },
+    {
+      "id": "a1-16-03-20",
+      "vi": "Tôi thích thời tiết ấm, không quá nóng.",
+      "en": "I like warm weather that isn't too hot.",
+      "explanation": "“That isn't too hot” bổ nghĩa cho kiểu thời tiết ấm dễ chịu."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:02,200
+A ripe banana is usually yellow.
+
+2
+00:00:02,472 --> 00:00:03,960
+Leaves are usually green.
+
+3
+00:00:04,257 --> 00:00:06,360
+The daytime sky is usually blue.
+
+4
+00:00:06,708 --> 00:00:08,200
+Grass is usually green.
+
+5
+00:00:08,515 --> 00:00:10,040
+Coal is usually black.
+
+6
+00:00:10,199 --> 00:00:11,560
+Snow is usually white.
+
+7
+00:00:11,921 --> 00:00:13,880
+A ripe strawberry is usually red.
+
+8
+00:00:14,144 --> 00:00:15,880
+An orange is usually orange.
+
+9
+00:00:16,081 --> 00:00:17,560
+The soil here is brown.
+
+10
+00:00:17,823 --> 00:00:19,080
+This lime is green.
+
+11
+00:00:19,407 --> 00:00:20,600
+I have a green apple.
+
+12
+00:00:20,981 --> 00:00:22,280
+Our uniforms are white.
+
+13
+00:00:22,516 --> 00:00:23,720
+This bus is yellow.
+
+14
+00:00:23,977 --> 00:00:25,000
+My pen is blue.
+
+15
+00:00:25,326 --> 00:00:26,440
+This brick is red.
+
+16
+00:00:26,762 --> 00:00:28,040
+This stone is grey.
+
+17
+00:00:28,242 --> 00:00:29,640
+This flower is purple.
+
+18
+00:00:29,894 --> 00:00:31,080
+This cup is pink.
+
+19
+00:00:31,273 --> 00:00:33,880
+Which object is the same color as the sky?
+
+20
+00:00:34,115 --> 00:00:36,520
+The blue pen is the same color as the sky.
+

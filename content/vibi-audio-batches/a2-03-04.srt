@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,960
+What time shall we meet on Saturday?
+
+2
+00:00:02,144 --> 00:00:03,880
+Is nine in the morning too early?
+
+3
+00:00:04,247 --> 00:00:07,240
+Nine is fine, but I need breakfast first.
+
+4
+00:00:07,596 --> 00:00:09,320
+Then let's meet at nine thirty.
+
+5
+00:00:09,584 --> 00:00:11,400
+The bus leaves at nine forty-five.
+
+6
+00:00:11,618 --> 00:00:13,320
+We need to be at the stop before then.
+
+7
+00:00:13,621 --> 00:00:15,240
+I'll arrive ten minutes early.
+
+8
+00:00:15,498 --> 00:00:17,480
+How long will it take you to get to the stop?
+
+9
+00:00:17,687 --> 00:00:19,960
+It takes me about fifteen minutes to walk there.
+
+10
+00:00:20,325 --> 00:00:21,640
+Then you should leave home at nine.
+
+11
+00:00:21,827 --> 00:00:24,040
+The bus ride to the museum takes half an hour.
+
+12
+00:00:24,229 --> 00:00:26,040
+We'll get there at about ten fifteen.
+
+13
+00:00:26,280 --> 00:00:27,800
+The museum opens at ten.
+
+14
+00:00:28,036 --> 00:00:29,640
+We can look around until noon.
+
+15
+00:00:30,076 --> 00:00:31,720
+What time would you like to have lunch?
+
+16
+00:00:31,975 --> 00:00:33,640
+Around twelve thirty sounds good.
+
+17
+00:00:34,006 --> 00:00:36,440
+After lunch, I can stay for another hour.
+
+18
+00:00:36,765 --> 00:00:39,000
+I need to be home before three in the afternoon.
+
+19
+00:00:39,195 --> 00:00:40,680
+Then we'll leave the museum at two.
+
+20
+00:00:41,012 --> 00:00:42,680
+Good, we both have enough time.
+

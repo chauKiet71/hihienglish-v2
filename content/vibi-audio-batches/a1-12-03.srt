@@ -1,0 +1,84 @@
+1
+00:00:00,075 --> 00:00:01,000
+What grade are you in?
+
+2
+00:00:01,195 --> 00:00:02,280
+I'm in fifth grade.
+
+3
+00:00:02,463 --> 00:00:04,200
+Which fifth-grade class are you in?
+
+4
+00:00:04,504 --> 00:00:05,800
+I'm in class 5A.
+
+5
+00:00:06,007 --> 00:00:07,960
+My younger sister is in third grade.
+
+6
+00:00:08,242 --> 00:00:10,040
+My older brother is in seventh grade.
+
+7
+00:00:10,320 --> 00:00:11,480
+We're in the same class.
+
+8
+00:00:11,626 --> 00:00:13,320
+My friend is in class 5B.
+
+9
+00:00:13,530 --> 00:00:15,240
+My class has twenty students.
+
+10
+00:00:15,420 --> 00:00:17,160
+My classroom is on the second floor.
+
+11
+00:00:17,362 --> 00:00:18,920
+Our classroom is quite large.
+
+12
+00:00:19,179 --> 00:00:19,960
+Mr.
+
+13
+00:00:20,178 --> 00:00:21,160
+Minh teaches my class.
+
+14
+00:00:21,368 --> 00:00:22,760
+Are you in the same class as Lan?
+
+15
+00:00:22,976 --> 00:00:24,920
+Yes, Lan sits next to me.
+
+16
+00:00:25,113 --> 00:00:27,240
+No, Lan is in a different class.
+
+17
+00:00:27,374 --> 00:00:28,680
+Where is class 5A?
+
+18
+00:00:29,041 --> 00:00:31,400
+Class 5A is at the end of the hallway.
+
+19
+00:00:31,918 --> 00:00:33,480
+My class has art tomorrow.
+
+20
+00:00:33,806 --> 00:00:35,640
+I like learning with my classmates.
+
+21
+00:00:35,784 --> 00:00:37,640
+Next year, I'll be in sixth grade.
+

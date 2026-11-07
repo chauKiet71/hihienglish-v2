@@ -1,0 +1,80 @@
+1
+00:00:00,075 --> 00:00:01,560
+My school has a reading club.
+
+2
+00:00:01,822 --> 00:00:03,560
+I go to the club on Wednesdays.
+
+3
+00:00:03,820 --> 00:00:05,400
+We read short stories together.
+
+4
+00:00:05,724 --> 00:00:07,240
+Each person chooses a book.
+
+5
+00:00:07,446 --> 00:00:09,000
+I tell the group about my book.
+
+6
+00:00:09,294 --> 00:00:11,320
+I like the club because it has many books.
+
+7
+00:00:11,594 --> 00:00:13,160
+My friend is in the soccer club.
+
+8
+00:00:13,375 --> 00:00:14,680
+They practice on Fridays.
+
+9
+00:00:14,960 --> 00:00:16,440
+The team meets on the school field.
+
+10
+00:00:16,722 --> 00:00:18,440
+My older sister likes the art club.
+
+11
+00:00:18,645 --> 00:00:20,360
+She draws pictures with her friends.
+
+12
+00:00:20,538 --> 00:00:22,520
+My younger sister is in the music club.
+
+13
+00:00:22,711 --> 00:00:24,600
+She practices singing in the afternoon.
+
+14
+00:00:24,940 --> 00:00:25,880
+Which club do you like?
+
+15
+00:00:26,057 --> 00:00:27,480
+I like the badminton club.
+
+16
+00:00:27,671 --> 00:00:28,920
+We play in the sports hall.
+
+17
+00:00:29,162 --> 00:00:30,360
+The club starts at four.
+
+18
+00:00:30,637 --> 00:00:31,640
+A teacher guides us.
+
+19
+00:00:31,944 --> 00:00:33,320
+I make new friends at the club.
+
+20
+00:00:33,761 --> 00:00:35,320
+I look forward to next week's meeting.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-07",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 7,
+  "title": "Nói tuổi",
+  "sentences": [
+    {
+      "id": "a1-01-07-01",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "en": "How old are you?",
+      "explanation": "“How old” là cụm hỏi tuổi; “are” đứng trước “you” trong câu hỏi."
+    },
+    {
+      "id": "a1-01-07-02",
+      "vi": "Tôi mười tuổi.",
+      "en": "I'm ten years old.",
+      "explanation": "“I'm” là “I am”; mẫu “be + số tuổi + years old” diễn tả tuổi."
+    },
+    {
+      "id": "a1-01-07-03",
+      "vi": "Tôi mười một tuổi.",
+      "en": "I'm eleven years old.",
+      "explanation": "Số tuổi lớn hơn một dùng “years” ở dạng số nhiều."
+    },
+    {
+      "id": "a1-01-07-04",
+      "vi": "Em gái tôi bảy tuổi.",
+      "en": "My sister is seven years old.",
+      "explanation": "“My sister” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-07-05",
+      "vi": "Anh trai tôi mười lăm tuổi.",
+      "en": "My brother is fifteen years old.",
+      "explanation": "Dùng “is” với chủ ngữ số ít “my brother”; “fifteen” là số tuổi."
+    },
+    {
+      "id": "a1-01-07-06",
+      "vi": "Bạn của tôi bằng tuổi tôi.",
+      "en": "My friend is the same age as me.",
+      "explanation": "“The same age as” diễn tả hai người bằng tuổi nhau."
+    },
+    {
+      "id": "a1-01-07-07",
+      "vi": "Tôi lớn hơn bạn một tuổi.",
+      "en": "I'm one year older than you.",
+      "explanation": "“Older than” là dạng so sánh hơn; “one year” dùng số ít."
+    },
+    {
+      "id": "a1-01-07-08",
+      "vi": "Bạn nhỏ hơn tôi hai tuổi.",
+      "en": "You are two years younger than me.",
+      "explanation": "“Younger than” diễn tả ít tuổi hơn; “two years” dùng số nhiều."
+    },
+    {
+      "id": "a1-01-07-09",
+      "vi": "Hôm nay tôi tròn mười tám tuổi.",
+      "en": "I turn eighteen today.",
+      "explanation": "“Turn + số tuổi” nói đến việc bước sang tuổi mới; “today” cho biết thời điểm."
+    },
+    {
+      "id": "a1-01-07-10",
+      "vi": "Ngày mai cô ấy tròn hai mươi tuổi.",
+      "en": "She turns twenty tomorrow.",
+      "explanation": "Chủ ngữ “she” làm động từ “turn” thêm “s” ở hiện tại đơn."
+    },
+    {
+      "id": "a1-01-07-11",
+      "vi": "Bố tôi bốn mươi tuổi.",
+      "en": "My father is forty years old.",
+      "explanation": "Tuổi trong tiếng Anh đi với động từ “be”; “my father” dùng “is”."
+    },
+    {
+      "id": "a1-01-07-12",
+      "vi": "Mẹ tôi ba mươi chín tuổi.",
+      "en": "My mother is thirty-nine years old.",
+      "explanation": "Số ghép “thirty-nine” viết với dấu gạch nối."
+    },
+    {
+      "id": "a1-01-07-13",
+      "vi": "Ông tôi bảy mươi tuổi.",
+      "en": "My grandfather is seventy years old.",
+      "explanation": "“Grandfather” là ông; chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-01-07-14",
+      "vi": "Em bé được một tuổi.",
+      "en": "The baby is one year old.",
+      "explanation": "Với số “one”, dùng “year” số ít, không dùng “years”."
+    },
+    {
+      "id": "a1-01-07-15",
+      "vi": "Con bạn mấy tuổi?",
+      "en": "How old is your child?",
+      "explanation": "Trong câu hỏi với chủ ngữ số ít “your child”, dùng “is”."
+    },
+    {
+      "id": "a1-01-07-16",
+      "vi": "Tôi sắp mười sáu tuổi.",
+      "en": "I'm almost sixteen.",
+      "explanation": "“Almost” diễn tả gần đạt đến một độ tuổi, đứng trước số tuổi."
+    },
+    {
+      "id": "a1-01-07-17",
+      "vi": "Tôi chưa đủ mười tám tuổi.",
+      "en": "I'm not eighteen yet.",
+      "explanation": "“Not ... yet” diễn tả chưa đạt tới mốc tuổi ở hiện tại."
+    },
+    {
+      "id": "a1-01-07-18",
+      "vi": "Tuổi của bạn tôi là hai mươi hai.",
+      "en": "My friend is twenty-two years old.",
+      "explanation": "Cách tự nhiên để nói tuổi dùng “be ... years old”; số ghép “twenty-two” có dấu gạch nối."
+    },
+    {
+      "id": "a1-01-07-19",
+      "vi": "Chúng tôi đều mười ba tuổi.",
+      "en": "We are both thirteen years old.",
+      "explanation": "“Both” nói về hai người; “we” đi với “are”."
+    },
+    {
+      "id": "a1-01-07-20",
+      "vi": "Tôi đã mười hai tuổi rồi.",
+      "en": "I'm twelve now.",
+      "explanation": "“Now” nhấn mạnh tuổi ở thời điểm hiện tại; “I'm” là “I am”."
+    }
+  ]
+}

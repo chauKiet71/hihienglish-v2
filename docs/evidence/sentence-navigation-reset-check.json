@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": "1440x1000",
+    "nextAndPrevious": "passed",
+    "draftResetPersisted": "passed",
+    "reloadWithoutNavigationRestoresDraft": "passed",
+    "lastSentenceSummary": "passed",
+    "savedReview": "passed",
+    "completed": [
+      "a1-daily-1"
+    ],
+    "savedCount": 2,
+    "pageErrors": []
+  },
+  {
+    "viewport": "390x844",
+    "nextAndPrevious": "passed",
+    "draftResetPersisted": "passed",
+    "reloadWithoutNavigationRestoresDraft": "passed",
+    "lastSentenceSummary": "passed",
+    "savedReview": "passed",
+    "completed": [
+      "a1-daily-1"
+    ],
+    "savedCount": 2,
+    "pageErrors": []
+  }
+]

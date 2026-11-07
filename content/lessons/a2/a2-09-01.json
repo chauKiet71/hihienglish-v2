@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-01",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 1,
+  "title": "Đọc thực đơn",
+  "sentences": [
+    {
+      "id": "a2-09-01-01",
+      "vi": "Tôi xem thực đơn trước khi gọi món.",
+      "en": "I read the menu before ordering.",
+      "explanation": "“Before ordering” là trước khi gọi món; “menu” là thực đơn."
+    },
+    {
+      "id": "a2-09-01-02",
+      "vi": "Trang đầu có các món khai vị.",
+      "en": "The first page lists the starters.",
+      "explanation": "“Lists” nghĩa là liệt kê; “starters” là món khai vị."
+    },
+    {
+      "id": "a2-09-01-03",
+      "vi": "Món súp rau nằm ở đầu danh sách.",
+      "en": "Vegetable soup is at the top of the list.",
+      "explanation": "“At the top of” là ở đầu danh sách."
+    },
+    {
+      "id": "a2-09-01-04",
+      "vi": "Súp giá bốn mươi nghìn đồng một bát.",
+      "en": "The soup costs forty thousand dong per bowl.",
+      "explanation": "“Costs” nêu giá; “per bowl” là mỗi bát."
+    },
+    {
+      "id": "a2-09-01-05",
+      "vi": "Phần món chính có cơm, mì và cá.",
+      "en": "The main course section has rice, noodles, and fish.",
+      "explanation": "“Main course section” là phần món chính."
+    },
+    {
+      "id": "a2-09-01-06",
+      "vi": "Món cơm gà được phục vụ với rau.",
+      "en": "The chicken rice comes with vegetables.",
+      "explanation": "“Comes with” trong thực đơn nghĩa là có kèm."
+    },
+    {
+      "id": "a2-09-01-07",
+      "vi": "Tôi muốn biết món đó có cay không.",
+      "en": "I want to know if that dish is spicy.",
+      "explanation": "“If” dẫn câu hỏi có hoặc không; “spicy” là cay."
+    },
+    {
+      "id": "a2-09-01-08",
+      "vi": "Thực đơn ghi món này không cay.",
+      "en": "The menu says this dish is not spicy.",
+      "explanation": "“Says” dùng cho thông tin ghi trên thực đơn."
+    },
+    {
+      "id": "a2-09-01-09",
+      "vi": "Có một biểu tượng chiếc lá bên cạnh món chay.",
+      "en": "A leaf symbol appears next to vegetarian dishes.",
+      "explanation": "“Next to” là bên cạnh; “vegetarian dishes” là món chay."
+    },
+    {
+      "id": "a2-09-01-10",
+      "vi": "Món đậu phụ có biểu tượng đó.",
+      "en": "The tofu dish has that symbol.",
+      "explanation": "“That symbol” thay cho biểu tượng lá vừa nói."
+    },
+    {
+      "id": "a2-09-01-11",
+      "vi": "Tôi tìm phần đồ uống ở cuối thực đơn.",
+      "en": "I find the drinks section at the end of the menu.",
+      "explanation": "“At the end of” là ở cuối; “drinks section” là phần đồ uống."
+    },
+    {
+      "id": "a2-09-01-12",
+      "vi": "Nước cam giá ba mươi nghìn đồng.",
+      "en": "Orange juice costs thirty thousand dong.",
+      "explanation": "“Costs” nêu giá; đồ uống làm chủ ngữ số ít."
+    },
+    {
+      "id": "a2-09-01-13",
+      "vi": "Trà nóng rẻ hơn nước cam.",
+      "en": "Hot tea is cheaper than orange juice.",
+      "explanation": "“Cheaper than” so sánh giá hai đồ uống."
+    },
+    {
+      "id": "a2-09-01-14",
+      "vi": "Tôi cũng xem phần tráng miệng.",
+      "en": "I also look at the desserts section.",
+      "explanation": "“Also” là cũng; “desserts” là món tráng miệng."
+    },
+    {
+      "id": "a2-09-01-15",
+      "vi": "Có chè trái cây và bánh sô-cô-la.",
+      "en": "The menu has fruit chè and chocolate cake.",
+      "explanation": "“Has” dùng để nói thực đơn có hai món; “chè” là món tráng miệng Việt Nam."
+    },
+    {
+      "id": "a2-09-01-16",
+      "vi": "Giá được ghi bên phải tên món.",
+      "en": "Prices are shown to the right of each dish name.",
+      "explanation": "“To the right of” chỉ vị trí của giá trên thực đơn."
+    },
+    {
+      "id": "a2-09-01-17",
+      "vi": "Tôi nên kiểm tra giá trước khi chọn.",
+      "en": "I should check the price before choosing.",
+      "explanation": "“Should” là nên; “before choosing” chỉ thứ tự."
+    },
+    {
+      "id": "a2-09-01-18",
+      "vi": "Thực đơn có ghi nguyên liệu của từng món.",
+      "en": "The menu lists the ingredients for each dish.",
+      "explanation": "“Ingredients” là nguyên liệu; “lists” là liệt kê."
+    },
+    {
+      "id": "a2-09-01-19",
+      "vi": "Tôi có thể hỏi nhân viên nếu không hiểu một từ.",
+      "en": "I can ask the server if I don't understand a word.",
+      "explanation": "“If” nêu trường hợp; “server” là nhân viên phục vụ."
+    },
+    {
+      "id": "a2-09-01-20",
+      "vi": "Sau khi đọc xong, tôi chọn súp và cơm gà.",
+      "en": "After reading, I choose the soup and chicken rice.",
+      "explanation": "“After reading” chỉ thứ tự; “choose” là chọn."
+    }
+  ]
+}

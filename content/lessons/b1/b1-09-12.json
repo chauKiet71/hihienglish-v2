@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-12",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: So sánh nhu cầu và mong muốn và Theo dõi chi tiêu",
+  "sentences": [
+    {"id":"b1-09-12-01","vi":"Tôi đọc một bài viết về nhu cầu và một bảng ghi chi tiêu của Mai.","en":"I read an article about needs and a spending record kept by Mai.","explanation":"‘An article about’ giới thiệu chủ đề bài viết; ‘kept by Mai’ xác định người ghi bảng."},
+    {"id":"b1-09-12-02","vi":"Bài viết nói một nhu cầu phụ thuộc vào hoàn cảnh của từng người.","en":"The article says that a need depends on a person's circumstances.","explanation":"‘Says that’ dẫn ý từ bài viết; ‘depends on’ nghĩa là phụ thuộc vào."},
+    {"id":"b1-09-12-03","vi":"Một món đồ có thể cần cho công việc nhưng không cần cho sở thích.","en":"An item may be necessary for work but optional for a hobby.","explanation":"‘May be’ nêu khả năng; ‘but’ đối chiếu hai mục đích sử dụng."},
+    {"id":"b1-09-12-04","vi":"Bài viết khuyên người đọc hỏi vì sao mình muốn mua trước khi gắn nhãn cho khoản chi.","en":"The article asks readers to consider why they want to buy something before labeling the expense.","explanation":"‘Asks readers to consider’ nêu lời khuyên; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-12-05","vi":"Bảng của Mai ghi ngày mua, số tiền và một ghi chú ngắn.","en":"Mai's record lists the purchase date, amount and a short note.","explanation":"‘Lists’ dẫn các cột thông tin; ‘purchase date’ là ngày mua hàng."},
+    {"id":"b1-09-12-06","vi":"Thứ Hai, Mai ghi tiền vé xe buýt đi làm.","en":"On Monday, Mai records the bus fare for her trip to work.","explanation":"‘On Monday’ chỉ ngày ghi; ‘bus fare’ là tiền vé xe buýt."},
+    {"id":"b1-09-12-07","vi":"Ghi chú của cô ấy nói rằng chỗ làm quá xa để đi bộ và xe buýt phù hợp giờ làm.","en":"Her note says work is too far to walk to, and the bus fits her schedule.","explanation":"‘Too far to walk to’ giải thích vì sao cần phương tiện; ‘fits her schedule’ là hợp giờ làm."},
+    {"id":"b1-09-12-08","vi":"Vì vậy, tôi xếp tiền vé đó vào khoản cần thiết trong trường hợp của Mai.","en":"Therefore, I classify that fare as necessary in Mai's situation.","explanation":"‘Therefore’ dẫn kết luận từ ghi chú; ‘in Mai's situation’ giới hạn theo hoàn cảnh."},
+    {"id":"b1-09-12-09","vi":"Thứ Ba, Mai ghi một cuốn sách dùng cho lớp học buổi tối.","en":"On Tuesday, Mai lists a book for her evening class.","explanation":"‘Lists a book’ là ghi khoản mua sách; ‘for her evening class’ nêu mục đích học."},
+    {"id":"b1-09-12-10","vi":"Bài viết giúp tôi hiểu vì sao cuốn sách đó có thể là nhu cầu học tập.","en":"The article helps me understand why that book may be a study need.","explanation":"‘Helps me understand why’ nối lý thuyết với ví dụ; ‘may be’ giữ mức độ chưa tuyệt đối."},
+    {"id":"b1-09-12-11","vi":"Thứ Tư, bảng ghi thêm một cuốn tiểu thuyết Mai mua để đọc cuối tuần.","en":"On Wednesday, the record includes a novel Mai bought to read at the weekend.","explanation":"‘Includes a novel’ nêu khoản chi mới; ‘to read’ chỉ mục đích mua."},
+    {"id":"b1-09-12-12","vi":"Hai cuốn đều là sách, nhưng lý do mua của Mai khác nhau.","en":"Both items are books, but Mai bought them for different reasons.","explanation":"‘Both ... but ...’ đối chiếu hai khoản cùng loại; ‘different reasons’ là mục đích khác."},
+    {"id":"b1-09-12-13","vi":"Thứ Năm, Mai ghi một ly cà phê mua khi gặp bạn.","en":"On Thursday, Mai records a coffee she bought while meeting a friend.","explanation":"‘While meeting’ chỉ hoàn cảnh mua; ‘records’ là ghi vào bảng."},
+    {"id":"b1-09-12-14","vi":"Tôi không thể kết luận cuộc gặp đó lãng phí chỉ từ tên món đồ.","en":"I cannot conclude that the meeting was wasteful from the name of the purchase alone.","explanation":"‘Cannot conclude’ giới hạn nhận định; ‘alone’ nhấn mạnh một thông tin chưa đủ."},
+    {"id":"b1-09-12-15","vi":"Bảng cho biết Mai đã chi bao nhiêu, còn bài viết gợi cách suy nghĩ về lý do chi.","en":"The record shows how much Mai spent, while the article suggests how to think about her reasons for spending.","explanation":"‘While’ đối chiếu vai trò hai tài liệu; ‘how much’ hỏi số tiền thực chi."},
+    {"id":"b1-09-12-16","vi":"Nếu bảng không có ghi chú, tôi sẽ khó phân biệt sách học với sách giải trí.","en":"Without the notes, it would be hard to tell the study book from the leisure book.","explanation":"‘Without the notes’ nêu điều kiện thiếu thông tin; ‘tell ... from ...’ là phân biệt."},
+    {"id":"b1-09-12-17","vi":"Tôi đánh dấu những dòng có đủ thông tin trước khi phân loại.","en":"I mark the entries that give enough context before classifying them.","explanation":"‘Entries’ là các dòng ghi; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-12-18","vi":"Với dòng chưa rõ, tôi viết một dấu hỏi thay vì tự đoán mục đích mua.","en":"For an unclear entry, I write a question mark instead of guessing the purpose of the purchase.","explanation":"‘Question mark’ là dấu hỏi; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-12-19","vi":"Khi đối chiếu, tôi thấy số liệu và hoàn cảnh cần được đọc cùng nhau.","en":"By comparing the two sources, I see that the figures and the context need to be read together.","explanation":"‘By comparing’ nêu cách rút kết luận; ‘need to be read together’ là cần xem đồng thời."},
+    {"id":"b1-09-12-20","vi":"Hai tài liệu giúp tôi hiểu một khoản chi và lý do đằng sau nó rõ hơn.","en":"Together, the two documents help me understand an expense and the reason behind it more clearly.","explanation":"‘Together’ nhấn mạnh tác dụng kết hợp; ‘the reason behind it’ là nguyên nhân của khoản chi."}
+  ]
+}

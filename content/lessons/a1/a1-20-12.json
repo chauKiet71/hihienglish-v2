@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-12",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Hỏi bạn thích gì và Nói thích một hoạt động",
+  "sentences": [
+    {
+      "id": "a1-20-12-01",
+      "vi": "Hãy đọc tấm thẻ của Mai.",
+      "en": "Read Mai's card.",
+      "explanation": "“Mai's” chỉ sở hữu; “read” là đọc."
+    },
+    {
+      "id": "a1-20-12-02",
+      "vi": "Thẻ ghi: “Tôi thích vẽ tranh.”",
+      "en": "The card says, “I like drawing.”",
+      "explanation": "“Says” dẫn nội dung thẻ; “like drawing” nói sở thích."
+    },
+    {
+      "id": "a1-20-12-03",
+      "vi": "Mai thích hoạt động nào?",
+      "en": "Which activity does Mai like?",
+      "explanation": "“Which activity” hỏi chọn hoạt động; sau “does” dùng “like”."
+    },
+    {
+      "id": "a1-20-12-04",
+      "vi": "Mai thích vẽ.",
+      "en": "Mai likes drawing.",
+      "explanation": "“Likes” đi với Mai số ít; “drawing” là vẽ."
+    },
+    {
+      "id": "a1-20-12-05",
+      "vi": "Hãy chọn hình có bút màu.",
+      "en": "Choose the picture with colored pencils.",
+      "explanation": "“With” chỉ hình có bút màu; “colored pencils” là bút chì màu."
+    },
+    {
+      "id": "a1-20-12-06",
+      "vi": "Mai dùng bút màu để vẽ.",
+      "en": "Mai uses colored pencils to draw.",
+      "explanation": "“To draw” nêu mục đích dùng bút màu."
+    },
+    {
+      "id": "a1-20-12-07",
+      "vi": "Hãy đọc đoạn văn về Bình.",
+      "en": "Read the passage about Binh.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu người được nói đến."
+    },
+    {
+      "id": "a1-20-12-08",
+      "vi": "Bình thích chơi bóng rổ sau giờ học.",
+      "en": "Binh likes playing basketball after school.",
+      "explanation": "“Likes playing” nói sở thích; “after school” chỉ thời gian."
+    },
+    {
+      "id": "a1-20-12-09",
+      "vi": "Bình chơi môn gì?",
+      "en": "What sport does Binh play?",
+      "explanation": "Sau “does” động từ chính giữ “play”."
+    },
+    {
+      "id": "a1-20-12-10",
+      "vi": "Bình chơi bóng rổ.",
+      "en": "Binh plays basketball.",
+      "explanation": "“Plays” đi với Bình số ít; “basketball” là bóng rổ."
+    },
+    {
+      "id": "a1-20-12-11",
+      "vi": "Bình có thích đọc sách không?",
+      "en": "Does Binh like reading?",
+      "explanation": "“Does” hỏi sở thích của chủ ngữ số ít."
+    },
+    {
+      "id": "a1-20-12-12",
+      "vi": "Đoạn văn không nói điều đó.",
+      "en": "The passage doesn't say.",
+      "explanation": "“Doesn't say” nghĩa là đoạn văn không cung cấp thông tin ấy."
+    },
+    {
+      "id": "a1-20-12-13",
+      "vi": "Hãy đọc thẻ của Lan.",
+      "en": "Read Lan's card.",
+      "explanation": "“Lan's” chỉ thẻ của Lan."
+    },
+    {
+      "id": "a1-20-12-14",
+      "vi": "Lan thích nghe nhạc mỗi tối.",
+      "en": "Lan likes listening to music every evening.",
+      "explanation": "“Listen to music” cần giới từ “to”; “every evening” chỉ tần suất."
+    },
+    {
+      "id": "a1-20-12-15",
+      "vi": "Lan nghe nhạc khi nào?",
+      "en": "When does Lan listen to music?",
+      "explanation": "“When” hỏi thời gian; sau “does” dùng “listen”."
+    },
+    {
+      "id": "a1-20-12-16",
+      "vi": "Lan nghe nhạc mỗi tối.",
+      "en": "Lan listens to music every evening.",
+      "explanation": "“Listens” đi với Lan số ít; “every evening” là mỗi tối."
+    },
+    {
+      "id": "a1-20-12-17",
+      "vi": "Hãy chọn hoạt động Lan thích.",
+      "en": "Choose the activity Lan likes.",
+      "explanation": "“Lan likes” bổ nghĩa cho hoạt động cần chọn."
+    },
+    {
+      "id": "a1-20-12-18",
+      "vi": "Hình có tai nghe là phù hợp.",
+      "en": "The picture with headphones matches.",
+      "explanation": "“With headphones” chỉ hình có tai nghe; “matches” là phù hợp."
+    },
+    {
+      "id": "a1-20-12-19",
+      "vi": "Ba bạn thích các hoạt động khác nhau.",
+      "en": "The three friends like different activities.",
+      "explanation": "“Different activities” là các hoạt động khác nhau."
+    },
+    {
+      "id": "a1-20-12-20",
+      "vi": "Hãy viết một hoạt động bạn cũng thích.",
+      "en": "Write one activity you like too.",
+      "explanation": "“Too” nghĩa là cũng; “you like” bổ nghĩa cho hoạt động."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,053 --> 00:00:01,800
+Check the route board before getting on.
+
+2
+00:00:02,050 --> 00:00:04,120
+Bus number twelve goes to the city center.
+
+3
+00:00:04,332 --> 00:00:06,360
+This route has six stops along the way.
+
+4
+00:00:06,673 --> 00:00:08,840
+The first stop is Central Post Office.
+
+5
+00:00:09,068 --> 00:00:11,000
+The second stop is near a hospital.
+
+6
+00:00:11,244 --> 00:00:12,920
+We want to get off at the fourth stop.
+
+7
+00:00:13,140 --> 00:00:14,920
+That stop is called Flower Park.
+
+8
+00:00:15,159 --> 00:00:17,560
+On the map, the stop is marked with a blue dot.
+
+9
+00:00:17,857 --> 00:00:19,480
+Count the stops from where we get on.
+
+10
+00:00:19,684 --> 00:00:22,520
+Central Post Office is followed by the Hospital stop.
+
+11
+00:00:22,710 --> 00:00:24,440
+The third stop is New Market.
+
+12
+00:00:24,650 --> 00:00:26,840
+Flower Park comes right after New Market.
+
+13
+00:00:27,018 --> 00:00:28,680
+I'll watch the display on the bus.
+
+14
+00:00:28,867 --> 00:00:30,600
+It shows the name of the next stop.
+
+15
+00:00:30,843 --> 00:00:33,400
+The speaker also announces the name of each stop.
+
+16
+00:00:33,697 --> 00:00:36,360
+If I can't hear it clearly, I'll look out the window.
+
+17
+00:00:36,613 --> 00:00:38,920
+When we see the park, we get ready to get off.
+
+18
+00:00:39,200 --> 00:00:41,160
+I'll press the stop button before our stop.
+
+19
+00:00:41,407 --> 00:00:43,080
+We don't need to ride to the last stop.
+
+20
+00:00:43,288 --> 00:00:45,000
+I saved the stop name on my phone.
+

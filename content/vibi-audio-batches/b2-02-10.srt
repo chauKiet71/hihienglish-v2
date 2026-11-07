@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:04,920
+I would like to present an initiative that makes support information easier for students to find.
+
+2
+00:00:05,292 --> 00:00:09,720
+At present, information is spread across several university pages.
+
+3
+00:00:09,966 --> 00:00:13,480
+A student in a hurry may not know which page to read first.
+
+4
+00:00:13,665 --> 00:00:17,720
+We propose creating a single page with a brief description of each service.
+
+5
+00:00:17,973 --> 00:00:22,680
+It would show contact details, opening hours and whether an appointment is required.
+
+6
+00:00:22,872 --> 00:00:27,080
+Privacy information should also be written in clear, accessible language.
+
+7
+00:00:27,428 --> 00:00:32,360
+The page would not require visitors to share personal details before viewing the options.
+
+8
+00:00:32,591 --> 00:00:35,800
+A separate section would point readers to urgent local help.
+
+9
+00:00:36,117 --> 00:00:39,960
+A student group would review the wording for jargon and judgemental language.
+
+10
+00:00:40,335 --> 00:00:43,880
+The staff responsible would confirm that the contact numbers still work.
+
+11
+00:00:43,977 --> 00:00:48,280
+We do not want to create another page and then let its information become outdated.
+
+12
+00:00:48,502 --> 00:00:52,920
+Therefore, someone would be assigned to check the content at the start of each term.
+
+13
+00:00:53,063 --> 00:00:57,240
+We also suggest placing an easy-to-find link on the university homepage.
+
+14
+00:00:57,676 --> 00:01:01,800
+If the page is buried several menus deep, students may still miss it.
+
+15
+00:01:02,012 --> 00:01:07,080
+To test it, we would ask a small group of students to find information using the new page.
+
+16
+00:01:07,614 --> 00:01:10,920
+We would observe whether they could find the right contact without hints.
+
+17
+00:01:11,429 --> 00:01:15,560
+Their feedback would help us revise confusing sections before a wider launch.
+
+18
+00:01:15,762 --> 00:01:19,480
+The initiative would not replace the support services that already exist.
+
+19
+00:01:19,675 --> 00:01:23,560
+Its purpose is to show people what options exist and where they can start.
+
+20
+00:01:23,849 --> 00:01:29,720
+I hope the university will assess the initiative by how easily people find it and how accurate the information is.
+

@@ -1,0 +1,84 @@
+1
+00:00:00,108 --> 00:00:03,880
+Last week, my team met to plan an open day at the library.
+
+2
+00:00:04,201 --> 00:00:08,360
+I was asked to record the decisions and send a summary email after the meeting.
+
+3
+00:00:08,812 --> 00:00:12,440
+During the meeting, I wrote the owner's name next to each task.
+
+4
+00:00:12,884 --> 00:00:16,200
+Lan agreed to book the large reading room by Tuesday afternoon.
+
+5
+00:00:16,596 --> 00:00:20,120
+Minh agreed to make a poster and send a draft by Wednesday morning.
+
+6
+00:00:20,310 --> 00:00:24,680
+I was responsible for the registration list, which was due by Thursday afternoon.
+
+7
+00:00:24,885 --> 00:00:27,640
+The team agreed that the open day would begin at 9 a.m.
+
+8
+00:00:27,720 --> 00:00:28,520
+on Saturday.
+
+9
+00:00:28,840 --> 00:00:31,320
+We had not decided whether to provide drinks.
+
+10
+00:00:31,762 --> 00:00:35,240
+I marked the drinks question as pending, not as a final decision.
+
+11
+00:00:35,522 --> 00:00:41,160
+After the meeting, I divided my notes into decisions, assigned tasks, and open questions.
+
+12
+00:00:41,288 --> 00:00:45,240
+I checked the deadlines again because I did not want to send incorrect times.
+
+13
+00:00:45,562 --> 00:00:49,880
+One part of my notes was unclear, so I asked Lan before writing the email.
+
+14
+00:00:50,138 --> 00:00:55,000
+Lan confirmed that the room-booking deadline was Tuesday afternoon, not Tuesday morning.
+
+15
+00:00:55,209 --> 00:00:59,000
+I chose the subject line 'Action items from the library open day meeting'.
+
+16
+00:00:59,203 --> 00:01:02,520
+At the start of the email, I repeated the open day's start time.
+
+17
+00:01:02,799 --> 00:01:05,240
+I listed each task with its owner and deadline.
+
+18
+00:01:05,519 --> 00:01:08,360
+I made it clear that the decision about drinks was still pending.
+
+19
+00:01:08,564 --> 00:01:12,360
+Before sending it, I checked the recipients and reread the whole email.
+
+20
+00:01:12,620 --> 00:01:15,640
+Minh replied that the summary helped him remember the poster deadline.
+
+21
+00:01:15,848 --> 00:01:20,680
+This experience taught me that a post-meeting email should separate decisions from open questions.
+

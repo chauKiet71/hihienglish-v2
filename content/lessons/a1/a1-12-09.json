@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-09",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 9,
+  "title": "Nói việc làm trong giờ học",
+  "sentences": [
+    {
+      "id": "a1-12-09-01",
+      "vi": "Tôi ngồi vào chỗ của mình.",
+      "en": "I sit down at my desk.",
+      "explanation": "“Sit down” là ngồi xuống; “at my desk” chỉ chỗ học."
+    },
+    {
+      "id": "a1-12-09-02",
+      "vi": "Tôi mở sách giáo khoa.",
+      "en": "I open my textbook.",
+      "explanation": "“Open” là mở; “my textbook” là sách giáo khoa của tôi."
+    },
+    {
+      "id": "a1-12-09-03",
+      "vi": "Cả lớp nghe giáo viên nói.",
+      "en": "The class listens to the teacher.",
+      "explanation": "“Listen to” là lắng nghe; “the class” số ít đi với “listens”."
+    },
+    {
+      "id": "a1-12-09-04",
+      "vi": "Giáo viên viết một câu lên bảng.",
+      "en": "The teacher writes a sentence on the board.",
+      "explanation": "“Writes” đi với chủ ngữ số ít; “on the board” chỉ nơi viết."
+    },
+    {
+      "id": "a1-12-09-05",
+      "vi": "Tôi chép câu đó vào vở.",
+      "en": "I copy the sentence into my notebook.",
+      "explanation": "“Into my notebook” chỉ nơi chép câu vào."
+    },
+    {
+      "id": "a1-12-09-06",
+      "vi": "Chúng tôi đọc to từ mới.",
+      "en": "We read the new words aloud.",
+      "explanation": "“Aloud” nghĩa là thành tiếng; “new words” là từ mới."
+    },
+    {
+      "id": "a1-12-09-07",
+      "vi": "Tôi giơ tay khi muốn hỏi.",
+      "en": "I raise my hand when I want to ask a question.",
+      "explanation": "“When” chỉ lúc muốn hỏi; “raise my hand” là giơ tay."
+    },
+    {
+      "id": "a1-12-09-08",
+      "vi": "Giáo viên gọi tên tôi.",
+      "en": "The teacher calls my name.",
+      "explanation": "“Calls” đi với chủ ngữ số ít; “my name” là tên tôi."
+    },
+    {
+      "id": "a1-12-09-09",
+      "vi": "Tôi đứng lên để trả lời.",
+      "en": "I stand up to answer.",
+      "explanation": "“To answer” nêu mục đích đứng lên."
+    },
+    {
+      "id": "a1-12-09-10",
+      "vi": "Bạn bên cạnh giúp tôi đọc từ khó.",
+      "en": "The student next to me helps me read a difficult word.",
+      "explanation": "“Next to me” chỉ người ngồi cạnh; “helps me read” là giúp tôi đọc."
+    },
+    {
+      "id": "a1-12-09-11",
+      "vi": "Chúng tôi làm bài tập theo cặp.",
+      "en": "We do the exercise in pairs.",
+      "explanation": "“In pairs” nghĩa là theo từng cặp."
+    },
+    {
+      "id": "a1-12-09-12",
+      "vi": "Tôi nói tiếng Anh với bạn cùng cặp.",
+      "en": "I speak English with my partner.",
+      "explanation": "“With my partner” chỉ người cùng thực hành."
+    },
+    {
+      "id": "a1-12-09-13",
+      "vi": "Trong giờ Toán, tôi giải các bài toán.",
+      "en": "In math class, I solve problems.",
+      "explanation": "“In math class” chỉ môn học; “solve problems” là giải bài."
+    },
+    {
+      "id": "a1-12-09-14",
+      "vi": "Tôi dùng bút chì để vẽ hình.",
+      "en": "I use a pencil to draw shapes.",
+      "explanation": "“To draw” nêu mục đích dùng bút chì."
+    },
+    {
+      "id": "a1-12-09-15",
+      "vi": "Chúng tôi xem bản đồ trong giờ Địa lý.",
+      "en": "We look at a map in geography class.",
+      "explanation": "“Look at” là xem; “in ... class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-09-16",
+      "vi": "Tôi đặt câu hỏi khi chưa hiểu.",
+      "en": "I ask a question when I don't understand.",
+      "explanation": "“When” chỉ tình huống; “don't understand” là chưa hiểu."
+    },
+    {
+      "id": "a1-12-09-17",
+      "vi": "Giáo viên giải thích lại cho tôi.",
+      "en": "The teacher explains it to me again.",
+      "explanation": "“Explains ... to me” là giải thích cho tôi; “again” là lần nữa."
+    },
+    {
+      "id": "a1-12-09-18",
+      "vi": "Tôi sửa câu trả lời của mình.",
+      "en": "I correct my answer.",
+      "explanation": "“Correct” là sửa cho đúng; “my answer” là câu trả lời của tôi."
+    },
+    {
+      "id": "a1-12-09-19",
+      "vi": "Cuối giờ, tôi cất sách vào cặp.",
+      "en": "At the end of class, I put my book in my bag.",
+      "explanation": "“At the end of class” chỉ cuối giờ; “put ... in” là cất vào."
+    },
+    {
+      "id": "a1-12-09-20",
+      "vi": "Tôi chào giáo viên trước khi ra về.",
+      "en": "I say goodbye to the teacher before I leave.",
+      "explanation": "“Before” chỉ hành động chào diễn ra trước lúc đi."
+    }
+  ]
+}

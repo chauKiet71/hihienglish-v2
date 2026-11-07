@@ -1,0 +1,84 @@
+1
+00:00:00,077 --> 00:00:01,160
+Please open your book.
+
+2
+00:00:01,381 --> 00:00:02,360
+Turn to page ten.
+
+3
+00:00:02,523 --> 00:00:03,400
+Close your book.
+
+4
+00:00:03,638 --> 00:00:04,840
+Please take out your pencil.
+
+5
+00:00:05,041 --> 00:00:06,280
+Put your pen in your bag.
+
+6
+00:00:06,455 --> 00:00:07,240
+Write your name.
+
+7
+00:00:07,472 --> 00:00:08,680
+Read the first sentence.
+
+8
+00:00:08,888 --> 00:00:10,200
+Please listen carefully.
+
+9
+00:00:10,366 --> 00:00:11,240
+Repeat this word.
+
+10
+00:00:11,390 --> 00:00:12,200
+Raise your hand.
+
+11
+00:00:12,523 --> 00:00:13,240
+Look at the board.
+
+12
+00:00:13,506 --> 00:00:14,280
+Point to the picture.
+
+13
+00:00:14,493 --> 00:00:15,320
+Count the pens.
+
+14
+00:00:15,521 --> 00:00:16,360
+Work in pairs.
+
+15
+00:00:16,639 --> 00:00:17,800
+Ask the person next to you.
+
+16
+00:00:18,137 --> 00:00:19,000
+Answer the question.
+
+17
+00:00:19,149 --> 00:00:20,040
+Check your answer.
+
+18
+00:00:20,200 --> 00:00:21,640
+Write the sentence in your notebook.
+
+19
+00:00:21,889 --> 00:00:22,760
+Put your pen down.
+
+20
+00:00:23,019 --> 00:00:23,560
+Thank you.
+
+21
+00:00:23,817 --> 00:00:24,920
+Now take a short break.
+

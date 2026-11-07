@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-08",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 8,
+  "title": "Mô tả vị trí trên bản đồ",
+  "sentences": [
+    {
+      "id": "a1-19-08-01",
+      "vi": "Hãy xem bản đồ này.",
+      "en": "Look at this map.",
+      "explanation": "“Look at” là xem; “this” chỉ bản đồ ở gần."
+    },
+    {
+      "id": "a1-19-08-02",
+      "vi": "Trường học nằm ở giữa bản đồ.",
+      "en": "The school is in the middle of the map.",
+      "explanation": "“In the middle of” chỉ vị trí ở giữa."
+    },
+    {
+      "id": "a1-19-08-03",
+      "vi": "Thư viện ở bên trái trường.",
+      "en": "The library is to the left of the school.",
+      "explanation": "“To the left of” chỉ bên trái."
+    },
+    {
+      "id": "a1-19-08-04",
+      "vi": "Công viên ở bên phải trường.",
+      "en": "The park is to the right of the school.",
+      "explanation": "“To the right of” chỉ bên phải."
+    },
+    {
+      "id": "a1-19-08-05",
+      "vi": "Bưu điện ở phía trên công viên.",
+      "en": "The post office is above the park on the map.",
+      "explanation": "“Above” chỉ vị trí phía trên trên bản đồ."
+    },
+    {
+      "id": "a1-19-08-06",
+      "vi": "Nhà tôi ở phía dưới thư viện.",
+      "en": "My house is below the library on the map.",
+      "explanation": "“Below” chỉ vị trí phía dưới trên bản đồ."
+    },
+    {
+      "id": "a1-19-08-07",
+      "vi": "Siêu thị ở giữa nhà và trường.",
+      "en": "The supermarket is between my house and the school.",
+      "explanation": "“Between” chỉ ở giữa hai địa điểm."
+    },
+    {
+      "id": "a1-19-08-08",
+      "vi": "Trạm xe buýt ở trước siêu thị.",
+      "en": "The bus stop is in front of the supermarket.",
+      "explanation": "“In front of” chỉ vị trí phía trước."
+    },
+    {
+      "id": "a1-19-08-09",
+      "vi": "Hiệu thuốc ở sau bệnh viện.",
+      "en": "The pharmacy is behind the hospital.",
+      "explanation": "“Behind” chỉ phía sau."
+    },
+    {
+      "id": "a1-19-08-10",
+      "vi": "Bệnh viện ở góc bên phải bản đồ.",
+      "en": "The hospital is in the right corner of the map.",
+      "explanation": "“In the right corner” chỉ góc bên phải."
+    },
+    {
+      "id": "a1-19-08-11",
+      "vi": "Chợ ở gần công viên.",
+      "en": "The market is near the park.",
+      "explanation": "“Near” nghĩa là gần."
+    },
+    {
+      "id": "a1-19-08-12",
+      "vi": "Tiệm bánh ở đối diện chợ.",
+      "en": "The bakery is opposite the market.",
+      "explanation": "“Opposite” nghĩa là đối diện."
+    },
+    {
+      "id": "a1-19-08-13",
+      "vi": "Con đường chính chạy qua trường.",
+      "en": "The main road runs past the school.",
+      "explanation": "“Runs past” mô tả đường đi ngang qua trường."
+    },
+    {
+      "id": "a1-19-08-14",
+      "vi": "Một con đường nhỏ nối nhà tôi với siêu thị.",
+      "en": "A small road connects my house to the supermarket.",
+      "explanation": "“Connects ... to” là nối hai địa điểm."
+    },
+    {
+      "id": "a1-19-08-15",
+      "vi": "Mũi tên trên bản đồ chỉ hướng bắc.",
+      "en": "The arrow on the map points north.",
+      "explanation": "“Points north” nghĩa là chỉ hướng bắc."
+    },
+    {
+      "id": "a1-19-08-16",
+      "vi": "Công viên nằm phía đông trường.",
+      "en": "The park is east of the school.",
+      "explanation": "“East of” chỉ phía đông so với trường."
+    },
+    {
+      "id": "a1-19-08-17",
+      "vi": "Thư viện nằm phía tây trường.",
+      "en": "The library is west of the school.",
+      "explanation": "“West of” chỉ phía tây."
+    },
+    {
+      "id": "a1-19-08-18",
+      "vi": "Tôi đánh dấu nhà mình bằng một chấm đỏ.",
+      "en": "I mark my house with a red dot.",
+      "explanation": "“Mark ... with” là đánh dấu bằng ký hiệu."
+    },
+    {
+      "id": "a1-19-08-19",
+      "vi": "Tôi vẽ đường từ nhà đến thư viện.",
+      "en": "I draw a line from my house to the library.",
+      "explanation": "“From ... to ...” chỉ điểm đầu và điểm cuối."
+    },
+    {
+      "id": "a1-19-08-20",
+      "vi": "Bây giờ tôi biết thư viện ở đâu.",
+      "en": "Now I know where the library is.",
+      "explanation": "Trong câu gián tiếp, “where the library is” giữ trật tự câu kể."
+    }
+  ]
+}

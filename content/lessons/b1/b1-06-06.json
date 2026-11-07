@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-06",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 6,
+  "title": "Nói về môi trường sống",
+  "sentences": [
+    {"id":"b1-06-06-01","vi":"Môi trường sống ảnh hưởng đến sức khỏe và tâm trạng của tôi.","en":"My living environment affects my health and mood.","explanation":"‘Affects’ nói tác động; ‘health and mood’ là hai mặt bị ảnh hưởng."},
+    {"id":"b1-06-06-02","vi":"Ở khu phố của tôi, buổi sáng thường có tiếng xe cộ.","en":"In my neighbourhood, I often hear traffic in the morning.","explanation":"‘Often’ chỉ tần suất; ‘traffic’ trong ngữ cảnh này là tiếng xe cộ ngoài đường."},
+    {"id":"b1-06-06-03","vi":"Cửa sổ phòng tôi hướng ra một con đường lớn.","en":"My bedroom window faces a main road.","explanation":"‘Faces’ mô tả hướng của cửa sổ; ‘main road’ là đường lớn."},
+    {"id":"b1-06-06-04","vi":"Tôi đóng cửa sổ khi đường quá ồn để có thể tập trung làm việc.","en":"I close the window when the road is too noisy so I can concentrate on work.","explanation":"‘When’ nêu tình huống; ‘so I can’ nêu mục đích đóng cửa."},
+    {"id":"b1-06-06-05","vi":"Tuy nhiên, tôi có một công viên cách nhà chỉ mười phút đi bộ.","en":"However, there is a park just ten minutes' walk from my home.","explanation":"‘However’ thêm yếu tố tích cực; ‘ten minutes' walk’ nói khoảng cách theo thời gian đi bộ."},
+    {"id":"b1-06-06-06","vi":"Tôi đến đó khi cần vận động hoặc nghỉ ngơi giữa cây xanh.","en":"I go there when I need exercise or a break among the trees.","explanation":"‘When’ nêu nhu cầu; ‘among the trees’ mô tả không gian xanh."},
+    {"id":"b1-06-06-07","vi":"Ở làng của anh họ, nhà cửa thưa hơn và có nhiều khoảng đất trống.","en":"In my cousin's village, houses are farther apart and there is more open space.","explanation":"‘Farther apart’ so sánh khoảng cách giữa các nhà; ‘more open space’ là nhiều đất trống hơn."},
+    {"id":"b1-06-06-08","vi":"Tôi thích nhìn ra vườn từ cửa sổ phòng khách nhà anh ấy.","en":"I like looking out at the garden from the living room window in his house.","explanation":"Sau ‘like’ dùng động từ thêm ‘-ing’; ‘look out at’ là nhìn ra phía."},
+    {"id":"b1-06-06-09","vi":"Buổi tối ở đó thường yên tĩnh hơn khu phố của tôi.","en":"Evenings there are usually quieter than in my neighbourhood.","explanation":"‘Quieter than’ so sánh mức yên tĩnh; ‘usually’ tránh khẳng định tuyệt đối."},
+    {"id":"b1-06-06-10","vi":"Nhưng vào mùa thu hoạch, máy móc có thể hoạt động từ sáng sớm.","en":"But during the harvest season, machines may start working early in the morning.","explanation":"‘But’ nêu ngoại lệ; ‘may’ nói khả năng chứ không khẳng định."},
+    {"id":"b1-06-06-11","vi":"Có lần tôi thức dậy vì tiếng máy gần nhà anh ấy.","en":"Once, I woke up because of the noise from a machine near his house.","explanation":"‘Once’ kể một lần cụ thể; ‘because of’ nêu nguyên nhân bằng cụm danh từ."},
+    {"id":"b1-06-06-12","vi":"Vì vậy, tôi không cho rằng mọi nơi ở nông thôn đều luôn yên lặng.","en":"Therefore, I do not assume that every rural place is always quiet.","explanation":"‘Therefore’ dẫn kết luận từ trải nghiệm; ‘do not assume’ tránh khái quát."},
+    {"id":"b1-06-06-13","vi":"Con sông gần làng là nơi mọi người thích đi dạo.","en":"The river near the village is a place where people enjoy walking.","explanation":"‘Where’ bổ nghĩa cho nơi chốn; sau ‘enjoy’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-06-06-14","vi":"Mỗi tháng, anh họ tôi tham gia một buổi nhặt rác cùng nhóm ở bờ sông.","en":"Each month, my cousin takes part in a group clean-up along the riverbank.","explanation":"‘Each month’ nêu tần suất; ‘takes part in’ nghĩa là tham gia."},
+    {"id":"b1-06-06-15","vi":"Ở thành phố, hàng xóm tôi cũng có ngày dọn sạch sân chung.","en":"In the city, my neighbours also have a day for cleaning the shared courtyard.","explanation":"‘Also’ cho thấy hành động tương tự; ‘shared courtyard’ là sân dùng chung."},
+    {"id":"b1-06-06-16","vi":"Cả hai cộng đồng đều phải chăm sóc không gian chung của mình.","en":"Both communities need to care for their shared spaces.","explanation":"‘Both communities’ chỉ hai nơi; ‘care for’ nghĩa là chăm sóc."},
+    {"id":"b1-06-06-17","vi":"Khi chọn nơi sống, tôi xem có chỗ đi bộ an toàn hay không.","en":"When choosing where to live, I check whether there is a safe place to walk.","explanation":"‘When choosing’ nêu tình huống; ‘whether’ dẫn câu hỏi có hoặc không."},
+    {"id":"b1-06-06-18","vi":"Tôi cũng để ý độ ồn và cách người dân giữ gìn khu vực.","en":"I also notice the noise level and how residents care for the area.","explanation":"‘Noise level’ là mức ồn; ‘how residents care for’ nêu cách chăm sóc khu vực."},
+    {"id":"b1-06-06-19","vi":"Chỉ nhìn ảnh đẹp thì chưa đủ để hiểu môi trường sống thực tế.","en":"Looking at attractive photos alone is not enough to understand daily living conditions.","explanation":"‘Looking at ... alone’ làm chủ ngữ; ‘is not enough to’ nêu điều chưa đủ."},
+    {"id":"b1-06-06-20","vi":"Tôi muốn trực tiếp đến thăm một nơi trước khi quyết định chuyển tới.","en":"I want to visit a place in person before deciding to move there.","explanation":"‘In person’ nghĩa là trực tiếp; sau ‘before’ dùng động từ thêm ‘-ing’."}
+  ]
+}

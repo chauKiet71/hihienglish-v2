@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:04,040
+I am writing this proposal to give the team more uninterrupted working time.
+
+2
+00:00:04,284 --> 00:00:08,360
+Last month, more than half of our afternoons had at least two meetings.
+
+3
+00:00:08,732 --> 00:00:13,800
+As a result, some tasks requiring concentration were pushed beyond working hours.
+
+4
+00:00:14,172 --> 00:00:17,720
+I propose trying two meeting-free mornings a week for six weeks.
+
+5
+00:00:18,096 --> 00:00:21,400
+Each person would use that time for their highest-priority task.
+
+6
+00:00:21,536 --> 00:00:25,480
+Meetings that require a shared decision would be scheduled in the remaining periods.
+
+7
+00:00:25,770 --> 00:00:28,440
+Brief updates could be sent in writing before lunch.
+
+8
+00:00:28,671 --> 00:00:31,800
+Recipients would reply if anything needed further discussion.
+
+9
+00:00:32,054 --> 00:00:37,160
+I am not suggesting that we cancel every meeting, since some issues require live discussion.
+
+10
+00:00:37,295 --> 00:00:42,200
+I simply want to protect a regular period for tasks that are hard to break into smaller pieces.
+
+11
+00:00:42,321 --> 00:00:48,040
+If an urgent issue arises, the person in charge can still contact whoever is on duty that day.
+
+12
+00:00:48,282 --> 00:00:52,280
+We need a clear definition of urgent so the exception is not overused.
+
+13
+00:00:52,628 --> 00:00:55,880
+The team lead could publish the trial schedule a week in advance.
+
+14
+00:00:56,105 --> 00:01:00,120
+That way, other departments would still know when to schedule meetings with us.
+
+15
+00:01:00,407 --> 00:01:04,520
+I suggest tracking overtime hours and task progress during the trial.
+
+16
+00:01:04,999 --> 00:01:08,760
+We should also ask whether customers have to wait longer for replies.
+
+17
+00:01:09,246 --> 00:01:13,480
+If progress improves without harming service, the team could keep the new schedule.
+
+18
+00:01:13,983 --> 00:01:18,360
+If the results are unclear, we will adjust the number of sessions or how we announce them.
+
+19
+00:01:18,481 --> 00:01:22,920
+I would welcome comments by Friday so the proposal reflects the whole team's needs.
+
+20
+00:01:23,329 --> 00:01:27,720
+After receiving feedback, I will send the final plan to the team lead for review.
+

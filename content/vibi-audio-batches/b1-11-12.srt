@@ -1,0 +1,76 @@
+1
+00:00:00,083 --> 00:00:03,480
+I read a task email and meeting notes about a customer survey.
+
+2
+00:00:03,855 --> 00:00:07,640
+The email asked me to prepare a survey draft by Thursday afternoon.
+
+3
+00:00:07,945 --> 00:00:11,560
+In the email, my manager suggested about ten questions.
+
+4
+00:00:12,026 --> 00:00:17,240
+The meeting notes, however, said the team wanted a survey with only five questions.
+
+5
+00:00:17,745 --> 00:00:21,640
+I underlined the two different numbers so I could ask about them at the next meeting.
+
+6
+00:00:21,832 --> 00:00:25,160
+Both documents said the survey needed to work well on phones.
+
+7
+00:00:25,467 --> 00:00:29,080
+I put that shared requirement in the 'clear' column of my comparison table.
+
+8
+00:00:29,369 --> 00:00:33,080
+The email did not say whether customers had to give their names when answering.
+
+9
+00:00:33,379 --> 00:00:36,520
+The meeting notes said responses should be collected anonymously.
+
+10
+00:00:36,801 --> 00:00:40,600
+I did not add a name field because it might conflict with the team's decision.
+
+11
+00:00:40,811 --> 00:00:50,920
+At the meeting, I asked, 'Are we going with five questions or about ten?' My manager explained that the email had been sent before the team decided to shorten the survey.
+
+12
+00:00:51,418 --> 00:00:55,000
+The team confirmed that the new draft only needed five questions.
+
+13
+00:00:55,215 --> 00:00:59,240
+I repeated the anonymity requirement to make sure I had understood it correctly.
+
+14
+00:00:59,412 --> 00:01:03,880
+Once the task was clear, I shared an idea about how to word the first question.
+
+15
+00:01:04,204 --> 00:01:09,400
+I suggested asking about a recent delivery experience instead of asking about every service.
+
+16
+00:01:09,634 --> 00:01:13,400
+I explained that a specific question would be easier to answer on a phone.
+
+17
+00:01:13,666 --> 00:01:17,160
+A coworker agreed but wanted to add a 'never placed an order' option.
+
+18
+00:01:17,330 --> 00:01:22,200
+I accepted that feedback and revised the question for a wider range of customers.
+
+19
+00:01:22,508 --> 00:01:27,160
+Comparing the documents helped me resolve the questions I had before making a suggestion.
+

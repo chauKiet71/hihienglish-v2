@@ -1,0 +1,84 @@
+1
+00:00:00,082 --> 00:00:02,760
+Write a question asking if the store has red pens.
+
+2
+00:00:02,984 --> 00:00:04,040
+Do you have red pens?
+
+3
+00:00:04,284 --> 00:00:06,600
+Yes, we have red pens in stock.
+
+4
+00:00:06,840 --> 00:00:08,280
+Ask about large notebooks.
+
+5
+00:00:08,587 --> 00:00:09,800
+Do you have large notebooks?
+
+6
+00:00:10,065 --> 00:00:11,560
+Sorry, they're out of stock.
+
+7
+00:00:11,841 --> 00:00:13,960
+Write a question about when they'll be back in stock.
+
+8
+00:00:14,264 --> 00:00:15,800
+When will you have those notebooks again?
+
+9
+00:00:16,163 --> 00:00:17,400
+We'll have them on Monday.
+
+10
+00:00:17,639 --> 00:00:19,400
+Write what to say at the checkout counter.
+
+11
+00:00:19,780 --> 00:00:21,160
+I'd like to pay for these items.
+
+12
+00:00:21,375 --> 00:00:22,520
+How much is the total?
+
+13
+00:00:22,906 --> 00:00:24,920
+The total is fifteen dollars.
+
+14
+00:00:25,113 --> 00:00:26,200
+I'll pay by card.
+
+15
+00:00:26,460 --> 00:00:27,480
+Do you need a receipt?
+
+16
+00:00:27,843 --> 00:00:29,960
+Yes, a receipt, please.
+
+17
+00:00:30,327 --> 00:00:31,240
+Check your change.
+
+18
+00:00:31,516 --> 00:00:32,840
+I have the right change.
+
+19
+00:00:33,094 --> 00:00:34,520
+Thank the shop assistant.
+
+20
+00:00:34,746 --> 00:00:35,400
+Thank you.
+
+21
+00:00:35,605 --> 00:00:36,600
+Have a nice day.
+

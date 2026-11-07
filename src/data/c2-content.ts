@@ -1,0 +1,124 @@
+// Generated from content/lessons/c2/*.json. Run npm run content:build after adding lessons.
+import lesson1 from "../../content/lessons/c2/c2-01-01.json" with { type: "json" };
+import lesson2 from "../../content/lessons/c2/c2-01-02.json" with { type: "json" };
+import lesson3 from "../../content/lessons/c2/c2-01-03.json" with { type: "json" };
+import lesson4 from "../../content/lessons/c2/c2-01-04.json" with { type: "json" };
+import lesson5 from "../../content/lessons/c2/c2-01-05.json" with { type: "json" };
+import lesson6 from "../../content/lessons/c2/c2-01-06.json" with { type: "json" };
+import lesson7 from "../../content/lessons/c2/c2-01-07.json" with { type: "json" };
+import lesson8 from "../../content/lessons/c2/c2-01-08.json" with { type: "json" };
+import lesson9 from "../../content/lessons/c2/c2-01-09.json" with { type: "json" };
+import lesson10 from "../../content/lessons/c2/c2-01-10.json" with { type: "json" };
+import lesson11 from "../../content/lessons/c2/c2-01-11.json" with { type: "json" };
+import lesson12 from "../../content/lessons/c2/c2-01-12.json" with { type: "json" };
+import lesson13 from "../../content/lessons/c2/c2-01-13.json" with { type: "json" };
+import lesson14 from "../../content/lessons/c2/c2-01-14.json" with { type: "json" };
+import lesson15 from "../../content/lessons/c2/c2-01-15.json" with { type: "json" };
+import lesson16 from "../../content/lessons/c2/c2-02-01.json" with { type: "json" };
+import lesson17 from "../../content/lessons/c2/c2-02-02.json" with { type: "json" };
+import lesson18 from "../../content/lessons/c2/c2-02-03.json" with { type: "json" };
+import lesson19 from "../../content/lessons/c2/c2-02-04.json" with { type: "json" };
+import lesson20 from "../../content/lessons/c2/c2-02-05.json" with { type: "json" };
+import lesson21 from "../../content/lessons/c2/c2-02-06.json" with { type: "json" };
+import lesson22 from "../../content/lessons/c2/c2-02-07.json" with { type: "json" };
+import lesson23 from "../../content/lessons/c2/c2-02-08.json" with { type: "json" };
+import lesson24 from "../../content/lessons/c2/c2-02-09.json" with { type: "json" };
+import lesson25 from "../../content/lessons/c2/c2-02-10.json" with { type: "json" };
+import lesson26 from "../../content/lessons/c2/c2-02-11.json" with { type: "json" };
+import lesson27 from "../../content/lessons/c2/c2-02-12.json" with { type: "json" };
+import lesson28 from "../../content/lessons/c2/c2-02-13.json" with { type: "json" };
+import lesson29 from "../../content/lessons/c2/c2-02-14.json" with { type: "json" };
+import lesson30 from "../../content/lessons/c2/c2-02-15.json" with { type: "json" };
+import lesson31 from "../../content/lessons/c2/c2-03-01.json" with { type: "json" };
+import lesson32 from "../../content/lessons/c2/c2-03-02.json" with { type: "json" };
+import lesson33 from "../../content/lessons/c2/c2-03-03.json" with { type: "json" };
+import lesson34 from "../../content/lessons/c2/c2-03-04.json" with { type: "json" };
+import lesson35 from "../../content/lessons/c2/c2-03-05.json" with { type: "json" };
+import lesson36 from "../../content/lessons/c2/c2-03-06.json" with { type: "json" };
+import lesson37 from "../../content/lessons/c2/c2-03-07.json" with { type: "json" };
+import lesson38 from "../../content/lessons/c2/c2-03-08.json" with { type: "json" };
+import lesson39 from "../../content/lessons/c2/c2-03-09.json" with { type: "json" };
+import lesson40 from "../../content/lessons/c2/c2-03-10.json" with { type: "json" };
+import lesson41 from "../../content/lessons/c2/c2-03-11.json" with { type: "json" };
+import lesson42 from "../../content/lessons/c2/c2-03-12.json" with { type: "json" };
+import lesson43 from "../../content/lessons/c2/c2-03-13.json" with { type: "json" };
+import lesson44 from "../../content/lessons/c2/c2-03-14.json" with { type: "json" };
+import lesson45 from "../../content/lessons/c2/c2-03-15.json" with { type: "json" };
+import lesson46 from "../../content/lessons/c2/c2-04-01.json" with { type: "json" };
+import lesson47 from "../../content/lessons/c2/c2-04-02.json" with { type: "json" };
+import lesson48 from "../../content/lessons/c2/c2-04-03.json" with { type: "json" };
+import lesson49 from "../../content/lessons/c2/c2-04-04.json" with { type: "json" };
+import lesson50 from "../../content/lessons/c2/c2-04-05.json" with { type: "json" };
+import lesson51 from "../../content/lessons/c2/c2-04-06.json" with { type: "json" };
+import lesson52 from "../../content/lessons/c2/c2-04-07.json" with { type: "json" };
+import lesson53 from "../../content/lessons/c2/c2-04-08.json" with { type: "json" };
+import lesson54 from "../../content/lessons/c2/c2-04-09.json" with { type: "json" };
+import lesson55 from "../../content/lessons/c2/c2-04-10.json" with { type: "json" };
+import lesson56 from "../../content/lessons/c2/c2-04-11.json" with { type: "json" };
+import lesson57 from "../../content/lessons/c2/c2-04-12.json" with { type: "json" };
+import lesson58 from "../../content/lessons/c2/c2-04-13.json" with { type: "json" };
+import lesson59 from "../../content/lessons/c2/c2-04-14.json" with { type: "json" };
+import lesson60 from "../../content/lessons/c2/c2-04-15.json" with { type: "json" };
+
+export const c2Content = [
+  lesson1,
+  lesson2,
+  lesson3,
+  lesson4,
+  lesson5,
+  lesson6,
+  lesson7,
+  lesson8,
+  lesson9,
+  lesson10,
+  lesson11,
+  lesson12,
+  lesson13,
+  lesson14,
+  lesson15,
+  lesson16,
+  lesson17,
+  lesson18,
+  lesson19,
+  lesson20,
+  lesson21,
+  lesson22,
+  lesson23,
+  lesson24,
+  lesson25,
+  lesson26,
+  lesson27,
+  lesson28,
+  lesson29,
+  lesson30,
+  lesson31,
+  lesson32,
+  lesson33,
+  lesson34,
+  lesson35,
+  lesson36,
+  lesson37,
+  lesson38,
+  lesson39,
+  lesson40,
+  lesson41,
+  lesson42,
+  lesson43,
+  lesson44,
+  lesson45,
+  lesson46,
+  lesson47,
+  lesson48,
+  lesson49,
+  lesson50,
+  lesson51,
+  lesson52,
+  lesson53,
+  lesson54,
+  lesson55,
+  lesson56,
+  lesson57,
+  lesson58,
+  lesson59,
+  lesson60,
+];

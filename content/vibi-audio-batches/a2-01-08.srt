@@ -1,0 +1,76 @@
+1
+00:00:00,101 --> 00:00:02,360
+Something unexpected happened to me this morning.
+
+2
+00:00:02,618 --> 00:00:04,120
+My alarm didn't go off.
+
+3
+00:00:04,338 --> 00:00:05,960
+I woke up later than usual.
+
+4
+00:00:06,219 --> 00:00:08,520
+I got dressed quickly and left the house.
+
+5
+00:00:08,878 --> 00:00:11,080
+Just then, it started to rain.
+
+6
+00:00:11,421 --> 00:00:13,000
+I forgot to bring an umbrella.
+
+7
+00:00:13,197 --> 00:00:14,760
+A neighbor lent me an umbrella.
+
+8
+00:00:15,020 --> 00:00:17,160
+I thanked her before running to the bus stop.
+
+9
+00:00:17,458 --> 00:00:19,000
+But the bus was already gone.
+
+10
+00:00:19,331 --> 00:00:20,760
+I called my father for help.
+
+11
+00:00:20,960 --> 00:00:22,920
+He told me to wait at a nearby shop.
+
+12
+00:00:23,056 --> 00:00:25,080
+I bought a bottle of water while I waited.
+
+13
+00:00:25,503 --> 00:00:27,640
+My father arrived ten minutes later.
+
+14
+00:00:28,058 --> 00:00:30,200
+We took another route to avoid the traffic.
+
+15
+00:00:30,671 --> 00:00:32,840
+I reached school just as the bell rang.
+
+16
+00:00:33,353 --> 00:00:35,080
+Luckily, I wasn't late.
+
+17
+00:00:35,520 --> 00:00:37,480
+The rain stopped before break time.
+
+18
+00:00:37,929 --> 00:00:40,440
+I returned the umbrella to my neighbor after school.
+
+19
+00:00:40,809 --> 00:00:46,520
+She smiled and asked, “Did you get there on time?” That day reminded me to check my alarm.
+

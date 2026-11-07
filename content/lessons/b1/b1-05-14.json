@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-14",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 14,
+  "title": "Viết đoạn giải thích về: Nói về rào cản ngôn ngữ và Tôn trọng quy tắc nơi đến",
+  "sentences": [
+    {"id":"b1-05-14-01","vi":"Rào cản ngôn ngữ có thể khiến du khách hiểu sai quy tắc ở nơi đến.","en":"A language barrier can make visitors misunderstand the rules at a place they visit.","explanation":"‘Can make ... misunderstand’ nêu khả năng gây hiểu sai; ‘the rules’ là các quy tắc."},
+    {"id":"b1-05-14-02","vi":"Tôi từng gặp tình huống như vậy tại một buổi biểu diễn ở thị trấn nhỏ.","en":"I once faced this situation at a performance in a small town.","explanation":"‘Once faced’ kể trải nghiệm đã xảy ra; ‘at a performance’ chỉ sự kiện."},
+    {"id":"b1-05-14-03","vi":"Ở cửa có một tấm biển viết bằng ngôn ngữ tôi chưa học.","en":"At the entrance, there was a sign in a language I had not learned.","explanation":"‘There was’ giới thiệu tấm biển; ‘had not learned’ đặt việc chưa học trước lúc đến."},
+    {"id":"b1-05-14-04","vi":"Tôi thấy hình máy ảnh bị gạch chéo nhưng chưa biết quy tắc áp dụng ở đâu.","en":"I saw a crossed-out camera symbol, but I was unsure where the rule applied.","explanation":"‘But’ nêu điều chưa rõ; ‘where the rule applied’ là câu hỏi gián tiếp về phạm vi."},
+    {"id":"b1-05-14-05","vi":"Tôi không muốn chụp ảnh rồi mới biết mình đã vi phạm.","en":"I did not want to take a photo and only then discover that I had broken a rule.","explanation":"‘Did not want to’ nêu điều muốn tránh; ‘had broken’ đặt hành động vi phạm trước khi nhận ra."},
+    {"id":"b1-05-14-06","vi":"Tôi đến quầy thông tin và chỉ vào hình trên biển.","en":"I went to the information desk and pointed at the symbol on the sign.","explanation":"Hai động từ quá khứ kể các bước; ‘pointed at’ nghĩa là chỉ vào."},
+    {"id":"b1-05-14-07","vi":"Tôi hỏi một câu đơn giản: 'Tôi có thể chụp ảnh ở ngoài không?'.","en":"I asked a simple question: 'May I take photos outside?'","explanation":"‘May I’ là cách hỏi xin phép lịch sự; ‘outside’ xác định vị trí muốn hỏi."},
+    {"id":"b1-05-14-08","vi":"Nhân viên trả lời chậm và chỉ về phía sân ngoài trời.","en":"A staff member answered slowly and pointed towards the outdoor courtyard.","explanation":"‘Pointed towards’ chỉ hướng; ‘outdoor courtyard’ là sân ngoài trời."},
+    {"id":"b1-05-14-09","vi":"Tôi hiểu rằng có thể chụp ảnh ở sân nhưng không được chụp trong phòng biểu diễn.","en":"I understood that photos were allowed in the courtyard but not inside the performance hall.","explanation":"‘Were allowed ... but not’ đối chiếu hai khu vực có quy tắc khác nhau."},
+    {"id":"b1-05-14-10","vi":"Tôi nhắc lại điều mình hiểu để nhân viên xác nhận.","en":"I repeated what I had understood so the staff member could confirm it.","explanation":"‘What I had understood’ là điều đã hiểu trước lúc nhắc lại; ‘so’ nêu mục đích."},
+    {"id":"b1-05-14-11","vi":"Nhân viên gật đầu và đưa tôi tờ hướng dẫn bằng tiếng Anh.","en":"The staff member nodded and gave me an English guide.","explanation":"‘Nodded’ là gật đầu xác nhận; ‘gave me’ là đưa cho tôi."},
+    {"id":"b1-05-14-12","vi":"Tờ hướng dẫn giải thích rằng việc chụp ảnh có thể làm diễn viên mất tập trung.","en":"The guide explained that taking photos could distract the performers.","explanation":"‘Explained that’ dẫn lý do; ‘could distract’ nêu khả năng làm mất tập trung."},
+    {"id":"b1-05-14-13","vi":"Tôi cất máy ảnh trước khi bước vào phòng biểu diễn.","en":"I put my camera away before entering the performance hall.","explanation":"‘Put ... away’ là cất đi; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-14-14","vi":"Dù chưa hiểu tấm biển lúc đầu, tôi vẫn có thể tuân thủ sau khi hỏi.","en":"Although I did not understand the sign at first, I could follow the rule after asking.","explanation":"‘Although’ nhượng bộ; sau ‘after’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-14-15","vi":"Hình minh họa giúp tôi nhận ra vấn đề nhưng không đủ để hiểu mọi chi tiết.","en":"The symbol helped me notice the issue, but it did not explain every detail.","explanation":"‘Helped me notice’ nêu ích lợi của hình; ‘but’ giới hạn điều hình chưa giải thích."},
+    {"id":"b1-05-14-16","vi":"Hỏi một câu ngắn hiệu quả hơn là tự đoán.","en":"Asking a short question worked better than guessing.","explanation":"‘Worked better than’ so sánh hiệu quả hai cách xử lý; ‘asking’ và ‘guessing’ là hai hành động."},
+    {"id":"b1-05-14-17","vi":"Khi không có ngôn ngữ chung, tôi có thể dùng chữ viết hoặc cử chỉ.","en":"When there is no shared language, I can use written words or gestures.","explanation":"‘When’ nêu tình huống; ‘or’ đưa hai cách giao tiếp thay thế."},
+    {"id":"b1-05-14-18","vi":"Tuy nhiên, tôi vẫn cần xác nhận xem người kia có hiểu ý mình không.","en":"However, I still need to check whether the other person understands me.","explanation":"‘However’ thêm giới hạn; ‘whether’ dẫn câu hỏi xác nhận."},
+    {"id":"b1-05-14-19","vi":"Tôn trọng quy tắc bắt đầu từ việc đọc, hỏi và lắng nghe.","en":"Respecting rules begins with reading, asking, and listening.","explanation":"‘Respecting rules’ làm chủ ngữ; sau ‘with’ là ba động từ thêm ‘-ing’ song song."},
+    {"id":"b1-05-14-20","vi":"Khác biệt ngôn ngữ không phải lý do để tôi bỏ qua hướng dẫn ở nơi đến.","en":"A language difference is not a reason for me to ignore local instructions.","explanation":"‘Is not a reason for me to’ nêu lập luận; ‘ignore’ nghĩa là bỏ qua."}
+  ]
+}

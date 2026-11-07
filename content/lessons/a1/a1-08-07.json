@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-07",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 7,
+  "title": "Nói tay trái và tay phải",
+  "sentences": [
+    {
+      "id": "a1-08-07-01",
+      "vi": "Đây là tay trái của tôi.",
+      "en": "This is my left hand.",
+      "explanation": "“Left” đứng trước “hand” để chỉ tay trái."
+    },
+    {
+      "id": "a1-08-07-02",
+      "vi": "Đây là tay phải của tôi.",
+      "en": "This is my right hand.",
+      "explanation": "“Right” đứng trước “hand” để chỉ tay phải."
+    },
+    {
+      "id": "a1-08-07-03",
+      "vi": "Hãy giơ tay trái.",
+      "en": "Raise your left hand.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Raise”; “your” chỉ tay của người nghe."
+    },
+    {
+      "id": "a1-08-07-04",
+      "vi": "Hãy giơ tay phải.",
+      "en": "Raise your right hand.",
+      "explanation": "“Right hand” là tay phải; “raise” nghĩa là giơ lên."
+    },
+    {
+      "id": "a1-08-07-05",
+      "vi": "Tôi cầm bút bằng tay phải.",
+      "en": "I hold the pen in my right hand.",
+      "explanation": "“In my right hand” nêu tay đang cầm bút."
+    },
+    {
+      "id": "a1-08-07-06",
+      "vi": "Tôi cầm sách bằng tay trái.",
+      "en": "I hold the book in my left hand.",
+      "explanation": "“In my left hand” nêu tay đang giữ sách."
+    },
+    {
+      "id": "a1-08-07-07",
+      "vi": "Tay trái của bạn ở đâu?",
+      "en": "Where is your left hand?",
+      "explanation": "“Where” hỏi vị trí; “your left hand” số ít dùng “is”."
+    },
+    {
+      "id": "a1-08-07-08",
+      "vi": "Tay trái tôi ở trên bàn.",
+      "en": "My left hand is on the desk.",
+      "explanation": "“On” chỉ vị trí trên bàn; “left hand” số ít dùng “is”."
+    },
+    {
+      "id": "a1-08-07-09",
+      "vi": "Bạn thuận tay nào?",
+      "en": "Which hand do you write with?",
+      "explanation": "“Which hand” hỏi tay thường dùng để viết; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-08-07-10",
+      "vi": "Tôi viết bằng tay phải.",
+      "en": "I write with my right hand.",
+      "explanation": "“With” chỉ bộ phận hoặc công cụ dùng để viết."
+    },
+    {
+      "id": "a1-08-07-11",
+      "vi": "Tôi viết bằng tay trái.",
+      "en": "I write with my left hand.",
+      "explanation": "“Left” đứng trước “hand”; “with” chỉ tay dùng để viết."
+    },
+    {
+      "id": "a1-08-07-12",
+      "vi": "Bàn chân phải của tôi ở phía trước.",
+      "en": "My right foot is in front.",
+      "explanation": "“Foot” là một bàn chân; “in front” chỉ vị trí phía trước."
+    },
+    {
+      "id": "a1-08-07-13",
+      "vi": "Bàn chân trái của tôi ở phía sau.",
+      "en": "My left foot is behind.",
+      "explanation": "“Behind” nghĩa là ở phía sau; “foot” số ít dùng “is”."
+    },
+    {
+      "id": "a1-08-07-14",
+      "vi": "Hãy bước bằng chân trái trước.",
+      "en": "Step with your left foot first.",
+      "explanation": "“First” ở cuối câu chỉ thứ tự bước; “with” nêu chân dùng."
+    },
+    {
+      "id": "a1-08-07-15",
+      "vi": "Sau đó hãy bước bằng chân phải.",
+      "en": "Then step with your right foot.",
+      "explanation": "“Then” nối hành động tiếp theo; “right foot” là bàn chân phải."
+    },
+    {
+      "id": "a1-08-07-16",
+      "vi": "Mắt trái của bạn đang nhắm.",
+      "en": "Your left eye is closed.",
+      "explanation": "“Closed” là tính từ mô tả mắt đang nhắm; “eye” số ít dùng “is”."
+    },
+    {
+      "id": "a1-08-07-17",
+      "vi": "Mắt phải của bạn đang mở.",
+      "en": "Your right eye is open.",
+      "explanation": "“Open” là tính từ mô tả mắt đang mở."
+    },
+    {
+      "id": "a1-08-07-18",
+      "vi": "Tôi nghe rõ hơn bằng tai trái.",
+      "en": "I hear better with my left ear.",
+      "explanation": "“With my left ear” nêu bên tai dùng để nghe; “better” là rõ hơn."
+    },
+    {
+      "id": "a1-08-07-19",
+      "vi": "Đầu gối phải của bạn ấy đau.",
+      "en": "His right knee hurts.",
+      "explanation": "“Right” đứng trước “knee”; chủ ngữ số ít dùng “hurts”."
+    },
+    {
+      "id": "a1-08-07-20",
+      "vi": "Đừng nhầm bên trái với bên phải.",
+      "en": "Don't mix up left and right.",
+      "explanation": "“Don't + động từ nguyên mẫu” là mệnh lệnh phủ định; “mix up” là nhầm lẫn."
+    }
+  ]
+}

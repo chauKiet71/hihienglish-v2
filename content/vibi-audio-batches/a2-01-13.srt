@@ -1,0 +1,88 @@
+1
+00:00:00,083 --> 00:00:01,400
+What did you do last night?
+
+2
+00:00:01,615 --> 00:00:03,560
+I cooked dinner with my older sister.
+
+3
+00:00:03,967 --> 00:00:05,240
+What did you two make?
+
+4
+00:00:05,650 --> 00:00:07,560
+We made vegetable soup and rice.
+
+5
+00:00:07,919 --> 00:00:09,160
+Do you cook every evening?
+
+6
+00:00:09,512 --> 00:00:12,040
+No, I usually cook only on weekends.
+
+7
+00:00:12,362 --> 00:00:14,760
+What do you do after dinner on weekdays, then?
+
+8
+00:00:15,167 --> 00:00:17,240
+I usually do my homework and then read.
+
+9
+00:00:17,469 --> 00:00:18,520
+Did you read last night?
+
+10
+00:00:18,700 --> 00:00:21,240
+No, I watched a movie with my family.
+
+11
+00:00:21,610 --> 00:00:23,000
+What time did the movie end?
+
+12
+00:00:23,286 --> 00:00:24,920
+It ended at half past nine.
+
+13
+00:00:25,100 --> 00:00:26,600
+Did you go to bed right after that?
+
+14
+00:00:26,815 --> 00:00:27,400
+Not yet.
+
+15
+00:00:27,824 --> 00:00:29,480
+I called my grandmother first.
+
+16
+00:00:29,826 --> 00:00:30,920
+Do you call her often?
+
+17
+00:00:31,342 --> 00:00:33,320
+Yes, I call her twice a week.
+
+18
+00:00:33,555 --> 00:00:34,840
+What are you going to do tonight?
+
+19
+00:00:35,218 --> 00:00:37,320
+I am going to study for tomorrow's test.
+
+20
+00:00:37,637 --> 00:00:39,000
+Good luck with your studying.
+
+21
+00:00:39,234 --> 00:00:39,800
+Thanks.
+
+22
+00:00:40,091 --> 00:00:41,480
+I'll tell you how it went tomorrow.
+

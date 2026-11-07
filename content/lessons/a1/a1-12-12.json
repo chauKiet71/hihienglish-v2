@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-12",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói lớp đang học và Hỏi giờ bắt đầu học",
+  "sentences": [
+    {
+      "id": "a1-12-12-01",
+      "vi": "Hãy đọc tấm thẻ của An.",
+      "en": "Read An's card.",
+      "explanation": "“An's” chỉ tấm thẻ thuộc về An; “read” là đọc."
+    },
+    {
+      "id": "a1-12-12-02",
+      "vi": "Tấm thẻ ghi: “Tôi học lớp 5A.”",
+      "en": "The card says, “I'm in class 5A.”",
+      "explanation": "“Says” dẫn nội dung viết trên thẻ; “in class” chỉ lớp đang học."
+    },
+    {
+      "id": "a1-12-12-03",
+      "vi": "An học lớp nào?",
+      "en": "Which class is An in?",
+      "explanation": "“Which class” hỏi tên lớp; giới từ “in” ở cuối câu hỏi tự nhiên."
+    },
+    {
+      "id": "a1-12-12-04",
+      "vi": "An học lớp 5A.",
+      "en": "An is in class 5A.",
+      "explanation": "“Is in class 5A” nói An đang học lớp 5A."
+    },
+    {
+      "id": "a1-12-12-05",
+      "vi": "Hãy xem thời khóa biểu của An.",
+      "en": "Look at An's timetable.",
+      "explanation": "“Look at” là xem; “timetable” là thời khóa biểu."
+    },
+    {
+      "id": "a1-12-12-06",
+      "vi": "Tiết đầu bắt đầu lúc bảy giờ rưỡi.",
+      "en": "The first class starts at seven thirty.",
+      "explanation": "“Starts” đi với “the first class” số ít."
+    },
+    {
+      "id": "a1-12-12-07",
+      "vi": "Tiết đầu bắt đầu lúc mấy giờ?",
+      "en": "What time does the first class start?",
+      "explanation": "Sau “does”, động từ chính giữ dạng “start”."
+    },
+    {
+      "id": "a1-12-12-08",
+      "vi": "Lớp 5A bắt đầu lúc bảy giờ ba mươi.",
+      "en": "Class 5A starts at seven thirty.",
+      "explanation": "“At” chỉ giờ cụ thể; “seven thirty” là bảy giờ ba mươi."
+    },
+    {
+      "id": "a1-12-12-09",
+      "vi": "Hãy đọc bảng thông tin của Bình.",
+      "en": "Read Binh's information chart.",
+      "explanation": "“Information chart” là bảng thông tin; “Binh's” chỉ của Bình."
+    },
+    {
+      "id": "a1-12-12-10",
+      "vi": "Bình học lớp 4B.",
+      "en": "Binh is in class 4B.",
+      "explanation": "“In class 4B” nêu lớp cụ thể."
+    },
+    {
+      "id": "a1-12-12-11",
+      "vi": "Bình có học lớp 5A không?",
+      "en": "Is Binh in class 5A?",
+      "explanation": "Đảo “is” lên đầu để hỏi về lớp đang học."
+    },
+    {
+      "id": "a1-12-12-12",
+      "vi": "Không, Bình học lớp 4B.",
+      "en": "No, Binh is in class 4B.",
+      "explanation": "“No” phủ định; phần sau nêu thông tin đúng."
+    },
+    {
+      "id": "a1-12-12-13",
+      "vi": "Lớp của Bình bắt đầu lúc tám giờ.",
+      "en": "Binh's class starts at eight.",
+      "explanation": "“Starts” đi với “class” số ít; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a1-12-12-14",
+      "vi": "Hãy chọn giờ bắt đầu của lớp Bình.",
+      "en": "Choose the start time for Binh's class.",
+      "explanation": "“Start time” là giờ bắt đầu; “for” chỉ lớp được hỏi."
+    },
+    {
+      "id": "a1-12-12-15",
+      "vi": "Đáp án đúng là tám giờ.",
+      "en": "The correct answer is eight o'clock.",
+      "explanation": "“Correct answer” là đáp án đúng; “eight o'clock” là tám giờ đúng."
+    },
+    {
+      "id": "a1-12-12-16",
+      "vi": "Trong bảng có hai lớp.",
+      "en": "There are two classes in the chart.",
+      "explanation": "“There are” đi với “two classes” số nhiều."
+    },
+    {
+      "id": "a1-12-12-17",
+      "vi": "Lớp 4B bắt đầu muộn hơn lớp 5A.",
+      "en": "Class 4B starts later than class 5A.",
+      "explanation": "“Later than” là muộn hơn khi so hai lớp."
+    },
+    {
+      "id": "a1-12-12-18",
+      "vi": "Lớp 5A bắt đầu sớm hơn.",
+      "en": "Class 5A starts earlier.",
+      "explanation": "“Earlier” là sớm hơn; “starts” đi với tên lớp số ít."
+    },
+    {
+      "id": "a1-12-12-19",
+      "vi": "Hãy viết lớp và giờ học của An.",
+      "en": "Write An's class and start time.",
+      "explanation": "“Start time” là giờ bắt đầu; “and” nối hai thông tin."
+    },
+    {
+      "id": "a1-12-12-20",
+      "vi": "An học lớp 5A và bắt đầu lúc bảy rưỡi.",
+      "en": "An is in class 5A, and classes start at seven thirty.",
+      "explanation": "“And” nối hai thông tin; “classes” số nhiều đi với “start”."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,240
+Where can I buy bread?
+
+2
+00:00:01,580 --> 00:00:03,240
+You can buy bread at the bakery.
+
+3
+00:00:03,633 --> 00:00:05,080
+Where do I buy vegetables?
+
+4
+00:00:05,474 --> 00:00:07,320
+You can buy vegetables at the market.
+
+5
+00:00:07,721 --> 00:00:09,320
+Does the supermarket sell milk?
+
+6
+00:00:09,691 --> 00:00:12,040
+Yes, the milk is in the drinks section.
+
+7
+00:00:12,483 --> 00:00:13,800
+Where can I buy medicine?
+
+8
+00:00:14,262 --> 00:00:15,640
+You can go to the pharmacy.
+
+9
+00:00:16,052 --> 00:00:17,320
+I need a new notebook.
+
+10
+00:00:17,700 --> 00:00:18,840
+Where is the bookstore?
+
+11
+00:00:19,251 --> 00:00:21,080
+The bookstore is next to the library.
+
+12
+00:00:21,412 --> 00:00:22,840
+You can buy a notebook there.
+
+13
+00:00:23,226 --> 00:00:24,280
+I want to buy fruit.
+
+14
+00:00:24,464 --> 00:00:26,600
+The fruit stall is at the front of the market.
+
+15
+00:00:26,812 --> 00:00:28,200
+Where do we buy clothes?
+
+16
+00:00:28,330 --> 00:00:30,120
+We buy clothes at that store.
+
+17
+00:00:30,308 --> 00:00:33,400
+My father buys a newspaper at the stand near the bus stop.
+
+18
+00:00:33,693 --> 00:00:34,920
+Can I buy water here?
+
+19
+00:00:35,183 --> 00:00:37,400
+Yes, this store sells water.
+
+20
+00:00:37,669 --> 00:00:40,040
+Ask the shop assistant before looking for the item.
+

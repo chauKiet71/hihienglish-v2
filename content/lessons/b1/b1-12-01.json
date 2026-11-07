@@ -1,0 +1,30 @@
+{
+  "id": "b1-12-01",
+  "level": "B1",
+  "topicNumber": 12,
+  "topic": "Giải quyết vấn đề thường gặp",
+  "lessonNumber": 1,
+  "title": "Mô tả vấn đề rõ ràng",
+  "sentences": [
+    {"id":"b1-12-01-01","vi":"Sáng nay, tôi thấy có nước trên sàn gần bồn rửa bát.","en":"This morning, I found water on the floor near the kitchen sink.","explanation":"‘This morning’ nêu thời điểm; ‘near the kitchen sink’ chỉ vị trí phát hiện."},
+    {"id":"b1-12-01-02","vi":"Tôi cần báo vấn đề cho người quản lý căn hộ một cách rõ ràng.","en":"I need to report the problem clearly to the building manager.","explanation":"‘Need to report’ là cần báo; ‘clearly’ nêu cách trình bày."},
+    {"id":"b1-12-01-03","vi":"Tôi bắt đầu bằng vị trí: nước xuất hiện trong tủ dưới bồn rửa.","en":"I start with the location: water is appearing inside the cabinet below the sink.","explanation":"‘Start with the location’ nêu phần đầu mô tả; ‘inside the cabinet’ làm rõ nơi thấy nước."},
+    {"id":"b1-12-01-04","vi":"Tôi nói rõ mình phát hiện lúc bảy giờ sáng, không biết nước bắt đầu rò từ khi nào.","en":"I say I noticed it at 7 a.m., but I do not know when the leak began.","explanation":"‘Noticed it at’ nêu giờ phát hiện; ‘do not know when’ tránh khẳng định điều chưa rõ."},
+    {"id":"b1-12-01-05","vi":"Lúc đầu, tôi nghĩ nước có thể đến từ một chiếc cốc bị đổ.","en":"At first, I thought the water might have come from a spilled cup.","explanation":"‘At first’ nêu suy nghĩ ban đầu; ‘might have come from’ là phỏng đoán nguyên nhân."},
+    {"id":"b1-12-01-06","vi":"Sau khi lau khô, tôi lại thấy vài giọt nước ở cùng chỗ.","en":"After drying the area, I saw a few drops of water in the same place again.","explanation":"‘After drying’ nêu bước kiểm tra; ‘again’ cho thấy nước xuất hiện trở lại."},
+    {"id":"b1-12-01-07","vi":"Tôi để ý nước nhỏ xuống khi mở vòi rửa bát.","en":"I noticed that water dripped down when I turned on the kitchen tap.","explanation":"‘Noticed that’ dẫn quan sát; ‘when’ nêu điều kiện khiến nước nhỏ xuống."},
+    {"id":"b1-12-01-08","vi":"Tôi không nhìn rõ giọt nước bắt đầu từ đoạn ống nào.","en":"I could not see exactly which part of the pipe the water was coming from.","explanation":"‘Could not see exactly’ nêu giới hạn quan sát; ‘which part’ hỏi đoạn ống cụ thể."},
+    {"id":"b1-12-01-09","vi":"Tôi tránh khẳng định ống đã hỏng vì chưa có ai kiểm tra.","en":"I avoid claiming that the pipe is broken because no one has inspected it yet.","explanation":"‘Avoid claiming’ là tránh khẳng định; ‘has inspected ... yet’ nhấn mạnh chưa được kiểm tra."},
+    {"id":"b1-12-01-10","vi":"Tôi chụp hai bức ảnh: một ảnh tủ và một ảnh phần sàn bị ướt.","en":"I take two photos: one of the cabinet and one of the wet floor.","explanation":"Dấu hai chấm dẫn hai ảnh; ‘one of ... and one of ...’ phân biệt nội dung từng ảnh."},
+    {"id":"b1-12-01-11","vi":"Trong tin nhắn, tôi nêu những gì đã thấy thay vì chỉ viết 'bồn rửa bị hỏng'.","en":"In my message, I describe what I saw instead of just writing, 'The sink is broken.'","explanation":"‘Instead of’ đối chiếu mô tả cụ thể với lời báo mơ hồ; ‘what I saw’ là quan sát thực tế."},
+    {"id":"b1-12-01-12","vi":"Tôi viết: 'Nước nhỏ xuống tủ dưới bồn rửa khi tôi mở vòi.'","en":"I write, 'Water drips into the cabinet under the sink when I turn on the tap.'","explanation":"‘When I turn on the tap’ nêu lúc lỗi xảy ra; ‘drips into’ là nhỏ giọt vào."},
+    {"id":"b1-12-01-13","vi":"Tôi thêm rằng sàn cũng bị ướt sau khoảng năm phút dùng nước.","en":"I add that the floor also gets wet after about five minutes of using the tap.","explanation":"‘Also’ thêm tác động; ‘after about five minutes’ cho biết khoảng thời gian."},
+    {"id":"b1-12-01-14","vi":"Tôi cho biết mình đã lau khô nhưng nước lại xuất hiện.","en":"I say that I dried the area, but the water came back.","explanation":"‘But’ đối chiếu hành động đã thử với kết quả; ‘came back’ là xuất hiện lại."},
+    {"id":"b1-12-01-15","vi":"Tôi nói rõ hiện nước chưa lan ra khỏi khu vực bồn rửa.","en":"I make it clear that water has not spread beyond the sink area yet.","explanation":"‘Make it clear that’ nêu thông tin cần biết; ‘has not ... yet’ chỉ việc chưa xảy ra."},
+    {"id":"b1-12-01-16","vi":"Tôi gửi ảnh kèm tin nhắn để người quản lý thấy mức độ ướt.","en":"I attach the photos so the manager can see how wet the area is.","explanation":"‘Attach the photos’ là gửi ảnh kèm; ‘so’ nêu mục đích."},
+    {"id":"b1-12-01-17","vi":"Tôi hỏi khi nào nhân viên bảo trì có thể đến kiểm tra.","en":"I ask when a maintenance worker can come to inspect it.","explanation":"‘Ask when’ là hỏi thời điểm; ‘maintenance worker’ là nhân viên bảo trì."},
+    {"id":"b1-12-01-18","vi":"Tôi cho biết mình có mặt ở nhà sau bốn giờ chiều.","en":"I mention that I will be home after 4 p.m.","explanation":"‘Will be home’ nêu thời gian có thể tiếp người đến kiểm tra; ‘after’ là sau mốc giờ."},
+    {"id":"b1-12-01-19","vi":"Người quản lý trả lời rằng các chi tiết đó giúp họ sắp xếp việc kiểm tra.","en":"The manager replies that those details help them arrange an inspection.","explanation":"‘Replies that’ dẫn phản hồi; ‘arrange an inspection’ là sắp xếp người đến xem."},
+    {"id":"b1-12-01-20","vi":"Mô tả rõ vị trí, thời điểm và điều đã thử giúp người khác hiểu vấn đề nhanh hơn.","en":"Describing the location, timing, and what I tried helps others understand the problem faster.","explanation":"Ba cụm sau ‘describing’ nêu thông tin chính; ‘helps ... understand’ nêu lợi ích."}
+  ]
+}

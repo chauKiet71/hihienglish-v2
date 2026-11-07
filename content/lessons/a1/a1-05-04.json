@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-04",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 4,
+  "title": "Mô tả ngoại hình đơn giản",
+  "sentences": [
+    {
+      "id": "a1-05-04-01",
+      "vi": "Bạn tôi cao.",
+      "en": "My friend is tall.",
+      "explanation": "“Tall” là tính từ đứng sau động từ “is” để mô tả chiều cao."
+    },
+    {
+      "id": "a1-05-04-02",
+      "vi": "Bạn ấy không cao lắm.",
+      "en": "She is not very tall.",
+      "explanation": "“Not” đặt sau “is” để phủ định; “very” bổ nghĩa cho “tall”."
+    },
+    {
+      "id": "a1-05-04-03",
+      "vi": "Bạn ấy thấp hơn tôi.",
+      "en": "He is shorter than me.",
+      "explanation": "“Shorter than” là so sánh hơn về chiều cao."
+    },
+    {
+      "id": "a1-05-04-04",
+      "vi": "Bạn ấy có tóc đen.",
+      "en": "She has black hair.",
+      "explanation": "“Hair” thường là danh từ không đếm được khi nói chung về mái tóc."
+    },
+    {
+      "id": "a1-05-04-05",
+      "vi": "Bạn ấy có tóc dài.",
+      "en": "She has long hair.",
+      "explanation": "“Long” đứng trước danh từ “hair” để mô tả độ dài."
+    },
+    {
+      "id": "a1-05-04-06",
+      "vi": "Bạn ấy có tóc ngắn.",
+      "en": "He has short hair.",
+      "explanation": "“He” đi với “has”; “short” mô tả tóc ngắn."
+    },
+    {
+      "id": "a1-05-04-07",
+      "vi": "Bạn ấy có tóc xoăn.",
+      "en": "She has curly hair.",
+      "explanation": "“Curly” là tính từ đứng trước “hair”, nghĩa là xoăn."
+    },
+    {
+      "id": "a1-05-04-08",
+      "vi": "Bạn ấy có tóc thẳng.",
+      "en": "He has straight hair.",
+      "explanation": "“Straight” mô tả tóc thẳng; “he” dùng “has”."
+    },
+    {
+      "id": "a1-05-04-09",
+      "vi": "Bạn ấy có mắt nâu.",
+      "en": "She has brown eyes.",
+      "explanation": "“Eyes” dùng số nhiều vì nói về hai mắt; “brown” đứng trước danh từ."
+    },
+    {
+      "id": "a1-05-04-10",
+      "vi": "Bạn ấy có mắt xanh.",
+      "en": "He has blue eyes.",
+      "explanation": "“Blue” là tính từ chỉ màu; “eyes” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-05-04-11",
+      "vi": "Bạn ấy đeo kính.",
+      "en": "She wears glasses.",
+      "explanation": "“She” làm “wear” thêm “s”; “glasses” luôn ở dạng số nhiều khi chỉ kính đeo mắt."
+    },
+    {
+      "id": "a1-05-04-12",
+      "vi": "Bạn ấy mặc áo sơ mi trắng.",
+      "en": "He is wearing a white shirt.",
+      "explanation": "Hiện tại tiếp diễn “is wearing” mô tả trang phục đang mặc lúc này."
+    },
+    {
+      "id": "a1-05-04-13",
+      "vi": "Bạn ấy có một nụ cười đẹp.",
+      "en": "She has a nice smile.",
+      "explanation": "“A nice smile” là cụm danh từ số ít; tính từ đứng trước danh từ."
+    },
+    {
+      "id": "a1-05-04-14",
+      "vi": "Khuôn mặt bạn ấy tròn.",
+      "en": "His face is round.",
+      "explanation": "“His face” là chủ ngữ số ít; “round” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-05-04-15",
+      "vi": "Bạn ấy có mái tóc vàng.",
+      "en": "She has blonde hair.",
+      "explanation": "“Blonde” chỉ màu tóc vàng; “hair” không thêm “s”."
+    },
+    {
+      "id": "a1-05-04-16",
+      "vi": "Bạn ấy còn rất trẻ.",
+      "en": "He is still very young.",
+      "explanation": "“Still” diễn tả tình trạng tiếp tục; “very” tăng mức độ của “young”."
+    },
+    {
+      "id": "a1-05-04-17",
+      "vi": "Bạn ấy trông giống chị gái mình.",
+      "en": "She looks like her older sister.",
+      "explanation": "“Looks like” nghĩa là trông giống; “she” làm “look” thêm “s”."
+    },
+    {
+      "id": "a1-05-04-18",
+      "vi": "Trong ảnh, bạn ấy đứng bên trái.",
+      "en": "In the photo, he is on the left.",
+      "explanation": "“In the photo” nêu bối cảnh; “on the left” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-05-04-19",
+      "vi": "Bạn ấy mặc áo khoác đỏ trong ảnh.",
+      "en": "She is wearing a red jacket in the photo.",
+      "explanation": "“Is wearing” mô tả trang phục trong ảnh; “red” đứng trước “jacket”."
+    },
+    {
+      "id": "a1-05-04-20",
+      "vi": "Tôi có thể nhận ra bạn ấy dễ dàng.",
+      "en": "I can recognize him easily.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “recognize”; “easily” là trạng từ."
+    }
+  ]
+}

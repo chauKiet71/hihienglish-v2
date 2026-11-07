@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:04,120
+I read the summary first to understand what data the service collects.
+
+2
+00:00:04,333 --> 00:00:08,039
+Then I look for the section explaining what the data will be used for.
+
+3
+00:00:08,373 --> 00:00:12,280
+A statement that data ‘may be shared’ does not tell me who will receive it.
+
+4
+00:00:12,741 --> 00:00:16,440
+I check whether the document identifies the parties that receive the data.
+
+5
+00:00:16,844 --> 00:00:20,360
+I also look for how long the service intends to keep my information.
+
+6
+00:00:20,564 --> 00:00:25,080
+If the period is unclear, I note the question and look for a further explanation.
+
+7
+00:00:25,429 --> 00:00:29,400
+A long clause can contain several different uses in a single sentence.
+
+8
+00:00:29,775 --> 00:00:33,400
+I separate those uses to see which are necessary for the main service.
+
+9
+00:00:33,769 --> 00:00:37,240
+I pay attention to the difference between ‘will collect’ and ‘may collect’.
+
+10
+00:00:37,513 --> 00:00:41,160
+I do not rely on a simple heading if the details say something different.
+
+11
+00:00:41,369 --> 00:00:44,600
+A link may lead to another policy containing additional information.
+
+12
+00:00:44,959 --> 00:00:48,120
+I open that link if it explains data sharing in more detail.
+
+13
+00:00:48,443 --> 00:00:51,080
+I check whether I can change my choices after signing up.
+
+14
+00:00:51,200 --> 00:00:55,320
+Default options deserve a closer look because I might miss them when I am in a hurry.
+
+15
+00:00:55,792 --> 00:01:00,280
+If I do not understand a term, I look for its definition in the document itself.
+
+16
+00:01:00,642 --> 00:01:04,440
+I compare the explanation with the permissions the app requests on my device.
+
+17
+00:01:04,948 --> 00:01:09,880
+If the app requests access that seems unrelated, I will ask why that access is needed.
+
+18
+00:01:10,261 --> 00:01:13,640
+I note the date I reviewed the terms so I know which version I read.
+
+19
+00:01:13,807 --> 00:01:17,640
+I do not agree immediately if important questions remain unanswered.
+
+20
+00:01:17,886 --> 00:01:22,120
+Reviewing the terms helps me understand my choices before using the service.
+

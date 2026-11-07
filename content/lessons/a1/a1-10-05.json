@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-05",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 5,
+  "title": "Nói bữa sáng",
+  "sentences": [
+    {
+      "id": "a1-10-05-01",
+      "vi": "Tôi ăn sáng lúc bảy giờ.",
+      "en": "I have breakfast at seven.",
+      "explanation": "“Have breakfast” là ăn sáng; “at” đứng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-10-05-02",
+      "vi": "Bữa sáng của tôi rất đơn giản.",
+      "en": "My breakfast is very simple.",
+      "explanation": "“Very” tăng mức độ cho “simple”."
+    },
+    {
+      "id": "a1-10-05-03",
+      "vi": "Tôi thường ăn một quả trứng.",
+      "en": "I usually eat an egg.",
+      "explanation": "“Usually” chỉ thói quen; “an” đứng trước “egg”."
+    },
+    {
+      "id": "a1-10-05-04",
+      "vi": "Tôi cũng ăn một lát bánh mì.",
+      "en": "I also eat a slice of bread.",
+      "explanation": "“A slice of” chỉ một lát; “also” bổ sung món ăn."
+    },
+    {
+      "id": "a1-10-05-05",
+      "vi": "Tôi phết bơ lên bánh mì.",
+      "en": "I put butter on my bread.",
+      "explanation": "“Put ... on” chỉ đặt hoặc phết bơ lên bánh mì."
+    },
+    {
+      "id": "a1-10-05-06",
+      "vi": "Tôi uống một cốc sữa.",
+      "en": "I drink a glass of milk.",
+      "explanation": "“A glass of” chỉ một cốc sữa."
+    },
+    {
+      "id": "a1-10-05-07",
+      "vi": "Em tôi ăn ngũ cốc vào bữa sáng.",
+      "en": "My younger sibling eats cereal for breakfast.",
+      "explanation": "“Eats” đi với chủ ngữ số ít; “for breakfast” chỉ bữa ăn."
+    },
+    {
+      "id": "a1-10-05-08",
+      "vi": "Em ấy đổ sữa vào ngũ cốc.",
+      "en": "My younger sibling pours milk on the cereal.",
+      "explanation": "“Pours” nghĩa là rót; “on the cereal” chỉ lên ngũ cốc."
+    },
+    {
+      "id": "a1-10-05-09",
+      "vi": "Mẹ tôi ăn một quả chuối.",
+      "en": "My mother eats a banana.",
+      "explanation": "“A banana” là một quả chuối; “eats” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-10-05-10",
+      "vi": "Bố tôi uống trà nóng.",
+      "en": "My father drinks hot tea.",
+      "explanation": "“Drinks” đi với “my father”; “hot” đứng trước “tea”."
+    },
+    {
+      "id": "a1-10-05-11",
+      "vi": "Hôm nay tôi ăn mì vào bữa sáng.",
+      "en": "I have noodles for breakfast today.",
+      "explanation": "“Have ... for breakfast” nói món ăn trong bữa sáng."
+    },
+    {
+      "id": "a1-10-05-12",
+      "vi": "Mì có rau và trứng.",
+      "en": "The noodles have vegetables and eggs.",
+      "explanation": "“Noodles” số nhiều nên động từ là “have”."
+    },
+    {
+      "id": "a1-10-05-13",
+      "vi": "Tôi có thời gian ăn sáng ở nhà.",
+      "en": "I have time to eat breakfast at home.",
+      "explanation": "“Time to eat” là thời gian để ăn; “at home” chỉ địa điểm."
+    },
+    {
+      "id": "a1-10-05-14",
+      "vi": "Hôm qua tôi không ăn sáng.",
+      "en": "I didn't have breakfast yesterday.",
+      "explanation": "“Didn't” là phủ định quá khứ; động từ sau nó giữ dạng “have”."
+    },
+    {
+      "id": "a1-10-05-15",
+      "vi": "Sáng nay tôi rất đói.",
+      "en": "I'm very hungry this morning.",
+      "explanation": "“Hungry” nghĩa là đói; “this morning” chỉ sáng nay."
+    },
+    {
+      "id": "a1-10-05-16",
+      "vi": "Tôi muốn một chiếc bánh mì kẹp.",
+      "en": "I'd like a sandwich.",
+      "explanation": "“I'd like” dùng để nói mong muốn lịch sự; “a sandwich” là một chiếc bánh mì kẹp."
+    },
+    {
+      "id": "a1-10-05-17",
+      "vi": "Chị tôi làm bánh mì kẹp cho tôi.",
+      "en": "My older sister makes me a sandwich.",
+      "explanation": "“Makes me” là làm cho tôi; “a sandwich” là món được làm."
+    },
+    {
+      "id": "a1-10-05-18",
+      "vi": "Chúng tôi ăn sáng cùng nhau.",
+      "en": "We have breakfast together.",
+      "explanation": "“Together” nghĩa là cùng nhau; “have breakfast” là ăn sáng."
+    },
+    {
+      "id": "a1-10-05-19",
+      "vi": "Sau bữa sáng, tôi đi học.",
+      "en": "After breakfast, I go to school.",
+      "explanation": "“After breakfast” chỉ thứ tự thời gian; “go to school” là đi học."
+    },
+    {
+      "id": "a1-10-05-20",
+      "vi": "Một bữa sáng ngon giúp tôi bắt đầu ngày mới.",
+      "en": "A good breakfast helps me start the day.",
+      "explanation": "“Helps me start” là giúp tôi bắt đầu; “breakfast” số ít đi với “helps”."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+1
+00:00:00,075 --> 00:00:01,640
+Would you like to play soccer with me?
+
+2
+00:00:01,885 --> 00:00:03,480
+Yes, I'd love to.
+
+3
+00:00:03,692 --> 00:00:05,160
+Let's meet on the school field.
+
+4
+00:00:05,430 --> 00:00:06,760
+Are you free after school?
+
+5
+00:00:07,036 --> 00:00:08,760
+Yes, I'm free at four.
+
+6
+00:00:09,050 --> 00:00:10,280
+Let's play basketball then.
+
+7
+00:00:10,624 --> 00:00:11,880
+Do you want to go swimming with us?
+
+8
+00:00:12,103 --> 00:00:13,800
+Sorry, I'm busy today.
+
+9
+00:00:14,009 --> 00:00:15,000
+Can you come tomorrow?
+
+10
+00:00:15,230 --> 00:00:16,440
+I can come tomorrow.
+
+11
+00:00:16,807 --> 00:00:18,040
+Please join our team.
+
+12
+00:00:18,284 --> 00:00:19,960
+Thanks, I'm happy to join.
+
+13
+00:00:20,252 --> 00:00:21,400
+We need one more player.
+
+14
+00:00:21,592 --> 00:00:22,840
+Would you like to play badminton?
+
+15
+00:00:23,074 --> 00:00:24,440
+I'm not very good at it yet.
+
+16
+00:00:24,706 --> 00:00:25,400
+That's okay.
+
+17
+00:00:25,611 --> 00:00:26,600
+We'll show you how.
+
+18
+00:00:26,781 --> 00:00:27,640
+Bring your racket.
+
+19
+00:00:27,771 --> 00:00:28,920
+We'll start at five.
+
+20
+00:00:29,050 --> 00:00:30,040
+See you at the court.
+
+21
+00:00:30,221 --> 00:00:32,119
+I'm looking forward to playing with everyone.
+

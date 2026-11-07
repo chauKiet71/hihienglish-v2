@@ -1,0 +1,76 @@
+1
+00:00:00,064 --> 00:00:03,880
+I ordered a desk lamp, but the parcel did not arrive on the expected day.
+
+2
+00:00:04,346 --> 00:00:06,520
+The order page only said 'processing'.
+
+3
+00:00:06,842 --> 00:00:10,120
+I did not know whether the shop had handed the parcel to the carrier yet.
+
+4
+00:00:10,576 --> 00:00:14,680
+Before contacting the shop, I checked the order number and delivery address.
+
+5
+00:00:15,249 --> 00:00:19,000
+My address was correct, so I needed to ask about the current status.
+
+6
+00:00:19,496 --> 00:00:21,880
+I sent a polite message to customer service.
+
+7
+00:00:22,031 --> 00:00:35,080
+I wrote, 'Order 4821 was due yesterday, but I have not received it.' I asked, 'Has the parcel been handed over to the carrier yet?' I also asked when a tracking number would be available if the parcel
+
+8
+00:00:35,080 --> 00:00:35,800
+had been sent.
+
+9
+00:00:36,179 --> 00:00:41,960
+I avoided writing 'Where is my parcel?' on its own because it gave the reader too little information.
+
+10
+00:00:42,170 --> 00:00:47,640
+The agent replied that the shop had not handed over the parcel because one item in the order was missing.
+
+11
+00:00:47,952 --> 00:00:52,040
+I asked which item was missing to see whether the problem involved the lamp.
+
+12
+00:00:52,329 --> 00:00:57,480
+They confirmed that a box of spare bulbs was out of stock, but the desk lamp was available.
+
+13
+00:00:57,687 --> 00:01:01,240
+I asked whether the shop could send the lamp first and the bulbs later.
+
+14
+00:01:01,509 --> 00:01:04,760
+I also asked whether splitting the shipment would add a delivery fee.
+
+15
+00:01:04,965 --> 00:01:08,360
+The agent said they could send the lamp separately at no extra cost.
+
+16
+00:01:08,572 --> 00:01:11,960
+I asked them to confirm the new expected dates for both parcels.
+
+17
+00:01:12,263 --> 00:01:16,920
+They sent expected delivery dates for both parcels and a tracking number for the lamp parcel.
+
+18
+00:01:17,056 --> 00:01:20,680
+I saved the conversation so I could check what we had agreed on later.
+
+19
+00:01:21,105 --> 00:01:26,200
+Asking specific questions helped me understand the cause of the delay and the options available.
+

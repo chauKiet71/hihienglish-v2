@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-02",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 2,
+  "title": "Nói tên trường",
+  "sentences": [
+    {
+      "id": "a1-12-02-01",
+      "vi": "Trường của bạn tên gì?",
+      "en": "What is the name of your school?",
+      "explanation": "“The name of” hỏi tên của một nơi cụ thể."
+    },
+    {
+      "id": "a1-12-02-02",
+      "vi": "Trường tôi tên là Trường Tiểu học Hoa Sen.",
+      "en": "My school is called Hoa Sen Primary School.",
+      "explanation": "“Is called” dùng để giới thiệu tên trường."
+    },
+    {
+      "id": "a1-12-02-03",
+      "vi": "Tôi học ở Trường Tiểu học Hoa Sen.",
+      "en": "I go to Hoa Sen Primary School.",
+      "explanation": "“Go to school” có thể nói nơi đang theo học."
+    },
+    {
+      "id": "a1-12-02-04",
+      "vi": "Trường bạn ở đâu?",
+      "en": "Where is your school?",
+      "explanation": "“Where” hỏi vị trí của trường."
+    },
+    {
+      "id": "a1-12-02-05",
+      "vi": "Trường tôi ở gần nhà.",
+      "en": "My school is near my home.",
+      "explanation": "“Near” nghĩa là gần; “my home” là nhà của tôi."
+    },
+    {
+      "id": "a1-12-02-06",
+      "vi": "Bạn học trường nào?",
+      "en": "Which school do you go to?",
+      "explanation": "“Which school” hỏi ngôi trường cụ thể đang học."
+    },
+    {
+      "id": "a1-12-02-07",
+      "vi": "Tôi học ở Trường Trung học Bình Minh.",
+      "en": "I go to Binh Minh Secondary School.",
+      "explanation": "“Go to” chỉ đang theo học tại trường được nêu."
+    },
+    {
+      "id": "a1-12-02-08",
+      "vi": "Tên trường đó có nghĩa là bình minh.",
+      "en": "The school's name means sunrise.",
+      "explanation": "“Means” đi với chủ ngữ số ít; “sunrise” là bình minh."
+    },
+    {
+      "id": "a1-12-02-09",
+      "vi": "Hãy viết tên trường của bạn.",
+      "en": "Write the name of your school.",
+      "explanation": "“Write the name of” là viết tên của một nơi."
+    },
+    {
+      "id": "a1-12-02-10",
+      "vi": "Tên trường tôi có ba từ.",
+      "en": "My school's name has three words.",
+      "explanation": "“School's” chỉ sở hữu; “three words” là ba từ."
+    },
+    {
+      "id": "a1-12-02-11",
+      "vi": "Trường bạn có lớn không?",
+      "en": "Is your school big?",
+      "explanation": "Đảo “is” lên đầu để hỏi đặc điểm của trường."
+    },
+    {
+      "id": "a1-12-02-12",
+      "vi": "Có, trường tôi khá lớn.",
+      "en": "Yes, my school is quite big.",
+      "explanation": "“Quite” chỉ mức độ khá; “big” tả kích thước."
+    },
+    {
+      "id": "a1-12-02-13",
+      "vi": "Em trai tôi học cùng trường với tôi.",
+      "en": "My younger brother goes to the same school as me.",
+      "explanation": "“The same ... as” nghĩa là cùng một trường với."
+    },
+    {
+      "id": "a1-12-02-14",
+      "vi": "Bạn thân của tôi học ở trường khác.",
+      "en": "My best friend goes to a different school.",
+      "explanation": "“A different school” là một ngôi trường khác."
+    },
+    {
+      "id": "a1-12-02-15",
+      "vi": "Trường của bạn ấy tên là Trường Hòa Bình.",
+      "en": "That school is called Hoa Binh School.",
+      "explanation": "“Is called” giới thiệu tên; “that school” chỉ trường của bạn ấy."
+    },
+    {
+      "id": "a1-12-02-16",
+      "vi": "Tôi nhìn thấy tên trường trên cổng.",
+      "en": "I can see the school's name on the gate.",
+      "explanation": "“Can see” là có thể nhìn thấy; “on the gate” chỉ vị trí."
+    },
+    {
+      "id": "a1-12-02-17",
+      "vi": "Tên trường được viết bằng chữ màu xanh.",
+      "en": "The school's name is written in blue letters.",
+      "explanation": "“Is written” nói chữ được viết; “in blue letters” nêu màu chữ."
+    },
+    {
+      "id": "a1-12-02-18",
+      "vi": "Chúng tôi thường nói tên trường khi tự giới thiệu.",
+      "en": "We often say our school's name when we introduce ourselves.",
+      "explanation": "“When” chỉ lúc tự giới thiệu; “often” nói thói quen."
+    },
+    {
+      "id": "a1-12-02-19",
+      "vi": "Tôi tự hào về trường của mình.",
+      "en": "I'm proud of my school.",
+      "explanation": "“Proud of” nghĩa là tự hào về."
+    },
+    {
+      "id": "a1-12-02-20",
+      "vi": "Tôi nhớ tên trường mới của mình.",
+      "en": "I remember the name of my new school.",
+      "explanation": "“Remember” là nhớ; “new school” là trường mới."
+    }
+  ]
+}

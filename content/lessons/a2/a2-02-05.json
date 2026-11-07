@@ -1,0 +1,130 @@
+{
+  "id": "a2-02-05",
+  "level": "A2",
+  "topicNumber": 2,
+  "topic": "Thói quen và sở thích",
+  "lessonNumber": 5,
+  "title": "So sánh hai sở thích",
+  "sentences": [
+    {
+      "id": "a2-02-05-01",
+      "vi": "Tôi thích bơi và đạp xe.",
+      "en": "I enjoy swimming and cycling.",
+      "explanation": "Sau “enjoy” dùng các động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-02-05-02",
+      "vi": "Bơi dễ chịu hơn vào ngày nóng.",
+      "en": "Swimming is more pleasant on hot days.",
+      "explanation": "“More pleasant” so sánh mức độ dễ chịu."
+    },
+    {
+      "id": "a2-02-05-03",
+      "vi": "Đạp xe thuận tiện hơn khi tôi muốn đi xa.",
+      "en": "Cycling is more convenient when I want to go farther.",
+      "explanation": "“More convenient” là thuận tiện hơn; “farther” là xa hơn."
+    },
+    {
+      "id": "a2-02-05-04",
+      "vi": "Tôi cần hồ bơi để bơi.",
+      "en": "I need a pool to go swimming.",
+      "explanation": "“Need ... to” nêu điều kiện để thực hiện hoạt động."
+    },
+    {
+      "id": "a2-02-05-05",
+      "vi": "Tôi chỉ cần một chiếc xe đạp để đạp xe.",
+      "en": "I only need a bike to go cycling.",
+      "explanation": "“Only” nhấn mạnh điều cần thiết ít hơn."
+    },
+    {
+      "id": "a2-02-05-06",
+      "vi": "Bơi giúp tôi thấy mát mẻ.",
+      "en": "Swimming helps me feel cool.",
+      "explanation": "“Helps me feel” là giúp tôi cảm thấy."
+    },
+    {
+      "id": "a2-02-05-07",
+      "vi": "Đạp xe giúp tôi khám phá những con đường mới.",
+      "en": "Cycling helps me explore new streets.",
+      "explanation": "“Explore” nghĩa là khám phá; “new streets” là đường mới."
+    },
+    {
+      "id": "a2-02-05-08",
+      "vi": "Tôi đi bơi hai lần một tuần.",
+      "en": "I go swimming twice a week.",
+      "explanation": "“Twice a week” chỉ tần suất hai lần mỗi tuần."
+    },
+    {
+      "id": "a2-02-05-09",
+      "vi": "Tôi đạp xe gần như mỗi ngày.",
+      "en": "I ride my bike almost every day.",
+      "explanation": "“Almost every day” là gần như mỗi ngày."
+    },
+    {
+      "id": "a2-02-05-10",
+      "vi": "Vì thế, tôi đạp xe thường xuyên hơn bơi.",
+      "en": "So I cycle more often than I swim.",
+      "explanation": "“More often than” so sánh tần suất."
+    },
+    {
+      "id": "a2-02-05-11",
+      "vi": "Bạn tôi thích đọc sách và xem phim.",
+      "en": "My friend enjoys reading books and watching movies.",
+      "explanation": "“Enjoys” thêm “-s” vì “my friend” số ít."
+    },
+    {
+      "id": "a2-02-05-12",
+      "vi": "Đọc một cuốn sách thường tốn nhiều thời gian hơn xem một bộ phim.",
+      "en": "Reading a book usually takes longer than watching a movie.",
+      "explanation": "“Takes longer than” so sánh thời gian của hai hoạt động."
+    },
+    {
+      "id": "a2-02-05-13",
+      "vi": "Xem phim dễ làm cùng bạn bè hơn.",
+      "en": "Watching movies is easier to do with friends.",
+      "explanation": "“Easier” là dạng so sánh hơn của “easy”."
+    },
+    {
+      "id": "a2-02-05-14",
+      "vi": "Một cuốn sách cho cô ấy nhiều chi tiết hơn.",
+      "en": "A book gives her more details.",
+      "explanation": "“More details” là nhiều chi tiết hơn."
+    },
+    {
+      "id": "a2-02-05-15",
+      "vi": "Một bộ phim cho cô ấy nghe giọng nhân vật.",
+      "en": "A movie lets her hear the characters' voices.",
+      "explanation": "“Lets her hear” là cho phép cô ấy nghe; “characters'” chỉ sở hữu số nhiều."
+    },
+    {
+      "id": "a2-02-05-16",
+      "vi": "Cô ấy chọn đọc sách khi muốn yên tĩnh.",
+      "en": "She chooses reading when she wants some quiet time.",
+      "explanation": "“When” nêu tình huống lựa chọn; “quiet time” là thời gian yên tĩnh."
+    },
+    {
+      "id": "a2-02-05-17",
+      "vi": "Cô ấy chọn xem phim khi muốn nghỉ ngơi.",
+      "en": "She chooses a movie when she wants to relax.",
+      "explanation": "“Wants to relax” là muốn thư giãn."
+    },
+    {
+      "id": "a2-02-05-18",
+      "vi": "Hai sở thích đều giúp cô ấy vui.",
+      "en": "Both hobbies make her happy.",
+      "explanation": "“Both” chỉ cả hai; “make her happy” là khiến cô ấy vui."
+    },
+    {
+      "id": "a2-02-05-19",
+      "vi": "Không sở thích nào tốt hơn cho mọi người.",
+      "en": "Neither hobby is better for everyone.",
+      "explanation": "“Neither” nghĩa là không cái nào trong hai cái; động từ là “is”."
+    },
+    {
+      "id": "a2-02-05-20",
+      "vi": "Hãy chọn sở thích phù hợp với thời gian của bạn.",
+      "en": "Choose a hobby that fits your schedule.",
+      "explanation": "“That fits your schedule” là phù hợp với thời gian biểu."
+    }
+  ]
+}

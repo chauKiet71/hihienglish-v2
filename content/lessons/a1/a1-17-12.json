@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-12",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói đường đến trường và Nói địa điểm gần nhà",
+  "sentences": [
+    {
+      "id": "a1-17-12-01",
+      "vi": "Hãy đọc đoạn văn về đường đi học của Lan.",
+      "en": "Read the passage about Lan's way to school.",
+      "explanation": "“Lan's way to school” là đường Lan đi học; “passage” là đoạn văn."
+    },
+    {
+      "id": "a1-17-12-02",
+      "vi": "Lan sống gần trường.",
+      "en": "Lan lives near the school.",
+      "explanation": "“Lives” đi với Lan số ít; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-17-12-03",
+      "vi": "Lan đi học bằng cách nào?",
+      "en": "How does Lan get to school?",
+      "explanation": "“How” hỏi cách đi; sau “does” dùng “get”."
+    },
+    {
+      "id": "a1-17-12-04",
+      "vi": "Lan đi bộ đến trường.",
+      "en": "Lan walks to school.",
+      "explanation": "“Walks” đi với chủ ngữ số ít; “to school” chỉ đích đến."
+    },
+    {
+      "id": "a1-17-12-05",
+      "vi": "Đầu tiên Lan đi qua một công viên.",
+      "en": "First, Lan passes a park.",
+      "explanation": "“First” chỉ bước đầu; “passes” là đi ngang qua."
+    },
+    {
+      "id": "a1-17-12-06",
+      "vi": "Công viên có ở gần nhà Lan không?",
+      "en": "Is the park near Lan's home?",
+      "explanation": "Đảo “is” để hỏi; “near” chỉ khoảng cách gần."
+    },
+    {
+      "id": "a1-17-12-07",
+      "vi": "Có, công viên ở đối diện nhà Lan.",
+      "en": "Yes, the park is opposite Lan's home.",
+      "explanation": "“Opposite” nghĩa là ở đối diện."
+    },
+    {
+      "id": "a1-17-12-08",
+      "vi": "Sau công viên, Lan rẽ phải.",
+      "en": "After the park, Lan turns right.",
+      "explanation": "“After the park” chỉ mốc; “turns right” là rẽ phải."
+    },
+    {
+      "id": "a1-17-12-09",
+      "vi": "Lan đi qua địa điểm nào tiếp theo?",
+      "en": "Which place does Lan pass next?",
+      "explanation": "“Which place” hỏi địa điểm; sau “does” dùng “pass”."
+    },
+    {
+      "id": "a1-17-12-10",
+      "vi": "Lan đi qua thư viện.",
+      "en": "Lan passes the library.",
+      "explanation": "“Passes” đi với chủ ngữ số ít; “the library” là thư viện đã nhắc."
+    },
+    {
+      "id": "a1-17-12-11",
+      "vi": "Thư viện nằm cạnh trường.",
+      "en": "The library is next to the school.",
+      "explanation": "“Next to” chỉ hai nơi ở cạnh nhau."
+    },
+    {
+      "id": "a1-17-12-12",
+      "vi": "Hãy chọn hình chỉ đúng đường của Lan.",
+      "en": "Choose the picture showing Lan's route.",
+      "explanation": "“Showing Lan's route” bổ nghĩa cho hình có đường đi của Lan."
+    },
+    {
+      "id": "a1-17-12-13",
+      "vi": "Hãy đọc đoạn văn về khu phố của Bình.",
+      "en": "Read the passage about Binh's neighborhood.",
+      "explanation": "“Neighborhood” là khu phố; “about” nêu chủ đề."
+    },
+    {
+      "id": "a1-17-12-14",
+      "vi": "Nhà Bình ở gần siêu thị.",
+      "en": "Binh's house is near the supermarket.",
+      "explanation": "“Binh's” chỉ nhà của Bình; “near” là gần."
+    },
+    {
+      "id": "a1-17-12-15",
+      "vi": "Tiệm bánh ở đâu?",
+      "en": "Where is the bakery?",
+      "explanation": "“Where” hỏi vị trí tiệm bánh."
+    },
+    {
+      "id": "a1-17-12-16",
+      "vi": "Tiệm bánh ở giữa siêu thị và bưu điện.",
+      "en": "The bakery is between the supermarket and the post office.",
+      "explanation": "“Between” chỉ ở giữa hai địa điểm."
+    },
+    {
+      "id": "a1-17-12-17",
+      "vi": "Bình mua bánh mì ở đâu?",
+      "en": "Where does Binh buy bread?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “buy”."
+    },
+    {
+      "id": "a1-17-12-18",
+      "vi": "Bình mua bánh mì ở tiệm bánh.",
+      "en": "Binh buys bread at the bakery.",
+      "explanation": "“Buys” đi với chủ ngữ số ít; “at” chỉ nơi mua."
+    },
+    {
+      "id": "a1-17-12-19",
+      "vi": "Công viên có gần nhà Bình không?",
+      "en": "Is the park near Binh's house?",
+      "explanation": "Đảo “is” lên trước chủ ngữ để hỏi vị trí."
+    },
+    {
+      "id": "a1-17-12-20",
+      "vi": "Không, công viên ở xa hơn thư viện.",
+      "en": "No, the park is farther away than the library.",
+      "explanation": "“Farther away than” so khoảng cách của hai nơi."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,061 --> 00:00:01,880
+Where did you go on your last holiday?
+
+2
+00:00:02,137 --> 00:00:04,120
+I went to Quy Nhon with my family.
+
+3
+00:00:04,374 --> 00:00:05,400
+How did you get there?
+
+4
+00:00:05,659 --> 00:00:06,760
+We went by plane.
+
+5
+00:00:07,029 --> 00:00:08,200
+How long was the flight?
+
+6
+00:00:08,345 --> 00:00:09,640
+About an hour and a half.
+
+7
+00:00:09,970 --> 00:00:11,960
+How did you get from the airport to the hotel?
+
+8
+00:00:12,229 --> 00:00:14,840
+We took a taxi because we had a lot of luggage.
+
+9
+00:00:15,052 --> 00:00:17,240
+How many days did you stay in Quy Nhon?
+
+10
+00:00:17,467 --> 00:00:19,160
+We stayed there for four days.
+
+11
+00:00:19,538 --> 00:00:20,920
+How did you get around the city?
+
+12
+00:00:21,128 --> 00:00:23,480
+We usually walked around the area near the beach.
+
+13
+00:00:23,675 --> 00:00:25,880
+When we went farther, we took the bus.
+
+14
+00:00:26,159 --> 00:00:27,480
+Was it easy to find a bus?
+
+15
+00:00:27,738 --> 00:00:30,440
+Yes, the bus stop was near our hotel.
+
+16
+00:00:30,629 --> 00:00:31,800
+Did you take a boat trip?
+
+17
+00:00:32,012 --> 00:00:34,440
+Yes, we took a boat to a small beach.
+
+18
+00:00:34,590 --> 00:00:35,960
+Did you enjoy the boat trip?
+
+19
+00:00:36,124 --> 00:00:38,760
+Yes, I loved seeing the coast from the boat.
+
+20
+00:00:38,907 --> 00:00:40,760
+I'd like to try a trip like that next year.
+

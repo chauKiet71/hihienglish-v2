@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-14",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 14,
+  "title": "Viết đoạn ngắn về: So sánh ngày thường và cuối tuần và Nói việc bất ngờ trong ngày",
+  "sentences": [
+    {
+      "id": "a2-01-14-01",
+      "vi": "Ngày thường của tôi bắt đầu sớm hơn cuối tuần.",
+      "en": "My weekdays start earlier than my weekends.",
+      "explanation": "“Earlier than” so sánh thời điểm bắt đầu."
+    },
+    {
+      "id": "a2-01-14-02",
+      "vi": "Tôi dậy lúc sáu giờ vào các ngày đi học.",
+      "en": "I get up at six on school days.",
+      "explanation": "“On school days” là những ngày đi học; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-01-14-03",
+      "vi": "Vào Chủ nhật, tôi thường ngủ đến tám giờ.",
+      "en": "On Sundays, I usually sleep until eight.",
+      "explanation": "“Until eight” nghĩa là cho đến tám giờ."
+    },
+    {
+      "id": "a2-01-14-04",
+      "vi": "Ngày thường tôi ăn sáng khá nhanh.",
+      "en": "I have breakfast quite quickly on weekdays.",
+      "explanation": "“Quite quickly” diễn tả ăn khá nhanh."
+    },
+    {
+      "id": "a2-01-14-05",
+      "vi": "Cuối tuần tôi có thời gian ăn cùng cả nhà.",
+      "en": "On weekends, I have time to eat with my whole family.",
+      "explanation": "“Have time to” là có thời gian làm gì."
+    },
+    {
+      "id": "a2-01-14-06",
+      "vi": "Tôi đi học năm ngày một tuần.",
+      "en": "I go to school five days a week.",
+      "explanation": "“Five days a week” chỉ tần suất mỗi tuần."
+    },
+    {
+      "id": "a2-01-14-07",
+      "vi": "Thứ Bảy tôi thường chơi bóng rổ ở công viên.",
+      "en": "On Saturdays, I usually play basketball in the park.",
+      "explanation": "“On Saturdays” chỉ thói quen mỗi thứ Bảy."
+    },
+    {
+      "id": "a2-01-14-08",
+      "vi": "Tôi thích cả hai kiểu ngày vì những lý do khác nhau.",
+      "en": "I like both kinds of days for different reasons.",
+      "explanation": "“Both” là cả hai; “for different reasons” là vì những lý do khác nhau."
+    },
+    {
+      "id": "a2-01-14-09",
+      "vi": "Nhưng thứ Bảy tuần trước không giống mọi khi.",
+      "en": "But last Saturday was different from usual.",
+      "explanation": "“Was different from” là khác với; “last Saturday” chỉ thứ Bảy đã qua."
+    },
+    {
+      "id": "a2-01-14-10",
+      "vi": "Trời bất ngờ đổ mưa khi tôi đang chơi bóng.",
+      "en": "It suddenly started raining while I was playing basketball.",
+      "explanation": "“While I was playing” mô tả hành động đang diễn ra khi trời mưa."
+    },
+    {
+      "id": "a2-01-14-11",
+      "vi": "Các bạn tôi chạy đến mái hiên gần đó.",
+      "en": "My friends ran to a nearby shelter.",
+      "explanation": "“Ran” là quá khứ của “run”; “nearby” là gần đó."
+    },
+    {
+      "id": "a2-01-14-12",
+      "vi": "Tôi để quên chai nước ở sân bóng.",
+      "en": "I left my water bottle on the court.",
+      "explanation": "“Left” ở đây nghĩa là để quên; “on the court” là trên sân."
+    },
+    {
+      "id": "a2-01-14-13",
+      "vi": "Một người bạn đã quay lại lấy giúp tôi.",
+      "en": "A friend went back to get it for me.",
+      "explanation": "“Went back” là quay lại; “for me” là giúp tôi."
+    },
+    {
+      "id": "a2-01-14-14",
+      "vi": "Chúng tôi chờ khoảng mười phút cho mưa tạnh.",
+      "en": "We waited about ten minutes for the rain to stop.",
+      "explanation": "“Waited ... for” là chờ; “to stop” là tạnh."
+    },
+    {
+      "id": "a2-01-14-15",
+      "vi": "Mưa tạnh nhưng mặt sân vẫn ướt.",
+      "en": "The rain stopped, but the court was still wet.",
+      "explanation": "“But” nối hai ý trái ngược; “still” nghĩa là vẫn."
+    },
+    {
+      "id": "a2-01-14-16",
+      "vi": "Vì thế chúng tôi không chơi tiếp.",
+      "en": "So we didn't keep playing.",
+      "explanation": "“So” nêu kết quả; “didn't” phủ định quá khứ."
+    },
+    {
+      "id": "a2-01-14-17",
+      "vi": "Chúng tôi đến quán nước gần công viên.",
+      "en": "We went to a café near the park.",
+      "explanation": "“Went to” là đã đến; “near” chỉ vị trí."
+    },
+    {
+      "id": "a2-01-14-18",
+      "vi": "Tôi uống nước cam và trò chuyện với các bạn.",
+      "en": "I had orange juice and talked with my friends.",
+      "explanation": "“Had” chỉ đã uống; “talked with” là trò chuyện cùng."
+    },
+    {
+      "id": "a2-01-14-19",
+      "vi": "Ngày hôm ấy không đúng kế hoạch nhưng vẫn vui.",
+      "en": "That day didn't go as planned, but it was still fun.",
+      "explanation": "“Didn't go as planned” nghĩa là không diễn ra đúng kế hoạch."
+    },
+    {
+      "id": "a2-01-14-20",
+      "vi": "Tôi sẽ kiểm tra dự báo thời tiết trước lần chơi sau.",
+      "en": "I'll check the weather forecast before we play next time.",
+      "explanation": "“I'll check” nói dự định tương lai; “next time” là lần tới."
+    }
+  ]
+}

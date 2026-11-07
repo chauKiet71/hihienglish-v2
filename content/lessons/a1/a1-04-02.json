@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-02",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 2,
+  "title": "Giới thiệu bố mẹ",
+  "sentences": [
+    {
+      "id": "a1-04-02-01",
+      "vi": "Đây là mẹ tôi, Hoa.",
+      "en": "This is my mother, Hoa.",
+      "explanation": "“This is” dùng để giới thiệu; dấu phẩy tách tên khỏi từ chỉ quan hệ."
+    },
+    {
+      "id": "a1-04-02-02",
+      "vi": "Tên mẹ tôi là Hoa.",
+      "en": "My mother's name is Hoa.",
+      "explanation": "Dấu sở hữu “'s” sau “mother” diễn tả tên của mẹ."
+    },
+    {
+      "id": "a1-04-02-03",
+      "vi": "Mẹ tôi là giáo viên.",
+      "en": "My mother is a teacher.",
+      "explanation": "“My mother” số ít dùng “is”; nghề số ít “teacher” cần “a”."
+    },
+    {
+      "id": "a1-04-02-04",
+      "vi": "Mẹ tôi làm việc ở trường.",
+      "en": "My mother works at a school.",
+      "explanation": "Chủ ngữ số ít “my mother” làm “work” thêm “s”."
+    },
+    {
+      "id": "a1-04-02-05",
+      "vi": "Mẹ tôi thích đọc sách.",
+      "en": "My mother likes reading books.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; sau “likes” có thể dùng “reading”."
+    },
+    {
+      "id": "a1-04-02-06",
+      "vi": "Mẹ tôi rất tốt bụng.",
+      "en": "My mother is very kind.",
+      "explanation": "“Very” đứng trước tính từ “kind” để tăng mức độ."
+    },
+    {
+      "id": "a1-04-02-07",
+      "vi": "Đây là bố tôi, Minh.",
+      "en": "This is my father, Minh.",
+      "explanation": "“My father” giới thiệu bố; tên riêng “Minh” viết hoa."
+    },
+    {
+      "id": "a1-04-02-08",
+      "vi": "Tên bố tôi là Minh.",
+      "en": "My father's name is Minh.",
+      "explanation": "“Father's” là sở hữu cách; “name” số ít đi với “is”."
+    },
+    {
+      "id": "a1-04-02-09",
+      "vi": "Bố tôi là bác sĩ.",
+      "en": "My father is a doctor.",
+      "explanation": "“A” đứng trước danh từ nghề nghiệp số ít “doctor”."
+    },
+    {
+      "id": "a1-04-02-10",
+      "vi": "Bố tôi làm việc ở bệnh viện.",
+      "en": "My father works at a hospital.",
+      "explanation": "“Works” là hiện tại đơn với chủ ngữ số ít “my father”."
+    },
+    {
+      "id": "a1-04-02-11",
+      "vi": "Bố tôi thích nấu ăn.",
+      "en": "My father likes cooking.",
+      "explanation": "Sau “likes” có thể dùng động từ dạng “-ing” để nói sở thích."
+    },
+    {
+      "id": "a1-04-02-12",
+      "vi": "Bố tôi rất vui tính.",
+      "en": "My father is very funny.",
+      "explanation": "“Funny” là tính từ nói người hài hước; “very” tăng mức độ."
+    },
+    {
+      "id": "a1-04-02-13",
+      "vi": "Đây là bố mẹ tôi.",
+      "en": "These are my parents.",
+      "explanation": "“Parents” số nhiều nên dùng “these are” khi giới thiệu hai người ở gần."
+    },
+    {
+      "id": "a1-04-02-14",
+      "vi": "Bố mẹ tôi sống cùng tôi.",
+      "en": "My parents live with me.",
+      "explanation": "“Parents” là chủ ngữ số nhiều nên dùng “live”, không thêm “s”."
+    },
+    {
+      "id": "a1-04-02-15",
+      "vi": "Bố mẹ tôi đến từ Đà Nẵng.",
+      "en": "My parents are from Da Nang.",
+      "explanation": "“Parents” số nhiều đi với “are”; “from” chỉ xuất xứ."
+    },
+    {
+      "id": "a1-04-02-16",
+      "vi": "Mẹ tôi bốn mươi tuổi.",
+      "en": "My mother is forty years old.",
+      "explanation": "Tuổi dùng động từ “be”; “my mother” đi với “is”."
+    },
+    {
+      "id": "a1-04-02-17",
+      "vi": "Bố tôi bốn mươi hai tuổi.",
+      "en": "My father is forty-two years old.",
+      "explanation": "Số ghép “forty-two” dùng dấu gạch nối; “years” số nhiều."
+    },
+    {
+      "id": "a1-04-02-18",
+      "vi": "Bố mẹ tôi đều thích âm nhạc.",
+      "en": "Both of my parents like music.",
+      "explanation": "“Both of” chỉ cả hai; chủ ngữ số nhiều dùng “like”."
+    },
+    {
+      "id": "a1-04-02-19",
+      "vi": "Tôi muốn giới thiệu bố mẹ với bạn.",
+      "en": "I'd like you to meet my parents.",
+      "explanation": "“I'd like you to meet” là cách lịch sự để giới thiệu người khác."
+    },
+    {
+      "id": "a1-04-02-20",
+      "vi": "Rất vui được gặp bố mẹ bạn.",
+      "en": "It's nice to meet your parents.",
+      "explanation": "“It's nice to meet” dùng khi gặp lần đầu; “your parents” là bố mẹ của người nghe."
+    }
+  ]
+}

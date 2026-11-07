@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "full",
+    "instant": {
+      "scales": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "backgrounds": [
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)"
+      ]
+    },
+    "typing": {
+      "duration": "0.32s",
+      "animations": 1
+    },
+    "completion": {
+      "duration": "0.32s",
+      "animations": 1
+    }
+  },
+  {
+    "mode": "reduced",
+    "instant": {
+      "scales": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions": [
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s",
+        "0s"
+      ],
+      "activeAnimations": 0,
+      "backgrounds": [
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)",
+        "rgb(237, 247, 239)"
+      ]
+    },
+    "typing": {
+      "duration": "0.18s",
+      "animations": 1
+    },
+    "completion": {
+      "duration": "0.18s",
+      "animations": 1
+    }
+  }
+]

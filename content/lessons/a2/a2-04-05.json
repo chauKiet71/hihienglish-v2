@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-05",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 5,
+  "title": "Chọn địa điểm gặp",
+  "sentences": [
+    {
+      "id": "a2-04-05-01",
+      "vi": "Chúng ta nên gặp nhau ở đâu?",
+      "en": "Where should we meet?",
+      "explanation": "“Where” hỏi địa điểm; “should” hỏi đề xuất."
+    },
+    {
+      "id": "a2-04-05-02",
+      "vi": "Hãy gặp ở cổng phía nam của công viên.",
+      "en": "Let's meet at the south gate of the park.",
+      "explanation": "“Let's” đề nghị; “south gate” là cổng phía nam."
+    },
+    {
+      "id": "a2-04-05-03",
+      "vi": "Tôi không biết cổng phía nam ở đâu.",
+      "en": "I don't know where the south gate is.",
+      "explanation": "Trong câu gián tiếp, “where the south gate is” dùng trật tự câu kể."
+    },
+    {
+      "id": "a2-04-05-04",
+      "vi": "Nó ở gần trạm xe buýt số hai.",
+      "en": "It's near bus stop number two.",
+      "explanation": "“Near” chỉ gần; “bus stop” là trạm xe buýt."
+    },
+    {
+      "id": "a2-04-05-05",
+      "vi": "Vậy tôi sẽ tìm trạm xe đó trước.",
+      "en": "Then I'll find that bus stop first.",
+      "explanation": "“Then” nêu bước tiếp theo; “I'll” là sẽ."
+    },
+    {
+      "id": "a2-04-05-06",
+      "vi": "Hay chúng ta gặp ngay ở trạm xe?",
+      "en": "Or shall we meet at the bus stop itself?",
+      "explanation": "“Shall we” đề nghị; “itself” nhấn mạnh ngay tại trạm."
+    },
+    {
+      "id": "a2-04-05-07",
+      "vi": "Được, chỗ đó dễ tìm hơn.",
+      "en": "Yes, that's easier to find.",
+      "explanation": "“Easier” là dễ hơn; “to find” là để tìm."
+    },
+    {
+      "id": "a2-04-05-08",
+      "vi": "Trạm có mái che nên nếu mưa chúng ta vẫn khô ráo.",
+      "en": "The stop has a shelter, so we'll stay dry if it rains.",
+      "explanation": "“So” nêu kết quả; “stay dry” là không bị ướt."
+    },
+    {
+      "id": "a2-04-05-09",
+      "vi": "Tôi sẽ đứng cạnh biển tên trạm.",
+      "en": "I'll stand by the bus stop sign.",
+      "explanation": "“By” nghĩa là cạnh; “sign” là biển tên."
+    },
+    {
+      "id": "a2-04-05-10",
+      "vi": "Bạn mặc áo màu gì để tôi nhận ra?",
+      "en": "What color will you wear so I can recognize you?",
+      "explanation": "“So I can” nêu mục đích; “recognize” là nhận ra."
+    },
+    {
+      "id": "a2-04-05-11",
+      "vi": "Tôi sẽ mặc áo khoác màu đỏ.",
+      "en": "I'll wear a red jacket.",
+      "explanation": "“I'll wear” nói đồ sẽ mặc; “red jacket” là áo khoác đỏ."
+    },
+    {
+      "id": "a2-04-05-12",
+      "vi": "Tôi sẽ nhắn khi đến nơi.",
+      "en": "I'll text you when I arrive.",
+      "explanation": "“When I arrive” chỉ thời điểm sẽ nhắn."
+    },
+    {
+      "id": "a2-04-05-13",
+      "vi": "Nếu không thấy nhau, chúng ta gọi điện nhé.",
+      "en": "If we can't find each other, let's call.",
+      "explanation": "“Each other” là lẫn nhau; “if” nêu tình huống."
+    },
+    {
+      "id": "a2-04-05-14",
+      "vi": "Lần sau ta thử gặp ở cửa hàng sách.",
+      "en": "Next time, let's meet at the bookshop.",
+      "explanation": "“Next time” là lần sau; “at” chỉ điểm gặp."
+    },
+    {
+      "id": "a2-04-05-15",
+      "vi": "Cửa hàng sách nằm đối diện quán cà phê.",
+      "en": "The bookshop is opposite the café.",
+      "explanation": "“Opposite” nghĩa là đối diện."
+    },
+    {
+      "id": "a2-04-05-16",
+      "vi": "Có hai lối vào cửa hàng đó.",
+      "en": "That shop has two entrances.",
+      "explanation": "“Entrances” là các lối vào; “two” là hai."
+    },
+    {
+      "id": "a2-04-05-17",
+      "vi": "Hãy chọn cửa phía đường lớn.",
+      "en": "Let's choose the entrance on the main road.",
+      "explanation": "“On the main road” xác định lối vào phía đường lớn."
+    },
+    {
+      "id": "a2-04-05-18",
+      "vi": "Tôi sẽ gửi cho bạn một tấm ảnh cửa hàng.",
+      "en": "I'll send you a photo of the shop.",
+      "explanation": "“Send you a photo” là gửi ảnh cho bạn."
+    },
+    {
+      "id": "a2-04-05-19",
+      "vi": "Như vậy cả hai sẽ đến cùng một cửa.",
+      "en": "That way, we'll both go to the same entrance.",
+      "explanation": "“Both” là cả hai; “the same entrance” là cùng một cửa."
+    },
+    {
+      "id": "a2-04-05-20",
+      "vi": "Tôi sẽ đến sớm năm phút để đợi bạn.",
+      "en": "I'll arrive five minutes early to wait for you.",
+      "explanation": "“To wait for you” nêu mục đích đến sớm."
+    }
+  ]
+}

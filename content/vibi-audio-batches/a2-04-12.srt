@@ -1,0 +1,80 @@
+1
+00:00:00,071 --> 00:00:02,440
+Read the messages between Linh and Dung.
+
+2
+00:00:02,648 --> 00:00:06,280
+Linh invites Dung to play badminton on Tuesday afternoon.
+
+3
+00:00:06,543 --> 00:00:09,000
+Linh wants to meet at four at the school court.
+
+4
+00:00:09,412 --> 00:00:11,720
+Dung thanks Linh for the invitation.
+
+5
+00:00:12,166 --> 00:00:13,880
+But he can't come on Tuesday.
+
+6
+00:00:14,313 --> 00:00:16,920
+Dung has to take his younger brother to the dentist.
+
+7
+00:00:17,254 --> 00:00:19,880
+He apologizes because he can't join her.
+
+8
+00:00:20,428 --> 00:00:23,720
+Linh says she understands and asks about another day.
+
+9
+00:00:24,167 --> 00:00:26,280
+Dung suggests Wednesday afternoon.
+
+10
+00:00:26,477 --> 00:00:28,440
+Linh has an art class on Wednesday.
+
+11
+00:00:28,692 --> 00:00:31,800
+She asks if Dung is free on Thursday afternoon.
+
+12
+00:00:32,003 --> 00:00:34,440
+Dung is free after three on Thursday.
+
+13
+00:00:34,633 --> 00:00:36,440
+They decide to meet at four thirty.
+
+14
+00:00:36,735 --> 00:00:39,720
+The school court is busy, so they choose the one in the park.
+
+15
+00:00:40,077 --> 00:00:42,120
+Linh sends Dung the park's address.
+
+16
+00:00:42,528 --> 00:00:44,360
+Dung says he knows how to get there.
+
+17
+00:00:44,723 --> 00:00:46,360
+Linh will bring her own racket.
+
+18
+00:00:46,634 --> 00:00:48,280
+Dung will bring the shuttlecocks.
+
+19
+00:00:48,459 --> 00:00:51,080
+They confirm the time before ending the conversation.
+
+20
+00:00:51,511 --> 00:00:54,520
+Changing the day makes it possible for both of them to play.
+

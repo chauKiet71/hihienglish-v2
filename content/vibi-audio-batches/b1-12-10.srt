@@ -1,0 +1,80 @@
+1
+00:00:00,068 --> 00:00:03,400
+This guide explains what to do if a shop sends you the wrong item.
+
+2
+00:00:03,680 --> 00:00:07,160
+First, check your receipt to make sure you ordered the correct item.
+
+3
+00:00:07,468 --> 00:00:10,920
+Compare the names and quantities on the receipt with the items you received.
+
+4
+00:00:11,268 --> 00:00:15,000
+If something is wrong, take photos of the item and the label on the package.
+
+5
+00:00:15,348 --> 00:00:17,880
+Keep the box and wrapping until the shop responds.
+
+6
+00:00:18,175 --> 00:00:20,840
+Find your order number in the confirmation email or app.
+
+7
+00:00:21,035 --> 00:00:24,440
+Then contact customer support through the channel listed on the receipt.
+
+8
+00:00:24,706 --> 00:00:28,440
+Put the order number at the start of your message so they can find the order faster.
+
+9
+00:00:28,671 --> 00:00:31,720
+Briefly describe what you ordered and what you actually received.
+
+10
+00:00:31,957 --> 00:00:34,760
+Attach the photos you took so the shop can check the mistake.
+
+11
+00:00:34,982 --> 00:00:37,800
+Clearly say whether you want the correct item or a refund.
+
+12
+00:00:37,965 --> 00:00:40,920
+If you need the item urgently, tell the shop when you need it.
+
+13
+00:00:41,120 --> 00:00:44,120
+Do not send your payment card number in an ordinary message.
+
+14
+00:00:44,384 --> 00:00:46,600
+Note when you contacted the shop and who replied.
+
+15
+00:00:46,771 --> 00:00:51,080
+If the shop asks you to return the item, ask how to pack it and where to send it.
+
+16
+00:00:51,381 --> 00:00:55,000
+Send the item back only after you understand the return instructions.
+
+17
+00:00:55,329 --> 00:00:58,280
+Save the tracking number if the delivery company gives you one.
+
+18
+00:00:58,605 --> 00:01:00,920
+Check the replacement item as soon as it arrives.
+
+19
+00:01:01,319 --> 00:01:05,000
+If the issue is still unresolved, reply in the same conversation.
+
+20
+00:01:05,198 --> 00:01:09,480
+End the guide by reminding readers to confirm that they have received the correct item.
+

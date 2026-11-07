@@ -1,0 +1,84 @@
+1
+00:00:00,088 --> 00:00:01,720
+Hello, how can I help you?
+
+2
+00:00:02,002 --> 00:00:03,480
+I'd like to buy a T-shirt.
+
+3
+00:00:03,736 --> 00:00:04,920
+What color would you like?
+
+4
+00:00:05,202 --> 00:00:06,120
+I'd like blue.
+
+5
+00:00:06,379 --> 00:00:07,640
+What size do you wear?
+
+6
+00:00:07,877 --> 00:00:08,920
+I wear a medium.
+
+7
+00:00:09,112 --> 00:00:10,520
+Here's a blue one in medium.
+
+8
+00:00:10,712 --> 00:00:11,480
+Can I try it on?
+
+9
+00:00:11,724 --> 00:00:13,080
+The fitting room is on the right.
+
+10
+00:00:13,277 --> 00:00:14,280
+This shirt fits me.
+
+11
+00:00:14,615 --> 00:00:15,320
+How much is it?
+
+12
+00:00:15,500 --> 00:00:16,680
+It's twelve dollars.
+
+13
+00:00:16,960 --> 00:00:17,880
+Is it on sale today?
+
+14
+00:00:18,137 --> 00:00:20,360
+Yes, the new price is ten dollars.
+
+15
+00:00:20,512 --> 00:00:21,480
+I'll take this shirt.
+
+16
+00:00:21,668 --> 00:00:23,800
+Would you like to pay by card or in cash?
+
+17
+00:00:24,045 --> 00:00:25,080
+I'll pay by card.
+
+18
+00:00:25,355 --> 00:00:26,280
+Do you need a bag?
+
+19
+00:00:26,590 --> 00:00:28,520
+Yes, a bag, please.
+
+20
+00:00:28,735 --> 00:00:29,320
+Thank you.
+
+21
+00:00:29,517 --> 00:00:30,440
+Have a nice day.
+

@@ -1,0 +1,30 @@
+{
+  "id": "b1-07-08",
+  "level": "B1",
+  "topicNumber": 7,
+  "topic": "Thói quen sống lành mạnh",
+  "lessonNumber": 8,
+  "title": "Theo dõi thay đổi",
+  "sentences": [
+    {"id":"b1-07-08-01","vi":"Tôi theo dõi thói quen đi bộ sau bữa trưa trong hai tuần.","en":"I track my lunchtime walking habit for two weeks.","explanation":"‘Track’ là theo dõi; ‘for two weeks’ chỉ khoảng thời gian ghi chép."},
+    {"id":"b1-07-08-02","vi":"Mục tiêu của tôi là đi bộ mười lăm phút vào ba ngày mỗi tuần.","en":"My goal is to walk for fifteen minutes on three days each week.","explanation":"‘My goal is to’ giới thiệu mục tiêu; ‘for fifteen minutes’ chỉ thời lượng."},
+    {"id":"b1-07-08-03","vi":"Tôi kẻ một bảng nhỏ với các cột ngày, thời gian và ghi chú.","en":"I draw a small table with columns for the date, duration and notes.","explanation":"‘With columns for’ nêu nội dung từng cột; ‘duration’ là thời lượng."},
+    {"id":"b1-07-08-04","vi":"Sau mỗi buổi đi bộ, tôi ghi số phút thực tế chứ không ghi số phút dự định.","en":"After each walk, I record the actual minutes, not the minutes I planned.","explanation":"‘Actual’ phân biệt thực tế với dự định; ‘after each walk’ chỉ lúc ghi."},
+    {"id":"b1-07-08-05","vi":"Thứ hai tuần đầu, tôi đi bộ mười lăm phút quanh khu làm việc.","en":"On the first Monday, I walked around my workplace for fifteen minutes.","explanation":"‘On the first Monday’ xác định ngày; ‘for fifteen minutes’ nêu thời lượng đã làm."},
+    {"id":"b1-07-08-06","vi":"Thứ tư trời mưa lớn, nên tôi không ra ngoài vào giờ nghỉ trưa.","en":"It rained heavily on Wednesday, so I did not go outside at lunchtime.","explanation":"‘So’ nối thời tiết với quyết định; ‘did not go’ là quá khứ phủ định."},
+    {"id":"b1-07-08-07","vi":"Tôi ghi lý do bỏ lỡ thay vì để ô hôm đó trống.","en":"I write down why I missed the walk instead of leaving that day's box empty.","explanation":"‘Why I missed’ là câu hỏi gián tiếp; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-07-08-08","vi":"Thứ năm tôi đi bù mười phút vì có ít thời gian hơn.","en":"On Thursday, I made up for it with a ten-minute walk because I had less time.","explanation":"‘Made up for it’ là đi bù; ‘because’ giải thích vì sao buổi đi ngắn hơn."},
+    {"id":"b1-07-08-09","vi":"Thứ sáu tôi đi đủ mười lăm phút như kế hoạch.","en":"On Friday, I walked for the full fifteen minutes as planned.","explanation":"‘The full fifteen minutes’ nhấn mạnh đủ thời lượng; ‘as planned’ là như dự định."},
+    {"id":"b1-07-08-10","vi":"Cuối tuần đầu, tôi đếm được ba buổi đi bộ, nhưng một buổi ngắn hơn.","en":"At the end of the first week, I counted three walks, but one was shorter.","explanation":"‘Counted three walks’ nêu kết quả; ‘but’ bổ sung giới hạn về thời lượng."},
+    {"id":"b1-07-08-11","vi":"Tuần thứ hai, tôi đã xem dự báo thời tiết trước khi chọn ngày đi.","en":"In the second week, I checked the weather forecast before choosing my walking days.","explanation":"‘In the second week’ chuyển mốc thời gian; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-07-08-12","vi":"Tôi đã đổi buổi đi ngày thứ tư sang thứ ba vì thứ tư có thể mưa.","en":"I moved Wednesday's walk to Tuesday because rain was expected on Wednesday.","explanation":"‘Moved ... to ...’ diễn tả việc đã đổi lịch; ‘because’ nêu lý do."},
+    {"id":"b1-07-08-13","vi":"Lần này tôi đã hoàn thành cả ba buổi, mỗi buổi mười lăm phút.","en":"This time, I completed all three walks, each lasting fifteen minutes.","explanation":"‘All three walks’ nhấn mạnh số buổi; ‘each lasting’ thêm thời lượng từng buổi."},
+    {"id":"b1-07-08-14","vi":"Tôi cũng ghi mình có muốn đi tiếp sau mỗi buổi hay không.","en":"I also note whether I want to keep walking after each session.","explanation":"‘Whether’ mở câu hỏi có hoặc không; ‘keep walking’ là tiếp tục đi bộ."},
+    {"id":"b1-07-08-15","vi":"Có hôm tôi thấy thoải mái, có hôm tôi chỉ muốn quay lại làm việc.","en":"On some days I feel relaxed; on others, I just want to get back to work.","explanation":"‘On some days ... on others’ đối chiếu cảm giác ở những ngày khác nhau."},
+    {"id":"b1-07-08-16","vi":"Bảng ghi chép cho thấy tôi đi được nhiều phút hơn ở tuần thứ hai.","en":"My record shows that I walked for more minutes in the second week.","explanation":"‘Shows that’ dẫn điều quan sát từ bảng; ‘more minutes’ so sánh hai tuần."},
+    {"id":"b1-07-08-17","vi":"Tôi không kết luận rằng một tuần tốt hơn sẽ thay đổi sức khỏe ngay lập tức.","en":"I do not conclude that one better week will change my health immediately.","explanation":"‘Do not conclude that’ tránh suy luận quá mức; ‘immediately’ nghĩa là ngay lập tức."},
+    {"id":"b1-07-08-18","vi":"Tôi chỉ biết việc đổi ngày giúp mình bám sát kế hoạch lần này.","en":"I only know that changing the day helped me follow my plan this time.","explanation":"‘Only know that’ giới hạn kết luận vào điều quan sát được; ‘this time’ chỉ lần này."},
+    {"id":"b1-07-08-19","vi":"Tuần tới, tôi sẽ tiếp tục ghi cả những buổi hoàn thành lẫn buổi bỏ lỡ.","en":"Next week, I will keep recording both completed and missed walks.","explanation":"‘Both ... and ...’ nối hai loại buổi; ‘keep recording’ là tiếp tục ghi lại."},
+    {"id":"b1-07-08-20","vi":"Theo dõi thay đổi giúp tôi điều chỉnh kế hoạch dựa trên những gì mình đã ghi.","en":"Tracking changes helps me adjust my plan based on what I have recorded.","explanation":"‘Tracking changes’ làm chủ ngữ; ‘based on’ nêu căn cứ điều chỉnh kế hoạch."}
+  ]
+}

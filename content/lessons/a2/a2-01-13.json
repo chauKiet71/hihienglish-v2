@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-13",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Kể việc đã làm buổi tối và Nói việc thường làm",
+  "sentences": [
+    {
+      "id": "a2-01-13-01",
+      "vi": "Tối qua bạn làm gì?",
+      "en": "What did you do last night?",
+      "explanation": "“Did” mở câu hỏi về việc đã xảy ra tối qua."
+    },
+    {
+      "id": "a2-01-13-02",
+      "vi": "Tôi đã nấu bữa tối cùng chị gái.",
+      "en": "I cooked dinner with my older sister.",
+      "explanation": "“Cooked” kể việc đã làm; “with” chỉ người cùng làm."
+    },
+    {
+      "id": "a2-01-13-03",
+      "vi": "Hai bạn đã nấu món gì?",
+      "en": "What did you two make?",
+      "explanation": "Sau “did” dùng “make” nguyên mẫu; “you two” là hai bạn."
+    },
+    {
+      "id": "a2-01-13-04",
+      "vi": "Chúng tôi làm súp rau và cơm.",
+      "en": "We made vegetable soup and rice.",
+      "explanation": "“Made” là quá khứ của “make”."
+    },
+    {
+      "id": "a2-01-13-05",
+      "vi": "Bạn có nấu ăn mỗi tối không?",
+      "en": "Do you cook every evening?",
+      "explanation": "“Do you” hỏi thói quen; “every evening” là mỗi tối."
+    },
+    {
+      "id": "a2-01-13-06",
+      "vi": "Không, tôi thường chỉ nấu vào cuối tuần.",
+      "en": "No, I usually cook only on weekends.",
+      "explanation": "“Usually” chỉ tần suất; “only” nhấn mạnh chỉ cuối tuần."
+    },
+    {
+      "id": "a2-01-13-07",
+      "vi": "Vậy ngày thường bạn làm gì sau bữa tối?",
+      "en": "What do you do after dinner on weekdays, then?",
+      "explanation": "“On weekdays” là ngày thường; “then” nối câu hỏi với ý trước."
+    },
+    {
+      "id": "a2-01-13-08",
+      "vi": "Tôi thường làm bài tập rồi đọc sách.",
+      "en": "I usually do my homework and then read.",
+      "explanation": "“Then” chỉ việc đọc xảy ra sau khi làm bài."
+    },
+    {
+      "id": "a2-01-13-09",
+      "vi": "Tối qua bạn có đọc sách không?",
+      "en": "Did you read last night?",
+      "explanation": "“Did” báo quá khứ; “read” giữ nguyên dạng sau “did”."
+    },
+    {
+      "id": "a2-01-13-10",
+      "vi": "Không, tôi xem một bộ phim với cả nhà.",
+      "en": "No, I watched a movie with my family.",
+      "explanation": "“Watched” là đã xem; “with” nói người xem cùng."
+    },
+    {
+      "id": "a2-01-13-11",
+      "vi": "Phim kết thúc lúc mấy giờ?",
+      "en": "What time did the movie end?",
+      "explanation": "“What time” hỏi giờ; sau “did” dùng “end”."
+    },
+    {
+      "id": "a2-01-13-12",
+      "vi": "Phim kết thúc lúc chín giờ rưỡi.",
+      "en": "It ended at half past nine.",
+      "explanation": "“Ended” là đã kết thúc; “half past nine” là chín giờ rưỡi."
+    },
+    {
+      "id": "a2-01-13-13",
+      "vi": "Sau đó bạn đi ngủ luôn à?",
+      "en": "Did you go to bed right after that?",
+      "explanation": "“Right after that” nghĩa là ngay sau đó."
+    },
+    {
+      "id": "a2-01-13-14",
+      "vi": "Chưa, tôi còn gọi điện cho bà.",
+      "en": "Not yet. I called my grandmother first.",
+      "explanation": "“Not yet” là chưa; “first” chỉ việc làm trước khi ngủ."
+    },
+    {
+      "id": "a2-01-13-15",
+      "vi": "Bạn có thường gọi cho bà không?",
+      "en": "Do you call her often?",
+      "explanation": "“Often” hỏi tần suất; “her” thay cho bà."
+    },
+    {
+      "id": "a2-01-13-16",
+      "vi": "Có, tôi gọi cho bà hai lần một tuần.",
+      "en": "Yes, I call her twice a week.",
+      "explanation": "“Twice a week” nghĩa là hai lần mỗi tuần."
+    },
+    {
+      "id": "a2-01-13-17",
+      "vi": "Tối nay bạn định làm gì?",
+      "en": "What are you going to do tonight?",
+      "explanation": "“Be going to” hỏi kế hoạch sắp tới."
+    },
+    {
+      "id": "a2-01-13-18",
+      "vi": "Tôi sẽ học bài kiểm tra ngày mai.",
+      "en": "I am going to study for tomorrow's test.",
+      "explanation": "“Am going to” nói dự định; “tomorrow's” chỉ bài kiểm tra ngày mai."
+    },
+    {
+      "id": "a2-01-13-19",
+      "vi": "Chúc bạn học tốt nhé.",
+      "en": "Good luck with your studying.",
+      "explanation": "“Good luck with” dùng để chúc ai thuận lợi với việc đang làm."
+    },
+    {
+      "id": "a2-01-13-20",
+      "vi": "Cảm ơn, mai tôi sẽ kể bạn nghe kết quả.",
+      "en": "Thanks. I'll tell you how it went tomorrow.",
+      "explanation": "“I'll tell you” là sẽ kể; “how it went” hỏi việc diễn ra thế nào."
+    }
+  ]
+}

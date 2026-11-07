@@ -1,0 +1,126 @@
+[
+  {
+    "viewport": {
+      "width": 320,
+      "height": 844
+    },
+    "before": {
+      "top": 724,
+      "bottom": 836,
+      "height": 112,
+      "left": 8,
+      "right": 312,
+      "viewportHeight": 844,
+      "position": "fixed"
+    },
+    "after": {
+      "top": 724,
+      "bottom": 836,
+      "height": 112,
+      "left": 8,
+      "right": 312,
+      "viewportHeight": 844,
+      "position": "fixed"
+    },
+    "notesBottom": 692.0625,
+    "focusedInputBottom": 712.390625,
+    "toastBottom": 719.8799438476562,
+    "help": "passed",
+    "breakpoint": "passed",
+    "summary": "passed",
+    "pageErrors": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "top": 724,
+      "bottom": 836,
+      "height": 112,
+      "left": 8,
+      "right": 382,
+      "viewportHeight": 844,
+      "position": "fixed"
+    },
+    "after": {
+      "top": 724,
+      "bottom": 836,
+      "height": 112,
+      "left": 8,
+      "right": 382,
+      "viewportHeight": 844,
+      "position": "fixed"
+    },
+    "notesBottom": 691.8125,
+    "focusedInputBottom": 712.140625,
+    "toastBottom": 719.6897583007812,
+    "help": "passed",
+    "breakpoint": "passed",
+    "summary": "passed",
+    "pageErrors": []
+  },
+  {
+    "viewport": {
+      "width": 760,
+      "height": 900
+    },
+    "before": {
+      "top": 780,
+      "bottom": 892,
+      "height": 112,
+      "left": 8,
+      "right": 752,
+      "viewportHeight": 900,
+      "position": "fixed"
+    },
+    "after": {
+      "top": 780,
+      "bottom": 892,
+      "height": 112,
+      "left": 8,
+      "right": 752,
+      "viewportHeight": 900,
+      "position": "fixed"
+    },
+    "notesBottom": 751.734375,
+    "focusedInputBottom": 591.5,
+    "toastBottom": 775.6939697265625,
+    "help": "passed",
+    "breakpoint": "passed",
+    "summary": "passed",
+    "pageErrors": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 480
+    },
+    "before": {
+      "top": 360,
+      "bottom": 472,
+      "height": 112,
+      "left": 8,
+      "right": 382,
+      "viewportHeight": 480,
+      "position": "fixed"
+    },
+    "after": {
+      "top": 360,
+      "bottom": 472,
+      "height": 112,
+      "left": 8,
+      "right": 382,
+      "viewportHeight": 480,
+      "position": "fixed"
+    },
+    "notesBottom": 327.8125,
+    "focusedInputBottom": 210.140625,
+    "toastBottom": 355.6920166015625,
+    "help": "passed",
+    "breakpoint": "passed",
+    "summary": "passed",
+    "pageErrors": []
+  }
+]

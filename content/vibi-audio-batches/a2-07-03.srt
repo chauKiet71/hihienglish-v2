@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:03,080
+Excuse me, how much is a bus ticket to the center?
+
+2
+00:00:03,433 --> 00:00:06,200
+A one-way ticket is fifteen thousand dong.
+
+3
+00:00:06,517 --> 00:00:07,960
+Is there a student discount?
+
+4
+00:00:08,333 --> 00:00:11,800
+Yes, a student ticket is only ten thousand dong.
+
+5
+00:00:12,225 --> 00:00:13,800
+Do I need to show my student card?
+
+6
+00:00:14,261 --> 00:00:16,760
+Yes, please show it when you buy the ticket.
+
+7
+00:00:17,252 --> 00:00:20,280
+Is a standard return ticket cheaper than two single tickets?
+
+8
+00:00:20,723 --> 00:00:23,320
+A return ticket costs twenty-five thousand dong.
+
+9
+00:00:23,615 --> 00:00:25,320
+That saves me five thousand dong.
+
+10
+00:00:25,479 --> 00:00:27,720
+How much is the train ticket to the next station?
+
+11
+00:00:27,896 --> 00:00:30,120
+The train ticket is forty thousand dong.
+
+12
+00:00:30,325 --> 00:00:31,800
+Does that price include a seat?
+
+13
+00:00:32,107 --> 00:00:33,720
+Yes, you'll have a seat.
+
+14
+00:00:34,033 --> 00:00:36,040
+Do children under six need a ticket?
+
+15
+00:00:36,334 --> 00:00:40,120
+According to this fare list, children under six don't need a ticket.
+
+16
+00:00:40,405 --> 00:00:41,800
+Where can I see the fare list?
+
+17
+00:00:42,002 --> 00:00:44,040
+The fare list is next to the ticket counter.
+
+18
+00:00:44,212 --> 00:00:45,960
+Do fares change on weekends?
+
+19
+00:00:46,235 --> 00:00:49,080
+According to this list, weekend fares are the same.
+
+20
+00:00:49,371 --> 00:00:51,560
+Thanks, now I know how much money to bring.
+

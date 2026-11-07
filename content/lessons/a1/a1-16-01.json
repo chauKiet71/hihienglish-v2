@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-01",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 1,
+  "title": "Gọi tên bốn mùa",
+  "sentences": [
+    {
+      "id": "a1-16-01-01",
+      "vi": "Một năm có bốn mùa.",
+      "en": "There are four seasons in a year.",
+      "explanation": "“There are” đi với số nhiều “four seasons”."
+    },
+    {
+      "id": "a1-16-01-02",
+      "vi": "Mùa xuân là một mùa trong năm.",
+      "en": "Spring is one of the seasons.",
+      "explanation": "“One of the” đi với danh từ số nhiều “seasons”."
+    },
+    {
+      "id": "a1-16-01-03",
+      "vi": "Nhiều cây ra hoa vào mùa xuân.",
+      "en": "Many trees bloom in spring.",
+      "explanation": "“In spring” chỉ mùa; “bloom” nghĩa là nở hoa."
+    },
+    {
+      "id": "a1-16-01-04",
+      "vi": "Tôi thích ngắm hoa mùa xuân.",
+      "en": "I like looking at spring flowers.",
+      "explanation": "“Like looking at” diễn tả sở thích ngắm; “spring flowers” là hoa mùa xuân."
+    },
+    {
+      "id": "a1-16-01-05",
+      "vi": "Sau mùa xuân là mùa hè.",
+      "en": "Summer comes after spring.",
+      "explanation": "“After” chỉ thứ tự các mùa."
+    },
+    {
+      "id": "a1-16-01-06",
+      "vi": "Mùa hè thường nóng.",
+      "en": "Summer is often hot.",
+      "explanation": "“Often” chỉ điều thường xảy ra; “hot” là nóng."
+    },
+    {
+      "id": "a1-16-01-07",
+      "vi": "Chúng tôi đi bơi vào mùa hè.",
+      "en": "We go swimming in summer.",
+      "explanation": "“In summer” chỉ mùa; “go swimming” là đi bơi."
+    },
+    {
+      "id": "a1-16-01-08",
+      "vi": "Ngày mùa hè có thể dài.",
+      "en": "Summer days can be long.",
+      "explanation": "“Can be” chỉ khả năng; “summer days” là những ngày hè."
+    },
+    {
+      "id": "a1-16-01-09",
+      "vi": "Sau mùa hè là mùa thu.",
+      "en": "Autumn comes after summer.",
+      "explanation": "“Autumn” là mùa thu; “after” chỉ thứ tự."
+    },
+    {
+      "id": "a1-16-01-10",
+      "vi": "Ở nhiều nơi, lá đổi màu vào mùa thu.",
+      "en": "In many places, leaves change color in autumn.",
+      "explanation": "“In many places” giới hạn nhận xét; “change color” là đổi màu."
+    },
+    {
+      "id": "a1-16-01-11",
+      "vi": "Tôi thích không khí mát của mùa thu.",
+      "en": "I like the cool autumn air.",
+      "explanation": "“Cool” là mát; “autumn air” là không khí mùa thu."
+    },
+    {
+      "id": "a1-16-01-12",
+      "vi": "Mùa thu đến trước mùa đông.",
+      "en": "Autumn comes before winter.",
+      "explanation": "“Before” chỉ thứ tự các mùa."
+    },
+    {
+      "id": "a1-16-01-13",
+      "vi": "Mùa đông là mùa cuối trong năm.",
+      "en": "Winter is the last season of the year.",
+      "explanation": "“Last season” là mùa cuối; “of the year” là trong năm."
+    },
+    {
+      "id": "a1-16-01-14",
+      "vi": "Mùa đông lạnh ở nhiều nơi.",
+      "en": "Winter is cold in many places.",
+      "explanation": "“In many places” tránh nói thời tiết mọi nơi đều giống nhau."
+    },
+    {
+      "id": "a1-16-01-15",
+      "vi": "Tôi mặc áo khoác vào mùa đông.",
+      "en": "I wear a coat in winter.",
+      "explanation": "“In winter” chỉ mùa; “wear a coat” là mặc áo khoác."
+    },
+    {
+      "id": "a1-16-01-16",
+      "vi": "Ở một số nơi có tuyết vào mùa đông.",
+      "en": "It snows in winter in some places.",
+      "explanation": "“In some places” chỉ ở một số nơi; “snows” là có tuyết rơi."
+    },
+    {
+      "id": "a1-16-01-17",
+      "vi": "Bạn thích mùa nào nhất?",
+      "en": "Which season do you like best?",
+      "explanation": "“Which season” hỏi chọn một mùa; “best” là thích nhất."
+    },
+    {
+      "id": "a1-16-01-18",
+      "vi": "Tôi thích mùa xuân nhất.",
+      "en": "I like spring best.",
+      "explanation": "“Best” sau tên mùa nhấn mạnh thích nhất."
+    },
+    {
+      "id": "a1-16-01-19",
+      "vi": "Em gái tôi thích mùa hè.",
+      "en": "My younger sister likes summer.",
+      "explanation": "“Likes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-16-01-20",
+      "vi": "Mỗi mùa có thời tiết khác nhau.",
+      "en": "Each season has different weather.",
+      "explanation": "“Each season” số ít đi với “has”; “different” là khác nhau."
+    }
+  ]
+}

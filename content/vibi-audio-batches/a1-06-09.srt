@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,240
+This is my school bag.
+
+2
+00:00:01,486 --> 00:00:02,600
+My bag is blue.
+
+3
+00:00:02,933 --> 00:00:04,280
+My bag is quite big.
+
+4
+00:00:04,560 --> 00:00:05,720
+My bag isn't heavy.
+
+5
+00:00:05,990 --> 00:00:07,560
+The bag has two compartments.
+
+6
+00:00:07,815 --> 00:00:09,160
+The front pocket is small.
+
+7
+00:00:09,412 --> 00:00:11,480
+The main compartment is very roomy.
+
+8
+00:00:11,810 --> 00:00:13,560
+I keep my books in the main compartment.
+
+9
+00:00:13,819 --> 00:00:15,640
+The pencil case is in the front pocket.
+
+10
+00:00:15,897 --> 00:00:17,320
+The bag has a black zip.
+
+11
+00:00:17,586 --> 00:00:19,240
+I have a key ring on my bag.
+
+12
+00:00:19,445 --> 00:00:21,320
+The key ring is shaped like a star.
+
+13
+00:00:21,613 --> 00:00:23,480
+I take my bag to school every day.
+
+14
+00:00:23,772 --> 00:00:24,600
+My bag is new.
+
+15
+00:00:24,799 --> 00:00:26,120
+My friend's bag is red.
+
+16
+00:00:26,432 --> 00:00:28,120
+Her bag is smaller than mine.
+
+17
+00:00:28,491 --> 00:00:30,200
+My bag has many books in it.
+
+18
+00:00:30,455 --> 00:00:31,960
+My bag is heavy today.
+
+19
+00:00:32,233 --> 00:00:33,880
+I need to take one book out.
+
+20
+00:00:34,131 --> 00:00:35,560
+Now my bag is lighter.
+

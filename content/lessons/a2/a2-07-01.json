@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-01",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 1,
+  "title": "Chọn xe buýt hoặc tàu",
+  "sentences": [
+    {
+      "id": "a2-07-01-01",
+      "vi": "Chúng ta nên đi xe buýt hay tàu hỏa?",
+      "en": "Should we take the bus or the train?",
+      "explanation": "“Should we” hỏi lựa chọn; “or” nối hai phương tiện."
+    },
+    {
+      "id": "a2-07-01-02",
+      "vi": "Nhà ga ở gần khách sạn hơn bến xe.",
+      "en": "The train station is closer to the hotel than the bus station.",
+      "explanation": "“Closer ... than” so sánh khoảng cách."
+    },
+    {
+      "id": "a2-07-01-03",
+      "vi": "Nhưng vé tàu đắt hơn vé xe buýt.",
+      "en": "But the train ticket is more expensive than the bus ticket.",
+      "explanation": "“More expensive than” so sánh giá vé."
+    },
+    {
+      "id": "a2-07-01-04",
+      "vi": "Xe buýt đi mất bao lâu?",
+      "en": "How long does the bus take?",
+      "explanation": "“How long” hỏi thời lượng chuyến xe."
+    },
+    {
+      "id": "a2-07-01-05",
+      "vi": "Khoảng một tiếng rưỡi.",
+      "en": "About an hour and a half.",
+      "explanation": "“An hour and a half” là một tiếng rưỡi."
+    },
+    {
+      "id": "a2-07-01-06",
+      "vi": "Tàu hỏa đến nơi sau khoảng một tiếng.",
+      "en": "The train takes about an hour.",
+      "explanation": "“Takes” diễn tả thời gian di chuyển."
+    },
+    {
+      "id": "a2-07-01-07",
+      "vi": "Nếu vội, chúng ta nên chọn tàu.",
+      "en": "If we're in a hurry, we should take the train.",
+      "explanation": "“If” nêu điều kiện; “in a hurry” là đang vội."
+    },
+    {
+      "id": "a2-07-01-08",
+      "vi": "Hôm nay chúng ta không cần đến quá sớm.",
+      "en": "We don't need to arrive very early today.",
+      "explanation": "“Don't need to” nghĩa là không cần."
+    },
+    {
+      "id": "a2-07-01-09",
+      "vi": "Vậy xe buýt có vẻ phù hợp hơn.",
+      "en": "Then the bus seems like a better choice.",
+      "explanation": "“Seems like” diễn tả nhận xét; “better choice” là lựa chọn tốt hơn."
+    },
+    {
+      "id": "a2-07-01-10",
+      "vi": "Xe buýt có dừng gần bảo tàng không?",
+      "en": "Does the bus stop near the museum?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “stop”."
+    },
+    {
+      "id": "a2-07-01-11",
+      "vi": "Có, trạm cuối ở đối diện bảo tàng.",
+      "en": "Yes, the last stop is opposite the museum.",
+      "explanation": "“Opposite” là đối diện; “last stop” là trạm cuối."
+    },
+    {
+      "id": "a2-07-01-12",
+      "vi": "Tàu hỏa dừng ở trung tâm thành phố.",
+      "en": "The train stops in the city center.",
+      "explanation": "“Stops” thêm “-s” với “train” số ít."
+    },
+    {
+      "id": "a2-07-01-13",
+      "vi": "Từ ga chúng ta còn phải đi bộ.",
+      "en": "From the station, we'd still have to walk.",
+      "explanation": "“Still have to” nghĩa là vẫn phải; “from” chỉ điểm đầu."
+    },
+    {
+      "id": "a2-07-01-14",
+      "vi": "Đi xe buýt giúp chúng ta đến gần bảo tàng hơn.",
+      "en": "The bus takes us closer to the museum.",
+      "explanation": "“Takes us closer to” nghĩa là đưa chúng ta đến gần hơn."
+    },
+    {
+      "id": "a2-07-01-15",
+      "vi": "Bạn có muốn mua vé xe buýt trực tuyến không?",
+      "en": "Would you like to buy bus tickets online?",
+      "explanation": "“Would you like to” hỏi ý muốn lịch sự; “online” là qua mạng."
+    },
+    {
+      "id": "a2-07-01-16",
+      "vi": "Có, tôi sẽ kiểm tra chuyến tiếp theo.",
+      "en": "Yes, I'll check the next departure.",
+      "explanation": "“Next departure” là chuyến khởi hành tiếp theo."
+    },
+    {
+      "id": "a2-07-01-17",
+      "vi": "Xe rời bến lúc chín giờ mười lăm.",
+      "en": "The bus leaves at nine fifteen.",
+      "explanation": "Thì hiện tại diễn tả lịch xe cố định."
+    },
+    {
+      "id": "a2-07-01-18",
+      "vi": "Chúng ta nên có mặt ở bến trước chín giờ.",
+      "en": "We should be at the station before nine.",
+      "explanation": "“Should” là nên; “before nine” chỉ hạn thời gian."
+    },
+    {
+      "id": "a2-07-01-19",
+      "vi": "Tôi sẽ đặt hai vé ghế cạnh nhau.",
+      "en": "I'll book two seats next to each other.",
+      "explanation": "“Next to each other” nghĩa là cạnh nhau."
+    },
+    {
+      "id": "a2-07-01-20",
+      "vi": "Được, hôm nay chúng ta chọn xe buýt.",
+      "en": "Okay, we'll take the bus today.",
+      "explanation": "“We'll take” chốt lựa chọn phương tiện."
+    }
+  ]
+}

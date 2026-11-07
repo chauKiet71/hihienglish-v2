@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-03",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 3,
+  "title": "Giới thiệu tên",
+  "sentences": [
+    {
+      "id": "a1-01-03-01",
+      "vi": "Tôi tên là Mai.",
+      "en": "My name is Mai.",
+      "explanation": "“My name” là chủ ngữ số ít nên dùng “is”; tên riêng “Mai” viết hoa."
+    },
+    {
+      "id": "a1-01-03-02",
+      "vi": "Tôi là Nam.",
+      "en": "I'm Nam.",
+      "explanation": "“I'm” là dạng rút gọn của “I am”, dùng để tự giới thiệu tên."
+    },
+    {
+      "id": "a1-01-03-03",
+      "vi": "Tên đầy đủ của tôi là Nguyễn Thị Mai.",
+      "en": "My full name is Nguyen Thi Mai.",
+      "explanation": "“Full name” nghĩa là họ và tên đầy đủ; dùng “is” vì chủ ngữ số ít."
+    },
+    {
+      "id": "a1-01-03-04",
+      "vi": "Họ của tôi là Nguyễn.",
+      "en": "My last name is Nguyen.",
+      "explanation": "“Last name” chỉ họ trong biểu mẫu tiếng Anh; “my” đứng trước danh từ chỉ sở hữu."
+    },
+    {
+      "id": "a1-01-03-05",
+      "vi": "Tên của tôi là Mai.",
+      "en": "My first name is Mai.",
+      "explanation": "“First name” chỉ tên riêng khi điền biểu mẫu; câu dùng “is” với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-01-03-06",
+      "vi": "Bạn có thể gọi tôi là Mai.",
+      "en": "You can call me Mai.",
+      "explanation": "Sau động từ khuyết thiếu “can”, dùng động từ nguyên mẫu “call”."
+    },
+    {
+      "id": "a1-01-03-07",
+      "vi": "Mọi người gọi tôi là Mimi.",
+      "en": "People call me Mimi.",
+      "explanation": "“People” là chủ ngữ số nhiều nên động từ “call” không thêm “s”."
+    },
+    {
+      "id": "a1-01-03-08",
+      "vi": "Biệt danh của tôi là Mimi.",
+      "en": "My nickname is Mimi.",
+      "explanation": "“Nickname” là biệt danh; chủ ngữ “my nickname” số ít đi với “is”."
+    },
+    {
+      "id": "a1-01-03-09",
+      "vi": "Tôi thường dùng tên Mai.",
+      "en": "I usually use the name Mai.",
+      "explanation": "“Usually” diễn tả thói quen và đứng trước động từ thường “use”."
+    },
+    {
+      "id": "a1-01-03-10",
+      "vi": "Tên tôi được viết là M-A-I.",
+      "en": "My name is spelled M-A-I.",
+      "explanation": "“Is spelled” diễn tả cách viết tên; các chữ cái được tách bằng dấu gạch nối khi đánh vần."
+    },
+    {
+      "id": "a1-01-03-11",
+      "vi": "Tôi là Linh, không phải Minh.",
+      "en": "I'm Linh, not Minh.",
+      "explanation": "“Not Minh” phủ định tên được nêu sau; dấu phẩy giúp tách hai ý đối lập."
+    },
+    {
+      "id": "a1-01-03-12",
+      "vi": "Tôi tên là Hoa, còn đây là An.",
+      "en": "My name is Hoa, and this is An.",
+      "explanation": "“And” nối hai mệnh đề đơn giản; “this is” dùng khi giới thiệu người ở gần."
+    },
+    {
+      "id": "a1-01-03-13",
+      "vi": "Xin chào, tôi là Bình.",
+      "en": "Hello, I'm Binh.",
+      "explanation": "Dấu phẩy tách lời chào và câu tự giới thiệu; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-01-03-14",
+      "vi": "Tôi muốn giới thiệu bản thân. Tôi là Lan.",
+      "en": "I'd like to introduce myself. I'm Lan.",
+      "explanation": "“I'd like to” là cách nói lịch sự về điều muốn làm; “myself” chỉ chính người nói."
+    },
+    {
+      "id": "a1-01-03-15",
+      "vi": "Tên tôi bắt đầu bằng chữ L.",
+      "en": "My name starts with L.",
+      "explanation": "“My name” là chủ ngữ số ít nên động từ “start” thêm “s”."
+    },
+    {
+      "id": "a1-01-03-16",
+      "vi": "Tên tôi có ba chữ cái.",
+      "en": "My name has three letters.",
+      "explanation": "“Has” là dạng của “have” với chủ ngữ số ít “my name”."
+    },
+    {
+      "id": "a1-01-03-17",
+      "vi": "Tôi dùng tên tiếng Anh là Anna.",
+      "en": "I use the English name Anna.",
+      "explanation": "“The English name Anna” chỉ tên tiếng Anh cụ thể mà người nói sử dụng."
+    },
+    {
+      "id": "a1-01-03-18",
+      "vi": "Tôi là An từ lớp A1.",
+      "en": "I'm An from the A1 class.",
+      "explanation": "“From the A1 class” cho biết người nói thuộc lớp nào."
+    },
+    {
+      "id": "a1-01-03-19",
+      "vi": "Tôi tên là Huy. Rất vui được gặp bạn.",
+      "en": "My name is Huy. Nice to meet you.",
+      "explanation": "Câu đầu tự giới thiệu tên; câu sau là lời nói tự nhiên khi gặp lần đầu."
+    },
+    {
+      "id": "a1-01-03-20",
+      "vi": "Tôi là Minh. Bạn có thể gọi tôi là Min.",
+      "en": "I'm Minh. You can call me Min.",
+      "explanation": "“Can call me” nêu tên người khác có thể dùng để gọi mình; sau “can” dùng “call”."
+    }
+  ]
+}

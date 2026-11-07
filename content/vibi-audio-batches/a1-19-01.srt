@@ -1,0 +1,84 @@
+1
+00:00:00,080 --> 00:00:01,480
+The apple is in the box.
+
+2
+00:00:01,715 --> 00:00:03,080
+The box is in the room.
+
+3
+00:00:03,307 --> 00:00:04,920
+The cat is inside the house.
+
+4
+00:00:05,241 --> 00:00:06,840
+The dog is outside the house.
+
+5
+00:00:07,147 --> 00:00:08,280
+Are you in the classroom?
+
+6
+00:00:08,720 --> 00:00:10,360
+Yes, I'm in the classroom.
+
+7
+00:00:10,620 --> 00:00:12,680
+My younger brother is outside in the yard.
+
+8
+00:00:12,952 --> 00:00:14,120
+We play outside.
+
+9
+00:00:14,361 --> 00:00:15,160
+It's raining.
+
+10
+00:00:15,390 --> 00:00:16,280
+Come inside.
+
+11
+00:00:16,663 --> 00:00:18,120
+I keep my shoes in the cupboard.
+
+12
+00:00:18,498 --> 00:00:19,720
+Are the keys in the bag?
+
+13
+00:00:20,043 --> 00:00:22,360
+No, the keys are outside the bag.
+
+14
+00:00:22,612 --> 00:00:24,200
+We eat indoors when it's cold.
+
+15
+00:00:24,528 --> 00:00:26,120
+My mother gardens outdoors.
+
+16
+00:00:26,226 --> 00:00:27,560
+The water is in the bottle.
+
+17
+00:00:27,803 --> 00:00:30,120
+The water bottle is outside the schoolbag.
+
+18
+00:00:30,478 --> 00:00:31,800
+Put the books in the box.
+
+19
+00:00:32,107 --> 00:00:33,480
+Take the books out of the box.
+
+20
+00:00:33,897 --> 00:00:36,040
+The shop assistant is inside the store.
+
+21
+00:00:36,399 --> 00:00:38,440
+The customer is waiting outside the door.
+

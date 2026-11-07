@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-01",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 1,
+  "title": "Gọi tên món ăn cơ bản",
+  "sentences": [
+    {
+      "id": "a1-10-01-01",
+      "vi": "Đây là cơm.",
+      "en": "This is rice.",
+      "explanation": "“Rice” là danh từ không đếm được, thường không dùng “a”."
+    },
+    {
+      "id": "a1-10-01-02",
+      "vi": "Tôi ăn cơm vào bữa trưa.",
+      "en": "I eat rice for lunch.",
+      "explanation": "“For lunch” nói món ăn trong bữa trưa."
+    },
+    {
+      "id": "a1-10-01-03",
+      "vi": "Đây là bánh mì.",
+      "en": "This is bread.",
+      "explanation": "“Bread” là danh từ không đếm được khi nói chung."
+    },
+    {
+      "id": "a1-10-01-04",
+      "vi": "Tôi muốn một lát bánh mì.",
+      "en": "I'd like a slice of bread.",
+      "explanation": "“A slice of” đếm một lát của món không đếm được."
+    },
+    {
+      "id": "a1-10-01-05",
+      "vi": "Mẹ tôi nấu súp.",
+      "en": "My mother makes soup.",
+      "explanation": "“Makes soup” diễn tả việc nấu món súp."
+    },
+    {
+      "id": "a1-10-01-06",
+      "vi": "Món súp này nóng.",
+      "en": "This soup is hot.",
+      "explanation": "“This” chỉ món súp cụ thể; “hot” tả nhiệt độ."
+    },
+    {
+      "id": "a1-10-01-07",
+      "vi": "Tôi thích ăn trứng.",
+      "en": "I like eggs.",
+      "explanation": "“Eggs” số nhiều khi nói chung về loại thức ăn."
+    },
+    {
+      "id": "a1-10-01-08",
+      "vi": "Tôi ăn một quả trứng vào buổi sáng.",
+      "en": "I eat an egg in the morning.",
+      "explanation": "“An” đứng trước “egg” vì từ này bắt đầu bằng nguyên âm."
+    },
+    {
+      "id": "a1-10-01-09",
+      "vi": "Đây là thịt gà.",
+      "en": "This is chicken.",
+      "explanation": "“Chicken” chỉ thịt gà khi nói về món ăn."
+    },
+    {
+      "id": "a1-10-01-10",
+      "vi": "Thịt gà có vị ngon.",
+      "en": "The chicken tastes good.",
+      "explanation": "“Tastes good” diễn tả vị của món ăn cụ thể."
+    },
+    {
+      "id": "a1-10-01-11",
+      "vi": "Chúng tôi ăn cá vào thứ Sáu.",
+      "en": "We eat fish on Fridays.",
+      "explanation": "“On Fridays” nói thói quen vào các ngày thứ Sáu."
+    },
+    {
+      "id": "a1-10-01-12",
+      "vi": "Đây là rau.",
+      "en": "These are vegetables.",
+      "explanation": "“Vegetables” số nhiều nên dùng “these are”."
+    },
+    {
+      "id": "a1-10-01-13",
+      "vi": "Tôi thích cà rốt.",
+      "en": "I like carrots.",
+      "explanation": "“Carrots” số nhiều khi nói chung về cà rốt."
+    },
+    {
+      "id": "a1-10-01-14",
+      "vi": "Em tôi không thích hành tây.",
+      "en": "My younger sibling doesn't like onions.",
+      "explanation": "“Doesn't” đi với chủ ngữ số ít; động từ chính giữ dạng “like”."
+    },
+    {
+      "id": "a1-10-01-15",
+      "vi": "Tôi ăn một quả táo sau bữa trưa.",
+      "en": "I eat an apple after lunch.",
+      "explanation": "“An” đứng trước “apple”; “after lunch” chỉ thời gian."
+    },
+    {
+      "id": "a1-10-01-16",
+      "vi": "Những quả chuối này chín rồi.",
+      "en": "These bananas are ripe.",
+      "explanation": "“These bananas” số nhiều đi với “are”; “ripe” là chín."
+    },
+    {
+      "id": "a1-10-01-17",
+      "vi": "Tôi muốn một bát mì.",
+      "en": "I'd like a bowl of noodles.",
+      "explanation": "“A bowl of” chỉ một bát; “noodles” là mì sợi."
+    },
+    {
+      "id": "a1-10-01-18",
+      "vi": "Món mì này có rau.",
+      "en": "These noodles have vegetables.",
+      "explanation": "“Noodles” số nhiều nên dùng “these” và “have”."
+    },
+    {
+      "id": "a1-10-01-19",
+      "vi": "Đây là một chiếc bánh ngọt.",
+      "en": "This is a cake.",
+      "explanation": "“A cake” chỉ một chiếc bánh đếm được."
+    },
+    {
+      "id": "a1-10-01-20",
+      "vi": "Chúng tôi ăn bánh ngọt vào sinh nhật.",
+      "en": "We eat cake on birthdays.",
+      "explanation": "“Cake” không có mạo từ khi nói chung về món bánh."
+    }
+  ]
+}

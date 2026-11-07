@@ -1,0 +1,80 @@
+1
+00:00:00,050 --> 00:00:03,800
+My full name is a piece of information that can be used to identify me.
+
+2
+00:00:04,256 --> 00:00:08,680
+My home address reveals where I live, so I do not want to post it publicly.
+
+3
+00:00:09,025 --> 00:00:12,760
+A phone number may allow people to contact me when I do not want them to.
+
+4
+00:00:13,294 --> 00:00:16,840
+I check the recipient before sending a photo of my employee badge.
+
+5
+00:00:17,268 --> 00:00:21,800
+The photo may show my name, company and identification number in a single frame.
+
+6
+00:00:21,944 --> 00:00:24,920
+Location data can reveal places I visit regularly.
+
+7
+00:00:25,343 --> 00:00:30,120
+I do not need to share my exact location just to ask about a restaurant in the area.
+
+8
+00:00:30,504 --> 00:00:34,680
+A photo can contain private details in the background behind the person pictured.
+
+9
+00:00:34,973 --> 00:00:39,160
+Therefore, I check the background as well before posting a photo online.
+
+10
+00:00:39,584 --> 00:00:44,520
+Even if a name is removed, several details combined may still point to one person.
+
+11
+00:00:44,683 --> 00:00:49,960
+For example, my role, workplace and schedule could help colleagues guess who I am.
+
+12
+00:00:50,184 --> 00:00:55,560
+I distinguish information needed for a task from information that is merely convenient to collect.
+
+13
+00:00:55,692 --> 00:01:00,040
+When signing up for a service, I ask why it needs my full date of birth.
+
+14
+00:01:00,456 --> 00:01:06,040
+If the aim is only to verify my age, I want to know whether there is a less revealing option.
+
+15
+00:01:06,534 --> 00:01:11,400
+My search history may reflect my interests, even when I do not state them directly.
+
+16
+00:01:11,739 --> 00:01:15,960
+I consider who can access the data as important as the type of data collected.
+
+17
+00:01:16,200 --> 00:01:20,520
+Information shared with friends does not necessarily need to be visible to everyone.
+
+18
+00:01:20,818 --> 00:01:25,640
+Before sharing, I check whether the content reveals information about anyone else.
+
+19
+00:01:25,950 --> 00:01:30,040
+I will hide my friend's name in a screenshot if they have not agreed to share it.
+
+20
+00:01:30,364 --> 00:01:34,840
+Recognizing personal data begins with asking what a detail could reveal about someone.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-13",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Hỏi mượn bút và Chỉ vị trí đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-13-01",
+      "vi": "Tôi có thể mượn bút không?",
+      "en": "Can I borrow a pen?",
+      "explanation": "“Can I” xin phép; “borrow” nghĩa là mượn tạm."
+    },
+    {
+      "id": "a1-06-13-02",
+      "vi": "Được, cây bút ở trên bàn.",
+      "en": "Sure, the pen is on the desk.",
+      "explanation": "“On” chỉ vị trí trên mặt bàn; “the pen” là cây bút được nói tới."
+    },
+    {
+      "id": "a1-06-13-03",
+      "vi": "Cây bút nào?",
+      "en": "Which pen?",
+      "explanation": "“Which” hỏi chọn một vật trong nhóm đã biết; câu đáp ngắn phù hợp hội thoại."
+    },
+    {
+      "id": "a1-06-13-04",
+      "vi": "Cây bút màu xanh.",
+      "en": "The blue pen.",
+      "explanation": "“Blue” đứng trước “pen” để phân biệt cây bút cần lấy."
+    },
+    {
+      "id": "a1-06-13-05",
+      "vi": "Tôi không thấy nó.",
+      "en": "I can't see it.",
+      "explanation": "“Can't” là “cannot”; “it” thay cho cây bút."
+    },
+    {
+      "id": "a1-06-13-06",
+      "vi": "Nó ở cạnh quyển vở.",
+      "en": "It's next to the notebook.",
+      "explanation": "“Next to” nghĩa là bên cạnh; “it's” là “it is”."
+    },
+    {
+      "id": "a1-06-13-07",
+      "vi": "Tôi thấy rồi, cảm ơn bạn.",
+      "en": "I see it now, thank you.",
+      "explanation": "“Now” diễn tả đã nhìn thấy lúc này; “thank you” bày tỏ cảm ơn."
+    },
+    {
+      "id": "a1-06-13-08",
+      "vi": "Bạn dùng bút trong bao lâu?",
+      "en": "How long do you need the pen?",
+      "explanation": "“How long” hỏi khoảng thời gian; câu hỏi với “you” dùng “do”."
+    },
+    {
+      "id": "a1-06-13-09",
+      "vi": "Tôi chỉ cần trong năm phút.",
+      "en": "I only need it for five minutes.",
+      "explanation": "“For five minutes” chỉ khoảng thời gian; “it” thay cho bút."
+    },
+    {
+      "id": "a1-06-13-10",
+      "vi": "Được, bạn cứ dùng đi.",
+      "en": "Sure, you can use it.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “use”."
+    },
+    {
+      "id": "a1-06-13-11",
+      "vi": "Tôi có thể mượn thêm cục tẩy không?",
+      "en": "Can I borrow an eraser too?",
+      "explanation": "“An” đứng trước âm nguyên âm của “eraser”; “too” nghĩa là cũng."
+    },
+    {
+      "id": "a1-06-13-12",
+      "vi": "Cục tẩy ở trong hộp bút.",
+      "en": "The eraser is in the pencil case.",
+      "explanation": "“In” chỉ vị trí bên trong hộp bút."
+    },
+    {
+      "id": "a1-06-13-13",
+      "vi": "Hộp bút ở đâu?",
+      "en": "Where is the pencil case?",
+      "explanation": "“Where” hỏi vị trí; “pencil case” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-13-14",
+      "vi": "Nó ở dưới ghế.",
+      "en": "It's under the chair.",
+      "explanation": "“Under” nghĩa là ở dưới; “it” thay cho hộp bút."
+    },
+    {
+      "id": "a1-06-13-15",
+      "vi": "Tôi tìm thấy cục tẩy rồi.",
+      "en": "I found the eraser.",
+      "explanation": "“Found” là quá khứ của “find”, nói việc vừa tìm thấy."
+    },
+    {
+      "id": "a1-06-13-16",
+      "vi": "Tôi đã dùng xong bút.",
+      "en": "I'm done with the pen.",
+      "explanation": "“Be done with” nghĩa là dùng xong một vật."
+    },
+    {
+      "id": "a1-06-13-17",
+      "vi": "Đây, tôi trả bút cho bạn.",
+      "en": "Here, I'm giving your pen back.",
+      "explanation": "“Give ... back” nghĩa là trả lại; hiện tại tiếp diễn chỉ việc đang đưa trả."
+    },
+    {
+      "id": "a1-06-13-18",
+      "vi": "Cảm ơn bạn đã trả bút.",
+      "en": "Thanks for giving it back.",
+      "explanation": "Sau “for”, động từ “give” chuyển thành “giving”."
+    },
+    {
+      "id": "a1-06-13-19",
+      "vi": "Bạn có muốn lấy lại cục tẩy không?",
+      "en": "Do you want your eraser back?",
+      "explanation": "“Want ... back” hỏi có muốn nhận lại vật không; “do” tạo câu hỏi."
+    },
+    {
+      "id": "a1-06-13-20",
+      "vi": "Có, xin hãy để nó trên bàn.",
+      "en": "Yes, please put it on the desk.",
+      "explanation": "“Put ... on ...” là đặt lên bề mặt; “please” làm lời yêu cầu lịch sự."
+    }
+  ]
+}

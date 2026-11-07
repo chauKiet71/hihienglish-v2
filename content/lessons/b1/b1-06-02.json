@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-02",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 2,
+  "title": "Mô tả cuộc sống nông thôn",
+  "sentences": [
+    {"id":"b1-06-02-01","vi":"Tôi từng ở một tuần tại làng của anh họ mình.","en":"I once spent a week in my cousin's village.","explanation":"‘Once spent a week’ kể trải nghiệm đã có; sở hữu cách ‘cousin's’ chỉ ngôi làng người anh họ sống."},
+    {"id":"b1-06-02-02","vi":"Ngôi làng nằm giữa những cánh đồng và một con sông nhỏ.","en":"The village lies between fields and a small river.","explanation":"‘Lies between’ mô tả vị trí giữa hai địa điểm; hiện tại đơn nói đặc điểm ổn định."},
+    {"id":"b1-06-02-03","vi":"Buổi sáng ở đó bắt đầu sớm hơn tôi thường thấy ở thành phố.","en":"Mornings there begin earlier than I am used to in the city.","explanation":"‘Earlier than’ so sánh thời điểm; ‘be used to’ là quen với."},
+    {"id":"b1-06-02-04","vi":"Anh họ tôi thường ra vườn tưới cây trước bữa sáng.","en":"My cousin usually waters the plants in his garden before breakfast.","explanation":"‘Usually’ nêu thói quen; ‘before breakfast’ chỉ thời điểm."},
+    {"id":"b1-06-02-05","vi":"Tôi giúp anh ấy hái rau cho bữa trưa.","en":"I helped him pick vegetables for lunch.","explanation":"‘Helped him pick’ nói việc cùng làm; ‘for lunch’ nêu mục đích hái rau."},
+    {"id":"b1-06-02-06","vi":"Nhiều nhà trong làng có vườn nhỏ nhưng không phải ai cũng làm nông.","en":"Many homes in the village have small gardens, but not everyone farms.","explanation":"‘But’ sửa một suy đoán dễ mắc; ‘not everyone’ nghĩa là không phải tất cả."},
+    {"id":"b1-06-02-07","vi":"Một số người đi làm ở thị trấn gần đó mỗi ngày.","en":"Some people commute to a nearby town every day.","explanation":"‘Commute to’ là đi lại thường xuyên đến nơi làm việc; ‘every day’ chỉ tần suất."},
+    {"id":"b1-06-02-08","vi":"Cửa hàng gần nhà anh họ bán đồ dùng cơ bản nhưng đóng cửa khá sớm.","en":"The shop near my cousin's house sells basic supplies but closes fairly early.","explanation":"Hai động từ hiện tại ‘sells’ và ‘closes’ mô tả cửa hàng; ‘but’ nêu hạn chế."},
+    {"id":"b1-06-02-09","vi":"Nếu cần thứ đặc biệt, anh ấy phải đặt hàng hoặc đi vào thị trấn.","en":"If he needs something unusual, he has to order it or go into town.","explanation":"‘If’ nêu tình huống; ‘has to’ diễn tả việc cần làm."},
+    {"id":"b1-06-02-10","vi":"Xe buýt qua làng chỉ chạy vài chuyến trong ngày.","en":"The bus through the village runs only a few times a day.","explanation":"‘Only a few times a day’ giới hạn tần suất; ‘runs’ nói tuyến xe hoạt động."},
+    {"id":"b1-06-02-11","vi":"Vì vậy, người dân thường lên kế hoạch đi lại từ trước.","en":"Therefore, residents often plan their journeys in advance.","explanation":"‘Therefore’ nối tần suất xe với hệ quả; ‘in advance’ nghĩa là từ trước."},
+    {"id":"b1-06-02-12","vi":"Tôi thích đi bộ dọc con đường cạnh sông sau bữa tối.","en":"I enjoyed walking along the road beside the river after dinner.","explanation":"Sau ‘enjoyed’ dùng động từ thêm ‘-ing’; ‘along’ nói hướng đi dọc theo."},
+    {"id":"b1-06-02-13","vi":"Buổi tối ít tiếng xe, nên tôi nghe rõ tiếng côn trùng.","en":"There was little traffic noise in the evening, so I could hear insects clearly.","explanation":"‘There was little’ nói ít tiếng ồn; ‘so’ nối với điều người kể nghe được."},
+    {"id":"b1-06-02-14","vi":"Hàng xóm thường dừng lại chào anh họ khi chúng tôi đi ngang.","en":"Neighbours often stopped to greet my cousin as we walked past.","explanation":"‘Stopped to greet’ nói họ dừng để chào; ‘as’ nối hai việc diễn ra cùng lúc."},
+    {"id":"b1-06-02-15","vi":"Anh ấy biết nhiều người vì đã sống ở đó từ nhỏ.","en":"He knows many people because he has lived there since childhood.","explanation":"‘Has lived ... since’ diễn tả thời gian từ quá khứ đến hiện tại; ‘because’ nêu lý do."},
+    {"id":"b1-06-02-16","vi":"Dù vậy, anh ấy nói đôi khi khó tìm người có cùng chuyên môn để trao đổi.","en":"Still, he says it can be hard to find people in the same field to exchange ideas with.","explanation":"‘Still’ chuyển sang bất tiện; ‘in the same field’ là cùng lĩnh vực chuyên môn."},
+    {"id":"b1-06-02-17","vi":"Khi mạng yếu, công việc trực tuyến của anh ấy bị chậm lại.","en":"When the internet connection is weak, his online work slows down.","explanation":"‘When’ nêu điều kiện; ‘slows down’ nghĩa là tiến độ chậm lại."},
+    {"id":"b1-06-02-18","vi":"Anh ấy thích không gian rộng hơn nhưng cũng muốn dịch vụ thuận tiện hơn.","en":"He likes having more space, but he also wants better access to services.","explanation":"‘But he also’ cân bằng ưu điểm và mong muốn; ‘access to services’ là khả năng tiếp cận dịch vụ."},
+    {"id":"b1-06-02-19","vi":"Một tuần ở làng giúp tôi thấy cuộc sống nông thôn có cả thuận lợi lẫn khó khăn.","en":"A week in the village showed me that rural life has both benefits and challenges.","explanation":"‘Showed me that’ dẫn điều rút ra; ‘both ... and ...’ nêu hai mặt."},
+    {"id":"b1-06-02-20","vi":"Trải nghiệm của anh họ chỉ là một cách sống ở nông thôn, không đại diện cho mọi làng.","en":"My cousin's experience is one example of rural life, not a description of every village.","explanation":"‘One example of’ giới hạn phạm vi; câu tránh khái quát từ một nơi."}
+  ]
+}

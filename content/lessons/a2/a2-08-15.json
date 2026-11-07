@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-15",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 15,
+  "title": "Xử lý tình huống về: Báo vấn đề trong phòng và Trả phòng và thanh toán",
+  "sentences": [
+    {
+      "id": "a2-08-15-01",
+      "vi": "Tối đầu tiên ở khách sạn, vòi sen không có nước nóng.",
+      "en": "On my first night at the hotel, the shower had no hot water.",
+      "explanation": "“Had no hot water” mô tả sự cố; “first night” là đêm đầu."
+    },
+    {
+      "id": "a2-08-15-02",
+      "vi": "Tôi gọi quầy lễ tân để báo vấn đề.",
+      "en": "I called the front desk to report the problem.",
+      "explanation": "“To report” nêu mục đích gọi; “front desk” là lễ tân."
+    },
+    {
+      "id": "a2-08-15-03",
+      "vi": "Tôi nói mình ở phòng hai trăm linh sáu.",
+      "en": "I said I was in room two oh six.",
+      "explanation": "Số phòng 206 thường đọc “two oh six”."
+    },
+    {
+      "id": "a2-08-15-04",
+      "vi": "Nhân viên hỏi nước có ấm lên sau vài phút không.",
+      "en": "The clerk asked if the water got warm after a few minutes.",
+      "explanation": "“Asked if” dẫn câu hỏi có hoặc không."
+    },
+    {
+      "id": "a2-08-15-05",
+      "vi": "Tôi đã thử nhưng nước vẫn lạnh.",
+      "en": "I tried, but the water stayed cold.",
+      "explanation": "“But” nêu kết quả trái mong đợi; “stayed cold” là vẫn lạnh."
+    },
+    {
+      "id": "a2-08-15-06",
+      "vi": "Nhân viên xin lỗi và cử người đến kiểm tra.",
+      "en": "The clerk apologized and sent someone to check it.",
+      "explanation": "“Sent someone to” là cử người làm việc gì."
+    },
+    {
+      "id": "a2-08-15-07",
+      "vi": "Người đó nói thiết bị cần sửa.",
+      "en": "The worker said the heater needed repairs.",
+      "explanation": "“Needed repairs” nghĩa là cần sửa; “heater” là máy nước nóng."
+    },
+    {
+      "id": "a2-08-15-08",
+      "vi": "Khách sạn đề nghị đổi cho tôi một phòng khác.",
+      "en": "The hotel offered me another room.",
+      "explanation": "“Offered me” nghĩa là đề nghị cho tôi; “another room” là phòng khác."
+    },
+    {
+      "id": "a2-08-15-09",
+      "vi": "Phòng mới ở cùng tầng và có nước nóng.",
+      "en": "The new room was on the same floor and had hot water.",
+      "explanation": "“Same floor” là cùng tầng; “had” nêu tiện nghi."
+    },
+    {
+      "id": "a2-08-15-10",
+      "vi": "Tôi chuyển hành lý sang phòng mới.",
+      "en": "I moved my luggage to the new room.",
+      "explanation": "“Moved ... to” là chuyển sang; “luggage” là hành lý."
+    },
+    {
+      "id": "a2-08-15-11",
+      "vi": "Sáng trả phòng, tôi kiểm tra hóa đơn.",
+      "en": "On check-out morning, I checked the bill.",
+      "explanation": "“Check-out morning” là sáng trả phòng; “checked” là đã xem."
+    },
+    {
+      "id": "a2-08-15-12",
+      "vi": "Hóa đơn ghi thêm một khoản phí đổi phòng.",
+      "en": "The bill showed an extra charge for changing rooms.",
+      "explanation": "“Extra charge” là khoản phí thêm; “for” nêu lý do ghi."
+    },
+    {
+      "id": "a2-08-15-13",
+      "vi": "Tôi hỏi vì sao mình phải trả khoản đó.",
+      "en": "I asked why I had to pay that charge.",
+      "explanation": "“Asked why” dẫn câu hỏi về lý do; “had to” là phải."
+    },
+    {
+      "id": "a2-08-15-14",
+      "vi": "Nhân viên kiểm tra lại thông tin đặt phòng.",
+      "en": "The clerk checked the booking details again.",
+      "explanation": "“Again” là lại; “booking details” là thông tin đặt phòng."
+    },
+    {
+      "id": "a2-08-15-15",
+      "vi": "Nhân viên nói đó là một lỗi.",
+      "en": "The clerk said it was a mistake.",
+      "explanation": "“Mistake” là sai sót; “said” dẫn lời giải thích."
+    },
+    {
+      "id": "a2-08-15-16",
+      "vi": "Họ xóa khoản phí đó khỏi hóa đơn.",
+      "en": "They removed the charge from the bill.",
+      "explanation": "“Removed ... from” là bỏ khỏi."
+    },
+    {
+      "id": "a2-08-15-17",
+      "vi": "Tổng tiền chỉ còn tiền phòng và bữa sáng.",
+      "en": "The total now included only the room and breakfast.",
+      "explanation": "“Only” nhấn mạnh chỉ còn hai khoản."
+    },
+    {
+      "id": "a2-08-15-18",
+      "vi": "Tôi thanh toán bằng thẻ và nhận biên lai.",
+      "en": "I paid by card and got a receipt.",
+      "explanation": "“Paid by card” là đã trả bằng thẻ; “receipt” là biên lai."
+    },
+    {
+      "id": "a2-08-15-19",
+      "vi": "Tôi cảm ơn nhân viên đã sửa hóa đơn.",
+      "en": "I thanked the clerk for correcting the bill.",
+      "explanation": "Sau “thanked ... for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-08-15-20",
+      "vi": "Sau đó tôi trả thẻ phòng và rời khách sạn.",
+      "en": "Then I returned the room key card and left the hotel.",
+      "explanation": "“Then” chỉ việc tiếp theo; “returned” là trả lại."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+1
+00:00:00,070 --> 00:00:01,560
+I hear a question about the price.
+
+2
+00:00:01,804 --> 00:00:06,280
+The speaker asks, “How much is this?” I hear the price “two dollars”.
+
+3
+00:00:06,528 --> 00:00:07,960
+The pen is two dollars.
+
+4
+00:00:08,300 --> 00:00:10,520
+I hear the price “five dollars”.
+
+5
+00:00:10,877 --> 00:00:12,760
+The notebook costs five dollars.
+
+6
+00:00:12,994 --> 00:00:14,920
+The speaker mentions ten dollars.
+
+7
+00:00:15,190 --> 00:00:16,600
+The shirt is ten dollars.
+
+8
+00:00:16,798 --> 00:00:19,320
+I hear “three dollars and fifty cents”.
+
+9
+00:00:19,649 --> 00:00:21,800
+A cake is three dollars and fifty cents.
+
+10
+00:00:22,140 --> 00:00:23,960
+The speaker asks the price of the hat.
+
+11
+00:00:24,226 --> 00:00:25,400
+How much is the hat?
+
+12
+00:00:25,524 --> 00:00:27,560
+I hear the answer “eight dollars”.
+
+13
+00:00:27,746 --> 00:00:29,240
+The hat is eight dollars.
+
+14
+00:00:29,438 --> 00:00:31,480
+I hear the price “fifteen dollars”.
+
+15
+00:00:31,758 --> 00:00:33,560
+The shoes are fifteen dollars.
+
+16
+00:00:33,794 --> 00:00:36,040
+Choose the tag showing fifteen dollars.
+
+17
+00:00:36,262 --> 00:00:38,040
+The price on the red tag is lower.
+
+18
+00:00:38,162 --> 00:00:39,640
+I hear two different prices.
+
+19
+00:00:39,825 --> 00:00:41,480
+Write down the lower price you hear.
+

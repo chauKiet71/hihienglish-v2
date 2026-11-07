@@ -1,0 +1,72 @@
+1
+00:00:00,084 --> 00:00:01,320
+What is the speaker holding?
+
+2
+00:00:01,699 --> 00:00:03,400
+The speaker is holding a pen.
+
+3
+00:00:03,713 --> 00:00:05,480
+Is it a pen or a pencil?
+
+4
+00:00:05,839 --> 00:00:06,840
+It's a pencil.
+
+5
+00:00:07,215 --> 00:00:08,600
+I hear the word “notebook”.
+
+6
+00:00:08,966 --> 00:00:10,680
+That object is a notebook.
+
+7
+00:00:10,985 --> 00:00:16,840
+The speaker asks, “What is this?” She answers, “This is a ruler.” Where is the ruler?
+
+8
+00:00:17,081 --> 00:00:18,600
+The ruler is on the desk.
+
+9
+00:00:18,943 --> 00:00:20,360
+I hear the word “eraser”.
+
+10
+00:00:20,747 --> 00:00:22,280
+The eraser is in the bag.
+
+11
+00:00:22,509 --> 00:00:23,640
+How many books are there?
+
+12
+00:00:23,962 --> 00:00:24,920
+There are two books.
+
+13
+00:00:25,098 --> 00:00:26,840
+Does the speaker have a pencil case?
+
+14
+00:00:27,037 --> 00:00:28,920
+Yes, she has a pencil case.
+
+15
+00:00:29,115 --> 00:00:30,680
+What color is the pencil case?
+
+16
+00:00:30,991 --> 00:00:32,360
+The pencil case is blue.
+
+17
+00:00:32,647 --> 00:00:33,960
+Choose the object you hear.
+
+18
+00:00:34,179 --> 00:00:35,160
+I choose the pencil.
+

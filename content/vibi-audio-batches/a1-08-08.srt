@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,240
+This is my friend Lan.
+
+2
+00:00:01,452 --> 00:00:03,160
+Lan is thirteen years old.
+
+3
+00:00:03,370 --> 00:00:04,520
+She is quite tall.
+
+4
+00:00:04,765 --> 00:00:05,800
+She has long hair.
+
+5
+00:00:06,041 --> 00:00:07,080
+Her hair is black.
+
+6
+00:00:07,183 --> 00:00:08,360
+She has brown eyes.
+
+7
+00:00:08,580 --> 00:00:09,960
+Lan has a round face.
+
+8
+00:00:10,235 --> 00:00:11,320
+She wears glasses.
+
+9
+00:00:11,464 --> 00:00:13,160
+She is wearing a white shirt today.
+
+10
+00:00:13,420 --> 00:00:15,240
+This is her older brother, Nam.
+
+11
+00:00:15,478 --> 00:00:17,000
+Nam is taller than Lan.
+
+12
+00:00:17,240 --> 00:00:18,360
+Nam has short hair.
+
+13
+00:00:18,502 --> 00:00:20,200
+Nam's eyes are dark brown.
+
+14
+00:00:20,370 --> 00:00:21,800
+Nam doesn't wear glasses.
+
+15
+00:00:21,994 --> 00:00:23,160
+He has a big smile.
+
+16
+00:00:23,240 --> 00:00:24,920
+He is wearing a blue shirt today.
+
+17
+00:00:25,011 --> 00:00:26,680
+Both siblings have black hair.
+
+18
+00:00:26,951 --> 00:00:28,440
+Lan is shorter than Nam.
+
+19
+00:00:28,695 --> 00:00:30,600
+I recognize Lan by her glasses.
+
+20
+00:00:30,918 --> 00:00:32,840
+I recognize Nam by his blue shirt.
+

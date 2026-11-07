@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-15",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 15,
+  "title": "Xử lý tình huống về: Kể điều học được và Viết bưu thiếp kỳ nghỉ",
+  "sentences": [
+    {
+      "id": "a2-05-15-01",
+      "vi": "Tôi muốn gửi bưu thiếp cho cô giáo từ chuyến đi.",
+      "en": "I want to send my teacher a postcard from my trip.",
+      "explanation": "“Send someone a postcard” là gửi bưu thiếp cho ai."
+    },
+    {
+      "id": "a2-05-15-02",
+      "vi": "Tôi sẽ kể một điều thú vị đã học được.",
+      "en": "I'll share something interesting I learned.",
+      "explanation": "“Something interesting” là điều thú vị; “I learned” bổ nghĩa cho nó."
+    },
+    {
+      "id": "a2-05-15-03",
+      "vi": "Chúng tôi đã đến thăm một xưởng dệt nhỏ.",
+      "en": "We visited a small weaving workshop.",
+      "explanation": "“Visited” là đã thăm; “weaving workshop” là xưởng dệt."
+    },
+    {
+      "id": "a2-05-15-04",
+      "vi": "Ở đó tôi thấy người ta làm vải bằng tay.",
+      "en": "There, I saw people making cloth by hand.",
+      "explanation": "“Saw people making” là thấy người đang làm; “by hand” là bằng tay."
+    },
+    {
+      "id": "a2-05-15-05",
+      "vi": "Người hướng dẫn cho tôi xem những sợi chỉ nhiều màu.",
+      "en": "The guide showed me threads in many colors.",
+      "explanation": "“Showed me” là cho tôi xem; “threads” là sợi chỉ."
+    },
+    {
+      "id": "a2-05-15-06",
+      "vi": "Tôi học cách chọn màu cho một mẫu đơn giản.",
+      "en": "I learned how to choose colors for a simple pattern.",
+      "explanation": "“Learned how to” là học cách làm; “pattern” là hoa văn."
+    },
+    {
+      "id": "a2-05-15-07",
+      "vi": "Tôi thử dệt vài hàng đầu tiên.",
+      "en": "I tried weaving the first few rows.",
+      "explanation": "“Tried weaving” là thử làm; “first few rows” là vài hàng đầu."
+    },
+    {
+      "id": "a2-05-15-08",
+      "vi": "Việc đó khó hơn tôi nghĩ.",
+      "en": "It was harder than I expected.",
+      "explanation": "“Harder than” so sánh độ khó; “expected” là đã nghĩ."
+    },
+    {
+      "id": "a2-05-15-09",
+      "vi": "Tôi phải làm chậm để các sợi chỉ đều nhau.",
+      "en": "I had to work slowly to keep the threads even.",
+      "explanation": "“Had to” là phải; “to keep” nêu mục đích."
+    },
+    {
+      "id": "a2-05-15-10",
+      "vi": "Người hướng dẫn đã giúp tôi sửa một lỗi nhỏ.",
+      "en": "The guide helped me fix a small mistake.",
+      "explanation": "“Helped me fix” là giúp sửa; “mistake” là lỗi."
+    },
+    {
+      "id": "a2-05-15-11",
+      "vi": "Tôi hiểu vì sao một chiếc khăn cần nhiều thời gian.",
+      "en": "I understood why a scarf takes so long to make.",
+      "explanation": "“Why” dẫn lý do; “takes so long” là mất nhiều thời gian."
+    },
+    {
+      "id": "a2-05-15-12",
+      "vi": "Tối đó tôi viết bưu thiếp cho cô giáo.",
+      "en": "That evening, I wrote a postcard to my teacher.",
+      "explanation": "“Wrote ... to” là viết gửi cho; “that evening” là tối ấy."
+    },
+    {
+      "id": "a2-05-15-13",
+      "vi": "Tôi mở đầu bằng lời chào và tên nơi đến.",
+      "en": "I started with a greeting and the name of the place.",
+      "explanation": "“Started with” là bắt đầu bằng; “greeting” là lời chào."
+    },
+    {
+      "id": "a2-05-15-14",
+      "vi": "Tôi kể cho cô về hoa văn nhỏ mình đã thử dệt.",
+      "en": "I told her about the small pattern I tried to weave.",
+      "explanation": "“Told her about” là kể cho cô về; “tried to weave” là đã thử dệt."
+    },
+    {
+      "id": "a2-05-15-15",
+      "vi": "Tôi cũng viết về điều đã học được.",
+      "en": "I also wrote about what I learned.",
+      "explanation": "“Wrote about” là viết về; “also” là cũng."
+    },
+    {
+      "id": "a2-05-15-16",
+      "vi": "Tôi cảm ơn cô vì đã gợi ý tìm hiểu nghề thủ công.",
+      "en": "I thanked her for suggesting I learn about crafts.",
+      "explanation": "“Thanked ... for” là cảm ơn vì; “crafts” là nghề thủ công."
+    },
+    {
+      "id": "a2-05-15-17",
+      "vi": "Tôi chọn một tấm bưu thiếp có hình hoa văn.",
+      "en": "I chose a postcard with a pattern on it.",
+      "explanation": "“With ... on it” là có hoa văn trên tấm bưu thiếp."
+    },
+    {
+      "id": "a2-05-15-18",
+      "vi": "Tôi ghi địa chỉ của cô thật cẩn thận.",
+      "en": "I wrote her address carefully.",
+      "explanation": "“Carefully” là cẩn thận; “address” là địa chỉ."
+    },
+    {
+      "id": "a2-05-15-19",
+      "vi": "Sáng hôm sau, tôi gửi bưu thiếp ở bưu điện.",
+      "en": "The next morning, I mailed the postcard at the post office.",
+      "explanation": "“Mailed” là gửi qua bưu điện; “at” chỉ nơi."
+    },
+    {
+      "id": "a2-05-15-20",
+      "vi": "Tôi hy vọng cô sẽ thích câu chuyện nhỏ này.",
+      "en": "I hope she'll enjoy this little story.",
+      "explanation": "“Hope” là hy vọng; “she'll enjoy” dự đoán cảm nhận."
+    }
+  ]
+}

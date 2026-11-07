@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-01",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 1,
+  "title": "Đếm từ 0 đến 20",
+  "sentences": [
+    {
+      "id": "a1-03-01-01",
+      "vi": "Trong hộp không có quả táo nào.",
+      "en": "There are zero apples in the box.",
+      "explanation": "“There are” đi với danh từ số nhiều “apples”; “zero” nghĩa là không có quả nào."
+    },
+    {
+      "id": "a1-03-01-02",
+      "vi": "Tôi có một quyển sách.",
+      "en": "I have one book.",
+      "explanation": "Sau số “one”, danh từ đếm được dùng số ít “book”."
+    },
+    {
+      "id": "a1-03-01-03",
+      "vi": "Tôi có hai cây bút.",
+      "en": "I have two pens.",
+      "explanation": "Sau số “two”, danh từ “pen” dùng dạng số nhiều “pens”."
+    },
+    {
+      "id": "a1-03-01-04",
+      "vi": "Trên bàn có ba chiếc cốc.",
+      "en": "There are three cups on the table.",
+      "explanation": "“There are” dùng với ba đồ vật; “on” chỉ vị trí trên bàn."
+    },
+    {
+      "id": "a1-03-01-05",
+      "vi": "Chúng tôi có bốn chiếc ghế.",
+      "en": "We have four chairs.",
+      "explanation": "“Four” đi với danh từ số nhiều “chairs”; “we” là chúng tôi."
+    },
+    {
+      "id": "a1-03-01-06",
+      "vi": "Tôi đi học năm ngày mỗi tuần.",
+      "en": "I go to school five days a week.",
+      "explanation": "“Five days a week” nghĩa là năm ngày mỗi tuần; “days” số nhiều sau “five”."
+    },
+    {
+      "id": "a1-03-01-07",
+      "vi": "Sáu người đang ở đây.",
+      "en": "Six people are here.",
+      "explanation": "“People” là danh từ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-03-01-08",
+      "vi": "Tôi thấy bảy con chim.",
+      "en": "I see seven birds.",
+      "explanation": "“Birds” dùng số nhiều vì có bảy con; “see” đi với “I”."
+    },
+    {
+      "id": "a1-03-01-09",
+      "vi": "Có tám quả cam trong túi.",
+      "en": "There are eight oranges in the bag.",
+      "explanation": "“There are” giới thiệu số nhiều; “oranges” thêm “-s”."
+    },
+    {
+      "id": "a1-03-01-10",
+      "vi": "Lớp tôi có chín học sinh.",
+      "en": "My class has nine students.",
+      "explanation": "“My class” là chủ ngữ số ít nên dùng “has”; “students” số nhiều."
+    },
+    {
+      "id": "a1-03-01-11",
+      "vi": "Tôi đếm được mười ngón tay.",
+      "en": "I can count ten fingers.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “count”; “fingers” số nhiều."
+    },
+    {
+      "id": "a1-03-01-12",
+      "vi": "Bạn tôi mười một tuổi.",
+      "en": "My friend is eleven years old.",
+      "explanation": "Tuổi dùng động từ “be”; “eleven” đi với “years” số nhiều."
+    },
+    {
+      "id": "a1-03-01-13",
+      "vi": "Hộp này có mười hai quả trứng.",
+      "en": "This box has twelve eggs.",
+      "explanation": "“This box” số ít nên dùng “has”; “eggs” số nhiều."
+    },
+    {
+      "id": "a1-03-01-14",
+      "vi": "Chúng tôi cần mười ba chiếc vé.",
+      "en": "We need thirteen tickets.",
+      "explanation": "“Need” diễn tả nhu cầu; “tickets” số nhiều sau “thirteen”."
+    },
+    {
+      "id": "a1-03-01-15",
+      "vi": "Có mười bốn trang trong bài này.",
+      "en": "There are fourteen pages in this lesson.",
+      "explanation": "“There are” đi với danh từ số nhiều “pages”."
+    },
+    {
+      "id": "a1-03-01-16",
+      "vi": "Tôi có mười lăm phút.",
+      "en": "I have fifteen minutes.",
+      "explanation": "“Minutes” số nhiều vì số lượng lớn hơn một."
+    },
+    {
+      "id": "a1-03-01-17",
+      "vi": "Xe buýt có mười sáu ghế.",
+      "en": "The bus has sixteen seats.",
+      "explanation": "“The bus” số ít nên dùng “has”; “seats” số nhiều."
+    },
+    {
+      "id": "a1-03-01-18",
+      "vi": "Chúng tôi có mười bảy bức ảnh.",
+      "en": "We have seventeen photos.",
+      "explanation": "“Photos” là dạng số nhiều của “photo” sau số “seventeen”."
+    },
+    {
+      "id": "a1-03-01-19",
+      "vi": "Em trai tôi mười tám tuổi.",
+      "en": "My younger brother is eighteen years old.",
+      "explanation": "“Younger brother” là em trai; chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-03-01-20",
+      "vi": "Tôi đếm được mười chín ngôi sao và hai mươi đám mây.",
+      "en": "I count nineteen stars and twenty clouds.",
+      "explanation": "Hai số nối bằng “and”; “stars” và “clouds” đều ở dạng số nhiều."
+    }
+  ]
+}

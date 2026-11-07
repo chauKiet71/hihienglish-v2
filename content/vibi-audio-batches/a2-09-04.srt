@@ -1,0 +1,80 @@
+1
+00:00:00,069 --> 00:00:01,800
+There are four of us ready to order.
+
+2
+00:00:02,176 --> 00:00:03,880
+Could you give us one more minute?
+
+3
+00:00:04,303 --> 00:00:06,040
+We'll choose our dishes together.
+
+4
+00:00:06,463 --> 00:00:08,760
+First, we'd like two bowls of soup.
+
+5
+00:00:09,073 --> 00:00:11,800
+One bowl of vegetable soup and one of chicken soup.
+
+6
+00:00:12,112 --> 00:00:14,600
+We'll have three chicken rice dishes, please.
+
+7
+00:00:14,982 --> 00:00:17,880
+The other person would like stir-fried noodles with mushrooms.
+
+8
+00:00:18,085 --> 00:00:20,840
+One chicken rice dish without onions, please.
+
+9
+00:00:21,142 --> 00:00:23,160
+Could you note that request, please?
+
+10
+00:00:23,363 --> 00:00:25,640
+For drinks, we'd like two cups of tea.
+
+11
+00:00:25,897 --> 00:00:28,600
+And one orange juice and one bottle of water.
+
+12
+00:00:28,892 --> 00:00:30,280
+Hot tea or iced tea?
+
+13
+00:00:30,477 --> 00:00:32,360
+Both cups of tea hot, please.
+
+14
+00:00:32,579 --> 00:00:34,600
+We'd also like a plate of vegetables to share.
+
+15
+00:00:34,787 --> 00:00:36,200
+Is that enough for four people?
+
+16
+00:00:36,374 --> 00:00:38,840
+A small plate may not be enough for four people.
+
+17
+00:00:38,974 --> 00:00:40,440
+Then we'll take the large plate.
+
+18
+00:00:40,608 --> 00:00:41,800
+Could you repeat our order?
+
+19
+00:00:41,964 --> 00:00:47,400
+The order has four main dishes, two soups, one plate of vegetables, and four drinks.
+
+20
+00:00:47,540 --> 00:00:48,760
+That's right, thank you.
+

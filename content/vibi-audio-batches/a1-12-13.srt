@@ -1,0 +1,92 @@
+1
+00:00:00,076 --> 00:00:01,560
+What's your favorite subject?
+
+2
+00:00:01,850 --> 00:00:03,240
+I like science best.
+
+3
+00:00:03,438 --> 00:00:04,360
+Why do you like it?
+
+4
+00:00:04,479 --> 00:00:06,200
+Because I like doing experiments.
+
+5
+00:00:06,417 --> 00:00:07,560
+Who teaches science?
+
+6
+00:00:07,791 --> 00:00:08,360
+Ms.
+
+7
+00:00:08,588 --> 00:00:09,960
+Huong teaches science.
+
+8
+00:00:10,222 --> 00:00:11,000
+What is she like?
+
+9
+00:00:11,197 --> 00:00:12,600
+She's patient and cheerful.
+
+10
+00:00:12,791 --> 00:00:14,280
+And what's your favorite subject?
+
+11
+00:00:14,487 --> 00:00:15,400
+I like art best.
+
+12
+00:00:15,593 --> 00:00:16,920
+What do you do in art class?
+
+13
+00:00:17,049 --> 00:00:18,600
+I draw pictures and color them.
+
+14
+00:00:18,819 --> 00:00:19,800
+Who is your art teacher?
+
+15
+00:00:19,959 --> 00:00:21,320
+My teacher is Mr.
+
+16
+00:00:21,457 --> 00:00:21,560
+Nam.
+
+17
+00:00:21,632 --> 00:00:22,120
+Is he kind?
+
+18
+00:00:22,339 --> 00:00:24,600
+Yes, he always helps his students.
+
+19
+00:00:24,843 --> 00:00:25,880
+Do you like math?
+
+20
+00:00:26,229 --> 00:00:28,360
+Yes, but art is my favorite.
+
+21
+00:00:28,736 --> 00:00:30,280
+What is your math teacher's name?
+
+22
+00:00:30,568 --> 00:00:31,720
+His name is Mr.
+
+23
+00:00:31,730 --> 00:00:32,119
+Minh.
+

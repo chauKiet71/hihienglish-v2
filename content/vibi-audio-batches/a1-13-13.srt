@@ -1,0 +1,80 @@
+1
+00:00:00,074 --> 00:00:01,480
+Which job helps sick people?
+
+2
+00:00:01,919 --> 00:00:03,640
+A doctor helps sick people.
+
+3
+00:00:03,945 --> 00:00:05,720
+What does a doctor do every day?
+
+4
+00:00:06,095 --> 00:00:07,800
+A doctor examines patients.
+
+5
+00:00:08,216 --> 00:00:09,800
+Do you like the job of a doctor?
+
+6
+00:00:10,235 --> 00:00:12,200
+Yes, I like helping people.
+
+7
+00:00:12,469 --> 00:00:13,240
+Who makes bread?
+
+8
+00:00:13,596 --> 00:00:14,760
+A baker makes bread.
+
+9
+00:00:15,146 --> 00:00:16,200
+Do you like baking?
+
+10
+00:00:16,710 --> 00:00:18,520
+Yes, I want to be a baker.
+
+11
+00:00:18,952 --> 00:00:20,760
+What does a farmer do on a farm?
+
+12
+00:00:21,112 --> 00:00:23,400
+A farmer grows plants and raises animals.
+
+13
+00:00:23,883 --> 00:00:25,240
+Do you want to work outdoors?
+
+14
+00:00:25,622 --> 00:00:27,720
+Yes, I like working on a farm.
+
+15
+00:00:27,847 --> 00:00:30,280
+What does a firefighter do when there's a fire?
+
+16
+00:00:30,745 --> 00:00:33,640
+A firefighter puts out the fire and helps people.
+
+17
+00:00:33,932 --> 00:00:35,560
+Do you want to be a firefighter?
+
+18
+00:00:35,906 --> 00:00:38,520
+I like that job, but I want to be a teacher.
+
+19
+00:00:38,869 --> 00:00:40,200
+Why do you like teaching?
+
+20
+00:00:40,373 --> 00:00:42,200
+Because I like helping children learn.
+

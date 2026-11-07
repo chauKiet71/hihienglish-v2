@@ -1,0 +1,80 @@
+1
+00:00:00,059 --> 00:00:01,400
+What's your favorite subject?
+
+2
+00:00:01,840 --> 00:00:03,960
+My favorite subject is English.
+
+3
+00:00:04,213 --> 00:00:05,640
+I like learning new words.
+
+4
+00:00:05,940 --> 00:00:07,880
+My younger sister likes math best.
+
+5
+00:00:08,207 --> 00:00:09,880
+She likes solving math problems.
+
+6
+00:00:10,085 --> 00:00:11,080
+Do you like science?
+
+7
+00:00:11,251 --> 00:00:13,320
+Yes, I like doing experiments.
+
+8
+00:00:13,593 --> 00:00:15,000
+I prefer art to history.
+
+9
+00:00:15,264 --> 00:00:17,000
+I enjoy drawing in art class.
+
+10
+00:00:17,190 --> 00:00:18,920
+My father used to like geography.
+
+11
+00:00:19,208 --> 00:00:20,280
+My friend likes PE.
+
+12
+00:00:20,509 --> 00:00:22,760
+My friend likes running and playing ball games.
+
+13
+00:00:22,987 --> 00:00:24,120
+Music is fun too.
+
+14
+00:00:24,351 --> 00:00:25,960
+I like singing with my friends.
+
+15
+00:00:26,287 --> 00:00:27,880
+I don't like difficult tests.
+
+16
+00:00:28,126 --> 00:00:29,880
+But I like learning new things.
+
+17
+00:00:30,077 --> 00:00:32,840
+The teacher asks the class about their favorite subjects.
+
+18
+00:00:33,120 --> 00:00:35,080
+Three students choose computer science.
+
+19
+00:00:35,274 --> 00:00:37,720
+I like this subject because the teacher is kind.
+
+20
+00:00:37,935 --> 00:00:39,720
+I have my favorite class tomorrow.
+

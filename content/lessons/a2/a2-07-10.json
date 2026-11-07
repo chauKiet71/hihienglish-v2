@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-10",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 10,
+  "title": "Kể một chuyến đi",
+  "sentences": [
+    {
+      "id": "a2-07-10-01",
+      "vi": "Hôm qua tôi đi xe buýt đến thăm dì.",
+      "en": "Yesterday I took a bus to visit my aunt.",
+      "explanation": "“Took a bus” là đã đi xe buýt; “to visit” nêu mục đích."
+    },
+    {
+      "id": "a2-07-10-02",
+      "vi": "Tôi ra bến lúc tám giờ sáng.",
+      "en": "I got to the bus station at eight in the morning.",
+      "explanation": "“Got to” là đã đến; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a2-07-10-03",
+      "vi": "Tôi mua vé tại quầy gần cửa vào.",
+      "en": "I bought a ticket at the counter near the entrance.",
+      "explanation": "“Bought” là quá khứ của “buy”; “at” chỉ nơi mua."
+    },
+    {
+      "id": "a2-07-10-04",
+      "vi": "Nhân viên chỉ cho tôi xe ở cửa số bốn.",
+      "en": "The clerk showed me the bus at gate four.",
+      "explanation": "“Showed me” là chỉ cho tôi; “gate four” là cửa số bốn."
+    },
+    {
+      "id": "a2-07-10-05",
+      "vi": "Tôi lên xe và tìm ghế gần cửa sổ.",
+      "en": "I got on and found a seat by the window.",
+      "explanation": "“Got on” là lên xe; “by the window” là cạnh cửa sổ."
+    },
+    {
+      "id": "a2-07-10-06",
+      "vi": "Xe rời bến lúc tám giờ hai mươi.",
+      "en": "The bus left at eight twenty.",
+      "explanation": "“Left” là quá khứ của “leave”; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-07-10-07",
+      "vi": "Lúc đầu, đường trong thành phố khá đông.",
+      "en": "At first, the city streets were quite busy.",
+      "explanation": "“At first” là lúc đầu; “quite busy” là khá đông."
+    },
+    {
+      "id": "a2-07-10-08",
+      "vi": "Sau nửa tiếng, chúng tôi ra khỏi thành phố.",
+      "en": "After half an hour, we left the city.",
+      "explanation": "“After” chỉ thời gian đã trôi qua; “left” là rời đi."
+    },
+    {
+      "id": "a2-07-10-09",
+      "vi": "Tôi nhìn những cánh đồng qua cửa sổ.",
+      "en": "I looked at the fields through the window.",
+      "explanation": "“Through the window” là qua cửa sổ; “fields” là cánh đồng."
+    },
+    {
+      "id": "a2-07-10-10",
+      "vi": "Một em bé ngồi cạnh tôi hỏi giờ.",
+      "en": "A child sitting next to me asked for the time.",
+      "explanation": "“Next to me” là cạnh tôi; “asked for the time” là hỏi giờ."
+    },
+    {
+      "id": "a2-07-10-11",
+      "vi": "Tôi nói lúc đó là chín giờ kém mười.",
+      "en": "I told the child it was ten to nine.",
+      "explanation": "“Ten to nine” là chín giờ kém mười."
+    },
+    {
+      "id": "a2-07-10-12",
+      "vi": "Xe dừng ở một điểm dọc đường.",
+      "en": "The bus made a stop along the way.",
+      "explanation": "“Made a stop” là dừng lại; “along the way” là dọc đường."
+    },
+    {
+      "id": "a2-07-10-13",
+      "vi": "Một vài hành khách lên xe ở đó.",
+      "en": "A few passengers got on there.",
+      "explanation": "“Got on” là lên xe; “a few” là một vài."
+    },
+    {
+      "id": "a2-07-10-14",
+      "vi": "Chuyến đi dài khoảng một tiếng rưỡi.",
+      "en": "The journey lasted about an hour and a half.",
+      "explanation": "“Lasted” nói thời lượng; “about” là khoảng."
+    },
+    {
+      "id": "a2-07-10-15",
+      "vi": "Tôi xuống ở bến cuối gần nhà dì.",
+      "en": "I got off at the last stop near my aunt's house.",
+      "explanation": "“Got off” là xuống xe; “aunt's” chỉ sở hữu."
+    },
+    {
+      "id": "a2-07-10-16",
+      "vi": "Dì đợi tôi trước cổng bến xe.",
+      "en": "My aunt waited for me outside the bus station.",
+      "explanation": "“Waited for me” là chờ tôi; “outside” là bên ngoài."
+    },
+    {
+      "id": "a2-07-10-17",
+      "vi": "Chúng tôi đi bộ đến nhà dì trong mười phút.",
+      "en": "We walked to her house in ten minutes.",
+      "explanation": "“In ten minutes” nêu thời gian hoàn thành quãng đi."
+    },
+    {
+      "id": "a2-07-10-18",
+      "vi": "Dì đang nấu bữa trưa khi tôi đến.",
+      "en": "My aunt was cooking lunch when I arrived.",
+      "explanation": "“Was cooking” nói việc đang diễn ra khi tôi tới."
+    },
+    {
+      "id": "a2-07-10-19",
+      "vi": "Tôi kể cho dì nghe về chuyến xe.",
+      "en": "I told her about the bus ride.",
+      "explanation": "“Told her about” là kể cho dì về một việc."
+    },
+    {
+      "id": "a2-07-10-20",
+      "vi": "Đó là một chuyến đi đơn giản và dễ chịu.",
+      "en": "It was a simple and pleasant trip.",
+      "explanation": "“Was” kể lại chuyến đi; “pleasant” là dễ chịu."
+    }
+  ]
+}

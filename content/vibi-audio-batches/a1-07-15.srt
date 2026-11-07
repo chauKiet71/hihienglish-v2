@@ -1,0 +1,80 @@
+1
+00:00:00,059 --> 00:00:01,320
+What do you see in the picture?
+
+2
+00:00:01,578 --> 00:00:02,680
+I see a house.
+
+3
+00:00:02,880 --> 00:00:04,120
+What color is the house?
+
+4
+00:00:04,358 --> 00:00:05,720
+The house is light yellow.
+
+5
+00:00:06,003 --> 00:00:07,400
+What color is the roof?
+
+6
+00:00:07,568 --> 00:00:08,760
+The roof is red.
+
+7
+00:00:08,994 --> 00:00:09,880
+Is there a tree?
+
+8
+00:00:10,309 --> 00:00:12,680
+Yes, there is a tree on the left.
+
+9
+00:00:13,029 --> 00:00:14,280
+The leaves are green.
+
+10
+00:00:14,577 --> 00:00:16,200
+Are there any apples on the tree?
+
+11
+00:00:16,586 --> 00:00:18,760
+Yes, there are two red apples.
+
+12
+00:00:19,022 --> 00:00:20,520
+What color is the sky?
+
+13
+00:00:20,766 --> 00:00:22,200
+The sky is light blue.
+
+14
+00:00:22,524 --> 00:00:23,880
+What shape is the sun?
+
+15
+00:00:24,249 --> 00:00:25,400
+The sun is round.
+
+16
+00:00:25,665 --> 00:00:26,680
+Where is the cat?
+
+17
+00:00:26,939 --> 00:00:28,280
+It's in front of the house.
+
+18
+00:00:28,410 --> 00:00:29,960
+Is the cat black or white?
+
+19
+00:00:30,233 --> 00:00:31,000
+It's black.
+
+20
+00:00:31,133 --> 00:00:33,480
+The picture has many beautiful colors.
+

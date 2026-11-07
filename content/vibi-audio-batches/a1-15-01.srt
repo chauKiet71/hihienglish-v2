@@ -1,0 +1,80 @@
+1
+00:00:00,046 --> 00:00:01,160
+My hobby is reading.
+
+2
+00:00:01,495 --> 00:00:03,000
+I read books after school.
+
+3
+00:00:03,256 --> 00:00:04,840
+My younger brother likes drawing.
+
+4
+00:00:04,974 --> 00:00:06,120
+He draws animals.
+
+5
+00:00:06,382 --> 00:00:08,280
+My friend likes listening to music.
+
+6
+00:00:08,609 --> 00:00:09,880
+My mother likes gardening.
+
+7
+00:00:10,209 --> 00:00:11,800
+She grows flowers in the garden.
+
+8
+00:00:12,130 --> 00:00:13,480
+My father likes cooking.
+
+9
+00:00:13,735 --> 00:00:15,640
+He cooks a new dish on weekends.
+
+10
+00:00:15,849 --> 00:00:18,040
+My older sister likes taking photos.
+
+11
+00:00:18,236 --> 00:00:19,880
+She takes photos of flowers.
+
+12
+00:00:20,161 --> 00:00:21,640
+My grandfather likes fishing.
+
+13
+00:00:21,948 --> 00:00:22,840
+I like cycling.
+
+14
+00:00:23,117 --> 00:00:24,760
+My friend likes playing chess.
+
+15
+00:00:24,941 --> 00:00:26,840
+My younger sister likes dancing.
+
+16
+00:00:27,084 --> 00:00:28,520
+We like watching movies.
+
+17
+00:00:28,758 --> 00:00:30,200
+I like making crafts.
+
+18
+00:00:30,370 --> 00:00:31,720
+Do you like video games?
+
+19
+00:00:31,964 --> 00:00:33,000
+What is your hobby?
+
+20
+00:00:33,265 --> 00:00:34,840
+I have many different hobbies.
+

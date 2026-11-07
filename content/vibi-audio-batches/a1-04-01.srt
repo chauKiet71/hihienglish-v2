@@ -1,0 +1,80 @@
+1
+00:00:00,075 --> 00:00:01,160
+This is my family.
+
+2
+00:00:01,367 --> 00:00:02,360
+This is my mother.
+
+3
+00:00:02,531 --> 00:00:03,560
+This is my father.
+
+4
+00:00:03,804 --> 00:00:05,080
+I have an older brother.
+
+5
+00:00:05,258 --> 00:00:06,440
+I have a younger brother.
+
+6
+00:00:06,633 --> 00:00:07,960
+I have an older sister.
+
+7
+00:00:08,107 --> 00:00:09,400
+I have a younger sister.
+
+8
+00:00:09,536 --> 00:00:10,760
+This is my grandfather.
+
+9
+00:00:10,927 --> 00:00:12,200
+This is my grandmother.
+
+10
+00:00:12,295 --> 00:00:13,320
+This is my son.
+
+11
+00:00:13,472 --> 00:00:14,520
+This is my daughter.
+
+12
+00:00:14,657 --> 00:00:15,720
+This is my husband.
+
+13
+00:00:15,861 --> 00:00:16,920
+This is my wife.
+
+14
+00:00:17,052 --> 00:00:17,880
+I have an aunt.
+
+15
+00:00:18,150 --> 00:00:19,000
+I have an uncle.
+
+16
+00:00:19,128 --> 00:00:20,120
+This is my cousin.
+
+17
+00:00:20,272 --> 00:00:21,480
+This is my granddaughter.
+
+18
+00:00:21,627 --> 00:00:23,160
+My mother and father are here.
+
+19
+00:00:23,362 --> 00:00:25,320
+My younger brother and sister are playing.
+
+20
+00:00:25,520 --> 00:00:26,600
+I love my family.
+

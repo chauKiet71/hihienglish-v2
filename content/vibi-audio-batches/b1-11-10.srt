@@ -1,0 +1,84 @@
+1
+00:00:00,092 --> 00:00:03,800
+After Monday morning's meeting, I wrote a summary of the action items.
+
+2
+00:00:04,079 --> 00:00:07,560
+The meeting was about opening registration for a community workshop.
+
+3
+00:00:07,865 --> 00:00:10,840
+I titled the document 'Action items from Monday's meeting'.
+
+4
+00:00:11,150 --> 00:00:12,920
+I put the main decision first:
+
+5
+00:00:13,196 --> 00:00:15,400
+the registration form would open on Friday.
+
+6
+00:00:15,659 --> 00:00:19,480
+An was responsible for writing the form questions by Wednesday afternoon.
+
+7
+00:00:19,664 --> 00:00:23,240
+Bao would test the form on a phone and a computer on Thursday morning.
+
+8
+00:00:23,477 --> 00:00:27,000
+I offered to write a short announcement to send when the form was ready.
+
+9
+00:00:27,391 --> 00:00:30,120
+I wrote the owner and deadline next to each task.
+
+10
+00:00:30,563 --> 00:00:33,960
+The team also decided to limit attendance to thirty people.
+
+11
+00:00:34,522 --> 00:00:39,000
+I put that decision in the meeting outcomes, not in the list of unfinished tasks.
+
+12
+00:00:39,096 --> 00:00:42,440
+One open question was whether we needed to charge for materials.
+
+13
+00:00:42,649 --> 00:00:46,440
+The manager would check that fee with the finance team by Thursday afternoon.
+
+14
+00:00:46,701 --> 00:00:50,360
+I marked the fee question as 'pending' so no one would think it was settled.
+
+15
+00:00:50,465 --> 00:00:55,480
+In my first draft, I mistakenly wrote Thursday afternoon as the form-testing deadline.
+
+16
+00:00:55,785 --> 00:00:59,720
+I checked my notes and changed it to Thursday morning before sending the summary.
+
+17
+00:01:00,033 --> 00:01:03,400
+I sent the summary to everyone who attended the meeting that same day.
+
+18
+00:01:03,980 --> 00:01:08,680
+In the email, I asked everyone to tell me if their name or deadline was incorrect.
+
+19
+00:01:09,133 --> 00:01:12,360
+An replied that she could send the form questions a day earlier.
+
+20
+00:01:12,545 --> 00:01:16,680
+I updated An's deadline and shared the revised version with the whole team.
+
+21
+00:01:16,996 --> 00:01:21,880
+The summary helped everyone distinguish decisions, action items, and open questions.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-05",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 5,
+  "title": "Nói không thích một hoạt động",
+  "sentences": [
+    {
+      "id": "a1-20-05-01",
+      "vi": "Tôi không thích dậy quá sớm.",
+      "en": "I don't like getting up too early.",
+      "explanation": "“Too early” là quá sớm; “don't like” phủ định sở thích."
+    },
+    {
+      "id": "a1-20-05-02",
+      "vi": "Tôi không thích chờ xe buýt lâu.",
+      "en": "I don't like waiting a long time for the bus.",
+      "explanation": "“Waiting for” là chờ; “a long time” chỉ thời gian lâu."
+    },
+    {
+      "id": "a1-20-05-03",
+      "vi": "Tôi không thích chạy dưới trời nóng.",
+      "en": "I don't like running in hot weather.",
+      "explanation": "“In hot weather” chỉ điều kiện trời nóng."
+    },
+    {
+      "id": "a1-20-05-04",
+      "vi": "Tôi không thích bơi khi nước lạnh.",
+      "en": "I don't like swimming when the water is cold.",
+      "explanation": "“When” nêu tình huống nước lạnh."
+    },
+    {
+      "id": "a1-20-05-05",
+      "vi": "Em trai tôi không thích rửa bát.",
+      "en": "My younger brother doesn't like washing dishes.",
+      "explanation": "“Doesn't” đi với chủ ngữ số ít; “washing dishes” là rửa bát."
+    },
+    {
+      "id": "a1-20-05-06",
+      "vi": "Em ấy thích lau bàn hơn.",
+      "en": "He prefers wiping the table.",
+      "explanation": "“Prefers” là thích hơn; “wiping” là lau."
+    },
+    {
+      "id": "a1-20-05-07",
+      "vi": "Tôi không thích làm bài tập muộn vào buổi tối.",
+      "en": "I don't like doing homework late at night.",
+      "explanation": "“Late at night” là muộn vào buổi tối hoặc ban đêm."
+    },
+    {
+      "id": "a1-20-05-08",
+      "vi": "Tôi làm bài tập sau giờ học.",
+      "en": "I do my homework after school.",
+      "explanation": "“After school” chỉ thời gian tôi chọn làm bài."
+    },
+    {
+      "id": "a1-20-05-09",
+      "vi": "Bạn tôi không thích chơi bóng bàn.",
+      "en": "My friend doesn't like playing table tennis.",
+      "explanation": "“Doesn't like” phủ định sở thích của chủ ngữ số ít."
+    },
+    {
+      "id": "a1-20-05-10",
+      "vi": "Bạn ấy thích cầu lông hơn.",
+      "en": "My friend prefers badminton.",
+      "explanation": "“Prefers” đi với “my friend” và chỉ thích hơn."
+    },
+    {
+      "id": "a1-20-05-11",
+      "vi": "Tôi không thích nghe nhạc quá to.",
+      "en": "I don't like listening to loud music.",
+      "explanation": "“Loud music” là nhạc quá lớn; “listen to” cần “to”."
+    },
+    {
+      "id": "a1-20-05-12",
+      "vi": "Tôi thích nhạc nhẹ hơn.",
+      "en": "I prefer quiet music.",
+      "explanation": "“Prefer” nêu lựa chọn thích hơn; “quiet” là nhẹ, êm."
+    },
+    {
+      "id": "a1-20-05-13",
+      "vi": "Mẹ tôi không thích đi mua sắm khi đông người.",
+      "en": "My mother doesn't like shopping in crowds.",
+      "explanation": "“In crowds” nghĩa là ở nơi đông người; “doesn't” đi với mẹ số ít."
+    },
+    {
+      "id": "a1-20-05-14",
+      "vi": "Mẹ đi chợ vào sáng sớm.",
+      "en": "She goes to the market early in the morning.",
+      "explanation": "“Early in the morning” chỉ sáng sớm."
+    },
+    {
+      "id": "a1-20-05-15",
+      "vi": "Tôi không thích đi bộ khi trời mưa lớn.",
+      "en": "I don't like walking in heavy rain.",
+      "explanation": "“In heavy rain” là dưới mưa lớn."
+    },
+    {
+      "id": "a1-20-05-16",
+      "vi": "Tôi thường ở nhà vào ngày mưa.",
+      "en": "I usually stay home on rainy days.",
+      "explanation": "“Usually” chỉ thói quen; “on rainy days” chỉ ngày mưa."
+    },
+    {
+      "id": "a1-20-05-17",
+      "vi": "Chị tôi không thích xem phim đáng sợ.",
+      "en": "My older sister doesn't like watching scary movies.",
+      "explanation": "“Scary movies” là phim đáng sợ; “doesn't like” là không thích."
+    },
+    {
+      "id": "a1-20-05-18",
+      "vi": "Tôi không thích chơi một mình.",
+      "en": "I don't like playing alone.",
+      "explanation": "“Alone” nghĩa là một mình; “like playing” nói sở thích."
+    },
+    {
+      "id": "a1-20-05-19",
+      "vi": "Bạn có không thích hoạt động nào không?",
+      "en": "Is there an activity you don't like?",
+      "explanation": "“Is there” hỏi có một hoạt động hay không; “don't like” bổ nghĩa cho nó."
+    },
+    {
+      "id": "a1-20-05-20",
+      "vi": "Tôi không thích ngồi yên quá lâu.",
+      "en": "I don't like sitting still for too long.",
+      "explanation": "“Sitting still” là ngồi yên; “for too long” là quá lâu."
+    }
+  ]
+}

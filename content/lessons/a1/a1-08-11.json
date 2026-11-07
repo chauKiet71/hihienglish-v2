@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-11",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên các bộ phận cơ thể và Nói về khuôn mặt",
+  "sentences": [
+    {
+      "id": "a1-08-11-01",
+      "vi": "Tôi nghe thấy từ “head”.",
+      "en": "I hear the word “head”.",
+      "explanation": "“Hear” dùng cho từ nghe được; “head” là đầu."
+    },
+    {
+      "id": "a1-08-11-02",
+      "vi": "Người nói đang chỉ vào đầu.",
+      "en": "The speaker is pointing to her head.",
+      "explanation": "“Is pointing to” mô tả hành động đang diễn ra; “her” chỉ người nữ."
+    },
+    {
+      "id": "a1-08-11-03",
+      "vi": "Tôi nghe thấy từ “hand”.",
+      "en": "I hear the word “hand”.",
+      "explanation": "“Hand” là bàn tay; “the word” chỉ từ vừa nghe."
+    },
+    {
+      "id": "a1-08-11-04",
+      "vi": "Bạn ấy giơ tay phải.",
+      "en": "He raises his right hand.",
+      "explanation": "“He” làm “raise” thêm “s”; “right” đứng trước “hand”."
+    },
+    {
+      "id": "a1-08-11-05",
+      "vi": "Tôi nghe thấy từ “leg”.",
+      "en": "I hear the word “leg”.",
+      "explanation": "“Leg” là chân; “hear” nhấn mạnh âm được nghe."
+    },
+    {
+      "id": "a1-08-11-06",
+      "vi": "Bạn ấy đang chạm vào chân trái.",
+      "en": "She is touching her left leg.",
+      "explanation": "Hiện tại tiếp diễn “is touching” diễn tả hành động lúc này."
+    },
+    {
+      "id": "a1-08-11-07",
+      "vi": "Người nói nhắc đến mắt.",
+      "en": "The speaker mentions the eyes.",
+      "explanation": "“Mentions” đi với chủ ngữ số ít; “eyes” là số nhiều."
+    },
+    {
+      "id": "a1-08-11-08",
+      "vi": "Mắt bạn ấy màu nâu.",
+      "en": "His eyes are brown.",
+      "explanation": "“Eyes” số nhiều nên dùng “are”; “brown” chỉ màu mắt."
+    },
+    {
+      "id": "a1-08-11-09",
+      "vi": "Người nói nhắc đến tóc.",
+      "en": "The speaker mentions hair.",
+      "explanation": "“Hair” khi nói chung thường không đếm được và không thêm “s”."
+    },
+    {
+      "id": "a1-08-11-10",
+      "vi": "Tóc bạn ấy dài.",
+      "en": "Her hair is long.",
+      "explanation": "“Hair” là chủ ngữ số ít về ngữ pháp nên dùng “is”."
+    },
+    {
+      "id": "a1-08-11-11",
+      "vi": "Tôi nghe thấy từ “nose”.",
+      "en": "I hear the word “nose”.",
+      "explanation": "“Nose” là mũi; tên từ được đặt trong dấu ngoặc kép."
+    },
+    {
+      "id": "a1-08-11-12",
+      "vi": "Mũi bạn ấy nhỏ.",
+      "en": "His nose is small.",
+      "explanation": "“His nose” số ít đi với “is”; “small” là tính từ."
+    },
+    {
+      "id": "a1-08-11-13",
+      "vi": "Tôi nghe thấy từ “mouth”.",
+      "en": "I hear the word “mouth”.",
+      "explanation": "“Mouth” là miệng; “the word” nêu từ được nghe."
+    },
+    {
+      "id": "a1-08-11-14",
+      "vi": "Bạn ấy đang mỉm cười.",
+      "en": "She is smiling.",
+      "explanation": "“Is smiling” là hiện tại tiếp diễn mô tả nét mặt lúc này."
+    },
+    {
+      "id": "a1-08-11-15",
+      "vi": "Người nói mô tả khuôn mặt ai?",
+      "en": "Whose face does the speaker describe?",
+      "explanation": "“Whose” hỏi sở hữu; “does” dùng với “the speaker” số ít."
+    },
+    {
+      "id": "a1-08-11-16",
+      "vi": "Người nói mô tả khuôn mặt của Lan.",
+      "en": "The speaker describes Lan's face.",
+      "explanation": "“Describes” đi với chủ ngữ số ít; “Lan's” là sở hữu cách."
+    },
+    {
+      "id": "a1-08-11-17",
+      "vi": "Lan có khuôn mặt tròn.",
+      "en": "Lan has a round face.",
+      "explanation": "“Has” đi với tên riêng số ít; “round” đứng trước “face”."
+    },
+    {
+      "id": "a1-08-11-18",
+      "vi": "Lan có tóc ngắn.",
+      "en": "Lan has short hair.",
+      "explanation": "“Short” đứng trước “hair”; “hair” không đếm được khi nói chung."
+    },
+    {
+      "id": "a1-08-11-19",
+      "vi": "Lan đeo kính không?",
+      "en": "Does Lan wear glasses?",
+      "explanation": "“Does” tạo câu hỏi với tên riêng số ít; sau đó dùng “wear”."
+    },
+    {
+      "id": "a1-08-11-20",
+      "vi": "Có, Lan đeo kính.",
+      "en": "Yes, Lan wears glasses.",
+      "explanation": "“Wears” đi với tên riêng số ít; “glasses” là kính đeo mắt."
+    }
+  ]
+}

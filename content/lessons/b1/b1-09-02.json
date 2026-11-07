@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-02",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 2,
+  "title": "Lập ngân sách tháng",
+  "sentences": [
+    {"id":"b1-09-02-01","vi":"Đầu tháng, tôi lập ngân sách dựa trên số tiền mình dự kiến nhận.","en":"At the start of the month, I make a budget based on the money I expect to receive.","explanation":"‘Based on’ nêu cơ sở lập ngân sách; ‘expect to receive’ là dự kiến sẽ nhận."},
+    {"id":"b1-09-02-02","vi":"Tháng này, thu nhập của tôi dự kiến là mười hai triệu đồng.","en":"This month, I expect to earn twelve million dong.","explanation":"‘Expect to earn’ diễn tả thu nhập dự kiến; ‘twelve million dong’ là mười hai triệu đồng."},
+    {"id":"b1-09-02-03","vi":"Tôi ghi tiền thuê nhà trước vì khoản đó phải trả đúng ngày.","en":"I list rent first because it has to be paid on a set date.","explanation":"‘List ... first’ nêu thứ tự lập bảng; ‘has to be paid’ diễn tả nghĩa vụ thanh toán."},
+    {"id":"b1-09-02-04","vi":"Tôi dành bốn triệu đồng cho tiền thuê nhà.","en":"I set aside four million dong for rent.","explanation":"‘Set aside ... for’ nghĩa là dành một khoản tiền cho mục đích cụ thể."},
+    {"id":"b1-09-02-05","vi":"Tôi dự trù hai triệu đồng để mua thực phẩm trong tháng.","en":"I allow two million dong for groceries during the month.","explanation":"‘Allow ... for groceries’ nghĩa là dự trù tiền mua thực phẩm; ‘during the month’ giới hạn kỳ chi."},
+    {"id":"b1-09-02-06","vi":"Vé xe buýt và các chuyến đi cần thiết được dự trù tám trăm nghìn đồng.","en":"I budget eight hundred thousand dong for bus fares and essential trips.","explanation":"‘Budget ... for’ là dành tiền trong ngân sách; ‘essential trips’ là các chuyến đi cần thiết."},
+    {"id":"b1-09-02-07","vi":"Tôi ước lượng tiền điện nước khoảng bảy trăm nghìn đồng.","en":"I estimate that electricity and water will cost about seven hundred thousand dong.","explanation":"‘Estimate that’ nêu con số chưa chắc chắn; ‘about’ nhấn mạnh đây là mức gần đúng."},
+    {"id":"b1-09-02-08","vi":"Cước điện thoại là hai trăm nghìn đồng theo gói tôi đang dùng.","en":"My phone plan costs two hundred thousand dong a month.","explanation":"‘Costs ... a month’ nêu chi phí hằng tháng; ‘phone plan’ là gói cước điện thoại."},
+    {"id":"b1-09-02-09","vi":"Năm khoản này cộng lại thành bảy triệu bảy trăm nghìn đồng.","en":"These five items add up to seven million seven hundred thousand dong.","explanation":"‘Add up to’ diễn tả tổng; ‘these five items’ nhắc năm khoản chi vừa liệt kê."},
+    {"id":"b1-09-02-10","vi":"Sau các khoản cần thiết, tôi còn bốn triệu ba trăm nghìn đồng để phân bổ.","en":"After those essential costs, I have four million three hundred thousand dong left to allocate.","explanation":"‘Left to allocate’ nghĩa là còn để phân bổ; ‘after’ chỉ tính sau các khoản thiết yếu."},
+    {"id":"b1-09-02-11","vi":"Tôi chuyển một triệu năm trăm nghìn đồng sang khoản tiết kiệm.","en":"I put one million five hundred thousand dong into savings.","explanation":"‘Put ... into savings’ là đưa tiền vào khoản tiết kiệm, tách khỏi tiền chi hằng ngày."},
+    {"id":"b1-09-02-12","vi":"Tôi dành một triệu đồng cho phim ảnh, cà phê và các hoạt động giải trí khác.","en":"I allow one million dong for films, coffee and other leisure activities.","explanation":"‘Allow ... for’ là dành một mức chi; ‘other leisure activities’ là các hoạt động giải trí khác."},
+    {"id":"b1-09-02-13","vi":"Một triệu tám trăm nghìn đồng còn lại được giữ làm khoản dự phòng.","en":"I keep the remaining one million eight hundred thousand dong as a reserve.","explanation":"‘The remaining’ chỉ số tiền còn lại; ‘as a reserve’ nghĩa là để dự phòng."},
+    {"id":"b1-09-02-14","vi":"Khoản dự phòng giúp tôi xử lý chi phí bất ngờ mà không sửa toàn bộ kế hoạch.","en":"The reserve helps me cover unexpected costs without changing the whole plan.","explanation":"‘Helps me cover’ là giúp chi trả; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-02-15","vi":"Tôi kiểm tra lại để chắc tổng các khoản đúng bằng thu nhập dự kiến.","en":"I check again to make sure the allocations equal my expected income.","explanation":"‘To make sure’ nêu mục đích kiểm tra; ‘equal’ nghĩa là bằng nhau về số tiền."},
+    {"id":"b1-09-02-16","vi":"Trong tháng, tôi ghi chi tiêu thực tế bên cạnh số đã dự trù.","en":"During the month, I record what I actually spend beside the amount I budgeted.","explanation":"‘Actually spend’ là số chi thực tế; ‘budgeted’ là số đã dự trù từ trước."},
+    {"id":"b1-09-02-17","vi":"Nếu tiền điện cao hơn dự kiến, tôi sẽ xem còn bao nhiêu trong khoản dự phòng.","en":"If the electricity bill is higher than expected, I will check how much is left in the reserve.","explanation":"‘If’ nêu tình huống có thể xảy ra; ‘higher than expected’ là cao hơn dự kiến."},
+    {"id":"b1-09-02-18","vi":"Tôi không tăng mức chi giải trí chỉ vì một tuần đầu còn dư tiền.","en":"I do not increase my leisure budget just because I have money left after the first week.","explanation":"‘Just because’ nêu lý do chưa đủ; ‘money left’ là tiền chưa dùng hết."},
+    {"id":"b1-09-02-19","vi":"Cuối tháng, tôi so sánh số dự trù với số đã chi ở từng mục.","en":"At the end of the month, I compare the budgeted amount with what I spent in each category.","explanation":"‘Compare ... with ...’ là đối chiếu; ‘in each category’ nêu phạm vi từng mục."},
+    {"id":"b1-09-02-20","vi":"Ngân sách của tôi là bản kế hoạch có thể điều chỉnh khi số liệu thực tế thay đổi.","en":"My budget is a plan I can adjust when the actual figures change.","explanation":"‘I can adjust’ bổ nghĩa cho kế hoạch; ‘when’ nêu hoàn cảnh cần thay đổi."}
+  ]
+}

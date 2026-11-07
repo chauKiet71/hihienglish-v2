@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,800
+The doctor wears a white coat.
+
+2
+00:00:02,193 --> 00:00:04,760
+The white coat helps me recognize the doctor.
+
+3
+00:00:05,000 --> 00:00:06,840
+The nurse wears a blue uniform.
+
+4
+00:00:07,080 --> 00:00:09,080
+The nurse also wears a name badge.
+
+5
+00:00:09,400 --> 00:00:11,560
+Firefighters wear protective clothing.
+
+6
+00:00:11,794 --> 00:00:13,960
+The firefighter's helmet protects the head.
+
+7
+00:00:14,205 --> 00:00:16,840
+The police officer wears a dark blue uniform.
+
+8
+00:00:17,121 --> 00:00:19,240
+I see a badge on the officer's shirt.
+
+9
+00:00:19,413 --> 00:00:21,080
+The chef wears a white jacket.
+
+10
+00:00:21,269 --> 00:00:22,840
+The chef wears a tall hat.
+
+11
+00:00:23,077 --> 00:00:24,440
+The baker wears an apron.
+
+12
+00:00:24,557 --> 00:00:26,360
+The apron keeps the clothes clean.
+
+13
+00:00:26,625 --> 00:00:28,280
+The farmer wears boots at work.
+
+14
+00:00:28,527 --> 00:00:30,440
+The farmer wears a hat when it's sunny.
+
+15
+00:00:30,639 --> 00:00:32,680
+The teacher wears a name badge at school.
+
+16
+00:00:32,872 --> 00:00:35,000
+The bus driver wears a uniform shirt.
+
+17
+00:00:35,191 --> 00:00:36,680
+Look at the uniform in the picture.
+
+18
+00:00:37,011 --> 00:00:39,400
+The person in protective clothing is a firefighter.
+
+19
+00:00:39,646 --> 00:00:41,720
+The person wearing an apron is a baker.
+
+20
+00:00:41,990 --> 00:00:44,120
+Uniforms help us recognize some jobs.
+

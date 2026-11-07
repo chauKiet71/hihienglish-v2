@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-07",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 7,
+  "title": "Đọc dự báo thời tiết đơn giản",
+  "sentences": [
+    {
+      "id": "a1-16-07-01",
+      "vi": "Hãy đọc dự báo thời tiết hôm nay.",
+      "en": "Read today's weather forecast.",
+      "explanation": "“Today's” chỉ của hôm nay; “weather forecast” là dự báo thời tiết."
+    },
+    {
+      "id": "a1-16-07-02",
+      "vi": "Dự báo ghi: “Buổi sáng trời nắng.”",
+      "en": "The forecast says, “It'll be sunny in the morning.”",
+      "explanation": "“Says” dẫn nội dung dự báo; “it'll be” nói tương lai gần."
+    },
+    {
+      "id": "a1-16-07-03",
+      "vi": "Buổi sáng thời tiết thế nào?",
+      "en": "What will the weather be like in the morning?",
+      "explanation": "“What ... be like” hỏi đặc điểm thời tiết."
+    },
+    {
+      "id": "a1-16-07-04",
+      "vi": "Buổi sáng trời sẽ nắng.",
+      "en": "It will be sunny in the morning.",
+      "explanation": "“Will be” nói thời tiết sắp tới; “sunny” là nắng."
+    },
+    {
+      "id": "a1-16-07-05",
+      "vi": "Dự báo ghi chiều nay có mưa.",
+      "en": "The forecast says it will rain this afternoon.",
+      "explanation": "“Will rain” nói dự báo mưa; “this afternoon” là chiều nay."
+    },
+    {
+      "id": "a1-16-07-06",
+      "vi": "Bạn có cần mang ô không?",
+      "en": "Do you need to bring an umbrella?",
+      "explanation": "“Need to bring” nghĩa là cần mang theo; “an” đứng trước “umbrella”."
+    },
+    {
+      "id": "a1-16-07-07",
+      "vi": "Có, tôi sẽ mang ô.",
+      "en": "Yes, I'll bring an umbrella.",
+      "explanation": "“I'll” diễn tả quyết định; “bring” là mang theo."
+    },
+    {
+      "id": "a1-16-07-08",
+      "vi": "Hãy xem nhiệt độ trên bảng.",
+      "en": "Look at the temperature on the chart.",
+      "explanation": "“On the chart” chỉ nơi ghi nhiệt độ; “look at” là xem."
+    },
+    {
+      "id": "a1-16-07-09",
+      "vi": "Buổi trưa là ba mươi độ.",
+      "en": "It will be thirty degrees at noon.",
+      "explanation": "“Degrees” là độ, số nhiều; “at noon” là buổi trưa."
+    },
+    {
+      "id": "a1-16-07-10",
+      "vi": "Buổi tối là hai mươi bốn độ.",
+      "en": "It will be twenty-four degrees in the evening.",
+      "explanation": "“In the evening” chỉ buổi tối; “will be” là sẽ là."
+    },
+    {
+      "id": "a1-16-07-11",
+      "vi": "Thời điểm nào nóng hơn?",
+      "en": "Which time will be hotter?",
+      "explanation": "“Hotter” là nóng hơn khi so hai thời điểm."
+    },
+    {
+      "id": "a1-16-07-12",
+      "vi": "Buổi trưa nóng hơn buổi tối.",
+      "en": "Noon will be hotter than the evening.",
+      "explanation": "“Hotter than” là nóng hơn."
+    },
+    {
+      "id": "a1-16-07-13",
+      "vi": "Dự báo ngày mai có nhiều mây.",
+      "en": "The forecast says it will be cloudy tomorrow.",
+      "explanation": "“Cloudy” nghĩa là nhiều mây; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-16-07-14",
+      "vi": "Ngày mai có mưa không?",
+      "en": "Will it rain tomorrow?",
+      "explanation": "“Will it rain” hỏi dự báo mưa trong tương lai."
+    },
+    {
+      "id": "a1-16-07-15",
+      "vi": "Dự báo chưa nói có mưa.",
+      "en": "The forecast doesn't say it will rain.",
+      "explanation": "“Doesn't say” nghĩa là không ghi hoặc không nói điều đó."
+    },
+    {
+      "id": "a1-16-07-16",
+      "vi": "Hãy đọc dự báo cho cuối tuần.",
+      "en": "Read the forecast for the weekend.",
+      "explanation": "“For the weekend” chỉ khoảng thời gian được dự báo."
+    },
+    {
+      "id": "a1-16-07-17",
+      "vi": "Thứ Bảy sẽ ấm và có nắng.",
+      "en": "Saturday will be warm and sunny.",
+      "explanation": "“Warm and sunny” nối hai đặc điểm thời tiết."
+    },
+    {
+      "id": "a1-16-07-18",
+      "vi": "Chủ nhật có thể có gió.",
+      "en": "It may be windy on Sunday.",
+      "explanation": "“May be” chỉ khả năng; “windy” là có gió."
+    },
+    {
+      "id": "a1-16-07-19",
+      "vi": "Bạn muốn đi chơi vào ngày nào?",
+      "en": "Which day would you like to go out?",
+      "explanation": "“Which day” hỏi chọn ngày; “would you like” lịch sự."
+    },
+    {
+      "id": "a1-16-07-20",
+      "vi": "Tôi chọn thứ Bảy vì thời tiết đẹp.",
+      "en": "I choose Saturday because the weather will be nice.",
+      "explanation": "“Because” nêu lý do; “will be” nói dự báo."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,049 --> 00:00:01,320
+Look at the neighborhood map.
+
+2
+00:00:01,542 --> 00:00:03,320
+The school is in the middle of the map.
+
+3
+00:00:03,500 --> 00:00:05,640
+The library is to the left of the school.
+
+4
+00:00:05,825 --> 00:00:07,640
+The park is to the right of the school.
+
+5
+00:00:07,864 --> 00:00:09,160
+Where is your house on the map?
+
+6
+00:00:09,430 --> 00:00:11,240
+My house is below the park on the map.
+
+7
+00:00:11,406 --> 00:00:13,800
+The post office is above the library on the map.
+
+8
+00:00:14,067 --> 00:00:15,960
+A road connects the school and the park.
+
+9
+00:00:16,136 --> 00:00:18,200
+Follow the road from my house to the school.
+
+10
+00:00:18,403 --> 00:00:19,880
+I go straight to the intersection.
+
+11
+00:00:20,096 --> 00:00:21,240
+Then I turn left.
+
+12
+00:00:21,526 --> 00:00:22,840
+I pass the library.
+
+13
+00:00:23,201 --> 00:00:25,720
+The school is one block past the library.
+
+14
+00:00:25,925 --> 00:00:27,400
+Find the hospital on the map.
+
+15
+00:00:27,715 --> 00:00:29,640
+The hospital is near the supermarket.
+
+16
+00:00:29,883 --> 00:00:31,960
+The bus stop is between the two places.
+
+17
+00:00:32,224 --> 00:00:33,720
+The blue arrow points north.
+
+18
+00:00:33,908 --> 00:00:35,480
+The market is south of the park.
+
+19
+00:00:35,724 --> 00:00:37,400
+The map helps me find my way.
+
+20
+00:00:37,782 --> 00:00:39,240
+I mark my house with a star.
+

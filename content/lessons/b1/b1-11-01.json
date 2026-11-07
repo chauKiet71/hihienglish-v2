@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-01",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 1,
+  "title": "Chào hỏi đồng nghiệp",
+  "sentences": [
+    {"id":"b1-11-01-01","vi":"Ngày đầu đi làm, tôi đến sớm để có thời gian chào mọi người.","en":"On my first day at work, I arrived early so I had time to greet everyone.","explanation":"‘On my first day at work’ nêu bối cảnh; ‘so’ nêu mục đích đến sớm."},
+    {"id":"b1-11-01-02","vi":"Tôi mỉm cười và nói: 'Chào buổi sáng, tôi là Linh, nhân viên mới trong nhóm thiết kế.'","en":"I smiled and said, 'Good morning, I'm Linh, the new member of the design team.'","explanation":"‘Good morning’ là lời chào buổi sáng; ‘the new member of’ giới thiệu vị trí trong nhóm."},
+    {"id":"b1-11-01-03","vi":"Một đồng nghiệp giới thiệu tên mình và nói sẽ làm việc cùng tôi trong dự án đầu tiên.","en":"A coworker introduced herself and said she would work with me on my first project.","explanation":"‘Introduced herself’ là tự giới thiệu; ‘would work’ nêu việc được nói từ thời điểm đó."},
+    {"id":"b1-11-01-04","vi":"Tôi đáp: 'Rất vui được gặp chị. Em mong được làm việc cùng chị.'","en":"I replied, 'It's nice to meet you. I look forward to working with you.'","explanation":"‘Nice to meet you’ dùng khi mới gặp; sau ‘look forward to’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-11-01-05","vi":"Khi không nghe rõ tên của cô ấy, tôi lịch sự nhờ nhắc lại.","en":"When I did not catch her name, I politely asked her to repeat it.","explanation":"‘Did not catch’ nghĩa là không nghe rõ; ‘asked her to repeat it’ là nhờ nhắc lại."},
+    {"id":"b1-11-01-06","vi":"Tôi nói: 'Xin lỗi, chị có thể nhắc lại tên mình không?'","en":"I said, 'Sorry, could you tell me your name again?'","explanation":"‘Could you’ là cách nhờ lịch sự; ‘again’ nêu việc nhắc lại."},
+    {"id":"b1-11-01-07","vi":"Tôi cố gắng nhớ tên đồng nghiệp bằng cách dùng tên khi chào lại họ.","en":"I tried to remember my coworkers' names by using them when I greeted people again.","explanation":"‘By using’ nêu cách làm; ‘coworkers’ names’ là tên của các đồng nghiệp."},
+    {"id":"b1-11-01-08","vi":"Trong giờ nghỉ, tôi hỏi một người trong nhóm buổi sáng của họ thế nào.","en":"During the break, I asked a teammate how their morning was going.","explanation":"‘During the break’ chỉ thời điểm; ‘how ... was going’ là hỏi thăm tình hình."},
+    {"id":"b1-11-01-09","vi":"Câu hỏi ngắn đó giúp chúng tôi bắt đầu trò chuyện tự nhiên.","en":"That short question helped us start a natural conversation.","explanation":"‘Helped us start’ nêu tác dụng; ‘natural conversation’ là cuộc trò chuyện thoải mái."},
+    {"id":"b1-11-01-10","vi":"Tôi tránh hỏi chuyện quá riêng tư khi mới gặp đồng nghiệp.","en":"I avoided asking personal questions when I first met my coworkers.","explanation":"‘Avoided asking’ là tránh hỏi; sau ‘avoid’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-11-01-11","vi":"Thay vào đó, tôi hỏi về dự án mà cả nhóm đang làm.","en":"Instead, I asked about the project the team was working on.","explanation":"‘Instead’ nêu lựa chọn thay thế; ‘was working on’ chỉ dự án đang thực hiện."},
+    {"id":"b1-11-01-12","vi":"Một đồng nghiệp mới ngồi cạnh tôi, nên tôi chủ động giới thiệu bản thân.","en":"A new coworker sat next to me, so I introduced myself first.","explanation":"‘So’ nối tình huống với hành động; ‘introduced myself’ là tự giới thiệu."},
+    {"id":"b1-11-01-13","vi":"Tôi hỏi họ làm ở bộ phận nào để hiểu công việc của nhau hơn.","en":"I asked which department they worked in to understand our roles better.","explanation":"‘Which department’ hỏi bộ phận; ‘to understand’ nêu mục đích hỏi."},
+    {"id":"b1-11-01-14","vi":"Khi gặp quản lý, tôi dùng lời chào lịch sự và giới thiệu vai trò của mình.","en":"When I met the manager, I greeted her politely and introduced my role.","explanation":"‘Greeted her politely’ nêu cách chào; ‘introduced my role’ là nói vị trí làm việc."},
+    {"id":"b1-11-01-15","vi":"Trong cuộc họp trực tuyến, tôi chào mọi người trước khi nói về công việc.","en":"In the online meeting, I greeted everyone before talking about work.","explanation":"‘Before talking’ nêu thứ tự; ‘online meeting’ là cuộc họp trực tuyến."},
+    {"id":"b1-11-01-16","vi":"Tôi chờ người khác nói xong rồi mới tự giới thiệu.","en":"I waited until the other person had finished speaking before introducing myself.","explanation":"‘Waited until’ là đợi đến khi; ‘before introducing’ nêu thứ tự để tránh ngắt lời."},
+    {"id":"b1-11-01-17","vi":"Nếu đến muộn, tôi xin lỗi ngắn gọn rồi tham gia cuộc trò chuyện.","en":"If I arrived late, I apologized briefly and then joined the conversation.","explanation":"‘If’ nêu tình huống; ‘apologized briefly’ là xin lỗi ngắn gọn."},
+    {"id":"b1-11-01-18","vi":"Cuối ngày, tôi cảm ơn người đồng nghiệp đã chỉ cho mình chỗ để tài liệu.","en":"At the end of the day, I thanked the coworker who had shown me where the materials were kept.","explanation":"‘Thanked ... who’ xác định người được cảm ơn; ‘had shown’ nêu việc xảy ra trước đó."},
+    {"id":"b1-11-01-19","vi":"Tôi nói: 'Hẹn gặp lại ngày mai' trước khi rời văn phòng.","en":"I said, 'See you tomorrow,' before leaving the office.","explanation":"‘See you tomorrow’ là lời chào tạm biệt hẹn ngày sau; ‘before leaving’ nêu thời điểm."},
+    {"id":"b1-11-01-20","vi":"Những lời chào ngắn nhưng chân thành giúp tôi hòa nhập với nhóm mới.","en":"Short but sincere greetings helped me feel part of the new team.","explanation":"‘Short but sincere’ đối chiếu độ dài với thái độ; ‘feel part of’ là cảm thấy thuộc về nhóm."}
+  ]
+}

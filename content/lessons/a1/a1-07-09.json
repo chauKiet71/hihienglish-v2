@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-09",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 9,
+  "title": "Ghép màu với vật quen thuộc",
+  "sentences": [
+    {
+      "id": "a1-07-09-01",
+      "vi": "Quả chuối chín thường màu vàng.",
+      "en": "A ripe banana is usually yellow.",
+      "explanation": "“Usually” chỉ điều thường gặp; “yellow” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-07-09-02",
+      "vi": "Lá cây thường màu xanh lá.",
+      "en": "Leaves are usually green.",
+      "explanation": "“Leaves” là số nhiều của “leaf” nên dùng “are”."
+    },
+    {
+      "id": "a1-07-09-03",
+      "vi": "Bầu trời ban ngày thường màu xanh dương.",
+      "en": "The daytime sky is usually blue.",
+      "explanation": "“Usually” đứng sau “is”; “blue” mô tả bầu trời."
+    },
+    {
+      "id": "a1-07-09-04",
+      "vi": "Cỏ thường màu xanh lá.",
+      "en": "Grass is usually green.",
+      "explanation": "“Grass” là danh từ không đếm được khi nói chung nên dùng “is”."
+    },
+    {
+      "id": "a1-07-09-05",
+      "vi": "Than thường màu đen.",
+      "en": "Coal is usually black.",
+      "explanation": "“Coal” là danh từ không đếm được khi nói chung; “black” là màu đen."
+    },
+    {
+      "id": "a1-07-09-06",
+      "vi": "Tuyết thường màu trắng.",
+      "en": "Snow is usually white.",
+      "explanation": "“Snow” không đếm được trong nghĩa chung nên dùng “is”."
+    },
+    {
+      "id": "a1-07-09-07",
+      "vi": "Quả dâu tây chín thường màu đỏ.",
+      "en": "A ripe strawberry is usually red.",
+      "explanation": "“Ripe” nghĩa là chín, đứng trước “strawberry”; “red” chỉ màu."
+    },
+    {
+      "id": "a1-07-09-08",
+      "vi": "Quả cam thường màu cam.",
+      "en": "An orange is usually orange.",
+      "explanation": "“Orange” thứ nhất là danh từ quả cam; thứ hai là tính từ màu cam."
+    },
+    {
+      "id": "a1-07-09-09",
+      "vi": "Đất ở đây màu nâu.",
+      "en": "The soil here is brown.",
+      "explanation": "“Soil” nói chung là danh từ không đếm được nên dùng “is”."
+    },
+    {
+      "id": "a1-07-09-10",
+      "vi": "Chanh này màu xanh lá.",
+      "en": "This lime is green.",
+      "explanation": "“This lime” là một quả chanh xanh cụ thể; “green” đứng sau “is”."
+    },
+    {
+      "id": "a1-07-09-11",
+      "vi": "Tôi có một quả táo xanh.",
+      "en": "I have a green apple.",
+      "explanation": "Tính từ màu “green” đứng trước danh từ “apple”."
+    },
+    {
+      "id": "a1-07-09-12",
+      "vi": "Áo đồng phục của chúng tôi màu trắng.",
+      "en": "Our uniforms are white.",
+      "explanation": "“Uniforms” số nhiều nên dùng “are”; “our” chỉ của chúng tôi."
+    },
+    {
+      "id": "a1-07-09-13",
+      "vi": "Chiếc xe buýt này màu vàng.",
+      "en": "This bus is yellow.",
+      "explanation": "“This bus” số ít đi với “is”; “yellow” là màu vàng."
+    },
+    {
+      "id": "a1-07-09-14",
+      "vi": "Bút mực của tôi màu xanh dương.",
+      "en": "My pen is blue.",
+      "explanation": "“My pen” số ít dùng “is”; “blue” mô tả màu."
+    },
+    {
+      "id": "a1-07-09-15",
+      "vi": "Gạch này màu đỏ.",
+      "en": "This brick is red.",
+      "explanation": "“This brick” chỉ viên gạch cụ thể; “red” đứng sau “is”."
+    },
+    {
+      "id": "a1-07-09-16",
+      "vi": "Hòn đá này màu xám.",
+      "en": "This stone is grey.",
+      "explanation": "“Grey” là cách viết Anh-Anh cho màu xám; “stone” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-09-17",
+      "vi": "Bông hoa này màu tím.",
+      "en": "This flower is purple.",
+      "explanation": "“Purple” là tính từ màu sắc đứng sau “is”."
+    },
+    {
+      "id": "a1-07-09-18",
+      "vi": "Chiếc cốc này màu hồng.",
+      "en": "This cup is pink.",
+      "explanation": "“This cup” số ít nên đi với “is”; “pink” là màu hồng."
+    },
+    {
+      "id": "a1-07-09-19",
+      "vi": "Vật nào có màu giống bầu trời?",
+      "en": "Which object is the same color as the sky?",
+      "explanation": "“The same color as” diễn tả hai thứ cùng màu."
+    },
+    {
+      "id": "a1-07-09-20",
+      "vi": "Cây bút xanh có màu giống bầu trời.",
+      "en": "The blue pen is the same color as the sky.",
+      "explanation": "“Blue” đứng trước “pen”; “the same color as” nối hai vật cùng màu."
+    }
+  ]
+}

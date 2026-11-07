@@ -1,0 +1,68 @@
+1
+00:00:00,087 --> 00:00:01,880
+Read the passage about the living room.
+
+2
+00:00:02,200 --> 00:00:06,840
+The passage says, “The sofa is next to the window.” Where is the sofa?
+
+3
+00:00:07,260 --> 00:00:09,240
+The sofa is next to the window.
+
+4
+00:00:09,583 --> 00:00:11,400
+Find the lamp in the passage.
+
+5
+00:00:11,848 --> 00:00:13,240
+The lamp is on the table.
+
+6
+00:00:13,663 --> 00:00:15,240
+Which object is on the table?
+
+7
+00:00:15,612 --> 00:00:16,440
+It's the lamp.
+
+8
+00:00:16,650 --> 00:00:18,120
+Read the label on the picture.
+
+9
+00:00:18,428 --> 00:00:23,000
+The label says, “The bookshelf is behind the chair.” Where is the bookshelf?
+
+10
+00:00:23,223 --> 00:00:25,000
+The bookshelf is behind the chair.
+
+11
+00:00:25,191 --> 00:00:26,600
+Choose the picture with the bed.
+
+12
+00:00:26,839 --> 00:00:28,600
+The bed is in the middle of the room.
+
+13
+00:00:28,933 --> 00:00:31,160
+The wardrobe is to the left of the bed.
+
+14
+00:00:31,483 --> 00:00:33,320
+The mirror is to the right of the bed.
+
+15
+00:00:33,694 --> 00:00:35,480
+Read the sentence about the kitchen.
+
+16
+00:00:35,804 --> 00:00:41,400
+The sentence says, “The refrigerator is next to the door.” Is the refrigerator next to the door?
+
+17
+00:00:41,671 --> 00:00:44,280
+Yes, the refrigerator is next to the door.
+

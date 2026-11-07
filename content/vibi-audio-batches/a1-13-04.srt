@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:01,560
+A teacher works at a school.
+
+2
+00:00:01,710 --> 00:00:03,320
+Match the teacher with the school.
+
+3
+00:00:03,558 --> 00:00:05,320
+A doctor works at a hospital.
+
+4
+00:00:05,536 --> 00:00:07,320
+Match the doctor with the hospital.
+
+5
+00:00:07,574 --> 00:00:09,320
+A chef works in a restaurant.
+
+6
+00:00:09,569 --> 00:00:11,080
+The chef cooks in the kitchen.
+
+7
+00:00:11,397 --> 00:00:13,000
+A farmer works on a farm.
+
+8
+00:00:13,315 --> 00:00:15,160
+The farmer grows vegetables there.
+
+9
+00:00:15,467 --> 00:00:16,760
+Where does a nurse work?
+
+10
+00:00:17,069 --> 00:00:18,680
+A nurse works at a hospital.
+
+11
+00:00:19,014 --> 00:00:21,240
+A firefighter works at a fire station.
+
+12
+00:00:21,559 --> 00:00:23,240
+The fire truck is at the station.
+
+13
+00:00:23,445 --> 00:00:25,800
+A police officer works at a police station.
+
+14
+00:00:26,026 --> 00:00:28,360
+Police officers also work on the streets.
+
+15
+00:00:28,554 --> 00:00:30,200
+A baker works at a bakery.
+
+16
+00:00:30,412 --> 00:00:32,040
+The baker sells bread there.
+
+17
+00:00:32,179 --> 00:00:34,120
+A shop assistant works in a store.
+
+18
+00:00:34,403 --> 00:00:36,120
+A bus driver works on a bus.
+
+19
+00:00:36,384 --> 00:00:38,120
+Choose where a bus driver works.
+
+20
+00:00:38,344 --> 00:00:40,360
+Check the job and workplace pairs.
+

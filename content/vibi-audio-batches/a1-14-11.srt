@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,880
+I hear the phrase “wake up”.
+
+2
+00:00:02,213 --> 00:00:03,960
+The speaker wakes up at six.
+
+3
+00:00:04,326 --> 00:00:06,040
+I hear the phrase “get up”.
+
+4
+00:00:06,418 --> 00:00:08,440
+The speaker's younger brother gets up late.
+
+5
+00:00:08,819 --> 00:00:10,600
+I hear the phrase “go to bed”.
+
+6
+00:00:11,000 --> 00:00:12,600
+The speaker goes to bed at nine.
+
+7
+00:00:12,966 --> 00:00:14,280
+I hear the word “sleep”.
+
+8
+00:00:14,523 --> 00:00:16,200
+The younger sister sleeps well.
+
+9
+00:00:16,584 --> 00:00:18,040
+I hear the word “breakfast”.
+
+10
+00:00:18,358 --> 00:00:20,120
+The speaker has breakfast at home.
+
+11
+00:00:20,452 --> 00:00:21,880
+I hear the word “bread”.
+
+12
+00:00:22,216 --> 00:00:24,040
+The speaker has bread for breakfast.
+
+13
+00:00:24,361 --> 00:00:25,480
+I hear the word “egg”.
+
+14
+00:00:25,673 --> 00:00:26,920
+The speaker eats an egg.
+
+15
+00:00:27,337 --> 00:00:28,840
+I hear the word “milk”.
+
+16
+00:00:29,132 --> 00:00:30,920
+The speaker drinks a glass of milk.
+
+17
+00:00:31,278 --> 00:00:32,920
+I hear the time “seven thirty”.
+
+18
+00:00:33,329 --> 00:00:35,480
+The speaker has breakfast at seven thirty.
+
+19
+00:00:35,889 --> 00:00:38,040
+Choose the picture of the person having breakfast.
+
+20
+00:00:38,309 --> 00:00:39,480
+Write the bedtime you hear.
+

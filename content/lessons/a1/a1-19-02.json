@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-02",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 2,
+  "title": "Dùng trên và dưới",
+  "sentences": [
+    {
+      "id": "a1-19-02-01",
+      "vi": "Quyển sách ở trên bàn.",
+      "en": "The book is on the table.",
+      "explanation": "“On” chỉ vật nằm trên bề mặt bàn."
+    },
+    {
+      "id": "a1-19-02-02",
+      "vi": "Chiếc cặp ở dưới bàn.",
+      "en": "The schoolbag is under the table.",
+      "explanation": "“Under” nghĩa là ở phía dưới bàn."
+    },
+    {
+      "id": "a1-19-02-03",
+      "vi": "Chiếc đèn ở trên kệ.",
+      "en": "The lamp is on the shelf.",
+      "explanation": "“On the shelf” chỉ vị trí trên mặt kệ."
+    },
+    {
+      "id": "a1-19-02-04",
+      "vi": "Đôi giày ở dưới giường.",
+      "en": "The shoes are under the bed.",
+      "explanation": "“Shoes” số nhiều đi với “are”; “under” là dưới."
+    },
+    {
+      "id": "a1-19-02-05",
+      "vi": "Con mèo đang ngủ trên ghế sofa.",
+      "en": "The cat is sleeping on the sofa.",
+      "explanation": "“Is sleeping” chỉ hành động đang diễn ra; “on” chỉ vị trí."
+    },
+    {
+      "id": "a1-19-02-06",
+      "vi": "Quả bóng ở dưới ghế sofa.",
+      "en": "The ball is under the sofa.",
+      "explanation": "“Under the sofa” chỉ quả bóng ở phía dưới ghế."
+    },
+    {
+      "id": "a1-19-02-07",
+      "vi": "Có gì trên bàn?",
+      "en": "What is on the table?",
+      "explanation": "“What” hỏi vật; “on the table” chỉ vị trí."
+    },
+    {
+      "id": "a1-19-02-08",
+      "vi": "Có một chiếc cốc trên bàn.",
+      "en": "There is a cup on the table.",
+      "explanation": "“There is” giới thiệu một vật số ít."
+    },
+    {
+      "id": "a1-19-02-09",
+      "vi": "Có gì dưới bàn?",
+      "en": "What is under the table?",
+      "explanation": "“Under the table” hỏi vật ở dưới bàn."
+    },
+    {
+      "id": "a1-19-02-10",
+      "vi": "Có một đôi dép dưới bàn.",
+      "en": "There is a pair of slippers under the table.",
+      "explanation": "“A pair of” chỉ một đôi dép; “under” là dưới."
+    },
+    {
+      "id": "a1-19-02-11",
+      "vi": "Tôi treo tranh phía trên giường.",
+      "en": "I hang a picture above the bed.",
+      "explanation": "“Above” chỉ vị trí cao hơn, không nhất thiết chạm giường."
+    },
+    {
+      "id": "a1-19-02-12",
+      "vi": "Chiếc giường ở dưới bức tranh.",
+      "en": "The bed is below the picture.",
+      "explanation": "“Below” chỉ vị trí thấp hơn bức tranh."
+    },
+    {
+      "id": "a1-19-02-13",
+      "vi": "Đồng hồ ở phía trên cửa.",
+      "en": "The clock is above the door.",
+      "explanation": "“Above the door” là ở phía trên cửa."
+    },
+    {
+      "id": "a1-19-02-14",
+      "vi": "Cửa ở dưới đồng hồ.",
+      "en": "The door is below the clock.",
+      "explanation": "“Below” nghĩa là nằm thấp hơn."
+    },
+    {
+      "id": "a1-19-02-15",
+      "vi": "Mũ của tôi ở trên đầu.",
+      "en": "My hat is on my head.",
+      "explanation": "“On my head” là trên đầu tôi; “on” chỉ tiếp xúc."
+    },
+    {
+      "id": "a1-19-02-16",
+      "vi": "Tôi đặt mũ xuống dưới ghế.",
+      "en": "I put my hat under the chair.",
+      "explanation": "“Put ... under” là đặt vật xuống vị trí dưới ghế."
+    },
+    {
+      "id": "a1-19-02-17",
+      "vi": "Chiếc máy bay bay trên những đám mây.",
+      "en": "The plane flies above the clouds.",
+      "explanation": "“Above the clouds” chỉ vị trí cao hơn mây."
+    },
+    {
+      "id": "a1-19-02-18",
+      "vi": "Những đám mây ở dưới máy bay.",
+      "en": "The clouds are below the plane.",
+      "explanation": "“Clouds” số nhiều đi với “are”; “below” là bên dưới."
+    },
+    {
+      "id": "a1-19-02-19",
+      "vi": "Hãy để quyển vở trên bàn học.",
+      "en": "Put the notebook on the desk.",
+      "explanation": "“Put ... on” là đặt vật lên bề mặt."
+    },
+    {
+      "id": "a1-19-02-20",
+      "vi": "Đừng để vở trên sàn.",
+      "en": "Don't leave the notebook on the floor.",
+      "explanation": "“On the floor” chỉ vật nằm trên mặt sàn."
+    }
+  ]
+}

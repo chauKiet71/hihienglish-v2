@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-06",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 6,
+  "title": "Chọn giữa hai món",
+  "sentences": [
+    {
+      "id": "a1-18-06-01",
+      "vi": "Bạn muốn chiếc áo đỏ hay áo xanh?",
+      "en": "Do you want the red shirt or the blue shirt?",
+      "explanation": "“Or” đưa ra hai lựa chọn; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-18-06-02",
+      "vi": "Tôi chọn chiếc áo xanh.",
+      "en": "I'll take the blue shirt.",
+      "explanation": "“I'll take” dùng khi quyết định mua."
+    },
+    {
+      "id": "a1-18-06-03",
+      "vi": "Vì sao bạn chọn nó?",
+      "en": "Why do you choose it?",
+      "explanation": "“Why” hỏi lý do; “it” thay cho chiếc áo."
+    },
+    {
+      "id": "a1-18-06-04",
+      "vi": "Vì màu xanh hợp với tôi.",
+      "en": "Because blue suits me.",
+      "explanation": "“Because” nêu lý do; “suits me” là hợp với tôi."
+    },
+    {
+      "id": "a1-18-06-05",
+      "vi": "Bạn thích chiếc mũ nhỏ hay mũ lớn?",
+      "en": "Do you prefer the small hat or the large one?",
+      "explanation": "“One” thay cho “hat” để tránh lặp; “or” nêu lựa chọn."
+    },
+    {
+      "id": "a1-18-06-06",
+      "vi": "Tôi thích chiếc mũ lớn hơn.",
+      "en": "I prefer the larger hat.",
+      "explanation": "“Larger” là lớn hơn; “prefer” là thích hơn."
+    },
+    {
+      "id": "a1-18-06-07",
+      "vi": "Chiếc mũ lớn giá bao nhiêu?",
+      "en": "How much is the larger hat?",
+      "explanation": "“How much” hỏi giá; “larger” xác định chiếc mũ."
+    },
+    {
+      "id": "a1-18-06-08",
+      "vi": "Nó giá mười đô la.",
+      "en": "It's ten dollars.",
+      "explanation": "“It's” thay cho mũ; giá tiền đứng sau “is”."
+    },
+    {
+      "id": "a1-18-06-09",
+      "vi": "Chiếc mũ nhỏ giá tám đô la.",
+      "en": "The small hat is eight dollars.",
+      "explanation": "“Is + giá tiền” nói giá món hàng."
+    },
+    {
+      "id": "a1-18-06-10",
+      "vi": "Tôi chỉ có chín đô la.",
+      "en": "I only have nine dollars.",
+      "explanation": "“Only” nhấn mạnh giới hạn số tiền."
+    },
+    {
+      "id": "a1-18-06-11",
+      "vi": "Vậy tôi sẽ lấy chiếc mũ nhỏ.",
+      "en": "Then I'll take the small hat.",
+      "explanation": "“Then” nêu quyết định từ thông tin trước; “I'll take” là chọn mua."
+    },
+    {
+      "id": "a1-18-06-12",
+      "vi": "Bạn muốn táo hay chuối?",
+      "en": "Would you like apples or bananas?",
+      "explanation": "“Would you like” hỏi ý muốn lịch sự; “or” nêu hai loại quả."
+    },
+    {
+      "id": "a1-18-06-13",
+      "vi": "Tôi muốn hai quả táo.",
+      "en": "I'd like two apples.",
+      "explanation": "“Two” đi với “apples” số nhiều."
+    },
+    {
+      "id": "a1-18-06-14",
+      "vi": "Quả táo nào trông ngon hơn?",
+      "en": "Which apple looks better?",
+      "explanation": "“Which apple” hỏi chọn một quả; “better” là tốt hơn."
+    },
+    {
+      "id": "a1-18-06-15",
+      "vi": "Quả bên trái trông tươi hơn.",
+      "en": "The one on the left looks fresher.",
+      "explanation": "“The one” thay cho quả táo; “fresher” là tươi hơn."
+    },
+    {
+      "id": "a1-18-06-16",
+      "vi": "Tôi sẽ chọn quả bên trái.",
+      "en": "I'll choose the one on the left.",
+      "explanation": "“The one” thay cho vật đã biết; “on the left” là bên trái."
+    },
+    {
+      "id": "a1-18-06-17",
+      "vi": "Bạn muốn trả bằng thẻ hay tiền mặt?",
+      "en": "Would you like to pay by card or in cash?",
+      "explanation": "“By card” và “in cash” là hai cách thanh toán."
+    },
+    {
+      "id": "a1-18-06-18",
+      "vi": "Tôi sẽ trả bằng tiền mặt.",
+      "en": "I'll pay in cash.",
+      "explanation": "“Pay in cash” nghĩa là trả bằng tiền mặt."
+    },
+    {
+      "id": "a1-18-06-19",
+      "vi": "Chọn một món phù hợp với số tiền bạn có.",
+      "en": "Choose an item you can afford.",
+      "explanation": "“Can afford” nghĩa là có đủ tiền mua."
+    },
+    {
+      "id": "a1-18-06-20",
+      "vi": "Tôi chọn món rẻ hơn.",
+      "en": "I choose the cheaper item.",
+      "explanation": "“Cheaper” là rẻ hơn khi so hai món."
+    }
+  ]
+}

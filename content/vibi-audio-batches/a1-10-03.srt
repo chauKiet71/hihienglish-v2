@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,240
+I like eating rice.
+
+2
+00:00:01,457 --> 00:00:03,000
+I really like this soup.
+
+3
+00:00:03,191 --> 00:00:04,840
+My favorite food is noodles.
+
+4
+00:00:05,030 --> 00:00:06,680
+I like noodles with vegetables.
+
+5
+00:00:06,927 --> 00:00:08,600
+I like eating eggs in the morning.
+
+6
+00:00:08,861 --> 00:00:10,040
+I don't like onions.
+
+7
+00:00:10,347 --> 00:00:12,040
+I like carrots because they're sweet.
+
+8
+00:00:12,324 --> 00:00:13,560
+I prefer fish to chicken.
+
+9
+00:00:13,819 --> 00:00:15,160
+This fish is delicious.
+
+10
+00:00:15,379 --> 00:00:16,840
+I like eating warm bread.
+
+11
+00:00:17,077 --> 00:00:18,680
+I like a little butter on my bread.
+
+12
+00:00:18,928 --> 00:00:20,120
+I like red apples.
+
+13
+00:00:20,336 --> 00:00:21,720
+I like ripe bananas.
+
+14
+00:00:21,951 --> 00:00:23,720
+I like eating fruit after lunch.
+
+15
+00:00:23,911 --> 00:00:25,560
+I like cold orange juice.
+
+16
+00:00:25,861 --> 00:00:27,320
+I don't like bitter coffee.
+
+17
+00:00:27,604 --> 00:00:29,240
+I like drinking tea with milk.
+
+18
+00:00:29,501 --> 00:00:31,560
+I like cake, but I don't eat much of it.
+
+19
+00:00:31,850 --> 00:00:33,400
+I like the food my mother makes.
+
+20
+00:00:33,604 --> 00:00:35,080
+I like trying new foods.
+

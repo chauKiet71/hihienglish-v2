@@ -1,0 +1,80 @@
+1
+00:00:00,075 --> 00:00:01,720
+This is a map of our neighborhood.
+
+2
+00:00:01,984 --> 00:00:03,560
+We are standing at the blue dot.
+
+3
+00:00:03,878 --> 00:00:05,880
+The library is marked with a book symbol.
+
+4
+00:00:06,232 --> 00:00:08,119
+The shortest route there goes through the park.
+
+5
+00:00:08,395 --> 00:00:09,880
+Look at the red line on the map.
+
+6
+00:00:10,177 --> 00:00:11,720
+Follow that line to the bridge.
+
+7
+00:00:11,925 --> 00:00:14,280
+After the bridge, turn right at the junction.
+
+8
+00:00:14,534 --> 00:00:16,280
+You'll see the library on your left.
+
+9
+00:00:16,601 --> 00:00:18,120
+The hospital is the white square.
+
+10
+00:00:18,443 --> 00:00:19,560
+It is north of the park.
+
+11
+00:00:19,762 --> 00:00:21,880
+There are two routes from here to the hospital.
+
+12
+00:00:22,153 --> 00:00:23,560
+The eastern route is wider.
+
+13
+00:00:23,838 --> 00:00:25,800
+If you're cycling, take that route.
+
+14
+00:00:26,127 --> 00:00:28,840
+If you're walking, the path through the park is shorter.
+
+15
+00:00:29,168 --> 00:00:31,560
+The station is in the bottom right corner of the map.
+
+16
+00:00:31,752 --> 00:00:33,400
+The blue line leads to the station.
+
+17
+00:00:33,676 --> 00:00:35,320
+The bus symbol marks a stop.
+
+18
+00:00:35,635 --> 00:00:37,800
+The nearest stop is opposite the pharmacy.
+
+19
+00:00:38,115 --> 00:00:40,360
+You can use this map without internet access.
+
+20
+00:00:40,560 --> 00:00:42,760
+Circle your destination before you leave.
+

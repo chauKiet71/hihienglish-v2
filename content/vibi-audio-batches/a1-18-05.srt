@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,720
+How many pens do you need to buy?
+
+2
+00:00:01,900 --> 00:00:03,560
+I need to buy three pens.
+
+3
+00:00:03,799 --> 00:00:05,160
+I'd like two notebooks.
+
+4
+00:00:05,376 --> 00:00:06,840
+How many apples do you need?
+
+5
+00:00:07,113 --> 00:00:08,280
+I need four apples.
+
+6
+00:00:08,469 --> 00:00:10,520
+One bottle of water, please.
+
+7
+00:00:10,686 --> 00:00:12,040
+I'd like one more bottle.
+
+8
+00:00:12,179 --> 00:00:14,040
+How many bottles do we have altogether?
+
+9
+00:00:14,313 --> 00:00:15,480
+We have two bottles.
+
+10
+00:00:15,726 --> 00:00:17,800
+My mother needs half a kilo of carrots.
+
+11
+00:00:17,989 --> 00:00:19,720
+My father buys a loaf of bread.
+
+12
+00:00:19,928 --> 00:00:21,880
+My older sister needs six eggs.
+
+13
+00:00:22,089 --> 00:00:23,400
+How much rice do you need?
+
+14
+00:00:23,606 --> 00:00:25,240
+I need a small bag of rice.
+
+15
+00:00:25,555 --> 00:00:26,920
+I'd like two cups of tea.
+
+16
+00:00:27,116 --> 00:00:28,920
+We need five chairs for the table.
+
+17
+00:00:29,105 --> 00:00:31,240
+There is only one chair left in the store.
+
+18
+00:00:31,443 --> 00:00:32,759
+I'll buy two tomorrow.
+
+19
+00:00:32,969 --> 00:00:34,440
+Check the quantities on the receipt.
+
+20
+00:00:34,632 --> 00:00:36,200
+My order has three items.
+

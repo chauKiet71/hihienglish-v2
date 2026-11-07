@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:04,760
+Our team needs a work-life balance plan that remains workable during the busy project season.
+
+2
+00:00:04,933 --> 00:00:10,120
+I propose trialling a shorter meeting schedule for eight weeks instead of changing every process at once.
+
+3
+00:00:10,404 --> 00:00:14,200
+First, the organiser would state the decision required at each meeting.
+
+4
+00:00:14,437 --> 00:00:18,920
+If only a progress update is needed, the person responsible would send a brief summary.
+
+5
+00:00:19,124 --> 00:00:23,080
+This could free up two mornings a week for work that demands concentration.
+
+6
+00:00:23,271 --> 00:00:27,640
+I also suggest setting a shared lunch break with no meetings scheduled during it.
+
+7
+00:00:27,835 --> 00:00:30,840
+That would not require everyone to spend the break in the same way.
+
+8
+00:00:31,118 --> 00:00:35,160
+People could still choose to walk, eat with a friend or sit quietly alone.
+
+9
+00:00:35,382 --> 00:00:39,640
+For after-hours messages, the team would agree on a separate channel for emergencies.
+
+10
+00:00:39,747 --> 00:00:45,480
+The person on rotating duty would receive alerts from that channel so the rest of the team would not have to monitor it.
+
+11
+00:00:46,018 --> 00:00:50,520
+The manager should publish the duty roster at least two weeks before it begins.
+
+12
+00:00:50,648 --> 00:00:55,320
+I recognise that this plan may complicate meetings with partners in other time zones.
+
+13
+00:00:55,622 --> 00:01:00,120
+In those cases, we should plan ahead and give attendees time off in return.
+
+14
+00:01:00,372 --> 00:01:05,640
+To evaluate the plan, I suggest recording overtime hours and task completion times.
+
+15
+00:01:05,903 --> 00:01:10,360
+A short survey could also ask whether staff are better able to take breaks on time.
+
+16
+00:01:10,445 --> 00:01:15,320
+We need to consider all three measures together rather than select only favourable results.
+
+17
+00:01:15,507 --> 00:01:20,360
+If progress slows significantly, the team would adjust the number of meeting-free mornings.
+
+18
+00:01:20,580 --> 00:01:25,080
+If staff still work late despite fewer meetings, we must review the workload.
+
+19
+00:01:25,278 --> 00:01:29,240
+I will share the proposal with the team for comment before presenting it to the manager.
+
+20
+00:01:29,489 --> 00:01:34,680
+The goal is a flexible plan whose effects can be measured and which the whole team can maintain.
+

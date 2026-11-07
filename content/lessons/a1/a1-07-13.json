@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-13",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Mô tả hình dạng đồ vật và Hỏi màu yêu thích",
+  "sentences": [
+    {
+      "id": "a1-07-13-01",
+      "vi": "Bạn thích hình tròn hay hình vuông?",
+      "en": "Do you like circles or squares?",
+      "explanation": "“Or” đưa ra hai lựa chọn; danh từ số nhiều chỉ các hình nói chung."
+    },
+    {
+      "id": "a1-07-13-02",
+      "vi": "Tôi thích hình tròn hơn.",
+      "en": "I prefer circles.",
+      "explanation": "“Prefer” diễn tả thích hơn trong các lựa chọn đã nêu."
+    },
+    {
+      "id": "a1-07-13-03",
+      "vi": "Bạn thích màu gì?",
+      "en": "What color do you like?",
+      "explanation": "“What color” hỏi màu; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-07-13-04",
+      "vi": "Tôi thích màu xanh dương.",
+      "en": "I like blue.",
+      "explanation": "Tên màu có thể đứng một mình sau “like”."
+    },
+    {
+      "id": "a1-07-13-05",
+      "vi": "Hãy tìm hình tròn màu xanh.",
+      "en": "Find the blue circle.",
+      "explanation": "“Blue” đứng trước “circle”; “find” là mệnh lệnh."
+    },
+    {
+      "id": "a1-07-13-06",
+      "vi": "Hình tròn xanh ở đâu?",
+      "en": "Where is the blue circle?",
+      "explanation": "“Where” hỏi vị trí; “blue circle” số ít đi với “is”."
+    },
+    {
+      "id": "a1-07-13-07",
+      "vi": "Nó ở bên trái.",
+      "en": "It's on the left.",
+      "explanation": "“It's” là “it is”; “on the left” chỉ vị trí."
+    },
+    {
+      "id": "a1-07-13-08",
+      "vi": "Bạn có thấy hình vuông màu đỏ không?",
+      "en": "Can you see the red square?",
+      "explanation": "Sau “can” dùng “see” nguyên mẫu; “red” đứng trước “square”."
+    },
+    {
+      "id": "a1-07-13-09",
+      "vi": "Có, nó ở giữa.",
+      "en": "Yes, it's in the middle.",
+      "explanation": "“In the middle” chỉ vị trí ở giữa; “it” thay cho hình vuông."
+    },
+    {
+      "id": "a1-07-13-10",
+      "vi": "Bạn chọn hình nào?",
+      "en": "Which shape do you choose?",
+      "explanation": "“Which” hỏi lựa chọn; “do” tạo câu hỏi hiện tại đơn."
+    },
+    {
+      "id": "a1-07-13-11",
+      "vi": "Tôi chọn hình tròn xanh.",
+      "en": "I choose the blue circle.",
+      "explanation": "“The blue circle” là hình cụ thể trong các lựa chọn."
+    },
+    {
+      "id": "a1-07-13-12",
+      "vi": "Vì sao bạn chọn hình đó?",
+      "en": "Why do you choose that shape?",
+      "explanation": "“Why” hỏi lý do; “that shape” chỉ hình vừa chọn."
+    },
+    {
+      "id": "a1-07-13-13",
+      "vi": "Vì tôi thích màu xanh.",
+      "en": "Because I like blue.",
+      "explanation": "“Because” nêu lý do; “blue” là tên màu."
+    },
+    {
+      "id": "a1-07-13-14",
+      "vi": "Bạn muốn hình lớn hay hình nhỏ?",
+      "en": "Do you want a big shape or a small one?",
+      "explanation": "“One” thay cho “shape” ở vế thứ hai để tránh lặp."
+    },
+    {
+      "id": "a1-07-13-15",
+      "vi": "Tôi muốn hình nhỏ.",
+      "en": "I want a small one.",
+      "explanation": "“A small one” thay cho một hình nhỏ đã được nói tới."
+    },
+    {
+      "id": "a1-07-13-16",
+      "vi": "Hình nào sáng màu hơn?",
+      "en": "Which shape is lighter?",
+      "explanation": "“Lighter” là so sánh hơn về sắc độ; “which shape” hỏi chọn một hình."
+    },
+    {
+      "id": "a1-07-13-17",
+      "vi": "Hình tròn sáng màu hơn.",
+      "en": "The circle is lighter.",
+      "explanation": "“The circle” là hình đã biết; “lighter” nêu sắc độ nhạt hơn."
+    },
+    {
+      "id": "a1-07-13-18",
+      "vi": "Bạn thích hình vuông đỏ này không?",
+      "en": "Do you like this red square?",
+      "explanation": "“This” chỉ hình ở gần; “red” đứng trước “square”."
+    },
+    {
+      "id": "a1-07-13-19",
+      "vi": "Không, tôi thích hình vuông vàng hơn.",
+      "en": "No, I prefer the yellow square.",
+      "explanation": "“Prefer” diễn tả thích hơn; “yellow” đứng trước “square”."
+    },
+    {
+      "id": "a1-07-13-20",
+      "vi": "Chúng ta chọn hai hình khác nhau.",
+      "en": "We choose different shapes.",
+      "explanation": "“Different” đứng trước danh từ số nhiều “shapes”; “we” dùng “choose”."
+    }
+  ]
+}

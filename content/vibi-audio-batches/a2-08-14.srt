@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,960
+I booked a room at a hotel by the lake.
+
+2
+00:00:02,322 --> 00:00:05,640
+At first, I planned to stay from Monday to Wednesday.
+
+3
+00:00:06,050 --> 00:00:08,360
+I received a confirmation email that evening.
+
+4
+00:00:08,745 --> 00:00:11,240
+The email listed two nights in a double room.
+
+5
+00:00:11,620 --> 00:00:13,400
+I checked my name and phone number.
+
+6
+00:00:13,831 --> 00:00:15,400
+All the details were correct.
+
+7
+00:00:15,715 --> 00:00:18,200
+The next day, my work schedule changed.
+
+8
+00:00:18,630 --> 00:00:20,600
+I had to stay home all day Monday.
+
+9
+00:00:20,933 --> 00:00:22,520
+So I couldn't check in that day.
+
+10
+00:00:23,033 --> 00:00:24,920
+I called the hotel to change the dates.
+
+11
+00:00:25,045 --> 00:00:28,040
+I asked to move my stay from Tuesday to Thursday.
+
+12
+00:00:28,275 --> 00:00:30,840
+The clerk checked availability for the two new nights.
+
+13
+00:00:31,087 --> 00:00:33,240
+Luckily, the room was still available.
+
+14
+00:00:33,652 --> 00:00:36,200
+I kept the same room type and number of guests.
+
+15
+00:00:36,473 --> 00:00:38,680
+The clerk sent me a new confirmation email.
+
+16
+00:00:39,044 --> 00:00:41,480
+I checked that the new check-in day was Tuesday.
+
+17
+00:00:41,774 --> 00:00:43,400
+The check-out day was Thursday.
+
+18
+00:00:43,753 --> 00:00:45,640
+I saved the new email on my phone.
+
+19
+00:00:46,012 --> 00:00:48,200
+I also changed the dates in my calendar.
+
+20
+00:00:48,387 --> 00:00:51,160
+Checking again helped me avoid arriving on the wrong day.
+

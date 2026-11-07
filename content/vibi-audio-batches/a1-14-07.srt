@@ -1,0 +1,80 @@
+1
+00:00:00,063 --> 00:00:01,320
+What do you do after school?
+
+2
+00:00:01,654 --> 00:00:03,240
+I play ball with my friends.
+
+3
+00:00:03,680 --> 00:00:05,560
+What does your younger brother do in the morning?
+
+4
+00:00:05,715 --> 00:00:06,920
+He reads before school.
+
+5
+00:00:07,374 --> 00:00:09,160
+What does your mother do when she gets home?
+
+6
+00:00:09,585 --> 00:00:10,760
+She prepares dinner.
+
+7
+00:00:11,194 --> 00:00:12,280
+Does your father cook?
+
+8
+00:00:12,538 --> 00:00:14,760
+Yes, he makes soup on Saturdays.
+
+9
+00:00:15,077 --> 00:00:16,600
+How does your friend get to school?
+
+10
+00:00:16,972 --> 00:00:18,840
+My friend rides a bicycle to school.
+
+11
+00:00:19,233 --> 00:00:21,240
+What does your grandfather do in the afternoon?
+
+12
+00:00:21,434 --> 00:00:22,840
+He takes care of his plants.
+
+13
+00:00:23,161 --> 00:00:25,320
+Does your grandmother watch television in the evening?
+
+14
+00:00:25,575 --> 00:00:27,880
+No, she prefers listening to music.
+
+15
+00:00:28,210 --> 00:00:30,200
+What does your sister do before bed?
+
+16
+00:00:30,376 --> 00:00:31,560
+She writes in her diary.
+
+17
+00:00:31,898 --> 00:00:33,960
+What does your family do on Sundays?
+
+18
+00:00:34,264 --> 00:00:35,800
+We visit our grandparents.
+
+19
+00:00:36,104 --> 00:00:37,880
+Do you help your parents clean the house?
+
+20
+00:00:38,153 --> 00:00:40,760
+Yes, I wipe the table and sweep the floor.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-02-14",
+  "level": "C2",
+  "topicNumber": 2,
+  "topic": "Quyền lực của ngôn ngữ và cách diễn đạt",
+  "lessonNumber": 14,
+  "title": "Viết phê bình độc lập về: Đa nghĩa trong tranh luận và Dịch thuật và mất sắc thái",
+  "sentences": [
+    {
+      "id": "c2-02-14-01",
+      "vi": "Bản dịch của cuộc tranh luận dùng 'công bằng' cho cả hai từ gốc vốn chỉ hai tiêu chí khác nhau.",
+      "en": "The translation uses 'fairness' for two original terms that name different standards.",
+      "explanation": "‘That name’ giải thích vấn đề khi hai thuật ngữ bị gộp."
+    },
+    {
+      "id": "c2-02-14-02",
+      "vi": "Một từ gốc nói về quy trình, còn từ kia nói về kết quả.",
+      "en": "One original term concerns procedure, whereas the other concerns outcomes.",
+      "explanation": "‘Whereas’ làm rõ đối lập khái niệm bị mất."
+    },
+    {
+      "id": "c2-02-14-03",
+      "vi": "Khi cả hai thành một từ, người đọc có thể tưởng hai diễn giả đồng ý với nhau.",
+      "en": "Once both become one word, readers may think the speakers agree.",
+      "explanation": "‘Once’ nối thay đổi dịch thuật với hiểu nhầm trong tranh luận."
+    },
+    {
+      "id": "c2-02-14-04",
+      "vi": "Tôi không cho rằng người dịch cố ý che bất đồng ấy.",
+      "en": "I do not claim that the translator deliberately concealed that disagreement.",
+      "explanation": "‘Do not claim’ giới hạn phê bình vào chứng cứ, không quy ý định."
+    },
+    {
+      "id": "c2-02-14-05",
+      "vi": "Nhưng chú thích hoặc hai cách dịch khác nhau sẽ giữ được cấu trúc của cuộc tranh cãi.",
+      "en": "Yet a note or two distinct renderings would preserve the structure of the dispute.",
+      "explanation": "‘Would preserve’ đề xuất cách sửa cụ thể."
+    },
+    {
+      "id": "c2-02-14-06",
+      "vi": "Ở đoạn sau, từ 'trách nhiệm' cũng có thể là nghĩa vụ pháp lý hoặc bổn phận đạo đức.",
+      "en": "Later, 'responsibility' may refer either to legal liability or to a moral duty.",
+      "explanation": "‘Either ... or’ chỉ hai nghĩa cần phân biệt."
+    },
+    {
+      "id": "c2-02-14-07",
+      "vi": "Bản dịch không đánh dấu chỗ diễn giả chuyển từ nghĩa này sang nghĩa kia.",
+      "en": "The translation does not mark where the speaker shifts from one sense to the other.",
+      "explanation": "‘Shifts from ... to’ xác định thao tác đánh tráo nghĩa."
+    },
+    {
+      "id": "c2-02-14-08",
+      "vi": "Sự chuyển ấy có thể là lỗi lập luận của diễn giả, không phải lỗi của người dịch.",
+      "en": "That shift may be a flaw in the speaker's argument rather than in the translation.",
+      "explanation": "‘Rather than’ phân biệt nguồn của lỗi."
+    },
+    {
+      "id": "c2-02-14-09",
+      "vi": "Người dịch nên giữ nó đủ rõ để người đọc tự đánh giá.",
+      "en": "A translator should make the shift visible enough for readers to judge it themselves.",
+      "explanation": "‘Enough for’ nêu mục tiêu minh bạch của bản dịch."
+    },
+    {
+      "id": "c2-02-14-10",
+      "vi": "Một cách sửa quá mượt đôi khi che mất sự mâu thuẫn trong văn bản gốc.",
+      "en": "An overly smooth revision can sometimes hide a contradiction in the source text.",
+      "explanation": "‘Can sometimes’ cảnh báo việc chỉnh văn phong làm mất dấu hiệu lập luận."
+    },
+    {
+      "id": "c2-02-14-11",
+      "vi": "Tuy vậy, giữ nguyên mọi sự lủng củng có thể khiến người đọc hiểu sai năng lực của người nói.",
+      "en": "Yet preserving every awkward turn may misrepresent the speaker's competence.",
+      "explanation": "‘Yet’ nêu rủi ro đối xứng khi quá bám hình thức."
+    },
+    {
+      "id": "c2-02-14-12",
+      "vi": "Tôi đề nghị phân biệt nét vụng về có ý nghĩa lập luận với nét vụng về do khác ngôn ngữ.",
+      "en": "I propose distinguishing argumentative awkwardness from awkwardness caused by language differences.",
+      "explanation": "‘Distinguishing ... from’ đưa tiêu chí phê bình độc lập."
+    },
+    {
+      "id": "c2-02-14-13",
+      "vi": "Trong đoạn hỏi đáp, người dịch biến 'có lẽ' thành 'rõ ràng', làm tăng mức chắc chắn.",
+      "en": "In the question period, 'perhaps' becomes 'clearly', raising the level of certainty.",
+      "explanation": "Phân từ ‘raising’ chỉ tác động của đổi trạng từ."
+    },
+    {
+      "id": "c2-02-14-14",
+      "vi": "Đó là lỗi quan trọng vì lập luận sau dựa vào mức chắc chắn của câu trước.",
+      "en": "That matters because the later argument relies on the earlier claim's degree of certainty.",
+      "explanation": "‘Because’ nối sắc thái dịch với cấu trúc lập luận."
+    },
+    {
+      "id": "c2-02-14-15",
+      "vi": "Ngược lại, một thành ngữ địa phương có thể cần diễn đạt lại để người đọc hiểu hàm ý châm biếm.",
+      "en": "By contrast, a local idiom may need rephrasing so readers can grasp its irony.",
+      "explanation": "‘By contrast’ nêu trường hợp cần linh hoạt thay vì dịch sát."
+    },
+    {
+      "id": "c2-02-14-16",
+      "vi": "Tôi đánh giá lựa chọn dịch theo tác dụng của nó trong cuộc tranh luận, không chỉ theo số từ khớp.",
+      "en": "I judge a rendering by its effect on the debate, not merely by the number of matching words.",
+      "explanation": "‘Not merely’ chuyển tiêu chí từ từ vựng sang chức năng."
+    },
+    {
+      "id": "c2-02-14-17",
+      "vi": "Một bản dịch có giá trị vẫn có thể có chỗ cần sửa nếu nó làm mờ ranh giới khái niệm.",
+      "en": "A valuable translation can still need revision where it blurs a conceptual boundary.",
+      "explanation": "‘Can still’ cho phép khen tổng thể và phê bình điểm cụ thể."
+    },
+    {
+      "id": "c2-02-14-18",
+      "vi": "Phần phê bình này không đòi một bản dịch hoàn hảo không thể có.",
+      "en": "This critique does not demand an impossible, flawless translation.",
+      "explanation": "‘Does not demand’ xác định kỳ vọng thực tế."
+    },
+    {
+      "id": "c2-02-14-19",
+      "vi": "Nó đòi người đọc được biết nơi sắc thái đã bị đánh đổi và vì sao.",
+      "en": "It asks that readers be told where nuance was traded away and why.",
+      "explanation": "Hai từ hỏi gián tiếp chỉ thông tin cần minh bạch."
+    },
+    {
+      "id": "c2-02-14-20",
+      "vi": "Khi sự đa nghĩa quyết định kết luận, giữ nó nhìn thấy được là một phần của sự trung thực.",
+      "en": "When ambiguity determines a conclusion, making it visible is part of intellectual honesty.",
+      "explanation": "‘When’ nêu điều kiện khiến đa nghĩa trở thành vấn đề đạo đức học thuật."
+    }
+  ]
+}

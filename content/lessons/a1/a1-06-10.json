@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-10",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 10,
+  "title": "Kiểm tra đồ dùng trước giờ học",
+  "sentences": [
+    {
+      "id": "a1-06-10-01",
+      "vi": "Tôi đã chuẩn bị cặp chưa?",
+      "en": "Is my bag ready?",
+      "explanation": "Câu hỏi với “be” đảo “is” lên trước “my bag”; “ready” là sẵn sàng."
+    },
+    {
+      "id": "a1-06-10-02",
+      "vi": "Tôi cần mang sách giáo khoa.",
+      "en": "I need to bring my textbook.",
+      "explanation": "“Need to + động từ nguyên mẫu” diễn tả việc cần làm."
+    },
+    {
+      "id": "a1-06-10-03",
+      "vi": "Sách giáo khoa ở trong cặp.",
+      "en": "The textbook is in my bag.",
+      "explanation": "“In” chỉ vị trí bên trong cặp."
+    },
+    {
+      "id": "a1-06-10-04",
+      "vi": "Tôi cần mang hai quyển vở.",
+      "en": "I need to bring two notebooks.",
+      "explanation": "Sau số “two”, danh từ “notebook” dùng số nhiều."
+    },
+    {
+      "id": "a1-06-10-05",
+      "vi": "Hai quyển vở đã ở trong cặp.",
+      "en": "The two notebooks are in my bag.",
+      "explanation": "“Notebooks” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-06-10-06",
+      "vi": "Tôi có bút mực chưa?",
+      "en": "Do I have a pen?",
+      "explanation": "Câu hỏi hiện tại đơn với “I” dùng trợ động từ “do”."
+    },
+    {
+      "id": "a1-06-10-07",
+      "vi": "Vâng, tôi có một cây bút mực.",
+      "en": "Yes, I have a pen.",
+      "explanation": "“A pen” là danh từ đếm được số ít; “yes” xác nhận."
+    },
+    {
+      "id": "a1-06-10-08",
+      "vi": "Tôi có bút chì chưa?",
+      "en": "Do I have a pencil?",
+      "explanation": "“Do” tạo câu hỏi với “I”; “a pencil” là một cây bút chì."
+    },
+    {
+      "id": "a1-06-10-09",
+      "vi": "Chưa, bút chì ở trên bàn.",
+      "en": "No, the pencil is on the desk.",
+      "explanation": "“No” trả lời phủ định; “on” chỉ vị trí trên bàn."
+    },
+    {
+      "id": "a1-06-10-10",
+      "vi": "Tôi sẽ bỏ bút chì vào cặp.",
+      "en": "I'll put the pencil in my bag.",
+      "explanation": "“I'll” là “I will”; “put ... in ...” là đặt vào bên trong."
+    },
+    {
+      "id": "a1-06-10-11",
+      "vi": "Tôi có cục tẩy chưa?",
+      "en": "Do I have an eraser?",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “eraser”."
+    },
+    {
+      "id": "a1-06-10-12",
+      "vi": "Cục tẩy ở trong hộp bút.",
+      "en": "The eraser is in the pencil case.",
+      "explanation": "“In” chỉ vị trí trong hộp bút; “the eraser” là vật đã nhắc."
+    },
+    {
+      "id": "a1-06-10-13",
+      "vi": "Thước kẻ của tôi đâu?",
+      "en": "Where is my ruler?",
+      "explanation": "“Where” hỏi vị trí; “my ruler” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-10-14",
+      "vi": "Thước kẻ ở cạnh hộp bút.",
+      "en": "The ruler is next to the pencil case.",
+      "explanation": "“Next to” nghĩa là ngay bên cạnh."
+    },
+    {
+      "id": "a1-06-10-15",
+      "vi": "Tôi cần mang kéo không?",
+      "en": "Do I need to bring scissors?",
+      "explanation": "Câu hỏi với “I” dùng “do”; “scissors” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-06-10-16",
+      "vi": "Không, hôm nay tôi không cần kéo.",
+      "en": "No, I don't need scissors today.",
+      "explanation": "“Don't need” phủ định hiện tại đơn với “I”."
+    },
+    {
+      "id": "a1-06-10-17",
+      "vi": "Tôi đã có mọi thứ cho lớp học.",
+      "en": "I have everything for class.",
+      "explanation": "“Everything” nghĩa là mọi thứ; “for class” nêu mục đích."
+    },
+    {
+      "id": "a1-06-10-18",
+      "vi": "Hãy kiểm tra cặp một lần nữa.",
+      "en": "Check the bag one more time.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Check”; “one more time” là thêm một lần."
+    },
+    {
+      "id": "a1-06-10-19",
+      "vi": "Tôi không quên gì cả.",
+      "en": "I haven't forgotten anything.",
+      "explanation": "“Haven't forgotten” nói đến kết quả hiện tại là không bỏ quên thứ gì."
+    },
+    {
+      "id": "a1-06-10-20",
+      "vi": "Bây giờ tôi có thể đi học.",
+      "en": "Now I can go to school.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “go”; “now” chỉ lúc này."
+    }
+  ]
+}

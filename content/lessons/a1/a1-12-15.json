@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-15",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Nói việc làm trong giờ học và Kể một ngày ở trường",
+  "sentences": [
+    {
+      "id": "a1-12-15-01",
+      "vi": "Hôm nay bạn đến trường lúc mấy giờ?",
+      "en": "What time did you get to school today?",
+      "explanation": "“Did” hỏi thời điểm trong quá khứ; sau “did” dùng “get”."
+    },
+    {
+      "id": "a1-12-15-02",
+      "vi": "Tôi đến lúc bảy giờ.",
+      "en": "I got there at seven.",
+      "explanation": "“Got” là quá khứ của “get”; “there” thay cho trường."
+    },
+    {
+      "id": "a1-12-15-03",
+      "vi": "Tiết đầu tiên của bạn là môn gì?",
+      "en": "What was your first class?",
+      "explanation": "“Was” dùng để hỏi về tiết học đã diễn ra."
+    },
+    {
+      "id": "a1-12-15-04",
+      "vi": "Tiết đầu là môn tiếng Anh.",
+      "en": "My first class was English.",
+      "explanation": "“Was” nối tiết đầu với môn học trong quá khứ."
+    },
+    {
+      "id": "a1-12-15-05",
+      "vi": "Bạn đã làm gì trong tiết học?",
+      "en": "What did you do in class?",
+      "explanation": "Sau “did” dùng động từ nguyên mẫu “do”."
+    },
+    {
+      "id": "a1-12-15-06",
+      "vi": "Tôi đã đọc một đoạn văn ngắn.",
+      "en": "I read a short passage.",
+      "explanation": "“Read” có cùng cách viết ở hiện tại và quá khứ, nhưng phát âm khác."
+    },
+    {
+      "id": "a1-12-15-07",
+      "vi": "Giáo viên có đặt câu hỏi không?",
+      "en": "Did the teacher ask any questions?",
+      "explanation": "“Did” tạo câu hỏi quá khứ; “any” thường dùng trong câu hỏi."
+    },
+    {
+      "id": "a1-12-15-08",
+      "vi": "Có, cô ấy đã hỏi ba câu.",
+      "en": "Yes, she asked three questions.",
+      "explanation": "“Asked” là quá khứ của “ask”; “three questions” là ba câu."
+    },
+    {
+      "id": "a1-12-15-09",
+      "vi": "Bạn có trả lời được không?",
+      "en": "Could you answer them?",
+      "explanation": "“Could” hỏi khả năng trong tình huống đã qua; “them” thay cho câu hỏi."
+    },
+    {
+      "id": "a1-12-15-10",
+      "vi": "Có, tôi đã giơ tay.",
+      "en": "Yes, I raised my hand.",
+      "explanation": "“Raised” là quá khứ của “raise”; “my hand” là tay tôi."
+    },
+    {
+      "id": "a1-12-15-11",
+      "vi": "Sau tiết tiếng Anh, bạn học gì?",
+      "en": "What did you study after English?",
+      "explanation": "“After English” chỉ thời điểm sau tiết tiếng Anh."
+    },
+    {
+      "id": "a1-12-15-12",
+      "vi": "Tôi đã học môn Toán.",
+      "en": "I studied math.",
+      "explanation": "“Studied” là quá khứ của “study”."
+    },
+    {
+      "id": "a1-12-15-13",
+      "vi": "Trong giờ nghỉ, bạn làm gì?",
+      "en": "What did you do during the break?",
+      "explanation": "“During the break” chỉ trong giờ nghỉ."
+    },
+    {
+      "id": "a1-12-15-14",
+      "vi": "Tôi đã chơi với bạn ở sân trường.",
+      "en": "I played with my friends in the schoolyard.",
+      "explanation": "“Played” là quá khứ của “play”; “in the schoolyard” chỉ nơi chơi."
+    },
+    {
+      "id": "a1-12-15-15",
+      "vi": "Bạn có ăn trưa ở trường không?",
+      "en": "Did you have lunch at school?",
+      "explanation": "“Did you have” hỏi việc ăn trưa trong quá khứ."
+    },
+    {
+      "id": "a1-12-15-16",
+      "vi": "Có, tôi ăn trưa ở căng tin.",
+      "en": "Yes, I had lunch in the cafeteria.",
+      "explanation": "“Had” là quá khứ của “have”; “in” chỉ nơi ăn."
+    },
+    {
+      "id": "a1-12-15-17",
+      "vi": "Tiết học buổi chiều có vui không?",
+      "en": "Was the afternoon class fun?",
+      "explanation": "“Was” đứng đầu câu hỏi về một tiết đã qua."
+    },
+    {
+      "id": "a1-12-15-18",
+      "vi": "Có, chúng tôi đã vẽ tranh.",
+      "en": "Yes, we drew pictures.",
+      "explanation": "“Drew” là quá khứ của “draw”."
+    },
+    {
+      "id": "a1-12-15-19",
+      "vi": "Bạn ra về lúc mấy giờ?",
+      "en": "What time did you leave school?",
+      "explanation": "“Did you leave” hỏi thời điểm rời trường trong quá khứ."
+    },
+    {
+      "id": "a1-12-15-20",
+      "vi": "Tôi ra về lúc ba giờ và làm bài tập ở nhà.",
+      "en": "I left at three and did my homework at home.",
+      "explanation": "“Left” và “did” là hai động từ quá khứ nối bằng “and”."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-12",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Gọi tên hình tròn và vuông và Mô tả màu quần áo",
+  "sentences": [
+    {
+      "id": "a1-07-12-01",
+      "vi": "Trong ảnh có ba người.",
+      "en": "There are three people in the photo.",
+      "explanation": "“There are” giới thiệu số nhiều; “people” là người ở dạng số nhiều."
+    },
+    {
+      "id": "a1-07-12-02",
+      "vi": "Người bên trái mặc áo đỏ.",
+      "en": "The person on the left is wearing a red shirt.",
+      "explanation": "“On the left” xác định người; “is wearing” mô tả trang phục."
+    },
+    {
+      "id": "a1-07-12-03",
+      "vi": "Áo của bạn ấy có một hình tròn trắng.",
+      "en": "His shirt has a white circle on it.",
+      "explanation": "“Has” đi với “his shirt” số ít; “on it” nêu hình in trên áo."
+    },
+    {
+      "id": "a1-07-12-04",
+      "vi": "Người ở giữa mặc áo xanh.",
+      "en": "The person in the middle is wearing a blue shirt.",
+      "explanation": "“In the middle” chỉ vị trí giữa; “blue” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-07-12-05",
+      "vi": "Áo của cô ấy có một hình vuông vàng.",
+      "en": "Her shirt has a yellow square on it.",
+      "explanation": "“Has” nói áo có hình; “yellow” đứng trước “square”."
+    },
+    {
+      "id": "a1-07-12-06",
+      "vi": "Người bên phải mặc áo đen.",
+      "en": "The person on the right is wearing a black shirt.",
+      "explanation": "“On the right” chỉ người bên phải; “black” chỉ màu áo."
+    },
+    {
+      "id": "a1-07-12-07",
+      "vi": "Áo của người đó không có hình nào.",
+      "en": "That person's shirt has no shape on it.",
+      "explanation": "“No shape” nghĩa là không có hình; “person's” là sở hữu cách."
+    },
+    {
+      "id": "a1-07-12-08",
+      "vi": "Ai mặc áo đỏ?",
+      "en": "Who is wearing a red shirt?",
+      "explanation": "“Who” hỏi người; “is wearing” nói trang phục trong ảnh."
+    },
+    {
+      "id": "a1-07-12-09",
+      "vi": "Người đó có hình tròn trên áo.",
+      "en": "That person has a circle on their shirt.",
+      "explanation": "“Has” đi với “that person” số ít; “their” có thể chỉ một người chưa nêu giới."
+    },
+    {
+      "id": "a1-07-12-10",
+      "vi": "Ai có hình vuông trên áo?",
+      "en": "Who has a square on their shirt?",
+      "explanation": "“Who has” hỏi người có hình; “their” có thể chỉ một người chưa nêu giới."
+    },
+    {
+      "id": "a1-07-12-11",
+      "vi": "Người ở giữa có hình vuông.",
+      "en": "The person in the middle has a square.",
+      "explanation": "“The person” số ít nên dùng “has”; “in the middle” chỉ vị trí."
+    },
+    {
+      "id": "a1-07-12-12",
+      "vi": "Hình trên áo người bên trái là hình gì?",
+      "en": "What shape is on the left person's shirt?",
+      "explanation": "“What shape” hỏi dạng hình; “person's” chỉ áo của người đó."
+    },
+    {
+      "id": "a1-07-12-13",
+      "vi": "Đó là một hình tròn.",
+      "en": "It's a circle.",
+      "explanation": "“It's” là “it is”; “a circle” là hình tròn số ít."
+    },
+    {
+      "id": "a1-07-12-14",
+      "vi": "Hình trên áo người ở giữa màu gì?",
+      "en": "What color is the shape on the middle person's shirt?",
+      "explanation": "“What color” hỏi màu; “middle person's” chỉ áo của người ở giữa."
+    },
+    {
+      "id": "a1-07-12-15",
+      "vi": "Hình đó màu vàng.",
+      "en": "The shape is yellow.",
+      "explanation": "“The shape” chỉ hình vừa hỏi; “yellow” là tính từ."
+    },
+    {
+      "id": "a1-07-12-16",
+      "vi": "Có bao nhiêu hình vuông trong ảnh?",
+      "en": "How many squares are in the photo?",
+      "explanation": "“How many” hỏi số lượng; “squares” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-07-12-17",
+      "vi": "Trong ảnh có một hình vuông.",
+      "en": "There is one square in the photo.",
+      "explanation": "“There is” đi với “one square” số ít."
+    },
+    {
+      "id": "a1-07-12-18",
+      "vi": "Có bao nhiêu hình tròn trong ảnh?",
+      "en": "How many circles are in the photo?",
+      "explanation": "“Circles” số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-07-12-19",
+      "vi": "Trong ảnh có một hình tròn.",
+      "en": "There is one circle in the photo.",
+      "explanation": "“One circle” số ít nên dùng “there is”."
+    },
+    {
+      "id": "a1-07-12-20",
+      "vi": "Hãy chọn người mặc áo có hình tròn.",
+      "en": "Choose the person wearing a shirt with a circle.",
+      "explanation": "“Wearing” rút gọn mệnh đề mô tả người; “with a circle” nêu đặc điểm áo."
+    }
+  ]
+}

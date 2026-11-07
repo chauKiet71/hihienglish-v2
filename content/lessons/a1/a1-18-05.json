@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-05",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 5,
+  "title": "Nói số lượng cần mua",
+  "sentences": [
+    {
+      "id": "a1-18-05-01",
+      "vi": "Bạn cần mua bao nhiêu chiếc bút?",
+      "en": "How many pens do you need to buy?",
+      "explanation": "“How many” hỏi số lượng danh từ đếm được “pens”."
+    },
+    {
+      "id": "a1-18-05-02",
+      "vi": "Tôi cần mua ba chiếc bút.",
+      "en": "I need to buy three pens.",
+      "explanation": "“Three” đi với “pens” số nhiều."
+    },
+    {
+      "id": "a1-18-05-03",
+      "vi": "Tôi muốn hai quyển vở.",
+      "en": "I'd like two notebooks.",
+      "explanation": "“Two notebooks” là hai quyển vở; “I'd like” lịch sự."
+    },
+    {
+      "id": "a1-18-05-04",
+      "vi": "Bạn cần mấy quả táo?",
+      "en": "How many apples do you need?",
+      "explanation": "“How many” hỏi số quả táo đếm được."
+    },
+    {
+      "id": "a1-18-05-05",
+      "vi": "Tôi cần bốn quả táo.",
+      "en": "I need four apples.",
+      "explanation": "“Four” đi với danh từ số nhiều “apples”."
+    },
+    {
+      "id": "a1-18-05-06",
+      "vi": "Cho tôi một chai nước.",
+      "en": "One bottle of water, please.",
+      "explanation": "“One bottle of” xác định số lượng nước; “please” lịch sự."
+    },
+    {
+      "id": "a1-18-05-07",
+      "vi": "Tôi muốn thêm một chai nữa.",
+      "en": "I'd like one more bottle.",
+      "explanation": "“One more” nghĩa là thêm một; “bottle” là chai."
+    },
+    {
+      "id": "a1-18-05-08",
+      "vi": "Chúng ta có bao nhiêu chai tất cả?",
+      "en": "How many bottles do we have altogether?",
+      "explanation": "“Altogether” nghĩa là tổng cộng."
+    },
+    {
+      "id": "a1-18-05-09",
+      "vi": "Chúng ta có hai chai.",
+      "en": "We have two bottles.",
+      "explanation": "“Two bottles” là số nhiều."
+    },
+    {
+      "id": "a1-18-05-10",
+      "vi": "Mẹ tôi cần nửa ký cà rốt.",
+      "en": "My mother needs half a kilo of carrots.",
+      "explanation": "“Half a kilo of” là nửa ký; “carrots” là cà rốt."
+    },
+    {
+      "id": "a1-18-05-11",
+      "vi": "Bố tôi mua một ổ bánh mì.",
+      "en": "My father buys a loaf of bread.",
+      "explanation": "“A loaf of” là một ổ; “bread” không đếm được."
+    },
+    {
+      "id": "a1-18-05-12",
+      "vi": "Chị tôi cần sáu quả trứng.",
+      "en": "My older sister needs six eggs.",
+      "explanation": "“Six eggs” là sáu quả trứng; “needs” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-18-05-13",
+      "vi": "Bạn cần bao nhiêu gạo?",
+      "en": "How much rice do you need?",
+      "explanation": "“How much” hỏi lượng của danh từ không đếm được “rice”."
+    },
+    {
+      "id": "a1-18-05-14",
+      "vi": "Tôi cần một túi gạo nhỏ.",
+      "en": "I need a small bag of rice.",
+      "explanation": "“A bag of” đếm một túi; “small” tả kích thước."
+    },
+    {
+      "id": "a1-18-05-15",
+      "vi": "Tôi muốn hai cốc trà.",
+      "en": "I'd like two cups of tea.",
+      "explanation": "“Two cups of” đếm lượng trà theo cốc."
+    },
+    {
+      "id": "a1-18-05-16",
+      "vi": "Chúng tôi cần năm chiếc ghế cho bàn.",
+      "en": "We need five chairs for the table.",
+      "explanation": "“Five chairs” là số nhiều; “for the table” nêu mục đích."
+    },
+    {
+      "id": "a1-18-05-17",
+      "vi": "Chỉ còn một chiếc ghế trong cửa hàng.",
+      "en": "There is only one chair left in the store.",
+      "explanation": "“Only one ... left” nghĩa là chỉ còn một chiếc."
+    },
+    {
+      "id": "a1-18-05-18",
+      "vi": "Tôi sẽ mua hai chiếc vào ngày mai.",
+      "en": "I'll buy two tomorrow.",
+      "explanation": "“Two” thay cho hai chiếc ghế đã nhắc; “I'll” nói dự định."
+    },
+    {
+      "id": "a1-18-05-19",
+      "vi": "Hãy kiểm tra lại số lượng trên hóa đơn.",
+      "en": "Check the quantities on the receipt.",
+      "explanation": "“Quantities” là số lượng các món; “receipt” là hóa đơn mua hàng."
+    },
+    {
+      "id": "a1-18-05-20",
+      "vi": "Đơn hàng của tôi có ba món.",
+      "en": "My order has three items.",
+      "explanation": "“Three items” là ba món hàng; “has” đi với “order”."
+    }
+  ]
+}

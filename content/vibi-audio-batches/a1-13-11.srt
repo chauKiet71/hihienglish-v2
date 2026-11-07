@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,560
+I hear the word “teacher”.
+
+2
+00:00:01,787 --> 00:00:03,160
+The speaker is a teacher.
+
+3
+00:00:03,453 --> 00:00:04,840
+I hear the word “doctor”.
+
+4
+00:00:05,090 --> 00:00:07,000
+The speaker's father is a doctor.
+
+5
+00:00:07,385 --> 00:00:08,680
+I hear the word “nurse”.
+
+6
+00:00:09,012 --> 00:00:10,920
+The speaker asks where a nurse works.
+
+7
+00:00:11,235 --> 00:00:12,600
+I hear the word “chef”.
+
+8
+00:00:12,868 --> 00:00:14,680
+The speaker's sister is a chef.
+
+9
+00:00:14,944 --> 00:00:16,920
+I hear the phrase “bus driver”.
+
+10
+00:00:17,112 --> 00:00:18,120
+Who drives the bus?
+
+11
+00:00:18,431 --> 00:00:20,120
+The bus driver drives the bus.
+
+12
+00:00:20,459 --> 00:00:21,880
+I hear the word “farmer”.
+
+13
+00:00:22,005 --> 00:00:23,960
+The speaker's grandfather is a farmer.
+
+14
+00:00:24,158 --> 00:00:25,560
+I hear the word “baker”.
+
+15
+00:00:25,825 --> 00:00:26,680
+Who makes bread?
+
+16
+00:00:27,017 --> 00:00:28,280
+The baker makes bread.
+
+17
+00:00:28,757 --> 00:00:30,840
+The speaker mentions a police officer.
+
+18
+00:00:31,321 --> 00:00:33,160
+Where does the police officer work?
+
+19
+00:00:33,621 --> 00:00:35,480
+I hear the word “firefighter”.
+
+20
+00:00:35,932 --> 00:00:37,800
+Choose the picture of the firefighter.
+

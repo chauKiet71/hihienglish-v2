@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-04",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 4,
+  "title": "Nói số lượng đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-04-01",
+      "vi": "Tôi có một cây bút.",
+      "en": "I have one pen.",
+      "explanation": "Sau số “one”, danh từ “pen” dùng số ít."
+    },
+    {
+      "id": "a1-06-04-02",
+      "vi": "Bạn có hai cây bút chì.",
+      "en": "You have two pencils.",
+      "explanation": "Sau “two”, danh từ “pencil” thêm “s”."
+    },
+    {
+      "id": "a1-06-04-03",
+      "vi": "Trên bàn có ba quyển vở.",
+      "en": "There are three notebooks on the desk.",
+      "explanation": "“There are” dùng với số nhiều; “on” chỉ vị trí trên bàn."
+    },
+    {
+      "id": "a1-06-04-04",
+      "vi": "Trong cặp có bốn quyển sách.",
+      "en": "There are four books in the bag.",
+      "explanation": "“In the bag” chỉ vị trí bên trong; “books” số nhiều."
+    },
+    {
+      "id": "a1-06-04-05",
+      "vi": "Tôi cần năm tờ giấy.",
+      "en": "I need five sheets of paper.",
+      "explanation": "“Paper” thường không đếm trực tiếp; dùng “sheets of paper” để đếm tờ."
+    },
+    {
+      "id": "a1-06-04-06",
+      "vi": "Hộp này có sáu cây bút màu.",
+      "en": "This box has six colored pencils.",
+      "explanation": "“This box” số ít dùng “has”; “pencils” số nhiều sau “six”."
+    },
+    {
+      "id": "a1-06-04-07",
+      "vi": "Lớp chúng tôi có bảy cái bàn.",
+      "en": "Our classroom has seven desks.",
+      "explanation": "“Our classroom” số ít đi với “has”; “desks” số nhiều."
+    },
+    {
+      "id": "a1-06-04-08",
+      "vi": "Có tám cái ghế trong phòng.",
+      "en": "There are eight chairs in the room.",
+      "explanation": "“There are” giới thiệu tám chiếc ghế; “chairs” số nhiều."
+    },
+    {
+      "id": "a1-06-04-09",
+      "vi": "Tôi thấy chín cây bút trên bàn.",
+      "en": "I see nine pens on the desk.",
+      "explanation": "“Pens” số nhiều sau “nine”; “on” là ở trên."
+    },
+    {
+      "id": "a1-06-04-10",
+      "vi": "Giáo viên có mười quyển sách.",
+      "en": "The teacher has ten books.",
+      "explanation": "“The teacher” số ít dùng “has”; “books” số nhiều."
+    },
+    {
+      "id": "a1-06-04-11",
+      "vi": "Bạn có bao nhiêu cây bút?",
+      "en": "How many pens do you have?",
+      "explanation": "“How many” hỏi số lượng danh từ đếm được số nhiều; “do” đi với “you”."
+    },
+    {
+      "id": "a1-06-04-12",
+      "vi": "Tôi có ba cây bút.",
+      "en": "I have three pens.",
+      "explanation": "“Three” đi với danh từ số nhiều “pens”."
+    },
+    {
+      "id": "a1-06-04-13",
+      "vi": "Có bao nhiêu quyển vở trên bàn?",
+      "en": "How many notebooks are on the desk?",
+      "explanation": "“Notebooks” là số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-06-04-14",
+      "vi": "Có hai quyển vở trên bàn.",
+      "en": "There are two notebooks on the desk.",
+      "explanation": "“There are” dùng với “two notebooks”."
+    },
+    {
+      "id": "a1-06-04-15",
+      "vi": "Trong hộp không có cục tẩy nào.",
+      "en": "There are no erasers in the box.",
+      "explanation": "“No” đứng trước danh từ số nhiều “erasers” để nói không có."
+    },
+    {
+      "id": "a1-06-04-16",
+      "vi": "Tôi chỉ có một cục tẩy.",
+      "en": "I have only one eraser.",
+      "explanation": "“Only one” nhấn mạnh số lượng một; “eraser” dùng số ít."
+    },
+    {
+      "id": "a1-06-04-17",
+      "vi": "Chúng tôi có thêm hai cái thước.",
+      "en": "We have two more rulers.",
+      "explanation": "“Two more” nghĩa là thêm hai; “rulers” số nhiều."
+    },
+    {
+      "id": "a1-06-04-18",
+      "vi": "Hãy đếm những chiếc ghế.",
+      "en": "Count the chairs.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Count”; “the chairs” chỉ ghế cần đếm."
+    },
+    {
+      "id": "a1-06-04-19",
+      "vi": "Tổng cộng có mười hai cái ghế.",
+      "en": "There are twelve chairs in total.",
+      "explanation": "“In total” nghĩa là tổng cộng; “there are” đi với số nhiều."
+    },
+    {
+      "id": "a1-06-04-20",
+      "vi": "Mỗi học sinh có một quyển sách.",
+      "en": "Each student has one book.",
+      "explanation": "“Each student” là chủ ngữ số ít nên dùng “has”; sau “one” dùng “book”."
+    }
+  ]
+}

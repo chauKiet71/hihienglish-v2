@@ -1,0 +1,80 @@
+1
+00:00:00,119 --> 00:00:01,320
+I'd like some water.
+
+2
+00:00:01,568 --> 00:00:02,920
+This water is cold.
+
+3
+00:00:03,281 --> 00:00:04,760
+Would you like a glass of water?
+
+4
+00:00:05,163 --> 00:00:06,680
+I drink milk in the morning.
+
+5
+00:00:07,070 --> 00:00:08,440
+This is a carton of milk.
+
+6
+00:00:08,852 --> 00:00:10,760
+My sister likes orange juice.
+
+7
+00:00:11,067 --> 00:00:12,760
+I'd like a glass of apple juice.
+
+8
+00:00:13,199 --> 00:00:14,200
+Do you drink tea?
+
+9
+00:00:14,589 --> 00:00:17,000
+Yes, I drink tea every evening.
+
+10
+00:00:17,391 --> 00:00:18,760
+This tea is a little hot.
+
+11
+00:00:19,221 --> 00:00:20,920
+My father drinks black coffee.
+
+12
+00:00:21,312 --> 00:00:22,360
+I don't drink coffee.
+
+13
+00:00:22,754 --> 00:00:24,440
+A cup of coffee, please.
+
+14
+00:00:24,825 --> 00:00:25,800
+Do you have lemonade?
+
+15
+00:00:25,993 --> 00:00:28,040
+Yes, the lemonade is in the fridge.
+
+16
+00:00:28,322 --> 00:00:29,880
+I like mango smoothies.
+
+17
+00:00:30,142 --> 00:00:31,480
+This smoothie is sweet.
+
+18
+00:00:31,744 --> 00:00:33,240
+We drink water after running.
+
+19
+00:00:33,596 --> 00:00:35,320
+Would you like a hot or cold drink?
+
+20
+00:00:35,550 --> 00:00:36,840
+I'd like a cold drink.
+

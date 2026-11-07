@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-10",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 10,
+  "title": "Tự giới thiệu trong lớp",
+  "sentences": [
+    {
+      "id": "a1-01-10-01",
+      "vi": "Chào mọi người, tôi là Linh.",
+      "en": "Hello, everyone. I'm Linh.",
+      "explanation": "“Hello, everyone” chào cả lớp; “I'm” là dạng rút gọn của “I am”."
+    },
+    {
+      "id": "a1-01-10-02",
+      "vi": "Tên tôi là Huy.",
+      "en": "My name is Huy.",
+      "explanation": "“My name” là chủ ngữ số ít nên dùng “is”; tên riêng viết hoa."
+    },
+    {
+      "id": "a1-01-10-03",
+      "vi": "Tôi mười hai tuổi.",
+      "en": "I'm twelve years old.",
+      "explanation": "Dùng “be + số tuổi + years old” để nói tuổi; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-01-10-04",
+      "vi": "Tôi đến từ Hải Phòng.",
+      "en": "I'm from Hai Phong.",
+      "explanation": "“From” giới thiệu nơi xuất thân; tên địa danh viết hoa."
+    },
+    {
+      "id": "a1-01-10-05",
+      "vi": "Tôi sống ở Hà Nội.",
+      "en": "I live in Hanoi.",
+      "explanation": "“Live in + thành phố” nói nơi đang sống; dùng hiện tại đơn cho tình trạng hiện tại."
+    },
+    {
+      "id": "a1-01-10-06",
+      "vi": "Tôi là học sinh lớp A1.",
+      "en": "I'm a student in the A1 class.",
+      "explanation": "“A student” cần mạo từ vì “student” là danh từ đếm được số ít."
+    },
+    {
+      "id": "a1-01-10-07",
+      "vi": "Đây là lớp đầu tiên của tôi.",
+      "en": "This is my first class.",
+      "explanation": "“First” là số thứ tự đứng trước danh từ “class”."
+    },
+    {
+      "id": "a1-01-10-08",
+      "vi": "Tôi thích học tiếng Anh.",
+      "en": "I like learning English.",
+      "explanation": "Sau “like” có thể dùng động từ “learning”; tên ngôn ngữ “English” viết hoa."
+    },
+    {
+      "id": "a1-01-10-09",
+      "vi": "Tôi thích nghe nhạc.",
+      "en": "I like listening to music.",
+      "explanation": "“Listen” đi với giới từ “to” trước đối tượng được nghe."
+    },
+    {
+      "id": "a1-01-10-10",
+      "vi": "Môn thể thao yêu thích của tôi là bóng đá.",
+      "en": "My favorite sport is football.",
+      "explanation": "“My favorite sport” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-10-11",
+      "vi": "Tôi có một anh trai.",
+      "en": "I have an older brother.",
+      "explanation": "Dùng “an” trước âm nguyên âm đầu của “older”; “older brother” là anh trai."
+    },
+    {
+      "id": "a1-01-10-12",
+      "vi": "Tôi có hai em gái.",
+      "en": "I have two younger sisters.",
+      "explanation": "Sau số “two”, danh từ “sister” dùng dạng số nhiều “sisters”."
+    },
+    {
+      "id": "a1-01-10-13",
+      "vi": "Tôi muốn nói tiếng Anh tốt hơn.",
+      "en": "I want to speak English better.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “better” bổ nghĩa cho “speak”."
+    },
+    {
+      "id": "a1-01-10-14",
+      "vi": "Tôi hơi lo lắng hôm nay.",
+      "en": "I'm a little nervous today.",
+      "explanation": "“A little” đứng trước tính từ “nervous” để giảm mức độ."
+    },
+    {
+      "id": "a1-01-10-15",
+      "vi": "Nhưng tôi rất vui khi ở đây.",
+      "en": "But I'm happy to be here.",
+      "explanation": "“But” nối ý đối lập với câu trước; “to be here” nói lý do vui."
+    },
+    {
+      "id": "a1-01-10-16",
+      "vi": "Tôi muốn kết bạn với mọi người.",
+      "en": "I want to make friends with everyone.",
+      "explanation": "“Make friends with” là cụm cố định nghĩa là kết bạn với ai."
+    },
+    {
+      "id": "a1-01-10-17",
+      "vi": "Mọi người có thể gọi tôi là Ben.",
+      "en": "You can call me Ben.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “call”; “me” là người được gọi."
+    },
+    {
+      "id": "a1-01-10-18",
+      "vi": "Tên tôi được đánh vần là B-E-N.",
+      "en": "My name is spelled B-E-N.",
+      "explanation": "“Is spelled” diễn tả cách viết tên; các chữ cái tách nhau khi đánh vần."
+    },
+    {
+      "id": "a1-01-10-19",
+      "vi": "Rất vui được gặp cả lớp.",
+      "en": "It's nice to meet everyone.",
+      "explanation": "“It's nice to meet” là cách nói lịch sự khi mới gặp; “everyone” chỉ cả lớp."
+    },
+    {
+      "id": "a1-01-10-20",
+      "vi": "Cảm ơn mọi người đã lắng nghe.",
+      "en": "Thank you for listening.",
+      "explanation": "Sau giới từ “for”, động từ “listen” chuyển thành dạng “listening”."
+    }
+  ]
+}

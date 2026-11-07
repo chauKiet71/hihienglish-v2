@@ -1,0 +1,76 @@
+1
+00:00:00,040 --> 00:00:04,120
+The customer service team met to discuss how to hand over work between shifts.
+
+2
+00:00:04,360 --> 00:00:07,640
+At the moment, each person takes notes in a different way.
+
+3
+00:00:07,943 --> 00:00:12,120
+Sometimes the next shift does not know which customers are waiting for a call back.
+
+4
+00:00:12,418 --> 00:00:17,240
+I suggested a shared note template with the task, its owner, and the next step.
+
+5
+00:00:17,425 --> 00:00:25,000
+I said, 'Perhaps we could try this template for one week.' I gave an example of a customer request that had been missed during a shift change.
+
+6
+00:00:25,405 --> 00:00:30,600
+Ha said the idea was useful because the next shift could see unfinished tasks right away.
+
+7
+00:00:31,009 --> 00:00:35,000
+However, Ha worried that filling in the template might take too much time.
+
+8
+00:00:35,342 --> 00:00:38,520
+I thanked Ha for pointing out a difficulty I had not considered.
+
+9
+00:00:38,925 --> 00:00:41,320
+I asked which part of the template we could remove.
+
+10
+00:00:41,511 --> 00:00:44,840
+Ha suggested leaving out tasks that had already been completed.
+
+11
+00:00:45,277 --> 00:00:49,160
+The team agreed that the handover note only needed unfinished tasks.
+
+12
+00:00:49,596 --> 00:00:53,800
+Minh pointed out that putting customer names in a shared document might not be appropriate.
+
+13
+00:00:54,094 --> 00:00:56,040
+I replied, 'That's a good point.
+
+14
+00:00:56,135 --> 00:01:02,760
+We could use request numbers instead of customer names.' The manager agreed but wanted to check how the document would be stored first.
+
+15
+00:01:02,944 --> 00:01:06,840
+I suggested that the manager review the template before the team tested it.
+
+16
+00:01:07,119 --> 00:01:11,160
+We agreed to measure how long it took to fill in the template during the trial week.
+
+17
+00:01:11,341 --> 00:01:14,360
+If filling it in takes too long, we will shorten it further.
+
+18
+00:01:14,579 --> 00:01:19,240
+At the end, I summarized the revised template and the points that still needed checking.
+
+19
+00:01:19,806 --> 00:01:24,680
+The discussion improved the proposal because people focused on the work instead of criticizing one another.
+

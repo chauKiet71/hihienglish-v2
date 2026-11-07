@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-01",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 1,
+  "title": "Gọi tên các môn học",
+  "sentences": [
+    {
+      "id": "a1-12-01-01",
+      "vi": "Hôm nay tôi có tiết Toán.",
+      "en": "I have math today.",
+      "explanation": "Tên môn “math” không cần mạo từ khi nói chung."
+    },
+    {
+      "id": "a1-12-01-02",
+      "vi": "Tôi thích môn Toán.",
+      "en": "I like math.",
+      "explanation": "“Like” diễn tả sở thích; “math” là môn Toán."
+    },
+    {
+      "id": "a1-12-01-03",
+      "vi": "Em gái tôi học tiếng Anh.",
+      "en": "My younger sister studies English.",
+      "explanation": "“Studies” đi với chủ ngữ số ít; “English” viết hoa."
+    },
+    {
+      "id": "a1-12-01-04",
+      "vi": "Môn tiếng Anh rất thú vị.",
+      "en": "English is interesting.",
+      "explanation": "Tên môn học làm chủ ngữ; “interesting” là thú vị."
+    },
+    {
+      "id": "a1-12-01-05",
+      "vi": "Chúng tôi có tiết Khoa học vào thứ Hai.",
+      "en": "We have science on Mondays.",
+      "explanation": "“On Mondays” chỉ lịch học vào các thứ Hai."
+    },
+    {
+      "id": "a1-12-01-06",
+      "vi": "Tôi làm thí nghiệm trong giờ Khoa học.",
+      "en": "I do experiments in science class.",
+      "explanation": "“Do experiments” là làm thí nghiệm; “in ... class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-01-07",
+      "vi": "Bạn có thích môn Lịch sử không?",
+      "en": "Do you like history?",
+      "explanation": "“Do you like” hỏi sở thích; “history” là môn Lịch sử."
+    },
+    {
+      "id": "a1-12-01-08",
+      "vi": "Tôi học về quá khứ trong giờ Lịch sử.",
+      "en": "I learn about the past in history class.",
+      "explanation": "“Learn about” là học về; “the past” là quá khứ."
+    },
+    {
+      "id": "a1-12-01-09",
+      "vi": "Môn Địa lý nói về các nơi trên thế giới.",
+      "en": "Geography is about places around the world.",
+      "explanation": "“Is about” nêu chủ đề; “geography” là Địa lý."
+    },
+    {
+      "id": "a1-12-01-10",
+      "vi": "Tôi xem bản đồ trong giờ Địa lý.",
+      "en": "I look at maps in geography class.",
+      "explanation": "“Look at” là xem; “maps” là bản đồ số nhiều."
+    },
+    {
+      "id": "a1-12-01-11",
+      "vi": "Hôm nay chúng tôi có tiết Thể dục.",
+      "en": "We have PE today.",
+      "explanation": "“PE” là viết tắt của “physical education”, môn Thể dục."
+    },
+    {
+      "id": "a1-12-01-12",
+      "vi": "Tôi chạy trong giờ Thể dục.",
+      "en": "I run in PE class.",
+      "explanation": "“In PE class” chỉ giờ học Thể dục."
+    },
+    {
+      "id": "a1-12-01-13",
+      "vi": "Tôi thích tiết Mĩ thuật.",
+      "en": "I like art class.",
+      "explanation": "“Art class” là tiết Mĩ thuật; “like” nói sở thích."
+    },
+    {
+      "id": "a1-12-01-14",
+      "vi": "Chúng tôi vẽ tranh trong giờ Mĩ thuật.",
+      "en": "We draw pictures in art class.",
+      "explanation": "“Draw pictures” là vẽ tranh; “in ... class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-01-15",
+      "vi": "Môn Âm nhạc là môn yêu thích của tôi.",
+      "en": "Music is my favorite subject.",
+      "explanation": "“Favorite subject” nghĩa là môn học yêu thích nhất."
+    },
+    {
+      "id": "a1-12-01-16",
+      "vi": "Chúng tôi hát trong giờ Âm nhạc.",
+      "en": "We sing in music class.",
+      "explanation": "“Sing” là hát; “in music class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-01-17",
+      "vi": "Tôi học Tin học vào thứ Sáu.",
+      "en": "I study computer science on Fridays.",
+      "explanation": "“Computer science” là môn Tin học; “on Fridays” là vào các thứ Sáu."
+    },
+    {
+      "id": "a1-12-01-18",
+      "vi": "Chúng tôi dùng máy tính trong giờ Tin học.",
+      "en": "We use computers in computer science class.",
+      "explanation": "“Use computers” là sử dụng máy tính; “computers” số nhiều."
+    },
+    {
+      "id": "a1-12-01-19",
+      "vi": "Bạn có môn học nào vào ngày mai?",
+      "en": "What subjects do you have tomorrow?",
+      "explanation": "“What subjects” hỏi những môn học; “tomorrow” là ngày mai."
+    },
+    {
+      "id": "a1-12-01-20",
+      "vi": "Ngày mai tôi có Toán, tiếng Anh và Âm nhạc.",
+      "en": "Tomorrow I have math, English, and music.",
+      "explanation": "“And” nối môn cuối trong danh sách; “English” viết hoa."
+    }
+  ]
+}

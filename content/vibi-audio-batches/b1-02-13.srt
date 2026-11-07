@@ -1,0 +1,84 @@
+1
+00:00:00,091 --> 00:00:03,080
+Let's list three obstacles that could slow down the plan.
+
+2
+00:00:03,308 --> 00:00:06,120
+I think a lack of time is our group's biggest problem.
+
+3
+00:00:06,445 --> 00:00:09,000
+Could you explain why time is so hard to manage?
+
+4
+00:00:09,337 --> 00:00:13,480
+Two members work evening shifts, so they cannot meet the group on Wednesdays.
+
+5
+00:00:13,955 --> 00:00:15,960
+Could we move the meeting to Saturday morning?
+
+6
+00:00:16,317 --> 00:00:20,200
+That sounds reasonable, but I work on the first two Saturdays of each month.
+
+7
+00:00:20,387 --> 00:00:23,720
+In that case, let's try meeting online on Sunday evenings.
+
+8
+00:00:24,055 --> 00:00:26,600
+I can join if the meeting lasts no more than an hour.
+
+9
+00:00:26,845 --> 00:00:29,480
+We should send the agenda in advance to save time.
+
+10
+00:00:29,686 --> 00:00:33,240
+Another obstacle is that the current study material is too difficult.
+
+11
+00:00:33,587 --> 00:00:34,200
+I agree;
+
+12
+00:00:34,529 --> 00:00:37,720
+several people do not understand the basic concepts yet.
+
+13
+00:00:37,974 --> 00:00:41,480
+How about studying an easier lesson before returning to this material?
+
+14
+00:00:41,599 --> 00:00:44,200
+That approach could help everyone feel more confident.
+
+15
+00:00:44,443 --> 00:00:47,320
+We also need to consider the cost of new materials.
+
+16
+00:00:47,571 --> 00:00:50,040
+I know a library that could lend the group books.
+
+17
+00:00:50,378 --> 00:00:53,320
+If we use library books, we can reduce the cost.
+
+18
+00:00:53,523 --> 00:00:56,280
+Which of these ideas would be easiest to try this week?
+
+19
+00:00:56,668 --> 00:00:59,560
+I suggest sending the agenda in advance first.
+
+20
+00:00:59,866 --> 00:01:03,560
+After two weeks, we will check whether the new schedule is working.
+
+21
+00:01:03,913 --> 00:01:07,960
+If it isn't, we will keep adjusting the plan instead of giving up on it.
+

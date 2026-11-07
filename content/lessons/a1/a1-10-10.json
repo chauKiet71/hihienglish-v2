@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-10",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 10,
+  "title": "Mô tả thực đơn hằng ngày",
+  "sentences": [
+    {
+      "id": "a1-10-10-01",
+      "vi": "Tôi ăn ba bữa mỗi ngày.",
+      "en": "I eat three meals a day.",
+      "explanation": "“Three meals a day” chỉ số bữa ăn hằng ngày."
+    },
+    {
+      "id": "a1-10-10-02",
+      "vi": "Bữa sáng, tôi ăn bánh mì và trứng.",
+      "en": "For breakfast, I have bread and eggs.",
+      "explanation": "“For breakfast” nói món ăn trong bữa sáng."
+    },
+    {
+      "id": "a1-10-10-03",
+      "vi": "Tôi uống một cốc sữa.",
+      "en": "I drink a glass of milk.",
+      "explanation": "“A glass of” chỉ một cốc sữa."
+    },
+    {
+      "id": "a1-10-10-04",
+      "vi": "Thỉnh thoảng tôi ăn một quả chuối.",
+      "en": "Sometimes I eat a banana.",
+      "explanation": "“Sometimes” diễn tả thói quen không thường xuyên."
+    },
+    {
+      "id": "a1-10-10-05",
+      "vi": "Bữa trưa, tôi thường ăn cơm.",
+      "en": "For lunch, I usually have rice.",
+      "explanation": "“Usually” nói điều thường làm; “rice” không đếm được."
+    },
+    {
+      "id": "a1-10-10-06",
+      "vi": "Tôi ăn cơm với thịt gà và rau.",
+      "en": "I have rice with chicken and vegetables.",
+      "explanation": "“With” liệt kê các món ăn cùng cơm."
+    },
+    {
+      "id": "a1-10-10-07",
+      "vi": "Tôi uống nước vào bữa trưa.",
+      "en": "I drink water with lunch.",
+      "explanation": "“With lunch” nghĩa là cùng bữa trưa."
+    },
+    {
+      "id": "a1-10-10-08",
+      "vi": "Buổi chiều, tôi ăn một quả táo.",
+      "en": "In the afternoon, I eat an apple.",
+      "explanation": "“In the afternoon” chỉ thời gian; “an” đứng trước “apple”."
+    },
+    {
+      "id": "a1-10-10-09",
+      "vi": "Đó là bữa ăn nhẹ của tôi.",
+      "en": "That's my snack.",
+      "explanation": "“Snack” là bữa ăn nhẹ; “that's” trỏ món vừa nói."
+    },
+    {
+      "id": "a1-10-10-10",
+      "vi": "Bữa tối, gia đình tôi ăn cùng nhau.",
+      "en": "For dinner, my family eats together.",
+      "explanation": "“My family” là chủ ngữ số ít trong cách dùng này nên “eats”."
+    },
+    {
+      "id": "a1-10-10-11",
+      "vi": "Chúng tôi thường ăn cá hoặc thịt gà.",
+      "en": "We usually have fish or chicken.",
+      "explanation": "“Or” đưa ra các lựa chọn thay thế."
+    },
+    {
+      "id": "a1-10-10-12",
+      "vi": "Mẹ tôi nấu một món súp nhỏ.",
+      "en": "My mother makes a small pot of soup.",
+      "explanation": "“A small pot of soup” là một nồi súp nhỏ."
+    },
+    {
+      "id": "a1-10-10-13",
+      "vi": "Tôi ăn rau mỗi ngày.",
+      "en": "I eat vegetables every day.",
+      "explanation": "“Every day” chỉ thói quen hằng ngày."
+    },
+    {
+      "id": "a1-10-10-14",
+      "vi": "Tôi không uống cà phê vào buổi tối.",
+      "en": "I don't drink coffee in the evening.",
+      "explanation": "“Don't drink” phủ định thói quen; “in the evening” chỉ buổi tối."
+    },
+    {
+      "id": "a1-10-10-15",
+      "vi": "Tôi uống trà sau bữa tối.",
+      "en": "I drink tea after dinner.",
+      "explanation": "“After dinner” chỉ thời điểm sau bữa tối."
+    },
+    {
+      "id": "a1-10-10-16",
+      "vi": "Vào thứ Bảy, chúng tôi ăn mì.",
+      "en": "On Saturdays, we have noodles.",
+      "explanation": "“On Saturdays” chỉ thói quen vào các ngày thứ Bảy."
+    },
+    {
+      "id": "a1-10-10-17",
+      "vi": "Tôi thích mì với trứng.",
+      "en": "I like noodles with eggs.",
+      "explanation": "“With” cho biết món trứng ăn kèm mì."
+    },
+    {
+      "id": "a1-10-10-18",
+      "vi": "Chủ nhật, bố tôi làm bánh kếp.",
+      "en": "On Sundays, my father makes pancakes.",
+      "explanation": "“On Sundays” chỉ thói quen; “makes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-10-10-19",
+      "vi": "Chúng tôi ăn bánh kếp với trái cây.",
+      "en": "We eat pancakes with fruit.",
+      "explanation": "“With fruit” chỉ trái cây ăn cùng bánh."
+    },
+    {
+      "id": "a1-10-10-20",
+      "vi": "Thực đơn hằng ngày của tôi khá đơn giản.",
+      "en": "My daily menu is quite simple.",
+      "explanation": "“Daily” nghĩa là hằng ngày; “quite” chỉ mức độ khá."
+    }
+  ]
+}

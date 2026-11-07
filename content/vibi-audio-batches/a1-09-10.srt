@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:02,200
+I need to pack my clothes in my suitcase.
+
+2
+00:00:02,391 --> 00:00:03,880
+The trip is three days long.
+
+3
+00:00:04,122 --> 00:00:05,560
+I'll bring three T-shirts.
+
+4
+00:00:05,724 --> 00:00:08,039
+Fold the shirts before you put them in the suitcase.
+
+5
+00:00:08,405 --> 00:00:10,440
+I put the shirts at the bottom of the suitcase.
+
+6
+00:00:10,687 --> 00:00:12,440
+I also need two pairs of pants.
+
+7
+00:00:12,597 --> 00:00:13,960
+These jeans are too heavy.
+
+8
+00:00:14,174 --> 00:00:15,720
+I'll bring the lighter pair of pants.
+
+9
+00:00:15,895 --> 00:00:17,240
+Don't forget to pack socks.
+
+10
+00:00:17,472 --> 00:00:19,160
+I've put my socks in a small bag.
+
+11
+00:00:19,316 --> 00:00:20,600
+Have you packed enough underwear?
+
+12
+00:00:20,806 --> 00:00:22,920
+Yes, I've packed them in my suitcase.
+
+13
+00:00:23,220 --> 00:00:24,360
+Should I bring a jacket?
+
+14
+00:00:24,817 --> 00:00:26,840
+Yes, it may be cold at night.
+
+15
+00:00:27,090 --> 00:00:28,440
+I'll put the jacket on top.
+
+16
+00:00:28,679 --> 00:00:30,600
+These shoes don't fit in the suitcase.
+
+17
+00:00:30,836 --> 00:00:32,040
+I'll wear those shoes.
+
+18
+00:00:32,292 --> 00:00:33,960
+My suitcase is almost full.
+
+19
+00:00:34,300 --> 00:00:36,120
+I need to check my packing list again.
+
+20
+00:00:36,465 --> 00:00:37,480
+Everything is ready now.
+

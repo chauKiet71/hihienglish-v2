@@ -1,0 +1,80 @@
+1
+00:00:00,103 --> 00:00:01,320
+How old is your mother?
+
+2
+00:00:01,479 --> 00:00:03,240
+My mother is forty years old.
+
+3
+00:00:03,447 --> 00:00:04,840
+How old is your father?
+
+4
+00:00:05,082 --> 00:00:07,080
+My father is forty-three years old.
+
+5
+00:00:07,286 --> 00:00:08,840
+How old is your older brother?
+
+6
+00:00:09,013 --> 00:00:11,160
+My older brother is eighteen years old.
+
+7
+00:00:11,307 --> 00:00:12,840
+How old is your younger sister?
+
+8
+00:00:13,020 --> 00:00:15,000
+My younger sister is nine years old.
+
+9
+00:00:15,211 --> 00:00:16,680
+How old is your grandfather?
+
+10
+00:00:16,876 --> 00:00:19,080
+My grandfather is seventy-five years old.
+
+11
+00:00:19,296 --> 00:00:20,680
+How old is your grandmother?
+
+12
+00:00:20,862 --> 00:00:23,080
+My grandmother is seventy-two years old.
+
+13
+00:00:23,196 --> 00:00:24,440
+How old is this baby?
+
+14
+00:00:24,661 --> 00:00:26,360
+This baby is one year old.
+
+15
+00:00:26,592 --> 00:00:28,520
+My brother and I are the same age.
+
+16
+00:00:28,833 --> 00:00:31,240
+My older sister is three years older than me.
+
+17
+00:00:31,560 --> 00:00:34,040
+My younger brother is two years younger than me.
+
+18
+00:00:34,315 --> 00:00:36,280
+My mother turns forty-one this year.
+
+19
+00:00:36,616 --> 00:00:38,600
+My father turns fifty next year.
+
+20
+00:00:38,904 --> 00:00:40,680
+I want to remember everyone's age.
+

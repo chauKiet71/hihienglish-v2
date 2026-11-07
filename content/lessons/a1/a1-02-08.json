@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-08",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 8,
+  "title": "Phân biệt âm dễ nhầm",
+  "sentences": [
+    {
+      "id": "a1-02-08-01",
+      "vi": "Tôi nghe thấy chữ B.",
+      "en": "I hear the letter B.",
+      "explanation": "“Hear” dùng khi nhận biết âm mình nghe; “the letter B” xác định chữ cái."
+    },
+    {
+      "id": "a1-02-08-02",
+      "vi": "Tôi nghe thấy chữ P.",
+      "en": "I hear the letter P.",
+      "explanation": "“The letter P” là tên chữ cái đang được nhắc đến."
+    },
+    {
+      "id": "a1-02-08-03",
+      "vi": "Chữ đó là B hay P?",
+      "en": "Is that B or P?",
+      "explanation": "“Or” nối hai khả năng; câu hỏi với “be” bắt đầu bằng “is”."
+    },
+    {
+      "id": "a1-02-08-04",
+      "vi": "Xin hãy nói lại chữ B.",
+      "en": "Please say B again.",
+      "explanation": "“Again” yêu cầu lặp lại; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-02-08-05",
+      "vi": "Chữ G nghe giống chữ J với tôi.",
+      "en": "G sounds like J to me.",
+      "explanation": "“Sounds like” diễn tả âm nghe giống; “G” là chủ ngữ số ít nên “sound” thêm “s”."
+    },
+    {
+      "id": "a1-02-08-06",
+      "vi": "Đó là chữ G, không phải J.",
+      "en": "That's G, not J.",
+      "explanation": "“That's” là “that is”; “not J” bác bỏ chữ bị nghe nhầm."
+    },
+    {
+      "id": "a1-02-08-07",
+      "vi": "Tôi nghe thấy chữ E, không phải I.",
+      "en": "I hear E, not I.",
+      "explanation": "“Not I” dùng để loại trừ chữ I khỏi điều vừa nghe."
+    },
+    {
+      "id": "a1-02-08-08",
+      "vi": "Chữ E đứng trước chữ F.",
+      "en": "E comes before F.",
+      "explanation": "“Comes before” giúp phân biệt chữ E bằng vị trí trong bảng chữ cái."
+    },
+    {
+      "id": "a1-02-08-09",
+      "vi": "Bạn nói M hay N?",
+      "en": "Did you say M or N?",
+      "explanation": "“Did” hỏi lại điều vừa nghe; sau “did” dùng “say” nguyên mẫu."
+    },
+    {
+      "id": "a1-02-08-10",
+      "vi": "Tôi nói M như trong từ “moon”.",
+      "en": "I said M as in “moon”.",
+      "explanation": "“As in” đưa từ ví dụ để làm rõ một chữ cái khi đánh vần."
+    },
+    {
+      "id": "a1-02-08-11",
+      "vi": "Tôi nói N như trong từ “name”.",
+      "en": "I said N as in “name”.",
+      "explanation": "“As in” nối chữ N với từ ví dụ dễ nhận biết."
+    },
+    {
+      "id": "a1-02-08-12",
+      "vi": "Chữ S có âm khác chữ F.",
+      "en": "S sounds different from F.",
+      "explanation": "“Different from” diễn tả sự khác biệt; “S” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-08-13",
+      "vi": "Xin hãy nói chậm từng chữ.",
+      "en": "Please say each letter slowly.",
+      "explanation": "“Slowly” là trạng từ bổ nghĩa cho động từ “say”."
+    },
+    {
+      "id": "a1-02-08-14",
+      "vi": "Tôi sẽ nghe thêm một lần nữa.",
+      "en": "I'll listen one more time.",
+      "explanation": "“I'll” là “I will”; “one more time” nghĩa là thêm một lần."
+    },
+    {
+      "id": "a1-02-08-15",
+      "vi": "Tôi nghe nhầm chữ T thành chữ D.",
+      "en": "I mistook T for D.",
+      "explanation": "“Mistook ... for ...” là quá khứ của “mistake ... for ...”, nói về sự nhầm lẫn."
+    },
+    {
+      "id": "a1-02-08-16",
+      "vi": "Chữ đầu tiên nghe như chữ V.",
+      "en": "The first letter sounds like V.",
+      "explanation": "“Sounds like” mô tả ấn tượng khi nghe; chủ ngữ số ít làm “sound” thêm “s”."
+    },
+    {
+      "id": "a1-02-08-17",
+      "vi": "Tôi không chắc đó là X hay S.",
+      "en": "I'm not sure if it's X or S.",
+      "explanation": "“If ... or ...” nêu hai khả năng; “I'm not sure” diễn tả chưa chắc chắn."
+    },
+    {
+      "id": "a1-02-08-18",
+      "vi": "Bạn có thể đánh vần tên đó không?",
+      "en": "Can you spell that name?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “spell”."
+    },
+    {
+      "id": "a1-02-08-19",
+      "vi": "Hãy dùng một từ ví dụ nhé.",
+      "en": "Please use an example word.",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “example”; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-02-08-20",
+      "vi": "Bây giờ tôi nghe rõ rồi.",
+      "en": "I can hear it clearly now.",
+      "explanation": "Sau “can” dùng “hear” nguyên mẫu; “clearly” bổ nghĩa cho cách nghe."
+    }
+  ]
+}

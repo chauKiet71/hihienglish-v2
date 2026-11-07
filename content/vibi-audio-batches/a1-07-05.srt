@@ -1,0 +1,80 @@
+1
+00:00:00,068 --> 00:00:01,480
+This table is round.
+
+2
+00:00:01,743 --> 00:00:03,240
+That table is square.
+
+3
+00:00:03,443 --> 00:00:05,240
+This door is rectangular.
+
+4
+00:00:05,435 --> 00:00:07,000
+The ball is spherical.
+
+5
+00:00:07,161 --> 00:00:08,840
+This sign is triangular.
+
+6
+00:00:09,077 --> 00:00:10,760
+The clock on the wall is round.
+
+7
+00:00:11,133 --> 00:00:12,360
+I have a square box.
+
+8
+00:00:12,632 --> 00:00:14,360
+She carries a rectangular bag.
+
+9
+00:00:14,637 --> 00:00:15,640
+The plate is oval.
+
+10
+00:00:15,848 --> 00:00:17,000
+The egg is oval.
+
+11
+00:00:17,312 --> 00:00:18,520
+What shape is the window?
+
+12
+00:00:18,805 --> 00:00:20,200
+The window is square.
+
+13
+00:00:20,396 --> 00:00:21,720
+Which object is round?
+
+14
+00:00:21,972 --> 00:00:23,080
+The lid is round.
+
+15
+00:00:23,424 --> 00:00:25,320
+Which object has four corners?
+
+16
+00:00:25,567 --> 00:00:27,160
+The book has four corners.
+
+17
+00:00:27,351 --> 00:00:29,160
+Find a rectangular object.
+
+18
+00:00:29,390 --> 00:00:30,360
+I found a phone.
+
+19
+00:00:30,722 --> 00:00:33,000
+A phone usually has a rectangular front.
+
+20
+00:00:33,209 --> 00:00:34,600
+Draw the shape of the box.
+

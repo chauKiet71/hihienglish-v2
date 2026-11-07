@@ -1,0 +1,72 @@
+1
+00:00:00,040 --> 00:00:03,000
+I got to the bus station at five past eight this morning.
+
+2
+00:00:03,207 --> 00:00:05,320
+The bus I planned to take left at eight.
+
+3
+00:00:05,514 --> 00:00:07,000
+So I missed that bus.
+
+4
+00:00:07,199 --> 00:00:09,560
+I asked the staff when the next bus left.
+
+5
+00:00:09,865 --> 00:00:12,200
+The staff said it was scheduled for eight thirty.
+
+6
+00:00:12,472 --> 00:00:14,520
+I checked the display for the service number.
+
+7
+00:00:14,749 --> 00:00:20,600
+My service appeared with the words “Delayed by fifteen minutes.” I asked if it was the eight thirty bus.
+
+8
+00:00:20,874 --> 00:00:22,440
+The staff confirmed that it was.
+
+9
+00:00:22,633 --> 00:00:24,920
+The new departure time was eight forty-five.
+
+10
+00:00:25,218 --> 00:00:27,480
+I had enough time to buy a bottle of water.
+
+11
+00:00:27,973 --> 00:00:30,200
+I texted my friend that I would arrive late.
+
+12
+00:00:30,587 --> 00:00:33,160
+My friend said she'd wait at the café near the stop.
+
+13
+00:00:33,436 --> 00:00:38,440
+Then the display changed from “Delayed” to “Boarding.” I knew it was time to go to the boarding gate.
+
+14
+00:00:38,680 --> 00:00:41,240
+I checked the route number again before joining the queue.
+
+15
+00:00:41,429 --> 00:00:45,320
+The bus arrived late, but the driver clearly announced the route number.
+
+16
+00:00:45,706 --> 00:00:47,560
+I got on and sat by the window.
+
+17
+00:00:47,867 --> 00:00:50,440
+I felt relieved because I understood the notice.
+
+18
+00:00:50,841 --> 00:00:53,160
+Next time, I'll get to the station earlier.
+

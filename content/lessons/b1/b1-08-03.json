@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-03",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 3,
+  "title": "Lập lịch tuần",
+  "sentences": [
+    {"id":"b1-08-03-01","vi":"Tối chủ nhật, tôi mở lịch để lên kế hoạch cho tuần mới.","en":"On Sunday evening, I open my calendar to plan the new week.","explanation":"‘On Sunday evening’ nêu thời điểm; ‘to plan’ chỉ mục đích mở lịch."},
+    {"id":"b1-08-03-02","vi":"Tôi ghi các giờ học cố định trước khi thêm việc khác.","en":"I enter my fixed class times before adding other tasks.","explanation":"‘Fixed class times’ là giờ học cố định; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-03-03","vi":"Thứ hai và thứ tư, tôi có lớp từ chín giờ đến mười hai giờ.","en":"I have class from nine to twelve on Monday and Wednesday.","explanation":"‘From ... to ...’ diễn đạt khoảng giờ; ‘on’ dùng trước ngày trong tuần."},
+    {"id":"b1-08-03-04","vi":"Thứ ba và thứ năm, tôi làm thêm ở hiệu sách vào buổi chiều.","en":"On Tuesday and Thursday, I work part-time at a bookshop in the afternoon.","explanation":"‘Work part-time’ là làm thêm; ‘at a bookshop’ nêu nơi làm."},
+    {"id":"b1-08-03-05","vi":"Tôi cũng tính thời gian đi xe buýt đến lớp và đến chỗ làm.","en":"I also allow time for the bus journeys to class and work.","explanation":"‘Allow time for’ nghĩa là chừa thời gian; ‘also’ thêm việc đi lại vào lịch."},
+    {"id":"b1-08-03-06","vi":"Bài báo cáo nhóm phải nộp vào chiều thứ sáu.","en":"Our group report is due on Friday afternoon.","explanation":"‘Is due’ nêu hạn nộp; ‘on Friday afternoon’ chỉ thời điểm cụ thể."},
+    {"id":"b1-08-03-07","vi":"Tôi chia bài báo cáo thành phần tìm tài liệu, viết nháp và kiểm tra lại.","en":"I divide the report into research, drafting and a final review.","explanation":"‘Divide ... into ...’ là chia thành; ba danh từ nêu các giai đoạn."},
+    {"id":"b1-08-03-08","vi":"Chiều thứ hai, tôi dành một giờ để tìm tài liệu sau khi tan lớp.","en":"On Monday afternoon, I set aside an hour for research after class.","explanation":"‘Set aside an hour’ là dành riêng một giờ; ‘after class’ chỉ thời điểm."},
+    {"id":"b1-08-03-09","vi":"Sáng thứ ba, tôi viết bản nháp trước ca làm ở hiệu sách.","en":"On Tuesday morning, I write a draft before my shift at the bookshop.","explanation":"‘Before my shift’ nêu thứ tự công việc; ‘a draft’ là bản nháp."},
+    {"id":"b1-08-03-10","vi":"Tối thứ tư, nhóm có thể đọc bản nháp và góp ý trực tuyến.","en":"On Wednesday evening, the group can read the draft and give feedback online.","explanation":"‘Can read’ nêu việc dự kiến; ‘give feedback’ là góp ý."},
+    {"id":"b1-08-03-11","vi":"Sáng thứ năm, tôi chừa thời gian sửa bài theo góp ý của nhóm.","en":"On Thursday morning, I leave time to revise the report using the group's feedback.","explanation":"‘Leave time to’ là chừa thời gian để làm; ‘using’ nêu căn cứ sửa bài."},
+    {"id":"b1-08-03-12","vi":"Tôi không đợi đến đúng hạn thứ sáu mới xem lại bản cuối.","en":"I do not wait until Friday's deadline to check the final version.","explanation":"‘Wait until’ chỉ mốc chờ; câu phủ định nhấn mạnh kiểm tra trước hạn."},
+    {"id":"b1-08-03-13","vi":"Tôi còn đặt một buổi ôn tiếng Anh ngắn vào sáng thứ sáu.","en":"I also schedule a short English study session on Friday morning.","explanation":"‘Schedule’ là xếp lịch; ‘also’ thêm việc ngoài bài báo cáo."},
+    {"id":"b1-08-03-14","vi":"Tôi dự định đi chợ vào sáng thứ bảy, khi không có lớp hoặc ca làm.","en":"I plan to shop for groceries on Saturday morning, when I have neither class nor work.","explanation":"‘Plan to shop’ nêu dự định; ‘neither ... nor ...’ phủ định cả lớp và ca làm."},
+    {"id":"b1-08-03-15","vi":"Chiều chủ nhật, tôi để thời gian thăm ông bà và nghỉ ngơi.","en":"I keep Sunday afternoon free to visit my grandparents and rest.","explanation":"‘Keep ... free’ nghĩa là để trống lịch; ‘to visit’ nêu mục đích."},
+    {"id":"b1-08-03-16","vi":"Giữa hai việc được xếp gần nhau, tôi để một khoảng trống để không phải chạy vội.","en":"I leave a gap between tasks scheduled close together so I do not have to rush.","explanation":"‘Leave a gap between’ là chừa khoảng trống; ‘so’ nêu mục đích."},
+    {"id":"b1-08-03-17","vi":"Tôi không lấp kín mọi giờ vì có thể có việc phát sinh.","en":"I do not fill every hour because unexpected tasks may come up.","explanation":"‘Because’ nêu lý do giữ giờ trống; ‘come up’ là phát sinh."},
+    {"id":"b1-08-03-18","vi":"Trước khi chốt lịch, tôi hỏi nhóm xem tối thứ tư có phù hợp không.","en":"Before finalising the schedule, I ask the group whether Wednesday evening works for them.","explanation":"Sau ‘before’ dùng động từ thêm ‘-ing’; ‘whether’ mở câu hỏi có phù hợp không."},
+    {"id":"b1-08-03-19","vi":"Giữa tuần, tôi xem lại những việc đã xong và những việc cần chuyển ngày.","en":"Midweek, I review what I have finished and what I need to move to another day.","explanation":"‘Midweek’ chỉ giữa tuần; hai mệnh đề ‘what’ nêu nội dung xem lại."},
+    {"id":"b1-08-03-20","vi":"Lịch tuần giúp tôi thấy cả việc học, việc làm lẫn thời gian riêng trong một chỗ.","en":"My weekly schedule lets me see my studies, work and personal time in one place.","explanation":"‘Lets me see’ nêu ích lợi; ba danh từ liệt kê các phần của tuần."}
+  ]
+}

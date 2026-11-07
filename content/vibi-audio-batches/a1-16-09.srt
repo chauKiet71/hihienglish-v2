@@ -1,0 +1,80 @@
+1
+00:00:00,097 --> 00:00:01,640
+It's sunny and pleasant today.
+
+2
+00:00:01,990 --> 00:00:03,400
+I want to go to the park.
+
+3
+00:00:03,655 --> 00:00:05,720
+I put on a hat before going outside.
+
+4
+00:00:06,033 --> 00:00:07,960
+My younger sister brings a water bottle.
+
+5
+00:00:08,283 --> 00:00:10,040
+We walk in the shade of the trees.
+
+6
+00:00:10,406 --> 00:00:12,360
+My friend cycles on the small path.
+
+7
+00:00:12,880 --> 00:00:14,440
+We play badminton in the morning.
+
+8
+00:00:14,640 --> 00:00:16,600
+At noon, we rest indoors.
+
+9
+00:00:16,954 --> 00:00:18,600
+I drink water after playing.
+
+10
+00:00:19,007 --> 00:00:20,760
+My father gardens when it's sunny.
+
+11
+00:00:21,057 --> 00:00:23,160
+He waters the plants early in the morning.
+
+12
+00:00:23,349 --> 00:00:25,640
+My mother hangs the clothes outside to dry.
+
+13
+00:00:25,946 --> 00:00:28,040
+The sun helps the clothes dry quickly.
+
+14
+00:00:28,361 --> 00:00:30,040
+We're having a picnic this afternoon.
+
+15
+00:00:30,349 --> 00:00:32,119
+I bring sandwiches and fruit.
+
+16
+00:00:32,487 --> 00:00:33,960
+We sit on a picnic blanket.
+
+17
+00:00:34,270 --> 00:00:35,640
+I can see the blue sky.
+
+18
+00:00:35,947 --> 00:00:38,280
+It gets hotter, so we move into the shade.
+
+19
+00:00:38,676 --> 00:00:40,680
+I put on sunscreen before playing again.
+
+20
+00:00:40,993 --> 00:00:43,320
+A sunny day is fun when we play together.
+

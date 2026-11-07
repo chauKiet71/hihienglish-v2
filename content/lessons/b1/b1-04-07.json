@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-07",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 7,
+  "title": "Nói cách sửa lỗi",
+  "sentences": [
+    {"id":"b1-04-07-01","vi":"Tôi thường mắc lỗi khi nói tiếng Anh quá nhanh.","en":"I often make mistakes when I speak English too quickly.","explanation":"‘Make mistakes’ là cách nói mắc lỗi; ‘when’ nêu tình huống lỗi xuất hiện."},
+    {"id":"b1-04-07-02","vi":"Tôi đã từng thấy xấu hổ mỗi khi giáo viên sửa lời mình.","en":"I used to feel embarrassed whenever my teacher corrected me.","explanation":"‘Used to’ nói cảm giác thường có trong quá khứ; ‘whenever’ nghĩa là mỗi khi."},
+    {"id":"b1-04-07-03","vi":"Bây giờ tôi coi lời sửa là thông tin giúp mình học tốt hơn.","en":"Now I see corrections as information that helps me learn better.","explanation":"‘See ... as’ nghĩa là xem điều gì như điều gì; ‘that helps’ bổ nghĩa cho ‘information’."},
+    {"id":"b1-04-07-04","vi":"Khi ai đó sửa lỗi, tôi nghe hết câu trước khi trả lời.","en":"When someone corrects me, I listen to the whole sentence before replying.","explanation":"‘When’ nêu tình huống; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-07-05","vi":"Tôi nhắc lại cách nói đúng để ghi nhớ âm và trật tự từ.","en":"I repeat the correct version to remember the sounds and word order.","explanation":"‘To remember’ nêu mục đích nhắc lại; ‘word order’ là trật tự từ."},
+    {"id":"b1-04-07-06","vi":"Nếu chưa hiểu, tôi hỏi vì sao câu ban đầu của mình chưa đúng.","en":"If I do not understand, I ask why my original sentence was incorrect.","explanation":"‘If’ nêu điều kiện; sau ‘ask why’ dùng trật tự câu kể trong câu hỏi gián tiếp."},
+    {"id":"b1-04-07-07","vi":"Giáo viên thường cho tôi một ví dụ khác để so sánh.","en":"My teacher often gives me another example to compare.","explanation":"‘Gives me another example’ nói việc đưa thêm ví dụ; ‘to compare’ nêu mục đích."},
+    {"id":"b1-04-07-08","vi":"Tôi ghi lỗi vào một cuốn sổ nhỏ cùng với câu đã sửa.","en":"I write the mistake in a small notebook along with the corrected sentence.","explanation":"‘Along with’ nghĩa là cùng với; ‘corrected sentence’ là câu sau khi sửa."},
+    {"id":"b1-04-07-09","vi":"Tôi chia lỗi thành lỗi từ vựng, ngữ pháp và phát âm.","en":"I divide my mistakes into vocabulary, grammar, and pronunciation mistakes.","explanation":"‘Divide ... into’ diễn tả việc phân loại; ba nhóm lỗi được liệt kê song song."},
+    {"id":"b1-04-07-10","vi":"Nếu cùng một lỗi xuất hiện nhiều lần, tôi ưu tiên sửa nó trước.","en":"If the same mistake appears several times, I focus on correcting it first.","explanation":"‘If’ nêu tiêu chí ưu tiên; sau ‘focus on’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-07-11","vi":"Ví dụ, ở thì hiện tại đơn, tôi hay quên thêm 's' vào động từ khi chủ ngữ là 'he'.","en":"For example, in the simple present, I often forget to add 's' to the verb when the subject is 'he'.","explanation":"‘In the simple present’ giới hạn quy tắc ở thì hiện tại đơn; ‘forget to add’ là quên thêm đuôi động từ."},
+    {"id":"b1-04-07-12","vi":"Tôi viết năm câu với 'he' để luyện dạng động từ đúng.","en":"I write five sentences with 'he' to practise the correct verb form.","explanation":"‘To practise’ nêu mục đích viết câu; ‘verb form’ là dạng động từ."},
+    {"id":"b1-04-07-13","vi":"Sau đó, tôi tự đọc to các câu ấy vài lần.","en":"Then I read those sentences aloud to myself several times.","explanation":"‘Then’ nối bước tiếp theo; ‘aloud’ nghĩa là thành tiếng."},
+    {"id":"b1-04-07-14","vi":"Với lỗi phát âm, tôi nghe bản ghi âm cách đọc đúng rồi ghi âm giọng mình.","en":"For pronunciation mistakes, I listen to a recording of the correct pronunciation and then record my own voice.","explanation":"‘A recording of the correct pronunciation’ là bản ghi âm cách đọc đúng; ‘then’ sắp xếp hai bước sửa lỗi."},
+    {"id":"b1-04-07-15","vi":"Tôi so hai bản ghi âm để nhận ra âm mình còn nói chưa rõ.","en":"I compare the two recordings to see which sounds I still struggle to pronounce clearly.","explanation":"‘To see which’ nêu mục đích so sánh; ‘struggle to pronounce clearly’ diễn tả âm còn khó đọc rõ."},
+    {"id":"b1-04-07-16","vi":"Tôi nhờ bạn học kiểm tra xem cách phát âm mới có dễ hiểu hơn không.","en":"I ask a classmate to check whether my new pronunciation is easier to understand.","explanation":"‘Ask someone to check’ diễn tả lời nhờ; ‘whether’ dẫn câu hỏi có hoặc không."},
+    {"id":"b1-04-07-17","vi":"Đối với bài viết, tôi sửa từng đoạn trước khi viết lại cả bài.","en":"For my writing, I correct one paragraph at a time before rewriting the whole piece.","explanation":"‘One paragraph at a time’ chỉ cách làm từng phần; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-07-18","vi":"Tôi không xóa câu cũ vì muốn nhìn thấy mình đã tiến bộ ra sao.","en":"I do not delete the original sentence because I want to see how I have improved.","explanation":"‘Because’ nêu lý do; ‘how I have improved’ là mệnh đề hỏi gián tiếp về tiến bộ."},
+    {"id":"b1-04-07-19","vi":"Một tuần sau, tôi thử dùng lại cấu trúc đó trong câu mới.","en":"A week later, I try to use that structure again in a new sentence.","explanation":"‘A week later’ đặt mốc ôn lại; ‘try to use’ nêu nỗ lực vận dụng."},
+    {"id":"b1-04-07-20","vi":"Sửa lỗi hiệu quả nghĩa là hiểu lỗi, luyện lại và kiểm tra lần nữa.","en":"Correcting mistakes effectively means understanding them, practising again, and checking once more.","explanation":"Sau ‘means’ dùng các động từ thêm ‘-ing’ song song để tóm tắt ba bước."}
+  ]
+}

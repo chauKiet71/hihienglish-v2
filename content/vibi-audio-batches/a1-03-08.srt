@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:01,720
+My appointment is on Monday.
+
+2
+00:00:01,960 --> 00:00:03,880
+The appointment starts at nine o'clock.
+
+3
+00:00:04,243 --> 00:00:06,280
+I have an appointment on 5 June.
+
+4
+00:00:06,591 --> 00:00:08,520
+The name on the appointment card is An.
+
+5
+00:00:08,830 --> 00:00:10,120
+The place is room two.
+
+6
+00:00:10,444 --> 00:00:12,440
+The appointment time is half past ten.
+
+7
+00:00:12,888 --> 00:00:14,600
+Please arrive ten minutes early.
+
+8
+00:00:14,929 --> 00:00:15,960
+I need to bring my ID.
+
+9
+00:00:16,357 --> 00:00:19,080
+The calendar says Tuesday, not Wednesday.
+
+10
+00:00:19,508 --> 00:00:22,040
+The date on the calendar is 12 August.
+
+11
+00:00:22,319 --> 00:00:23,720
+I have two appointments today.
+
+12
+00:00:23,906 --> 00:00:25,800
+The first appointment is at eight o'clock.
+
+13
+00:00:26,089 --> 00:00:28,120
+The second appointment is at three p.m.
+
+14
+00:00:28,237 --> 00:00:30,440
+There is a one-hour break between the appointments.
+
+15
+00:00:30,786 --> 00:00:32,439
+I'll put the appointment time on my phone.
+
+16
+00:00:32,740 --> 00:00:34,520
+Please check the appointment date again.
+
+17
+00:00:34,924 --> 00:00:36,680
+I can see Friday on the calendar.
+
+18
+00:00:37,112 --> 00:00:38,760
+The appointment has moved to Friday.
+
+19
+00:00:39,041 --> 00:00:40,920
+Our appointment is still at two o'clock.
+
+20
+00:00:41,248 --> 00:00:42,520
+I have confirmed the appointment.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-06",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 6,
+  "title": "Hỏi giờ",
+  "sentences": [
+    {
+      "id": "a1-03-06-01",
+      "vi": "Bây giờ là mấy giờ?",
+      "en": "What time is it?",
+      "explanation": "“What time” hỏi giờ; “it” là chủ ngữ trong câu hỏi về thời gian."
+    },
+    {
+      "id": "a1-03-06-02",
+      "vi": "Bạn có biết bây giờ là mấy giờ không?",
+      "en": "Do you know what time it is?",
+      "explanation": "Trong mệnh đề gián tiếp “what time it is”, “it” đứng trước “is”."
+    },
+    {
+      "id": "a1-03-06-03",
+      "vi": "Bạn có đồng hồ không?",
+      "en": "Do you have a watch?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “a watch” là một chiếc đồng hồ đeo tay."
+    },
+    {
+      "id": "a1-03-06-04",
+      "vi": "Bạn có thể cho tôi biết giờ không?",
+      "en": "Can you tell me the time?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “tell”; “the time” chỉ giờ hiện tại."
+    },
+    {
+      "id": "a1-03-06-05",
+      "vi": "Xin lỗi, bây giờ là mấy giờ?",
+      "en": "Excuse me, what time is it?",
+      "explanation": "“Excuse me” mở đầu câu hỏi lịch sự với người lạ."
+    },
+    {
+      "id": "a1-03-06-06",
+      "vi": "Lớp học bắt đầu lúc mấy giờ?",
+      "en": "What time does the class start?",
+      "explanation": "Chủ ngữ số ít “the class” làm câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-03-06-07",
+      "vi": "Xe buýt đến lúc mấy giờ?",
+      "en": "What time does the bus arrive?",
+      "explanation": "Sau trợ động từ “does”, “arrive” giữ dạng nguyên mẫu."
+    },
+    {
+      "id": "a1-03-06-08",
+      "vi": "Chúng ta gặp nhau lúc mấy giờ?",
+      "en": "What time do we meet?",
+      "explanation": "Chủ ngữ “we” đi với trợ động từ “do” trong câu hỏi."
+    },
+    {
+      "id": "a1-03-06-09",
+      "vi": "Bạn thường thức dậy lúc mấy giờ?",
+      "en": "What time do you usually wake up?",
+      "explanation": "“Usually” diễn tả thói quen; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-03-06-10",
+      "vi": "Bạn đi ngủ lúc mấy giờ?",
+      "en": "What time do you go to bed?",
+      "explanation": "“Go to bed” là cụm cố định nghĩa là đi ngủ."
+    },
+    {
+      "id": "a1-03-06-11",
+      "vi": "Giờ ăn trưa là lúc mấy giờ?",
+      "en": "What time is lunch?",
+      "explanation": "“Lunch” là bữa trưa; câu hỏi với “be” đặt “is” trước chủ ngữ."
+    },
+    {
+      "id": "a1-03-06-12",
+      "vi": "Phim bắt đầu lúc mấy giờ?",
+      "en": "What time does the film start?",
+      "explanation": "“The film” số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-03-06-13",
+      "vi": "Cửa hàng mở cửa lúc mấy giờ?",
+      "en": "What time does the shop open?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “open”."
+    },
+    {
+      "id": "a1-03-06-14",
+      "vi": "Cửa hàng đóng cửa lúc mấy giờ?",
+      "en": "What time does the shop close?",
+      "explanation": "“Close” là động từ đóng cửa; câu hỏi dùng “does” với “the shop”."
+    },
+    {
+      "id": "a1-03-06-15",
+      "vi": "Bạn có rảnh lúc bảy giờ không?",
+      "en": "Are you free at seven o'clock?",
+      "explanation": "Giới từ “at” dùng trước một giờ cụ thể."
+    },
+    {
+      "id": "a1-03-06-16",
+      "vi": "Chúng ta có thể gặp lúc tám giờ không?",
+      "en": "Can we meet at eight o'clock?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “meet”; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-03-06-17",
+      "vi": "Bây giờ đã chín giờ chưa?",
+      "en": "Is it nine o'clock yet?",
+      "explanation": "“Yet” hỏi liệu đã đến mốc chín giờ hay chưa."
+    },
+    {
+      "id": "a1-03-06-18",
+      "vi": "Chúng ta đến muộn rồi phải không?",
+      "en": "Are we late?",
+      "explanation": "“Late” là tính từ sau “are”; câu hỏi với “we” bắt đầu bằng “are”."
+    },
+    {
+      "id": "a1-03-06-19",
+      "vi": "Bạn có thể kiểm tra giờ không?",
+      "en": "Can you check the time?",
+      "explanation": "“Check the time” nghĩa là xem giờ; sau “can” dùng “check”."
+    },
+    {
+      "id": "a1-03-06-20",
+      "vi": "Đồng hồ này chỉ mấy giờ?",
+      "en": "What time does this clock show?",
+      "explanation": "“This clock” số ít nên câu hỏi dùng “does”; “show” chỉ giờ hiện trên đồng hồ."
+    }
+  ]
+}

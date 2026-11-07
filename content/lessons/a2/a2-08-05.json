@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-05",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 5,
+  "title": "Hỏi giờ nhận phòng",
+  "sentences": [
+    {
+      "id": "a2-08-05-01",
+      "vi": "Khách sạn cho nhận phòng từ mấy giờ?",
+      "en": "What time can we check in?",
+      "explanation": "“Check in” là nhận phòng; “what time” hỏi giờ."
+    },
+    {
+      "id": "a2-08-05-02",
+      "vi": "Bạn có thể nhận phòng từ hai giờ chiều.",
+      "en": "You can check in from two in the afternoon.",
+      "explanation": "“From two” chỉ giờ bắt đầu được nhận phòng."
+    },
+    {
+      "id": "a2-08-05-03",
+      "vi": "Nếu tôi đến lúc mười hai giờ thì sao?",
+      "en": "What if I arrive at noon?",
+      "explanation": "“What if” hỏi cách xử lý tình huống; “at noon” là lúc trưa."
+    },
+    {
+      "id": "a2-08-05-04",
+      "vi": "Bạn có thể gửi hành lý ở quầy lễ tân.",
+      "en": "You can leave your luggage at the front desk.",
+      "explanation": "“Leave your luggage” là gửi hành lý; “front desk” là quầy lễ tân."
+    },
+    {
+      "id": "a2-08-05-05",
+      "vi": "Tôi có thể nhận phòng sớm hơn không?",
+      "en": "Could I check in earlier?",
+      "explanation": "“Could I” hỏi lịch sự; “earlier” là sớm hơn."
+    },
+    {
+      "id": "a2-08-05-06",
+      "vi": "Điều đó tùy vào phòng còn trống.",
+      "en": "That depends on room availability.",
+      "explanation": "“Depends on” là tùy thuộc; “availability” là tình trạng phòng."
+    },
+    {
+      "id": "a2-08-05-07",
+      "vi": "Hãy gọi cho khách sạn vào sáng hôm đó.",
+      "en": "Please call the hotel that morning.",
+      "explanation": "“That morning” chỉ buổi sáng của ngày nhận phòng."
+    },
+    {
+      "id": "a2-08-05-08",
+      "vi": "Chúng tôi sẽ kiểm tra phòng đã sẵn sàng chưa.",
+      "en": "We'll check if the room is ready.",
+      "explanation": "“If the room is ready” hỏi phòng đã sẵn sàng chưa."
+    },
+    {
+      "id": "a2-08-05-09",
+      "vi": "Tôi cần xuất trình giấy tờ gì khi nhận phòng?",
+      "en": "What document do I need to show at check-in?",
+      "explanation": "“Document” là giấy tờ; “at check-in” là lúc nhận phòng."
+    },
+    {
+      "id": "a2-08-05-10",
+      "vi": "Hãy mang theo giấy tờ tùy thân của bạn.",
+      "en": "Please bring your ID.",
+      "explanation": "“ID” là giấy tờ tùy thân; “please bring” là lời nhắc lịch sự."
+    },
+    {
+      "id": "a2-08-05-11",
+      "vi": "Thủ tục nhận phòng mất bao lâu?",
+      "en": "How long does check-in take?",
+      "explanation": "“How long” hỏi thời lượng; “check-in” là thủ tục nhận phòng."
+    },
+    {
+      "id": "a2-08-05-12",
+      "vi": "Thông thường chỉ khoảng năm phút.",
+      "en": "Usually, it takes about five minutes.",
+      "explanation": "“Usually” chỉ thông thường; “about” là khoảng."
+    },
+    {
+      "id": "a2-08-05-13",
+      "vi": "Nếu đến muộn buổi tối, tôi vẫn nhận phòng được chứ?",
+      "en": "Can I still check in if I arrive late at night?",
+      "explanation": "“Still” là vẫn; “if” nêu điều kiện đến muộn."
+    },
+    {
+      "id": "a2-08-05-14",
+      "vi": "Có, quầy lễ tân mở cả đêm.",
+      "en": "Yes, the front desk is open all night.",
+      "explanation": "“All night” nghĩa là suốt đêm."
+    },
+    {
+      "id": "a2-08-05-15",
+      "vi": "Tôi sẽ báo trước nếu chuyến bay bị chậm.",
+      "en": "I'll let you know if my flight is delayed.",
+      "explanation": "“Let you know” là báo; “if” nêu tình huống."
+    },
+    {
+      "id": "a2-08-05-16",
+      "vi": "Xin cho tôi biết giờ trả phòng nữa.",
+      "en": "Please tell me the check-out time too.",
+      "explanation": "“Check-out time” là giờ trả phòng; “too” là thêm nữa."
+    },
+    {
+      "id": "a2-08-05-17",
+      "vi": "Giờ trả phòng là mười một giờ sáng.",
+      "en": "Check-out is at eleven in the morning.",
+      "explanation": "“At eleven” nêu giờ; “check-out” là trả phòng."
+    },
+    {
+      "id": "a2-08-05-18",
+      "vi": "Tôi có thể để hành lý sau khi trả phòng không?",
+      "en": "Can I leave my luggage after check-out?",
+      "explanation": "“After check-out” chỉ thời điểm sau khi trả phòng."
+    },
+    {
+      "id": "a2-08-05-19",
+      "vi": "Có, chúng tôi có nơi giữ hành lý.",
+      "en": "Yes, we have a place to store luggage.",
+      "explanation": "“To store luggage” nêu mục đích của nơi đó."
+    },
+    {
+      "id": "a2-08-05-20",
+      "vi": "Cảm ơn, giờ tôi biết cách sắp xếp giờ đến.",
+      "en": "Thanks, now I know how to plan my arrival.",
+      "explanation": "“How to plan” nghĩa là cách sắp xếp; “arrival” là lúc đến."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,071 --> 00:00:01,640
+Which season do you like best?
+
+2
+00:00:01,988 --> 00:00:03,480
+I like spring best.
+
+3
+00:00:03,820 --> 00:00:05,080
+Why do you like spring?
+
+4
+00:00:05,334 --> 00:00:07,240
+Because flowers bloom in spring.
+
+5
+00:00:07,569 --> 00:00:09,880
+Summer is my younger brother's favorite season.
+
+6
+00:00:10,085 --> 00:00:11,560
+He likes swimming when it's hot.
+
+7
+00:00:11,888 --> 00:00:13,400
+My older sister likes autumn.
+
+8
+00:00:13,709 --> 00:00:15,000
+She likes the cool air.
+
+9
+00:00:15,201 --> 00:00:16,520
+My father likes winter.
+
+10
+00:00:16,709 --> 00:00:18,920
+He likes drinking hot tea when it's cold.
+
+11
+00:00:19,281 --> 00:00:21,000
+My mother likes spring and autumn.
+
+12
+00:00:21,328 --> 00:00:22,840
+She doesn't like very hot days.
+
+13
+00:00:23,039 --> 00:00:25,160
+I like seeing green trees in spring.
+
+14
+00:00:25,345 --> 00:00:27,160
+I like eating ice cream in summer.
+
+15
+00:00:27,446 --> 00:00:29,720
+In autumn, I like walking in the park.
+
+16
+00:00:29,971 --> 00:00:32,119
+In winter, I like reading at home.
+
+17
+00:00:32,522 --> 00:00:35,080
+Where I live, it often rains in summer.
+
+18
+00:00:35,567 --> 00:00:38,040
+I still like summer because I have a school break.
+
+19
+00:00:38,430 --> 00:00:40,360
+Everyone has a different favorite season.
+
+20
+00:00:40,666 --> 00:00:42,600
+Every season has something interesting.
+

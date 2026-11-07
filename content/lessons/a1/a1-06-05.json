@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-05",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 5,
+  "title": "Hỏi mượn bút",
+  "sentences": [
+    {
+      "id": "a1-06-05-01",
+      "vi": "Tôi có thể mượn bút của bạn không?",
+      "en": "Can I borrow your pen?",
+      "explanation": "“Can I” dùng để xin phép; “borrow” là mượn từ người khác."
+    },
+    {
+      "id": "a1-06-05-02",
+      "vi": "Được chứ, đây là bút của tôi.",
+      "en": "Sure, here is my pen.",
+      "explanation": "“Here is” dùng khi đưa một vật; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-06-05-03",
+      "vi": "Tôi có thể mượn bút chì không?",
+      "en": "Can I borrow a pencil?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “borrow”; “a pencil” là một cây bút chì."
+    },
+    {
+      "id": "a1-06-05-04",
+      "vi": "Xin lỗi, tôi chỉ có một cây.",
+      "en": "Sorry, I only have one.",
+      "explanation": "“One” thay cho “pencil” đã được nhắc; “only” nhấn mạnh số lượng."
+    },
+    {
+      "id": "a1-06-05-05",
+      "vi": "Bạn có bút dự phòng không?",
+      "en": "Do you have a spare pen?",
+      "explanation": "“Spare” nghĩa là dự phòng; câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-06-05-06",
+      "vi": "Có, tôi có thêm một cây.",
+      "en": "Yes, I have an extra one.",
+      "explanation": "“An extra one” là thêm một cây bút; “one” tránh lặp danh từ."
+    },
+    {
+      "id": "a1-06-05-07",
+      "vi": "Tôi mượn trong năm phút được không?",
+      "en": "Can I borrow it for five minutes?",
+      "explanation": "“For five minutes” chỉ khoảng thời gian mượn; sau “can” dùng “borrow”."
+    },
+    {
+      "id": "a1-06-05-08",
+      "vi": "Được, nhưng hãy trả lại nhé.",
+      "en": "Yes, but please give it back.",
+      "explanation": "“Give it back” nghĩa là trả lại; “but” nối điều kiện với lời đồng ý."
+    },
+    {
+      "id": "a1-06-05-09",
+      "vi": "Tôi sẽ trả lại sau giờ học.",
+      "en": "I'll give it back after class.",
+      "explanation": "“I'll” là “I will”; “after class” là sau giờ học."
+    },
+    {
+      "id": "a1-06-05-10",
+      "vi": "Bút của bạn ở đâu?",
+      "en": "Where is your pen?",
+      "explanation": "“Where” hỏi vị trí; “your pen” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-05-11",
+      "vi": "Tôi để quên bút ở nhà.",
+      "en": "I left my pen at home.",
+      "explanation": "“Left” là quá khứ của “leave”, nói đã để quên; “at home” là ở nhà."
+    },
+    {
+      "id": "a1-06-05-12",
+      "vi": "Vậy bạn dùng bút của tôi nhé.",
+      "en": "Then use my pen.",
+      "explanation": "“Then” nối với tình huống trước; “use” ở đầu là câu mệnh lệnh."
+    },
+    {
+      "id": "a1-06-05-13",
+      "vi": "Cảm ơn bạn nhiều.",
+      "en": "Thank you very much.",
+      "explanation": "“Very much” đặt sau lời cảm ơn để tăng mức độ."
+    },
+    {
+      "id": "a1-06-05-14",
+      "vi": "Bút này viết rất tốt.",
+      "en": "This pen writes very well.",
+      "explanation": "“This pen” số ít nên “write” thêm “s”; “well” là trạng từ."
+    },
+    {
+      "id": "a1-06-05-15",
+      "vi": "Bạn có cần bút ngay không?",
+      "en": "Do you need the pen now?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”; “now” là ngay lúc này."
+    },
+    {
+      "id": "a1-06-05-16",
+      "vi": "Chưa, bạn cứ dùng tiếp.",
+      "en": "Not yet, you can keep using it.",
+      "explanation": "“Not yet” nghĩa là chưa; “keep using” là tiếp tục dùng."
+    },
+    {
+      "id": "a1-06-05-17",
+      "vi": "Tôi đã dùng xong rồi.",
+      "en": "I'm done with it.",
+      "explanation": "“Be done with” nghĩa là đã dùng xong một vật."
+    },
+    {
+      "id": "a1-06-05-18",
+      "vi": "Đây, bút của bạn đây.",
+      "en": "Here is your pen.",
+      "explanation": "“Here is” dùng khi trả hoặc đưa một vật cho người khác."
+    },
+    {
+      "id": "a1-06-05-19",
+      "vi": "Cảm ơn bạn đã trả lại.",
+      "en": "Thanks for giving it back.",
+      "explanation": "Sau “for”, động từ “give” dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-06-05-20",
+      "vi": "Lần sau tôi sẽ mang bút của mình.",
+      "en": "I'll bring my own pen next time.",
+      "explanation": "“My own pen” nhấn mạnh bút của chính mình; “next time” là lần sau."
+    }
+  ]
+}

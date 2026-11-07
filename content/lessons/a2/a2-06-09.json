@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-09",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 9,
+  "title": "Giải thích đường thay thế",
+  "sentences": [
+    {
+      "id": "a2-06-09-01",
+      "vi": "Con đường chính đang được sửa chữa.",
+      "en": "The main road is under repair.",
+      "explanation": "“Under repair” nghĩa là đang được sửa chữa."
+    },
+    {
+      "id": "a2-06-09-02",
+      "vi": "Hôm nay chúng ta không thể đi qua đó.",
+      "en": "We can't go that way today.",
+      "explanation": "“Can't” là không thể; “that way” chỉ đường chính."
+    },
+    {
+      "id": "a2-06-09-03",
+      "vi": "Có đường nào khác đến bưu điện không?",
+      "en": "Is there another way to the post office?",
+      "explanation": "“Another way” là đường khác; “is there” hỏi có hay không."
+    },
+    {
+      "id": "a2-06-09-04",
+      "vi": "Có, bạn có thể đi qua khu chợ.",
+      "en": "Yes, you can go through the market.",
+      "explanation": "“Go through” nghĩa là đi xuyên qua khu chợ."
+    },
+    {
+      "id": "a2-06-09-05",
+      "vi": "Đường này dài hơn nhưng dễ đi.",
+      "en": "This route is longer but easier to follow.",
+      "explanation": "“Longer” so sánh độ dài; “but” nối hai đặc điểm."
+    },
+    {
+      "id": "a2-06-09-06",
+      "vi": "Hãy rẽ trái trước cửa hàng sách.",
+      "en": "Turn left before the bookshop.",
+      "explanation": "“Before the bookshop” xác định nơi rẽ."
+    },
+    {
+      "id": "a2-06-09-07",
+      "vi": "Sau đó đi thẳng đến khu chợ.",
+      "en": "Then go straight to the market.",
+      "explanation": "“Then” chỉ bước tiếp theo; “go straight” là đi thẳng."
+    },
+    {
+      "id": "a2-06-09-08",
+      "vi": "Đi qua khu chợ đến cổng phía sau.",
+      "en": "Walk through the market to the back gate.",
+      "explanation": "“Through” là xuyên qua; “back gate” là cổng sau."
+    },
+    {
+      "id": "a2-06-09-09",
+      "vi": "Từ cổng sau, rẽ phải vào phố nhỏ.",
+      "en": "From the back gate, turn right onto the small street.",
+      "explanation": "“From” chỉ điểm bắt đầu; “turn right onto” là rẽ phải vào."
+    },
+    {
+      "id": "a2-06-09-10",
+      "vi": "Bưu điện sẽ ở cuối phố đó.",
+      "en": "The post office will be at the end of that street.",
+      "explanation": "“At the end of” nghĩa là ở cuối phố."
+    },
+    {
+      "id": "a2-06-09-11",
+      "vi": "Đường qua công viên có ngắn hơn không?",
+      "en": "Is the route through the park shorter?",
+      "explanation": "“Shorter” hỏi so sánh độ dài; “through” là đi qua."
+    },
+    {
+      "id": "a2-06-09-12",
+      "vi": "Có, nhưng cổng công viên đóng lúc sáu giờ.",
+      "en": "Yes, but the park gate closes at six.",
+      "explanation": "“But” nêu hạn chế; thì hiện tại nói giờ đóng cửa."
+    },
+    {
+      "id": "a2-06-09-13",
+      "vi": "Hiện giờ đã sáu giờ mười rồi.",
+      "en": "It's already ten past six.",
+      "explanation": "“Already” là đã rồi; “ten past six” là sáu giờ mười."
+    },
+    {
+      "id": "a2-06-09-14",
+      "vi": "Vậy chúng ta nên đi qua khu chợ.",
+      "en": "Then we should go through the market.",
+      "explanation": "“Should” nêu lựa chọn hợp lý; “then” rút kết luận."
+    },
+    {
+      "id": "a2-06-09-15",
+      "vi": "Nếu bạn đi xe đạp, hãy dùng đường ven sông.",
+      "en": "If you're cycling, take the road by the river.",
+      "explanation": "“If” nêu điều kiện; “by the river” là ven sông."
+    },
+    {
+      "id": "a2-06-09-16",
+      "vi": "Đường ven sông rộng hơn và ít xe hơn.",
+      "en": "The riverside road is wider and has less traffic.",
+      "explanation": "“Wider” và “less traffic” so sánh hai đặc điểm."
+    },
+    {
+      "id": "a2-06-09-17",
+      "vi": "Nó cũng có một làn riêng cho xe đạp.",
+      "en": "It also has a bike lane.",
+      "explanation": "“Also” là cũng; “bike lane” là làn xe đạp."
+    },
+    {
+      "id": "a2-06-09-18",
+      "vi": "Tôi sẽ chọn đường đó khi đạp xe.",
+      "en": "I'll take that route when I cycle.",
+      "explanation": "“When” nêu tình huống; “take that route” là chọn đường."
+    },
+    {
+      "id": "a2-06-09-19",
+      "vi": "Hãy kiểm tra biển chỉ dẫn vì có một chỗ rẽ mới.",
+      "en": "Check the signs because there's a new turn.",
+      "explanation": "“Because” nêu lý do cần kiểm tra; “signs” là biển."
+    },
+    {
+      "id": "a2-06-09-20",
+      "vi": "Nếu thấy khó, bạn có thể hỏi thêm ở quầy thông tin.",
+      "en": "If you're unsure, you can ask at the information desk.",
+      "explanation": "“If” nêu tình huống; “information desk” là quầy thông tin."
+    }
+  ]
+}

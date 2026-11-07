@@ -1,0 +1,80 @@
+1
+00:00:00,061 --> 00:00:04,520
+This essay argues that schools should choose teaching formats according to course goals.
+
+2
+00:00:04,665 --> 00:00:08,680
+No single format serves every type of learning activity equally well.
+
+3
+00:00:08,892 --> 00:00:13,080
+A recorded lecture lets learners revisit a difficult argument at their own pace.
+
+4
+00:00:13,233 --> 00:00:16,360
+It also reduces travel for those who live far from campus.
+
+5
+00:00:16,643 --> 00:00:21,000
+However, a video cannot tell on its own where a viewer is misunderstanding a point.
+
+6
+00:00:21,169 --> 00:00:26,520
+An in-person session lets the teacher ask follow-up questions to uncover misunderstandings.
+
+7
+00:00:26,802 --> 00:00:31,240
+Subjects requiring specialist equipment may need practical sessions on campus.
+
+8
+00:00:31,517 --> 00:00:35,160
+By contrast, preparatory reading can often be done at home.
+
+9
+00:00:35,366 --> 00:00:39,080
+Some oppose blended learning because it may make schedules more complicated.
+
+10
+00:00:39,349 --> 00:00:43,160
+That concern is reasonable if in-person meeting times change frequently.
+
+11
+00:00:43,374 --> 00:00:48,120
+A school can reduce that difficulty by publishing a fixed schedule at the start of the term.
+
+12
+00:00:48,387 --> 00:00:52,680
+Another view is that online learning should be preferred because it costs less.
+
+13
+00:00:52,787 --> 00:00:57,320
+But lower tuition does not capture learners' costs for devices and connectivity.
+
+14
+00:00:57,556 --> 00:01:02,360
+A cost assessment also needs to include technical support and teachers' preparation time.
+
+15
+00:01:02,555 --> 00:01:06,040
+Learning quality cannot be measured solely by enrolment figures.
+
+16
+00:01:06,310 --> 00:01:10,440
+Schools should examine what learners can do afterwards and who has been left behind.
+
+17
+00:01:10,574 --> 00:01:15,240
+I suggest piloting a blended model in a small number of courses before expanding it.
+
+18
+00:01:15,558 --> 00:01:19,400
+Feedback from learners and teachers should be used to revise the design.
+
+19
+00:01:19,773 --> 00:01:24,680
+If an online activity does not meet its goal, the school can change how that part is taught.
+
+20
+00:01:25,048 --> 00:01:29,640
+In conclusion, the format should serve learning rather than become an end in itself.
+

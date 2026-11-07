@@ -1,0 +1,38 @@
+[
+  {
+    "viewport": "1440x1000",
+    "typing": {
+      "value": "ha",
+      "fontSize": "12px",
+      "opacity": "1"
+    },
+    "completed": {
+      "text": "have",
+      "fontSize": "21px",
+      "visibility": "visible"
+    },
+    "refocusEditing": "passed",
+    "keyboardEditing": "passed",
+    "revealAndHide": "passed",
+    "lastWordAndOptionalPunctuation": "passed",
+    "pageErrors": []
+  },
+  {
+    "viewport": "390x844",
+    "typing": {
+      "value": "ha",
+      "fontSize": "11px",
+      "opacity": "1"
+    },
+    "completed": {
+      "text": "have",
+      "fontSize": "19px",
+      "visibility": "visible"
+    },
+    "refocusEditing": "passed",
+    "keyboardEditing": "passed",
+    "revealAndHide": "passed",
+    "lastWordAndOptionalPunctuation": "passed",
+    "pageErrors": []
+  }
+]

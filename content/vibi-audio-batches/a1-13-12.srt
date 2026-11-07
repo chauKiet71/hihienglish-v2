@@ -1,0 +1,72 @@
+1
+00:00:00,086 --> 00:00:01,240
+Read Lan's card.
+
+2
+00:00:01,420 --> 00:00:05,640
+The card says, “My mother is a doctor.” What does Lan's mother do?
+
+3
+00:00:05,903 --> 00:00:07,480
+Lan's mother is a doctor.
+
+4
+00:00:07,745 --> 00:00:08,840
+Read the next line.
+
+5
+00:00:09,091 --> 00:00:13,720
+It says, “My father is a teacher.” Where does Lan's father work?
+
+6
+00:00:14,028 --> 00:00:15,800
+Teachers usually work at schools.
+
+7
+00:00:16,077 --> 00:00:17,880
+Match Lan's father with the school.
+
+8
+00:00:18,212 --> 00:00:20,040
+Match Lan's mother with the hospital.
+
+9
+00:00:20,296 --> 00:00:21,480
+Read the second card.
+
+10
+00:00:21,731 --> 00:00:23,560
+This card is about Binh's family.
+
+11
+00:00:23,848 --> 00:00:25,320
+Binh's father is a chef.
+
+12
+00:00:25,517 --> 00:00:26,680
+Where does a chef work?
+
+13
+00:00:26,843 --> 00:00:28,520
+A chef works in a restaurant.
+
+14
+00:00:28,740 --> 00:00:30,200
+Binh's mother is a baker.
+
+15
+00:00:30,402 --> 00:00:31,880
+A baker works at a bakery.
+
+16
+00:00:32,109 --> 00:00:33,880
+Choose Binh's mother's workplace.
+
+17
+00:00:34,082 --> 00:00:35,720
+The correct answer is the bakery.
+
+18
+00:00:36,012 --> 00:00:37,960
+Do Binh's parents work at the same place?
+

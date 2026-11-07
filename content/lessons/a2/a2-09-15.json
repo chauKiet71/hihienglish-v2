@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-15",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 15,
+  "title": "Xử lý tình huống về: Hỏi hóa đơn và Đánh giá bữa ăn",
+  "sentences": [
+    {
+      "id": "a2-09-15-01",
+      "vi": "Tối qua tôi ăn ở một quán mới cùng chị gái.",
+      "en": "Last night, I ate at a new restaurant with my older sister.",
+      "explanation": "“Last night” chỉ tối qua; “with” chỉ người ăn cùng."
+    },
+    {
+      "id": "a2-09-15-02",
+      "vi": "Chúng tôi gọi một phần mì và một phần cá nướng ăn với cơm.",
+      "en": "We ordered a noodle dish and grilled fish with rice.",
+      "explanation": "“Ordered” là đã gọi; “with rice” nói món cá ăn kèm cơm."
+    },
+    {
+      "id": "a2-09-15-03",
+      "vi": "Tôi thích món mì vì rau còn giòn.",
+      "en": "I liked the noodles because the vegetables were still crisp.",
+      "explanation": "“Because” nêu lý do; “still crisp” là vẫn giòn."
+    },
+    {
+      "id": "a2-09-15-04",
+      "vi": "Chị tôi nói cá được nướng vừa chín.",
+      "en": "My sister said the fish was cooked just right.",
+      "explanation": "“Said” dẫn nhận xét; “just right” là vừa đúng mức."
+    },
+    {
+      "id": "a2-09-15-05",
+      "vi": "Tuy nhiên, nước uống được mang ra hơi muộn.",
+      "en": "However, our drinks arrived a little late.",
+      "explanation": "“However” nêu điểm chưa tốt; “a little late” là hơi muộn."
+    },
+    {
+      "id": "a2-09-15-06",
+      "vi": "Nhân viên xin lỗi và mang nước ra ngay.",
+      "en": "The server apologized and brought the drinks right away.",
+      "explanation": "“Right away” là ngay; “brought” là đã mang."
+    },
+    {
+      "id": "a2-09-15-07",
+      "vi": "Sau bữa ăn, tôi xin hóa đơn.",
+      "en": "After the meal, I asked for the bill.",
+      "explanation": "“Asked for” là xin; “after the meal” chỉ thời điểm."
+    },
+    {
+      "id": "a2-09-15-08",
+      "vi": "Hóa đơn có thêm một phần súp mà chúng tôi không gọi.",
+      "en": "The bill included a soup we didn't order.",
+      "explanation": "“Included” là có ghi; “didn't order” là không gọi món đó."
+    },
+    {
+      "id": "a2-09-15-09",
+      "vi": "Tôi hỏi nhân viên về món súp đó.",
+      "en": "I asked the server about that soup.",
+      "explanation": "“Asked ... about” là hỏi về một mục trên hóa đơn."
+    },
+    {
+      "id": "a2-09-15-10",
+      "vi": "Nhân viên kiểm tra đơn trên máy.",
+      "en": "The server checked the order on the computer.",
+      "explanation": "“Checked” là đã kiểm tra; “on the computer” chỉ nguồn."
+    },
+    {
+      "id": "a2-09-15-11",
+      "vi": "Bạn ấy thấy món súp thuộc bàn khác.",
+      "en": "She saw that the soup belonged to another table.",
+      "explanation": "“Belonged to” nghĩa là thuộc về; “another table” là bàn khác."
+    },
+    {
+      "id": "a2-09-15-12",
+      "vi": "Nhân viên xóa món đó khỏi hóa đơn.",
+      "en": "The server removed it from our bill.",
+      "explanation": "“Removed ... from” nghĩa là bỏ khỏi; “it” là món súp."
+    },
+    {
+      "id": "a2-09-15-13",
+      "vi": "Tổng tiền mới thấp hơn hóa đơn đầu.",
+      "en": "The new total was lower than the first bill.",
+      "explanation": "“Lower than” so sánh số tiền sau sửa."
+    },
+    {
+      "id": "a2-09-15-14",
+      "vi": "Tôi kiểm tra lại tên món và giá.",
+      "en": "I checked the dish names and prices again.",
+      "explanation": "“Again” nghĩa là lại; “prices” là giá từng món."
+    },
+    {
+      "id": "a2-09-15-15",
+      "vi": "Sau đó chúng tôi thanh toán bằng tiền mặt.",
+      "en": "Then we paid in cash.",
+      "explanation": "“Then” chỉ bước tiếp; “paid in cash” là trả tiền mặt."
+    },
+    {
+      "id": "a2-09-15-16",
+      "vi": "Nhân viên hỏi bữa ăn của chúng tôi thế nào.",
+      "en": "The server asked how we liked the meal.",
+      "explanation": "“Asked how” hỏi cảm nhận; “meal” là bữa ăn."
+    },
+    {
+      "id": "a2-09-15-17",
+      "vi": "Tôi nói thức ăn ngon nhưng nước uống đến chậm.",
+      "en": "I said the food was good, but the drinks came late.",
+      "explanation": "“But” nối điểm tốt và điểm chưa tốt."
+    },
+    {
+      "id": "a2-09-15-18",
+      "vi": "Chị tôi khen món cá và cách phục vụ thân thiện.",
+      "en": "My sister praised the fish and the friendly service.",
+      "explanation": "“Praised” là khen; “friendly service” là phục vụ thân thiện."
+    },
+    {
+      "id": "a2-09-15-19",
+      "vi": "Nhân viên cảm ơn vì nhận xét của chúng tôi.",
+      "en": "The server thanked us for our feedback.",
+      "explanation": "“Thanked ... for” là cảm ơn vì; “feedback” là nhận xét."
+    },
+    {
+      "id": "a2-09-15-20",
+      "vi": "Chúng tôi sẽ quay lại nếu có dịp.",
+      "en": "We'll come back if we have the chance.",
+      "explanation": "“If” nêu điều kiện; “come back” là quay lại."
+    }
+  ]
+}

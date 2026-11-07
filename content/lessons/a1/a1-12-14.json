@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-14",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Mô tả thời khóa biểu và Hỏi về bài tập",
+  "sentences": [
+    {
+      "id": "a1-12-14-01",
+      "vi": "Hãy viết lịch học ngày thứ Hai.",
+      "en": "Write your Monday schedule.",
+      "explanation": "“Monday schedule” là thời khóa biểu thứ Hai."
+    },
+    {
+      "id": "a1-12-14-02",
+      "vi": "Thứ Hai tôi có tiết Toán lúc tám giờ.",
+      "en": "I have math at eight on Monday.",
+      "explanation": "“At eight” chỉ giờ; “on Monday” chỉ ngày."
+    },
+    {
+      "id": "a1-12-14-03",
+      "vi": "Tiết tiếng Anh bắt đầu lúc chín giờ.",
+      "en": "English class starts at nine.",
+      "explanation": "“Starts” đi với “class” số ít."
+    },
+    {
+      "id": "a1-12-14-04",
+      "vi": "Sau giờ nghỉ, tôi học Khoa học.",
+      "en": "After the break, I have science.",
+      "explanation": "“After the break” chỉ thứ tự thời gian."
+    },
+    {
+      "id": "a1-12-14-05",
+      "vi": "Tiết cuối là môn Mĩ thuật.",
+      "en": "The last class is art.",
+      "explanation": "“Last” là cuối cùng; “art” là môn Mĩ thuật."
+    },
+    {
+      "id": "a1-12-14-06",
+      "vi": "Hãy viết một câu hỏi về bài tập.",
+      "en": "Write a question about homework.",
+      "explanation": "“About homework” nêu chủ đề câu hỏi."
+    },
+    {
+      "id": "a1-12-14-07",
+      "vi": "Hôm nay chúng ta có bài tập về nhà không?",
+      "en": "Do we have homework today?",
+      "explanation": "“Homework” không đếm được; “do we have” hỏi có hay không."
+    },
+    {
+      "id": "a1-12-14-08",
+      "vi": "Có, chúng ta có bài tập tiếng Anh.",
+      "en": "Yes, we have English homework.",
+      "explanation": "“English homework” là bài tập môn tiếng Anh."
+    },
+    {
+      "id": "a1-12-14-09",
+      "vi": "Giáo viên giao mấy câu hỏi?",
+      "en": "How many questions did the teacher give us?",
+      "explanation": "“How many” hỏi số lượng; “did” chỉ quá khứ."
+    },
+    {
+      "id": "a1-12-14-10",
+      "vi": "Cô ấy giao bốn câu hỏi.",
+      "en": "She gave us four questions.",
+      "explanation": "“Gave” là quá khứ của “give”; “four questions” là bốn câu."
+    },
+    {
+      "id": "a1-12-14-11",
+      "vi": "Hãy ghi số trang bài tập.",
+      "en": "Write down the homework page number.",
+      "explanation": "“Write down” là ghi lại; “page number” là số trang."
+    },
+    {
+      "id": "a1-12-14-12",
+      "vi": "Bài tập ở trang mười sáu.",
+      "en": "The homework is on page sixteen.",
+      "explanation": "“On page sixteen” chỉ trang sách có bài tập."
+    },
+    {
+      "id": "a1-12-14-13",
+      "vi": "Bạn đã làm xong bài chưa?",
+      "en": "Have you finished your homework?",
+      "explanation": "“Have you finished” hỏi việc đã hoàn thành hay chưa."
+    },
+    {
+      "id": "a1-12-14-14",
+      "vi": "Tôi chưa làm xong bài Toán.",
+      "en": "I haven't finished my math homework.",
+      "explanation": "“Haven't finished” nghĩa là chưa hoàn thành đến lúc này."
+    },
+    {
+      "id": "a1-12-14-15",
+      "vi": "Tôi sẽ làm bài sau bữa tối.",
+      "en": "I'll do it after dinner.",
+      "explanation": "“I'll” nói kế hoạch; “after dinner” chỉ thời gian."
+    },
+    {
+      "id": "a1-12-14-16",
+      "vi": "Hạn nộp bài là khi nào?",
+      "en": "When is it due?",
+      "explanation": "“Due” hỏi thời hạn phải nộp; “it” thay cho bài tập."
+    },
+    {
+      "id": "a1-12-14-17",
+      "vi": "Bài tập phải nộp vào thứ Tư.",
+      "en": "The homework is due on Wednesday.",
+      "explanation": "“On Wednesday” chỉ ngày; “is due” là đến hạn."
+    },
+    {
+      "id": "a1-12-14-18",
+      "vi": "Tôi ghi hạn nộp vào vở.",
+      "en": "I write the due date in my notebook.",
+      "explanation": "“Due date” là ngày hạn nộp; “in” chỉ ghi vào vở."
+    },
+    {
+      "id": "a1-12-14-19",
+      "vi": "Hãy xem lại thời khóa biểu ngày mai.",
+      "en": "Check tomorrow's timetable again.",
+      "explanation": "“Tomorrow's” là của ngày mai; “again” là lần nữa."
+    },
+    {
+      "id": "a1-12-14-20",
+      "vi": "Ngày mai tôi có tiết Thể dục và Âm nhạc.",
+      "en": "I have PE and music tomorrow.",
+      "explanation": "“And” nối hai môn; “tomorrow” chỉ ngày mai."
+    }
+  ]
+}

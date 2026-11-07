@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-08",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 8,
+  "title": "So sánh hai ngày nghỉ",
+  "sentences": [
+    {
+      "id": "a2-05-08-01",
+      "vi": "Trong kỳ nghỉ, thứ Hai và thứ Ba rất khác nhau.",
+      "en": "On holiday, Monday and Tuesday were very different.",
+      "explanation": "“Were” nói về hai ngày đã qua; “very different” là rất khác."
+    },
+    {
+      "id": "a2-05-08-02",
+      "vi": "Thứ Hai trời nắng, còn thứ Ba trời mưa.",
+      "en": "Monday was sunny, while Tuesday was rainy.",
+      "explanation": "“While” dùng để đối chiếu hai ngày."
+    },
+    {
+      "id": "a2-05-08-03",
+      "vi": "Chúng tôi ra bãi biển vào thứ Hai.",
+      "en": "We went to the beach on Monday.",
+      "explanation": "“Went” là quá khứ của “go”; “on” đi với ngày."
+    },
+    {
+      "id": "a2-05-08-04",
+      "vi": "Thứ Ba chúng tôi ở trong thành phố.",
+      "en": "On Tuesday, we stayed in the city.",
+      "explanation": "“Stayed” là đã ở lại; “in the city” là trong thành phố."
+    },
+    {
+      "id": "a2-05-08-05",
+      "vi": "Thứ Hai tôi dậy sớm hơn.",
+      "en": "I got up earlier on Monday.",
+      "explanation": "“Earlier” là dạng so sánh hơn của “early”."
+    },
+    {
+      "id": "a2-05-08-06",
+      "vi": "Thứ Ba tôi ngủ thêm một tiếng.",
+      "en": "On Tuesday, I slept for an extra hour.",
+      "explanation": "“An extra hour” là thêm một tiếng."
+    },
+    {
+      "id": "a2-05-08-07",
+      "vi": "Bữa sáng thứ Hai rất nhanh.",
+      "en": "Monday's breakfast was quick.",
+      "explanation": "“Monday's” chỉ sở hữu; “quick” nghĩa là nhanh."
+    },
+    {
+      "id": "a2-05-08-08",
+      "vi": "Thứ Ba chúng tôi ăn sáng thong thả.",
+      "en": "On Tuesday, we took our time over breakfast.",
+      "explanation": "“Took our time” là không vội; “over breakfast” chỉ bữa sáng."
+    },
+    {
+      "id": "a2-05-08-09",
+      "vi": "Tôi bơi vào buổi sáng thứ Hai.",
+      "en": "I swam on Monday morning.",
+      "explanation": "“Swam” là quá khứ của “swim”."
+    },
+    {
+      "id": "a2-05-08-10",
+      "vi": "Sáng thứ Ba, tôi đi thăm bảo tàng.",
+      "en": "On Tuesday morning, I visited a museum.",
+      "explanation": "“Visited” là đã tham quan; “on” đi với buổi của ngày."
+    },
+    {
+      "id": "a2-05-08-11",
+      "vi": "Ở bãi biển, chúng tôi chụp nhiều ảnh.",
+      "en": "At the beach, we took many photos.",
+      "explanation": "“Took photos” là chụp ảnh; “at” chỉ nơi."
+    },
+    {
+      "id": "a2-05-08-12",
+      "vi": "Ở bảo tàng, tôi học được nhiều điều mới.",
+      "en": "At the museum, I learned many new things.",
+      "explanation": "“Learned” là đã học được; “many new things” là nhiều điều mới."
+    },
+    {
+      "id": "a2-05-08-13",
+      "vi": "Bữa trưa thứ Hai là bánh mì kẹp.",
+      "en": "On Monday, we had sandwiches for lunch.",
+      "explanation": "“Had ... for lunch” là ăn món gì vào bữa trưa."
+    },
+    {
+      "id": "a2-05-08-14",
+      "vi": "Bữa trưa thứ Ba là cơm với gà.",
+      "en": "On Tuesday, we had rice and chicken for lunch.",
+      "explanation": "“Had ... for lunch” nêu món ăn của ngày thứ Ba."
+    },
+    {
+      "id": "a2-05-08-15",
+      "vi": "Tôi thích món ăn ngày thứ Ba hơn.",
+      "en": "I preferred Tuesday's food.",
+      "explanation": "“Preferred” là đã thích hơn; “Tuesday's” chỉ món của thứ Ba."
+    },
+    {
+      "id": "a2-05-08-16",
+      "vi": "Nhưng tôi thích thời tiết thứ Hai hơn.",
+      "en": "But I preferred Monday's weather.",
+      "explanation": "“But” đối chiếu sở thích đồ ăn và thời tiết."
+    },
+    {
+      "id": "a2-05-08-17",
+      "vi": "Chúng tôi hoạt động nhiều hơn vào thứ Hai.",
+      "en": "We were more active on Monday.",
+      "explanation": "“More active” so sánh mức độ hoạt động giữa hai ngày."
+    },
+    {
+      "id": "a2-05-08-18",
+      "vi": "Ngày thứ Ba yên tĩnh hơn.",
+      "en": "Tuesday was quieter.",
+      "explanation": "“Quieter” là yên tĩnh hơn."
+    },
+    {
+      "id": "a2-05-08-19",
+      "vi": "Mỗi ngày cho tôi một kỷ niệm khác nhau.",
+      "en": "Each day gave me a different memory.",
+      "explanation": "“Each day” dùng động từ số ít; “gave me” là mang lại."
+    },
+    {
+      "id": "a2-05-08-20",
+      "vi": "Tôi vui vì đã trải nghiệm cả hai ngày.",
+      "en": "I'm glad I experienced both days.",
+      "explanation": "“Both” chỉ cả hai ngày; “experienced” là đã trải nghiệm."
+    }
+  ]
+}

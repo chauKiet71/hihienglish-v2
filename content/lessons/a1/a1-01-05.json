@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-05",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 5,
+  "title": "Nói quê quán",
+  "sentences": [
+    {
+      "id": "a1-01-05-01",
+      "vi": "Tôi đến từ Việt Nam.",
+      "en": "I'm from Vietnam.",
+      "explanation": "“Be from + nơi chốn” dùng để nói xuất xứ; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-01-05-02",
+      "vi": "Tôi đến từ Hà Nội.",
+      "en": "I'm from Hanoi.",
+      "explanation": "Tên thành phố “Hanoi” viết hoa; “from” cho biết nơi xuất thân."
+    },
+    {
+      "id": "a1-01-05-03",
+      "vi": "Quê tôi ở Đà Nẵng.",
+      "en": "My hometown is Da Nang.",
+      "explanation": "“Hometown” là quê nhà; chủ ngữ số ít “my hometown” dùng “is”."
+    },
+    {
+      "id": "a1-01-05-04",
+      "vi": "Tôi sinh ra ở Huế.",
+      "en": "I was born in Hue.",
+      "explanation": "“Was born in + nơi chốn” diễn tả nơi sinh; “was” đi với “I” trong cấu trúc này."
+    },
+    {
+      "id": "a1-01-05-05",
+      "vi": "Tôi sống ở Cần Thơ.",
+      "en": "I live in Can Tho.",
+      "explanation": "“Live in + thành phố” nói nơi đang cư trú; hiện tại đơn diễn tả tình trạng hiện nay."
+    },
+    {
+      "id": "a1-01-05-06",
+      "vi": "Tôi đến từ một ngôi làng nhỏ.",
+      "en": "I'm from a small village.",
+      "explanation": "“A” dùng trước danh từ đếm được số ít “village”; “small” đứng trước danh từ."
+    },
+    {
+      "id": "a1-01-05-07",
+      "vi": "Quê tôi gần biển.",
+      "en": "My hometown is near the sea.",
+      "explanation": "“Near” chỉ vị trí gần; “the sea” nói về biển như một vùng tự nhiên."
+    },
+    {
+      "id": "a1-01-05-08",
+      "vi": "Quê tôi ở miền Bắc Việt Nam.",
+      "en": "My hometown is in northern Vietnam.",
+      "explanation": "“In” dùng với vùng địa lý; “northern” bổ nghĩa cho “Vietnam”."
+    },
+    {
+      "id": "a1-01-05-09",
+      "vi": "Gia đình tôi đến từ Hải Phòng.",
+      "en": "My family is from Hai Phong.",
+      "explanation": "“My family” được xem là một đơn vị nên dùng “is” trong cách nói này."
+    },
+    {
+      "id": "a1-01-05-10",
+      "vi": "Tôi lớn lên ở Nha Trang.",
+      "en": "I grew up in Nha Trang.",
+      "explanation": "“Grew up” là quá khứ của “grow up”, nói nơi mình đã trải qua tuổi thơ."
+    },
+    {
+      "id": "a1-01-05-11",
+      "vi": "Tôi đến từ một thành phố lớn.",
+      "en": "I'm from a big city.",
+      "explanation": "“A big city” là cụm danh từ số ít; tính từ “big” đứng trước “city”."
+    },
+    {
+      "id": "a1-01-05-12",
+      "vi": "Quê tôi rất yên bình.",
+      "en": "My hometown is very peaceful.",
+      "explanation": "“Very” đứng trước tính từ “peaceful” để tăng mức độ."
+    },
+    {
+      "id": "a1-01-05-13",
+      "vi": "Ở quê tôi có một con sông.",
+      "en": "There is a river in my hometown.",
+      "explanation": "“There is” giới thiệu một sự vật tồn tại; “a river” là danh từ số ít."
+    },
+    {
+      "id": "a1-01-05-14",
+      "vi": "Quê tôi nổi tiếng về cà phê.",
+      "en": "My hometown is famous for coffee.",
+      "explanation": "Cụm “famous for + danh từ” nêu điều làm một nơi nổi tiếng."
+    },
+    {
+      "id": "a1-01-05-15",
+      "vi": "Tôi nhớ quê mình.",
+      "en": "I miss my hometown.",
+      "explanation": "“Miss” là động từ diễn tả nỗi nhớ; “my hometown” là tân ngữ."
+    },
+    {
+      "id": "a1-01-05-16",
+      "vi": "Tôi thường về quê vào mùa hè.",
+      "en": "I often visit my hometown in the summer.",
+      "explanation": "“Often” chỉ tần suất, đứng trước động từ thường “visit”; “in” dùng với mùa."
+    },
+    {
+      "id": "a1-01-05-17",
+      "vi": "Quê tôi cách đây hai giờ đi xe.",
+      "en": "My hometown is two hours away by car.",
+      "explanation": "“Two hours away” diễn tả khoảng thời gian di chuyển; “by car” chỉ phương tiện."
+    },
+    {
+      "id": "a1-01-05-18",
+      "vi": "Tôi mới chuyển đến đây từ Hải Dương.",
+      "en": "I recently moved here from Hai Duong.",
+      "explanation": "“Moved” là quá khứ của “move”; “from” chỉ nơi khởi hành."
+    },
+    {
+      "id": "a1-01-05-19",
+      "vi": "Tôi tự hào về quê hương mình.",
+      "en": "I'm proud of my hometown.",
+      "explanation": "“Proud of + danh từ” là cấu trúc diễn tả niềm tự hào về điều gì."
+    },
+    {
+      "id": "a1-01-05-20",
+      "vi": "Tôi muốn giới thiệu quê tôi với bạn.",
+      "en": "I want to show you my hometown.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “show you” là giới thiệu cho bạn xem."
+    }
+  ]
+}

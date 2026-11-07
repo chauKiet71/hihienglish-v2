@@ -1,0 +1,80 @@
+1
+00:00:00,065 --> 00:00:01,640
+Write a sentence about your shirt.
+
+2
+00:00:01,791 --> 00:00:02,920
+My shirt is white.
+
+3
+00:00:03,155 --> 00:00:04,600
+Write the color of your pants.
+
+4
+00:00:04,808 --> 00:00:05,880
+My pants are blue.
+
+5
+00:00:06,101 --> 00:00:07,160
+My shoes are black.
+
+6
+00:00:07,309 --> 00:00:08,920
+My T-shirt is very soft.
+
+7
+00:00:09,184 --> 00:00:10,840
+My jacket has two pockets.
+
+8
+00:00:11,181 --> 00:00:12,280
+I like my green hat.
+
+9
+00:00:12,706 --> 00:00:14,360
+The hat is light and comfortable.
+
+10
+00:00:14,676 --> 00:00:16,280
+Write about your favorite outfit.
+
+11
+00:00:16,608 --> 00:00:18,600
+I like wearing T-shirts and jeans.
+
+12
+00:00:18,944 --> 00:00:20,920
+I often wear that outfit on Saturdays.
+
+13
+00:00:21,178 --> 00:00:22,920
+My sister likes pink dresses.
+
+14
+00:00:23,127 --> 00:00:25,080
+Her favorite dress has flowers on it.
+
+15
+00:00:25,279 --> 00:00:26,840
+My father likes blue shirts.
+
+16
+00:00:27,034 --> 00:00:28,280
+He wears them to work.
+
+17
+00:00:28,490 --> 00:00:30,280
+I don't like shirts that are too thick.
+
+18
+00:00:30,410 --> 00:00:31,800
+I prefer lighter shirts.
+
+19
+00:00:31,942 --> 00:00:34,200
+In summer, I like wearing sandals.
+
+20
+00:00:34,422 --> 00:00:36,200
+I like my outfit because it's simple.
+

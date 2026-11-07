@@ -1,0 +1,80 @@
+1
+00:00:00,074 --> 00:00:01,800
+There are two friends in the photo.
+
+2
+00:00:02,020 --> 00:00:03,880
+The person on the left is Nam.
+
+3
+00:00:04,134 --> 00:00:06,840
+Nam is 1.60 meters tall.
+
+4
+00:00:07,155 --> 00:00:08,520
+Nam has short hair.
+
+5
+00:00:08,855 --> 00:00:10,200
+Nam's hair is black.
+
+6
+00:00:10,465 --> 00:00:11,800
+Nam's eyes are brown.
+
+7
+00:00:12,121 --> 00:00:13,800
+The person on the right is Linh.
+
+8
+00:00:14,205 --> 00:00:16,840
+Linh is 1.55 meters tall.
+
+9
+00:00:17,177 --> 00:00:18,760
+Linh is shorter than Nam.
+
+10
+00:00:19,204 --> 00:00:20,600
+Linh has long hair.
+
+11
+00:00:20,949 --> 00:00:22,280
+Linh's hair is brown.
+
+12
+00:00:22,661 --> 00:00:23,800
+Linh's eyes are blue.
+
+13
+00:00:24,093 --> 00:00:25,000
+Who is taller?
+
+14
+00:00:25,367 --> 00:00:26,440
+Nam is taller.
+
+15
+00:00:26,694 --> 00:00:27,720
+Who has long hair?
+
+16
+00:00:28,021 --> 00:00:29,720
+Linh is the one with long hair.
+
+17
+00:00:29,932 --> 00:00:31,080
+Who has brown eyes?
+
+18
+00:00:31,338 --> 00:00:32,759
+Nam has brown eyes.
+
+19
+00:00:33,004 --> 00:00:34,520
+Do they have the same hair color?
+
+20
+00:00:34,743 --> 00:00:36,920
+No, they have different hair colors.
+

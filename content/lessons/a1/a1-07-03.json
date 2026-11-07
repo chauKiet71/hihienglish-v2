@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-03",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 3,
+  "title": "Gọi tên hình tròn và vuông",
+  "sentences": [
+    {
+      "id": "a1-07-03-01",
+      "vi": "Đây là một hình tròn.",
+      "en": "This is a circle.",
+      "explanation": "“A circle” là một hình tròn; danh từ đếm được số ít cần “a”."
+    },
+    {
+      "id": "a1-07-03-02",
+      "vi": "Đây là một hình vuông.",
+      "en": "This is a square.",
+      "explanation": "“A square” là một hình vuông; “this is” dùng để chỉ hình ở gần."
+    },
+    {
+      "id": "a1-07-03-03",
+      "vi": "Hình tròn này màu đỏ.",
+      "en": "This circle is red.",
+      "explanation": "“This circle” số ít đi với “is”; “red” là tính từ màu sắc."
+    },
+    {
+      "id": "a1-07-03-04",
+      "vi": "Hình vuông kia màu xanh.",
+      "en": "That square is blue.",
+      "explanation": "“That” chỉ hình ở xa hơn; “blue” là màu xanh dương."
+    },
+    {
+      "id": "a1-07-03-05",
+      "vi": "Đồng hồ này hình tròn.",
+      "en": "This clock is round.",
+      "explanation": "“Round” là tính từ chỉ hình tròn, đứng sau “is”."
+    },
+    {
+      "id": "a1-07-03-06",
+      "vi": "Viên gạch này hình vuông.",
+      "en": "This tile is square.",
+      "explanation": "“Square” cũng là tính từ chỉ hình vuông khi đứng sau “is”."
+    },
+    {
+      "id": "a1-07-03-07",
+      "vi": "Cái đĩa có hình tròn.",
+      "en": "The plate is round.",
+      "explanation": "“Round” mô tả hình dạng của cái đĩa."
+    },
+    {
+      "id": "a1-07-03-08",
+      "vi": "Cái hộp có mặt hình vuông.",
+      "en": "The box has a square face.",
+      "explanation": "“Has” đi với “the box” số ít; “square” đứng trước “face”."
+    },
+    {
+      "id": "a1-07-03-09",
+      "vi": "Hình nào là hình tròn?",
+      "en": "Which shape is a circle?",
+      "explanation": "“Which shape” hỏi chọn một hình; “a circle” là tên hình cần tìm."
+    },
+    {
+      "id": "a1-07-03-10",
+      "vi": "Hình bên trái là hình tròn.",
+      "en": "The shape on the left is a circle.",
+      "explanation": "“On the left” xác định vị trí; “shape” số ít đi với “is”."
+    },
+    {
+      "id": "a1-07-03-11",
+      "vi": "Hình nào là hình vuông?",
+      "en": "Which shape is a square?",
+      "explanation": "“Which” hỏi chọn giữa các hình; “a square” là tên hình."
+    },
+    {
+      "id": "a1-07-03-12",
+      "vi": "Hình bên phải là hình vuông.",
+      "en": "The shape on the right is a square.",
+      "explanation": "“On the right” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-07-03-13",
+      "vi": "Hình tròn không có góc.",
+      "en": "A circle has no corners.",
+      "explanation": "“A circle” số ít dùng “has”; “no corners” nghĩa là không có góc."
+    },
+    {
+      "id": "a1-07-03-14",
+      "vi": "Hình vuông có bốn góc.",
+      "en": "A square has four corners.",
+      "explanation": "“Has” đi với chủ ngữ số ít; “corners” số nhiều sau “four”."
+    },
+    {
+      "id": "a1-07-03-15",
+      "vi": "Hình vuông có bốn cạnh.",
+      "en": "A square has four sides.",
+      "explanation": "“Sides” là các cạnh; số lượng bốn làm danh từ ở dạng số nhiều."
+    },
+    {
+      "id": "a1-07-03-16",
+      "vi": "Hãy vẽ một hình tròn.",
+      "en": "Draw a circle.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Draw”; “a circle” là một hình tròn."
+    },
+    {
+      "id": "a1-07-03-17",
+      "vi": "Hãy vẽ một hình vuông.",
+      "en": "Draw a square.",
+      "explanation": "“Draw” ở đầu câu là mệnh lệnh; “a square” là hình vuông."
+    },
+    {
+      "id": "a1-07-03-18",
+      "vi": "Hãy tô màu hình tròn.",
+      "en": "Color the circle.",
+      "explanation": "“The circle” chỉ hình tròn đã được nhắc đến; “color” là động từ tô màu."
+    },
+    {
+      "id": "a1-07-03-19",
+      "vi": "Hãy tô hình vuông màu xanh.",
+      "en": "Color the square blue.",
+      "explanation": "“Color + vật + màu” nghĩa là tô vật thành màu đó."
+    },
+    {
+      "id": "a1-07-03-20",
+      "vi": "Tôi thấy hai hình tròn và một hình vuông.",
+      "en": "I see two circles and one square.",
+      "explanation": "Sau “two” dùng “circles” số nhiều; sau “one” dùng “square” số ít."
+    }
+  ]
+}

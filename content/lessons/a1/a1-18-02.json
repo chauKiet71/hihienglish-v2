@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-02",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 2,
+  "title": "Đọc giá tiền",
+  "sentences": [
+    {
+      "id": "a1-18-02-01",
+      "vi": "Nhãn này ghi một đô la.",
+      "en": "This tag says one dollar.",
+      "explanation": "“Says” dùng khi đọc giá ghi trên nhãn; “one dollar” là số ít."
+    },
+    {
+      "id": "a1-18-02-02",
+      "vi": "Tôi đọc giá đó là một đô la.",
+      "en": "I read that price as one dollar.",
+      "explanation": "“Read ... as” là đọc một ký hiệu thành lời."
+    },
+    {
+      "id": "a1-18-02-03",
+      "vi": "Nhãn kia ghi hai đô la.",
+      "en": "That tag says two dollars.",
+      "explanation": "“Two dollars” là số nhiều nên “dollars” thêm “s”."
+    },
+    {
+      "id": "a1-18-02-04",
+      "vi": "Chiếc bút giá hai đô la.",
+      "en": "The pen costs two dollars.",
+      "explanation": "“Costs” đi với chủ ngữ số ít; “two dollars” là giá."
+    },
+    {
+      "id": "a1-18-02-05",
+      "vi": "Giá trên bảng là năm đô la.",
+      "en": "The price on the sign is five dollars.",
+      "explanation": "“On the sign” chỉ nơi ghi giá."
+    },
+    {
+      "id": "a1-18-02-06",
+      "vi": "Tôi thấy số năm trên nhãn.",
+      "en": "I see the number five on the tag.",
+      "explanation": "“The number five” là số năm; “on” chỉ trên nhãn."
+    },
+    {
+      "id": "a1-18-02-07",
+      "vi": "Một cuốn vở giá ba đô la năm mươi xu.",
+      "en": "A notebook is three dollars and fifty cents.",
+      "explanation": "“And fifty cents” là thêm năm mươi xu sau đô la."
+    },
+    {
+      "id": "a1-18-02-08",
+      "vi": "Ba đô la năm mươi xu viết là 3,50 đô la.",
+      "en": "Three dollars and fifty cents is written as $3.50.",
+      "explanation": "“Is written as” chỉ cách viết bằng ký hiệu tiền."
+    },
+    {
+      "id": "a1-18-02-09",
+      "vi": "Nửa đô la là năm mươi xu.",
+      "en": "Half a dollar is fifty cents.",
+      "explanation": "“Half a dollar” là nửa đô la; “cents” là xu."
+    },
+    {
+      "id": "a1-18-02-10",
+      "vi": "Một đô la có một trăm xu.",
+      "en": "One dollar has one hundred cents.",
+      "explanation": "“One hundred cents” là một trăm xu."
+    },
+    {
+      "id": "a1-18-02-11",
+      "vi": "Giá món này là mười đô la.",
+      "en": "This item is ten dollars.",
+      "explanation": "“Item” là món hàng; “is ten dollars” nêu giá."
+    },
+    {
+      "id": "a1-18-02-12",
+      "vi": "Giá món kia là mười lăm đô la.",
+      "en": "That item is fifteen dollars.",
+      "explanation": "“That” chỉ món ở xa; “fifteen” là mười lăm."
+    },
+    {
+      "id": "a1-18-02-13",
+      "vi": "Hãy đọc giá trên nhãn màu đỏ.",
+      "en": "Read the price on the red tag.",
+      "explanation": "“On the red tag” chỉ nhãn đỏ có ghi giá."
+    },
+    {
+      "id": "a1-18-02-14",
+      "vi": "Nhãn đỏ ghi hai mươi đô la.",
+      "en": "The red tag says twenty dollars.",
+      "explanation": "“Says” diễn tả giá được in trên nhãn."
+    },
+    {
+      "id": "a1-18-02-15",
+      "vi": "Giá này có số không ở cuối.",
+      "en": "This price has a zero at the end.",
+      "explanation": "“At the end” nghĩa là ở cuối; “zero” là số không."
+    },
+    {
+      "id": "a1-18-02-16",
+      "vi": "Hãy đọc giá 25 đô la thành lời.",
+      "en": "Read $25 aloud.",
+      "explanation": "“Aloud” nghĩa là thành tiếng; ký hiệu “$” là đô la."
+    },
+    {
+      "id": "a1-18-02-17",
+      "vi": "Tôi đọc là hai mươi lăm đô la.",
+      "en": "I say twenty-five dollars.",
+      "explanation": "“Twenty-five” là số hai mươi lăm; “say” là đọc thành lời."
+    },
+    {
+      "id": "a1-18-02-18",
+      "vi": "Giá 19 đô la rẻ hơn 20 đô la.",
+      "en": "Nineteen dollars is less than twenty dollars.",
+      "explanation": "“Less than” so số tiền thấp hơn."
+    },
+    {
+      "id": "a1-18-02-19",
+      "vi": "Hãy kiểm tra đơn vị tiền trên nhãn.",
+      "en": "Check the currency on the tag.",
+      "explanation": "“Currency” là đơn vị tiền; “on the tag” chỉ nơi ghi."
+    },
+    {
+      "id": "a1-18-02-20",
+      "vi": "Trên nhãn có ký hiệu đô la.",
+      "en": "The tag has a dollar sign.",
+      "explanation": "“Dollar sign” là ký hiệu đô la; “has” đi với “the tag”."
+    }
+  ]
+}

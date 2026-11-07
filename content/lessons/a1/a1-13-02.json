@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-02",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 2,
+  "title": "Hỏi ai làm nghề gì",
+  "sentences": [
+    {
+      "id": "a1-13-02-01",
+      "vi": "Mẹ bạn làm nghề gì?",
+      "en": "What does your mother do?",
+      "explanation": "“What does ... do?” là cách hỏi nghề nghiệp thông dụng."
+    },
+    {
+      "id": "a1-13-02-02",
+      "vi": "Mẹ tôi là giáo viên.",
+      "en": "My mother is a teacher.",
+      "explanation": "“A teacher” nêu nghề của mẹ; “is” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-02-03",
+      "vi": "Bố bạn làm nghề gì?",
+      "en": "What does your father do?",
+      "explanation": "“Does” đi với “your father”; “do” cuối là động từ chính."
+    },
+    {
+      "id": "a1-13-02-04",
+      "vi": "Bố tôi là bác sĩ.",
+      "en": "My father is a doctor.",
+      "explanation": "“A doctor” chỉ nghề bác sĩ."
+    },
+    {
+      "id": "a1-13-02-05",
+      "vi": "Chị của Lan làm nghề gì?",
+      "en": "What does Lan's sister do?",
+      "explanation": "“Lan's” chỉ sở hữu; “does” tạo câu hỏi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-02-06",
+      "vi": "Chị ấy là y tá.",
+      "en": "She is a nurse.",
+      "explanation": "“A nurse” là một y tá; nghề số ít cần “a”."
+    },
+    {
+      "id": "a1-13-02-07",
+      "vi": "Chú bạn làm việc ở đâu?",
+      "en": "Where does your uncle work?",
+      "explanation": "“Where” hỏi nơi làm việc; sau “does” dùng “work”."
+    },
+    {
+      "id": "a1-13-02-08",
+      "vi": "Chú tôi làm việc trong nhà hàng.",
+      "en": "My uncle works in a restaurant.",
+      "explanation": "“Works” đi với chủ ngữ số ít; “in a restaurant” chỉ địa điểm."
+    },
+    {
+      "id": "a1-13-02-09",
+      "vi": "Chú ấy có phải đầu bếp không?",
+      "en": "Is he a chef?",
+      "explanation": "Đảo “is” để hỏi nghề; “a chef” là đầu bếp."
+    },
+    {
+      "id": "a1-13-02-10",
+      "vi": "Đúng, chú ấy là đầu bếp.",
+      "en": "Yes, he is a chef.",
+      "explanation": "“Yes” xác nhận; “a chef” nêu nghề."
+    },
+    {
+      "id": "a1-13-02-11",
+      "vi": "Anh trai bạn có phải là tài xế không?",
+      "en": "Is your older brother a driver?",
+      "explanation": "“Is ... a driver?” hỏi một người làm nghề tài xế không."
+    },
+    {
+      "id": "a1-13-02-12",
+      "vi": "Không, anh ấy là thợ làm bánh.",
+      "en": "No, he's a baker.",
+      "explanation": "“He's” là “he is”; “a baker” là thợ làm bánh."
+    },
+    {
+      "id": "a1-13-02-13",
+      "vi": "Ai là lính cứu hỏa trong gia đình bạn?",
+      "en": "Who is a firefighter in your family?",
+      "explanation": "“Who” hỏi người; “in your family” giới hạn trong gia đình."
+    },
+    {
+      "id": "a1-13-02-14",
+      "vi": "Anh họ của tôi là lính cứu hỏa.",
+      "en": "My cousin is a firefighter.",
+      "explanation": "“A firefighter” là nghề lính cứu hỏa."
+    },
+    {
+      "id": "a1-13-02-15",
+      "vi": "Bà của Bình từng làm nghề gì?",
+      "en": "What did Binh's grandmother do?",
+      "explanation": "“Did ... do” hỏi nghề trong quá khứ."
+    },
+    {
+      "id": "a1-13-02-16",
+      "vi": "Bà ấy từng là nông dân.",
+      "en": "She was a farmer.",
+      "explanation": "“Was” nói nghề của bà trong quá khứ."
+    },
+    {
+      "id": "a1-13-02-17",
+      "vi": "Bạn muốn làm nghề gì?",
+      "en": "What do you want to be?",
+      "explanation": "“Want to be” hỏi nghề mong muốn trong tương lai."
+    },
+    {
+      "id": "a1-13-02-18",
+      "vi": "Tôi muốn làm bác sĩ thú y.",
+      "en": "I want to be a veterinarian.",
+      "explanation": "“Veterinarian” là bác sĩ thú y; “a” đứng trước tên nghề số ít."
+    },
+    {
+      "id": "a1-13-02-19",
+      "vi": "Bạn của bạn muốn làm nghề gì?",
+      "en": "What does your friend want to be?",
+      "explanation": "“Does” tạo câu hỏi với “friend” số ít; “want” giữ nguyên dạng."
+    },
+    {
+      "id": "a1-13-02-20",
+      "vi": "Bạn ấy muốn làm giáo viên.",
+      "en": "My friend wants to be a teacher.",
+      "explanation": "“Wants” thêm “s” với chủ ngữ số ít; “to be” chỉ nghề tương lai."
+    }
+  ]
+}

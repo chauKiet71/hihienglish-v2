@@ -1,0 +1,76 @@
+1
+00:00:00,089 --> 00:00:03,160
+I sent a draft poster to my coworker on Wednesday morning.
+
+2
+00:00:03,418 --> 00:00:05,960
+In the email, I wrote that it was ready for review.
+
+3
+00:00:06,241 --> 00:00:09,080
+My coworker mistakenly thought it was the approved version.
+
+4
+00:00:09,366 --> 00:00:12,120
+She scheduled the poster to go online that afternoon.
+
+5
+00:00:12,464 --> 00:00:16,520
+I saw the publishing schedule and realized that we had understood the message differently.
+
+6
+00:00:16,756 --> 00:00:20,120
+I did not blame her because my email had not been clear enough either.
+
+7
+00:00:20,238 --> 00:00:26,840
+I wrote, 'Sorry, I may not have explained this clearly.' I added, 'This version is for feedback;
+
+8
+00:00:27,048 --> 00:00:33,000
+it has not been approved yet.' My coworker replied that she had taken 'ready for review' to mean 'ready to publish'.
+
+9
+00:00:33,468 --> 00:00:37,640
+I thanked her for explaining so we could identify the cause of the misunderstanding.
+
+10
+00:00:38,009 --> 00:00:42,040
+I asked whether she could pause the scheduled post while we revised the poster.
+
+11
+00:00:42,178 --> 00:00:45,720
+She checked and confirmed that the post had not gone online yet.
+
+12
+00:00:45,913 --> 00:00:50,360
+We agreed to send the revised version to the manager for approval by Thursday noon.
+
+13
+00:00:50,546 --> 00:00:54,440
+My coworker would reschedule the post only after the manager approved it.
+
+14
+00:00:54,774 --> 00:00:57,960
+I sent a short email to confirm these steps in writing.
+
+15
+00:00:58,326 --> 00:01:04,200
+In the email, I stated who would revise the poster and who would wait for approval before posting it.
+
+16
+00:01:04,599 --> 00:01:08,200
+Next time, I will put 'draft for feedback' in the subject line.
+
+17
+00:01:08,441 --> 00:01:12,120
+My coworker suggested adding an 'approved' label to the final file.
+
+18
+00:01:12,289 --> 00:01:16,040
+We both agreed that this would help prevent the same confusion in the future.
+
+19
+00:01:16,367 --> 00:01:22,120
+Asking again and confirming the steps by email helped us clear up the misunderstanding without tension.
+

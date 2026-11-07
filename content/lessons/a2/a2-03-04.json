@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-04",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 4,
+  "title": "Thống nhất thời gian",
+  "sentences": [
+    {
+      "id": "a2-03-04-01",
+      "vi": "Chúng ta sẽ gặp nhau vào thứ Bảy lúc mấy giờ?",
+      "en": "What time shall we meet on Saturday?",
+      "explanation": "“What time” hỏi giờ; “shall we” hỏi kế hoạch chung."
+    },
+    {
+      "id": "a2-03-04-02",
+      "vi": "Chín giờ sáng có quá sớm không?",
+      "en": "Is nine in the morning too early?",
+      "explanation": "“Too early” nghĩa là quá sớm; “is” mở câu hỏi."
+    },
+    {
+      "id": "a2-03-04-03",
+      "vi": "Chín giờ được, nhưng tôi phải ăn sáng trước.",
+      "en": "Nine is fine, but I need breakfast first.",
+      "explanation": "“But” nối điều chấp nhận với điều kiện của người nói."
+    },
+    {
+      "id": "a2-03-04-04",
+      "vi": "Vậy chúng ta gặp lúc chín giờ ba mươi nhé.",
+      "en": "Then let's meet at nine thirty.",
+      "explanation": "“Let's” đề nghị cùng làm; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-03-04-05",
+      "vi": "Xe buýt khởi hành lúc chín giờ bốn mươi lăm.",
+      "en": "The bus leaves at nine forty-five.",
+      "explanation": "Thì hiện tại có thể nói giờ cố định theo lịch."
+    },
+    {
+      "id": "a2-03-04-06",
+      "vi": "Chúng ta cần có mặt ở trạm trước giờ đó.",
+      "en": "We need to be at the stop before then.",
+      "explanation": "“Need to” là cần; “before then” là trước giờ đó."
+    },
+    {
+      "id": "a2-03-04-07",
+      "vi": "Tôi sẽ đến sớm mười phút.",
+      "en": "I'll arrive ten minutes early.",
+      "explanation": "“Ten minutes early” là sớm mười phút."
+    },
+    {
+      "id": "a2-03-04-08",
+      "vi": "Bạn sẽ mất bao lâu để đến trạm?",
+      "en": "How long will it take you to get to the stop?",
+      "explanation": "“How long will it take” hỏi thời gian di chuyển."
+    },
+    {
+      "id": "a2-03-04-09",
+      "vi": "Tôi cần khoảng mười lăm phút đi bộ.",
+      "en": "It takes me about fifteen minutes to walk there.",
+      "explanation": "Mẫu “It takes me ... to” nói thời gian cần thiết."
+    },
+    {
+      "id": "a2-03-04-10",
+      "vi": "Vậy bạn nên rời nhà lúc chín giờ.",
+      "en": "Then you should leave home at nine.",
+      "explanation": "“Should” nêu lời khuyên; “at nine” chỉ giờ rời nhà."
+    },
+    {
+      "id": "a2-03-04-11",
+      "vi": "Chuyến xe đến bảo tàng mất nửa tiếng.",
+      "en": "The bus ride to the museum takes half an hour.",
+      "explanation": "“Takes half an hour” là mất nửa tiếng."
+    },
+    {
+      "id": "a2-03-04-12",
+      "vi": "Chúng ta sẽ đến nơi khoảng mười giờ mười lăm.",
+      "en": "We'll get there at about ten fifteen.",
+      "explanation": "“At about” nghĩa là vào khoảng giờ đó."
+    },
+    {
+      "id": "a2-03-04-13",
+      "vi": "Bảo tàng mở cửa lúc mười giờ.",
+      "en": "The museum opens at ten.",
+      "explanation": "“Opens” dùng với lịch mở cửa cố định."
+    },
+    {
+      "id": "a2-03-04-14",
+      "vi": "Chúng ta có thể tham quan đến trưa.",
+      "en": "We can look around until noon.",
+      "explanation": "“Until noon” nghĩa là cho đến buổi trưa."
+    },
+    {
+      "id": "a2-03-04-15",
+      "vi": "Bạn muốn ăn trưa lúc mấy giờ?",
+      "en": "What time would you like to have lunch?",
+      "explanation": "“Would you like to” hỏi ý muốn lịch sự."
+    },
+    {
+      "id": "a2-03-04-16",
+      "vi": "Khoảng mười hai giờ ba mươi là vừa.",
+      "en": "Around twelve thirty sounds good.",
+      "explanation": "“Around” là khoảng; “sounds good” là nghe ổn."
+    },
+    {
+      "id": "a2-03-04-17",
+      "vi": "Sau bữa trưa tôi có thể ở lại thêm một tiếng.",
+      "en": "After lunch, I can stay for another hour.",
+      "explanation": "“Another hour” là thêm một tiếng; “for” chỉ thời lượng."
+    },
+    {
+      "id": "a2-03-04-18",
+      "vi": "Tôi cần về nhà trước ba giờ chiều.",
+      "en": "I need to be home before three in the afternoon.",
+      "explanation": "“Need to” nêu yêu cầu; “before” chỉ hạn chót."
+    },
+    {
+      "id": "a2-03-04-19",
+      "vi": "Vậy chúng ta sẽ rời bảo tàng lúc hai giờ.",
+      "en": "Then we'll leave the museum at two.",
+      "explanation": "“We'll leave” nói kế hoạch; “at two” chỉ giờ."
+    },
+    {
+      "id": "a2-03-04-20",
+      "vi": "Tốt, cả hai chúng ta đều có đủ thời gian.",
+      "en": "Good, we both have enough time.",
+      "explanation": "“Both” chỉ hai người; “enough time” là đủ thời gian."
+    }
+  ]
+}

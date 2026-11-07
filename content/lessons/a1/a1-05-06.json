@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-06",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 6,
+  "title": "Nói sở thích của bạn",
+  "sentences": [
+    {
+      "id": "a1-05-06-01",
+      "vi": "Bạn tôi thích đọc sách.",
+      "en": "My friend likes reading books.",
+      "explanation": "Chủ ngữ số ít “my friend” làm “like” thêm “s”; “reading” chỉ hoạt động."
+    },
+    {
+      "id": "a1-05-06-02",
+      "vi": "Bạn ấy thích nghe nhạc.",
+      "en": "She likes listening to music.",
+      "explanation": "“Listen” đi với giới từ “to”; sau “likes” dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-05-06-03",
+      "vi": "Bạn ấy thích chơi bóng đá.",
+      "en": "He likes playing football.",
+      "explanation": "“He” làm “like” thêm “s”; “playing” là hoạt động chơi thể thao."
+    },
+    {
+      "id": "a1-05-06-04",
+      "vi": "Bạn ấy thích vẽ tranh.",
+      "en": "She likes drawing pictures.",
+      "explanation": "“Drawing” là dạng “-ing” sau “likes”; “pictures” chỉ các bức tranh."
+    },
+    {
+      "id": "a1-05-06-05",
+      "vi": "Bạn ấy thích nấu ăn.",
+      "en": "He likes cooking.",
+      "explanation": "“Cooking” là hoạt động nấu ăn, dùng sau động từ “likes”."
+    },
+    {
+      "id": "a1-05-06-06",
+      "vi": "Bạn ấy thích bơi.",
+      "en": "She likes swimming.",
+      "explanation": "“Swim” đổi thành “swimming” với hai chữ m khi thêm “-ing”."
+    },
+    {
+      "id": "a1-05-06-07",
+      "vi": "Bạn ấy thích chạy bộ.",
+      "en": "He likes running.",
+      "explanation": "“Run” đổi thành “running” khi thêm “-ing”."
+    },
+    {
+      "id": "a1-05-06-08",
+      "vi": "Bạn ấy thích xem phim.",
+      "en": "She likes watching films.",
+      "explanation": "“Watching” dùng với phim được xem; “films” là nhiều phim nói chung."
+    },
+    {
+      "id": "a1-05-06-09",
+      "vi": "Bạn ấy thích chơi trò chơi.",
+      "en": "He likes playing games.",
+      "explanation": "“Playing games” là cụm chỉ hoạt động chơi trò chơi."
+    },
+    {
+      "id": "a1-05-06-10",
+      "vi": "Bạn ấy thích chụp ảnh.",
+      "en": "She likes taking photos.",
+      "explanation": "“Take photos” nghĩa là chụp ảnh; sau “likes” dùng “taking”."
+    },
+    {
+      "id": "a1-05-06-11",
+      "vi": "Sở thích của bạn ấy là âm nhạc.",
+      "en": "Her hobby is music.",
+      "explanation": "“Her hobby” số ít đi với “is”; “her” chỉ bạn nữ."
+    },
+    {
+      "id": "a1-05-06-12",
+      "vi": "Sở thích của bạn ấy là chơi thể thao.",
+      "en": "His hobby is playing sports.",
+      "explanation": "“Playing sports” là hoạt động chơi thể thao; “his hobby” số ít dùng “is”."
+    },
+    {
+      "id": "a1-05-06-13",
+      "vi": "Bạn ấy thường đọc sách vào buổi tối.",
+      "en": "She often reads in the evening.",
+      "explanation": "“Often” đứng trước động từ thường; “she” làm “read” thêm “s”."
+    },
+    {
+      "id": "a1-05-06-14",
+      "vi": "Bạn ấy chơi bóng rổ vào thứ Bảy.",
+      "en": "He plays basketball on Saturday.",
+      "explanation": "“On” dùng với thứ; “he” làm “play” thêm “s”."
+    },
+    {
+      "id": "a1-05-06-15",
+      "vi": "Bạn ấy học đàn piano.",
+      "en": "She is learning the piano.",
+      "explanation": "Hiện tại tiếp diễn “is learning” nói hoạt động đang học; “the piano” là nhạc cụ."
+    },
+    {
+      "id": "a1-05-06-16",
+      "vi": "Bạn ấy không thích hát.",
+      "en": "He doesn't like singing.",
+      "explanation": "“Doesn't” phủ định hiện tại đơn với “he”; sau đó dùng “like” nguyên mẫu."
+    },
+    {
+      "id": "a1-05-06-17",
+      "vi": "Bạn ấy thích đọc truyện tranh hơn.",
+      "en": "She prefers reading comics.",
+      "explanation": "“Prefers” đi với “she”; “reading comics” là hoạt động được thích hơn."
+    },
+    {
+      "id": "a1-05-06-18",
+      "vi": "Chúng tôi cùng thích bơi.",
+      "en": "We both like swimming.",
+      "explanation": "“Both” nói cả hai cùng có sở thích; “we” dùng “like”."
+    },
+    {
+      "id": "a1-05-06-19",
+      "vi": "Bạn ấy muốn thử cầu lông.",
+      "en": "He wants to try badminton.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “he” dùng “wants”."
+    },
+    {
+      "id": "a1-05-06-20",
+      "vi": "Tôi thích nghe bạn ấy nói về sở thích của mình.",
+      "en": "I like hearing about her hobbies.",
+      "explanation": "“Hearing about” nghĩa là nghe nói về; “hobbies” là số nhiều của “hobby”."
+    }
+  ]
+}

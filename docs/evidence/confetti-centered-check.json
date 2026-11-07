@@ -1,0 +1,38 @@
+{
+  "linearSizeMultiplier": 1.3,
+  "results": [
+    {
+      "mode": "desktop-full",
+      "center": 491.5,
+      "meanY": 403.54143066773156,
+      "distance": 87.95856933226844,
+      "viewportHeight": 1000,
+      "particles": 88,
+      "resizeAndScroll": "passed",
+      "cleanup": "passed",
+      "pageErrors": []
+    },
+    {
+      "mode": "desktop-reduced",
+      "center": 491.5,
+      "meanY": 495.07352683149225,
+      "distance": 3.573526831492245,
+      "viewportHeight": 1000,
+      "particles": 36,
+      "resizeAndScroll": "passed",
+      "cleanup": "passed",
+      "pageErrors": []
+    },
+    {
+      "mode": "mobile-reduced",
+      "center": 376.015625,
+      "meanY": 387.74682166989516,
+      "distance": 11.731196669895155,
+      "viewportHeight": 844,
+      "particles": 24,
+      "resizeAndScroll": "passed",
+      "cleanup": "passed",
+      "pageErrors": []
+    }
+  ]
+}

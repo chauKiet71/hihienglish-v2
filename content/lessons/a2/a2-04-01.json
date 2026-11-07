@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-01",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 1,
+  "title": "Đưa lời mời lịch sự",
+  "sentences": [
+    {
+      "id": "a2-04-01-01",
+      "vi": "Bạn có muốn dùng bữa tối với gia đình tôi không?",
+      "en": "Would you like to have dinner with my family?",
+      "explanation": "“Would you like to” dùng để mời lịch sự."
+    },
+    {
+      "id": "a2-04-01-02",
+      "vi": "Chúng tôi sẽ ăn lúc bảy giờ tối thứ Sáu.",
+      "en": "We're having dinner at seven on Friday evening.",
+      "explanation": "“Are having” diễn tả cuộc hẹn đã sắp xếp."
+    },
+    {
+      "id": "a2-04-01-03",
+      "vi": "Tôi rất vui nếu bạn có thể đến.",
+      "en": "I'd be happy if you could come.",
+      "explanation": "“I'd be happy if” là cách nói lời mời nhẹ nhàng."
+    },
+    {
+      "id": "a2-04-01-04",
+      "vi": "Bạn có muốn ghé nhà tôi chiều mai không?",
+      "en": "Would you like to come over tomorrow afternoon?",
+      "explanation": "“Come over” là ghé nhà người nói."
+    },
+    {
+      "id": "a2-04-01-05",
+      "vi": "Chúng ta có thể cùng làm bánh.",
+      "en": "We could bake together.",
+      "explanation": "“Could” gợi ý hoạt động; “together” là cùng nhau."
+    },
+    {
+      "id": "a2-04-01-06",
+      "vi": "Bạn có muốn tham gia câu lạc bộ sách tuần này không?",
+      "en": "Would you like to join the book club this week?",
+      "explanation": "“Join” là tham gia; “this week” chỉ tuần này."
+    },
+    {
+      "id": "a2-04-01-07",
+      "vi": "Buổi gặp bắt đầu lúc sáu giờ.",
+      "en": "The meeting starts at six.",
+      "explanation": "Thì hiện tại nói giờ bắt đầu theo lịch."
+    },
+    {
+      "id": "a2-04-01-08",
+      "vi": "Bạn có muốn đi xem phim cùng tôi tối thứ Bảy không?",
+      "en": "Would you like to go to the cinema with me on Saturday evening?",
+      "explanation": "“Would you like to” mở lời mời lịch sự; “with me” là cùng tôi."
+    },
+    {
+      "id": "a2-04-01-09",
+      "vi": "Chúng ta có thể chọn phim cùng nhau.",
+      "en": "We can choose the movie together.",
+      "explanation": "“Can” nêu khả năng cùng quyết định."
+    },
+    {
+      "id": "a2-04-01-10",
+      "vi": "Nếu bạn rảnh, hãy đến xem buổi biểu diễn của tôi.",
+      "en": "If you're free, please come to my performance.",
+      "explanation": "“If” nêu điều kiện; “please” làm lời mời lịch sự."
+    },
+    {
+      "id": "a2-04-01-11",
+      "vi": "Buổi biểu diễn ở hội trường trường học.",
+      "en": "The performance is in the school hall.",
+      "explanation": "“In” chỉ không gian bên trong hội trường."
+    },
+    {
+      "id": "a2-04-01-12",
+      "vi": "Tôi muốn mời bạn cùng đi thăm bảo tàng.",
+      "en": "I'd like to invite you to visit the museum with me.",
+      "explanation": "“I'd like to invite” là cách mời lịch sự."
+    },
+    {
+      "id": "a2-04-01-13",
+      "vi": "Chúng ta có thể đi vào Chủ nhật này.",
+      "en": "We could go this Sunday.",
+      "explanation": "“Could” gợi ý thời điểm; “this Sunday” là Chủ nhật này."
+    },
+    {
+      "id": "a2-04-01-14",
+      "vi": "Bạn có muốn uống cà phê sau giờ học không?",
+      "en": "Would you like to get coffee after class?",
+      "explanation": "“Get coffee” là đi uống cà phê; “after class” chỉ thời điểm."
+    },
+    {
+      "id": "a2-04-01-15",
+      "vi": "Tôi biết một quán nhỏ gần trường.",
+      "en": "I know a small café near school.",
+      "explanation": "“Near school” bổ nghĩa vị trí của quán."
+    },
+    {
+      "id": "a2-04-01-16",
+      "vi": "Bạn có muốn đi dạo với tôi không?",
+      "en": "Would you like to take a walk with me?",
+      "explanation": "“Take a walk” là đi dạo; mẫu “would you like” dùng để mời."
+    },
+    {
+      "id": "a2-04-01-17",
+      "vi": "Chúng ta có thể gặp ở cổng công viên.",
+      "en": "We could meet at the park gate.",
+      "explanation": "“Could” đề xuất; “at” chỉ điểm gặp."
+    },
+    {
+      "id": "a2-04-01-18",
+      "vi": "Tôi hiểu nếu cuối tuần này bạn đã có kế hoạch.",
+      "en": "I understand if you already have plans this weekend.",
+      "explanation": "“Already have plans” nghĩa là đã có lịch trước."
+    },
+    {
+      "id": "a2-04-01-19",
+      "vi": "Nếu muốn đi, hãy cho tôi biết trước tối thứ Năm.",
+      "en": "If you'd like to come, please let me know by Thursday evening.",
+      "explanation": "“By Thursday evening” là chậm nhất tối thứ Năm."
+    },
+    {
+      "id": "a2-04-01-20",
+      "vi": "Tôi mong được gặp bạn nếu bạn sắp xếp được.",
+      "en": "I hope to see you if you can make it.",
+      "explanation": "“Can make it” nghĩa là có thể đến được cuộc hẹn."
+    }
+  ]
+}

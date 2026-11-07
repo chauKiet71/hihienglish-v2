@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:01,480
+Which café shall we meet at?
+
+2
+00:00:01,867 --> 00:00:04,280
+How about the café next to the post office?
+
+3
+00:00:04,719 --> 00:00:06,440
+I've never been to that café.
+
+4
+00:00:06,805 --> 00:00:08,200
+It has a yellow sign.
+
+5
+00:00:08,504 --> 00:00:11,400
+The post office is on the corner of Le Loi Street, right?
+
+6
+00:00:11,822 --> 00:00:14,200
+Yes, the café is right next door.
+
+7
+00:00:14,559 --> 00:00:16,440
+Shall we meet inside or outside?
+
+8
+00:00:16,884 --> 00:00:18,360
+Let's meet by the front door.
+
+9
+00:00:18,727 --> 00:00:19,880
+Are you coming by bus?
+
+10
+00:00:20,313 --> 00:00:22,680
+Yes, I'll get off at the post office stop.
+
+11
+00:00:23,079 --> 00:00:25,480
+How long is the walk from the stop to the café?
+
+12
+00:00:25,593 --> 00:00:27,320
+It only takes about two minutes.
+
+13
+00:00:27,596 --> 00:00:30,200
+We're meeting at three on Friday afternoon, right?
+
+14
+00:00:30,385 --> 00:00:32,759
+Yes, three o'clock on Friday afternoon.
+
+15
+00:00:33,098 --> 00:00:34,600
+Are you bringing the group papers?
+
+16
+00:00:34,760 --> 00:00:36,520
+Yes, I'll put them in my bag.
+
+17
+00:00:36,665 --> 00:00:37,720
+I'll bring my laptop.
+
+18
+00:00:37,970 --> 00:00:39,160
+What if one of us is late?
+
+19
+00:00:39,390 --> 00:00:41,400
+Whoever is late will text the other person.
+
+20
+00:00:41,599 --> 00:00:43,720
+Good, so the time and place are clear.
+

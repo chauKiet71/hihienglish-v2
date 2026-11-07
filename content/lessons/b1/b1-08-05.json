@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-05",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 5,
+  "title": "Xử lý việc bị trì hoãn",
+  "sentences": [
+    {"id":"b1-08-05-01","vi":"Tôi cần làm áp phích cho buổi đổi sách của câu lạc bộ vào thứ bảy.","en":"I need to make a poster for the club's book swap on Saturday.","explanation":"‘Need to make’ nêu nhiệm vụ; ‘for the club's book swap’ chỉ sự kiện."},
+    {"id":"b1-08-05-02","vi":"Nhóm muốn nhận bản áp phích trước chiều thứ sáu.","en":"The group wants the poster by Friday afternoon.","explanation":"‘By Friday afternoon’ nêu hạn chót; ‘wants the poster’ là yêu cầu bàn giao."},
+    {"id":"b1-08-05-03","vi":"Tôi trì hoãn vì địa điểm tổ chức chưa được xác nhận.","en":"I put off starting because the venue has not been confirmed.","explanation":"‘Put off starting’ là trì hoãn bắt đầu; ‘because’ nêu lý do."},
+    {"id":"b1-08-05-04","vi":"Đến thứ ba, tôi nhận ra mình chỉ còn vài ngày để hoàn thành.","en":"By Tuesday, I realise I have only a few days left to finish.","explanation":"‘By Tuesday’ đặt mốc; ‘a few days left’ là còn vài ngày."},
+    {"id":"b1-08-05-05","vi":"Tôi tách thông tin đã biết khỏi thông tin còn thiếu.","en":"I separate the details I know from the details I still need.","explanation":"‘Separate ... from ...’ là tách hai loại thông tin; ‘still need’ là còn thiếu."},
+    {"id":"b1-08-05-06","vi":"Tên sự kiện, ngày và người liên hệ đã có sẵn.","en":"The event name, date and contact person are already confirmed.","explanation":"‘Already confirmed’ nghĩa là đã xác nhận; ba danh từ liệt kê thông tin có sẵn."},
+    {"id":"b1-08-05-07","vi":"Tôi gửi tin nhắn hỏi ban tổ chức khi nào có địa điểm chính thức.","en":"I message the organisers to ask when the venue will be confirmed.","explanation":"‘To ask’ nêu mục đích nhắn; ‘when ... will be confirmed’ là câu hỏi gián tiếp."},
+    {"id":"b1-08-05-08","vi":"Trong lúc chờ trả lời, tôi bắt đầu bố cục bằng những thông tin đã có.","en":"While waiting for a reply, I start the layout with the details I already have.","explanation":"‘While waiting’ nêu việc làm trong lúc chờ; ‘already have’ chỉ thông tin sẵn."},
+    {"id":"b1-08-05-09","vi":"Tôi để một ô trống cho địa chỉ thay vì bỏ cả bản nháp.","en":"I leave a blank space for the address instead of abandoning the whole draft.","explanation":"‘Leave a blank space’ là chừa chỗ trống; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-05-10","vi":"Tôi báo với nhóm phần nào đã xong và phần nào đang chờ xác nhận.","en":"I tell the group which parts are done and which are waiting for confirmation.","explanation":"Hai mệnh đề ‘which’ nêu trạng thái từng phần; ‘tell the group’ là cập nhật cho nhóm."},
+    {"id":"b1-08-05-11","vi":"Một bạn đề nghị kiểm tra chính tả trước khi chúng tôi thêm địa chỉ.","en":"A teammate suggests checking the spelling before we add the address.","explanation":"Sau ‘suggests’ dùng động từ thêm ‘-ing’; ‘before’ nêu thứ tự công việc."},
+    {"id":"b1-08-05-12","vi":"Sáng thứ tư, ban tổ chức xác nhận buổi đổi sách ở phòng sinh hoạt của thư viện.","en":"On Wednesday morning, the organisers confirm that the book swap will be in the library's community room.","explanation":"‘Confirm that’ dẫn thông tin chính thức; ‘on Wednesday morning’ chỉ thời điểm nhận."},
+    {"id":"b1-08-05-13","vi":"Tôi thêm địa chỉ đầy đủ vào ô đã để trống.","en":"I add the full address to the space I left blank.","explanation":"‘Full address’ là địa chỉ đầy đủ; ‘I left blank’ bổ nghĩa cho ô trống."},
+    {"id":"b1-08-05-14","vi":"Tôi kiểm tra giờ tổ chức vì trên tin nhắn đầu tiên không có giờ.","en":"I check the event time because the first message did not include it.","explanation":"‘Because’ nêu lý do kiểm tra; ‘did not include it’ nhắc thông tin giờ bị thiếu."},
+    {"id":"b1-08-05-15","vi":"Ban tổ chức trả lời rằng sự kiện bắt đầu lúc ba giờ chiều.","en":"The organisers reply that the event starts at three in the afternoon.","explanation":"‘Reply that’ dẫn câu trả lời; ‘at three’ nêu giờ bắt đầu."},
+    {"id":"b1-08-05-16","vi":"Tôi thêm giờ vào áp phích rồi nhờ một bạn đọc lại toàn bộ.","en":"I add the time to the poster and ask a teammate to read it through.","explanation":"‘Ask ... to read’ là nhờ đọc; ‘read it through’ nghĩa là đọc hết để kiểm tra."},
+    {"id":"b1-08-05-17","vi":"Bạn ấy phát hiện tên phòng bị thiếu một chữ, nên tôi sửa ngay.","en":"My teammate spots a missing word in the room name, so I correct it at once.","explanation":"‘Spots’ là phát hiện; ‘so’ nối lỗi với hành động sửa."},
+    {"id":"b1-08-05-18","vi":"Chiều thứ năm, tôi gửi bản cuối cho nhóm, sớm hơn hạn một ngày.","en":"On Thursday afternoon, I send the final version to the group a day before the deadline.","explanation":"‘Final version’ là bản cuối; ‘a day before’ so sánh thời điểm gửi với hạn."},
+    {"id":"b1-08-05-19","vi":"Tôi không cần chờ mọi chi tiết mới làm được phần đã rõ.","en":"I did not need every detail before working on the parts that were clear.","explanation":"‘Did not need every detail’ rút kinh nghiệm; ‘before working’ chỉ thứ tự làm."},
+    {"id":"b1-08-05-20","vi":"Khi một nhiệm vụ bị trì hoãn, tôi tìm điều đang cản trở rồi làm ngay phần có thể làm.","en":"When a task is delayed, I identify the obstacle and start on the parts I can do.","explanation":"‘When’ nêu tình huống chung; ‘identify the obstacle’ là tìm điều cản trở."}
+  ]
+}

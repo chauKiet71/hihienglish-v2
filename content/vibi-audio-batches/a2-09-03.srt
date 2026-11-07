@@ -1,0 +1,80 @@
+1
+00:00:00,076 --> 00:00:01,880
+What ingredients are in this soup?
+
+2
+00:00:02,150 --> 00:00:05,000
+It contains pumpkin, onion, and milk.
+
+3
+00:00:05,202 --> 00:00:06,280
+Does it have chicken in it?
+
+4
+00:00:06,519 --> 00:00:08,920
+No, this soup doesn't contain meat.
+
+5
+00:00:09,229 --> 00:00:11,480
+Is the broth made from vegetables or meat?
+
+6
+00:00:11,730 --> 00:00:13,400
+The broth is made from vegetables.
+
+7
+00:00:13,476 --> 00:00:15,080
+Do the noodles contain eggs?
+
+8
+00:00:15,277 --> 00:00:18,360
+Yes, the dough used for these noodles has eggs.
+
+9
+00:00:18,684 --> 00:00:20,200
+What is this sauce made of?
+
+10
+00:00:20,376 --> 00:00:22,440
+It has tomatoes and a little garlic.
+
+11
+00:00:22,616 --> 00:00:24,280
+Is butter used in the fish dish?
+
+12
+00:00:24,417 --> 00:00:27,080
+Yes, the chef uses butter to cook the fish.
+
+13
+00:00:27,331 --> 00:00:29,320
+What makes this vegetable dish spicy?
+
+14
+00:00:29,615 --> 00:00:31,160
+The chef adds red chili.
+
+15
+00:00:31,318 --> 00:00:32,520
+Could you leave out the chili?
+
+16
+00:00:32,835 --> 00:00:35,080
+Yes, we can make it without chili.
+
+17
+00:00:35,324 --> 00:00:36,840
+Which fruits are in the dessert?
+
+18
+00:00:37,359 --> 00:00:39,560
+Today it has mango and banana.
+
+19
+00:00:39,987 --> 00:00:42,840
+I'll ask again if I need to know about another ingredient.
+
+20
+00:00:43,322 --> 00:00:45,640
+Thanks for explaining the ingredients clearly.
+

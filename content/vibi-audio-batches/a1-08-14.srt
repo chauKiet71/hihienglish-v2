@@ -1,0 +1,80 @@
+1
+00:00:00,083 --> 00:00:01,400
+This is my friend Hoa.
+
+2
+00:00:01,691 --> 00:00:03,240
+Hoa is standing to my left.
+
+3
+00:00:03,442 --> 00:00:05,080
+I am standing to Hoa's right.
+
+4
+00:00:05,376 --> 00:00:07,000
+Hoa is raising her left hand.
+
+5
+00:00:07,227 --> 00:00:09,160
+Hoa's right hand is by her side.
+
+6
+00:00:09,326 --> 00:00:10,680
+Hoa has long hair.
+
+7
+00:00:10,857 --> 00:00:12,200
+Hoa's hair is black.
+
+8
+00:00:12,355 --> 00:00:13,720
+Hoa's eyes are brown.
+
+9
+00:00:13,983 --> 00:00:15,320
+Hoa has a round face.
+
+10
+00:00:15,698 --> 00:00:17,320
+Hoa is wearing a yellow shirt.
+
+11
+00:00:17,729 --> 00:00:19,320
+I am a little taller than Hoa.
+
+12
+00:00:19,703 --> 00:00:21,400
+Hoa is a little shorter than me.
+
+13
+00:00:21,721 --> 00:00:23,080
+We both have black hair.
+
+14
+00:00:23,439 --> 00:00:25,080
+I have brown eyes like Hoa.
+
+15
+00:00:25,280 --> 00:00:27,160
+I am holding a book in my left hand.
+
+16
+00:00:27,498 --> 00:00:29,480
+I am holding a pen in my right hand.
+
+17
+00:00:29,908 --> 00:00:31,400
+Hoa smiles at me.
+
+18
+00:00:31,689 --> 00:00:33,080
+I smile at her too.
+
+19
+00:00:33,501 --> 00:00:35,080
+Look at the person on the left.
+
+20
+00:00:35,332 --> 00:00:36,600
+That person is Hoa.
+

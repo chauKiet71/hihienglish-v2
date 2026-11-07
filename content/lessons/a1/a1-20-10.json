@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-10",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 10,
+  "title": "Trao đổi sở thích với bạn",
+  "sentences": [
+    {
+      "id": "a1-20-10-01",
+      "vi": "Bạn thích làm gì sau giờ học?",
+      "en": "What do you like doing after school?",
+      "explanation": "“Like doing” hỏi hoạt động yêu thích; “after school” chỉ thời gian."
+    },
+    {
+      "id": "a1-20-10-02",
+      "vi": "Tôi thích chơi bóng rổ.",
+      "en": "I like playing basketball.",
+      "explanation": "“Like playing” diễn tả sở thích chơi môn thể thao."
+    },
+    {
+      "id": "a1-20-10-03",
+      "vi": "Còn bạn thích gì?",
+      "en": "And what do you like?",
+      "explanation": "“And” chuyển lượt hỏi; “what” hỏi sở thích."
+    },
+    {
+      "id": "a1-20-10-04",
+      "vi": "Tôi thích đọc truyện tranh.",
+      "en": "I like reading comics.",
+      "explanation": "“Comics” là truyện tranh; “like reading” là thích đọc."
+    },
+    {
+      "id": "a1-20-10-05",
+      "vi": "Bạn có thích âm nhạc không?",
+      "en": "Do you like music?",
+      "explanation": "“Do you like” hỏi sở thích; “music” là âm nhạc."
+    },
+    {
+      "id": "a1-20-10-06",
+      "vi": "Có, tôi nghe nhạc mỗi tối.",
+      "en": "Yes, I listen to music every evening.",
+      "explanation": "“Listen to” là nghe; “every evening” chỉ thói quen."
+    },
+    {
+      "id": "a1-20-10-07",
+      "vi": "Tôi thích hát hơn nghe nhạc.",
+      "en": "I prefer singing to listening to music.",
+      "explanation": "“Prefer A to B” nghĩa là thích A hơn B."
+    },
+    {
+      "id": "a1-20-10-08",
+      "vi": "Bạn hát với ai?",
+      "en": "Who do you sing with?",
+      "explanation": "“Who ... with” hỏi người cùng hát; “with” cuối câu tự nhiên."
+    },
+    {
+      "id": "a1-20-10-09",
+      "vi": "Tôi hát với chị gái.",
+      "en": "I sing with my older sister.",
+      "explanation": "“With my older sister” chỉ người cùng hát."
+    },
+    {
+      "id": "a1-20-10-10",
+      "vi": "Chị ấy có thích hát không?",
+      "en": "Does she like singing?",
+      "explanation": "Sau “does” dùng “like” nguyên dạng; “singing” là hát."
+    },
+    {
+      "id": "a1-20-10-11",
+      "vi": "Có, chị ấy rất thích.",
+      "en": "Yes, she likes it a lot.",
+      "explanation": "“A lot” tăng mức độ; “it” thay cho việc hát."
+    },
+    {
+      "id": "a1-20-10-12",
+      "vi": "Bạn thích món ăn nào?",
+      "en": "What food do you like?",
+      "explanation": "“What food” hỏi món ăn yêu thích."
+    },
+    {
+      "id": "a1-20-10-13",
+      "vi": "Tôi thích mì và rau.",
+      "en": "I like noodles and vegetables.",
+      "explanation": "“And” nối hai món ăn; số nhiều nói chung."
+    },
+    {
+      "id": "a1-20-10-14",
+      "vi": "Tôi không thích rau sống.",
+      "en": "I don't like raw vegetables.",
+      "explanation": "“Raw” là chưa nấu; “don't like” phủ định sở thích."
+    },
+    {
+      "id": "a1-20-10-15",
+      "vi": "Tôi cũng thích mì, nhưng thích ăn với trứng.",
+      "en": "I like noodles too, but I prefer them with eggs.",
+      "explanation": "“Too” là cũng; “prefer them with” là thích món ấy kèm trứng hơn."
+    },
+    {
+      "id": "a1-20-10-16",
+      "vi": "Chúng ta đều thích mì.",
+      "en": "We both like noodles.",
+      "explanation": "“Both” nghĩa là cả hai; “like” đi với “we”."
+    },
+    {
+      "id": "a1-20-10-17",
+      "vi": "Bạn muốn thử quán mì mới không?",
+      "en": "Would you like to try the new noodle shop?",
+      "explanation": "“Would you like to” là lời rủ lịch sự."
+    },
+    {
+      "id": "a1-20-10-18",
+      "vi": "Có, chúng ta có thể đi vào thứ Bảy.",
+      "en": "Yes, we can go on Saturday.",
+      "explanation": "Sau “can” dùng “go” nguyên mẫu; “on Saturday” chỉ ngày."
+    },
+    {
+      "id": "a1-20-10-19",
+      "vi": "Tôi sẽ hỏi bố mẹ trước.",
+      "en": "I'll ask my parents first.",
+      "explanation": "“I'll” nói dự định; “first” là trước tiên."
+    },
+    {
+      "id": "a1-20-10-20",
+      "vi": "Tôi mong được đi cùng bạn.",
+      "en": "I'm looking forward to going with you.",
+      "explanation": "Sau “look forward to” dùng động từ dạng “-ing”."
+    }
+  ]
+}

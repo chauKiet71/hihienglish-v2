@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,000
+Do you want to go out?
+
+2
+00:00:01,309 --> 00:00:02,440
+Shall we go to the park?
+
+3
+00:00:02,727 --> 00:00:04,120
+Are you free this afternoon?
+
+4
+00:00:04,606 --> 00:00:06,360
+I'm free after four o'clock.
+
+5
+00:00:06,753 --> 00:00:08,280
+Would you like to meet at five?
+
+6
+00:00:08,642 --> 00:00:10,680
+Sure, five o'clock works for me.
+
+7
+00:00:10,944 --> 00:00:11,880
+Where shall we meet?
+
+8
+00:00:12,434 --> 00:00:13,880
+Let's meet at the school gate.
+
+9
+00:00:14,188 --> 00:00:15,400
+Do you want to invite Lan?
+
+10
+00:00:15,884 --> 00:00:17,960
+Yes, let's invite Lan too.
+
+11
+00:00:18,347 --> 00:00:19,640
+Can you come on Saturday?
+
+12
+00:00:19,889 --> 00:00:21,960
+Sorry, I'm busy on Saturday.
+
+13
+00:00:22,231 --> 00:00:23,240
+How about Sunday?
+
+14
+00:00:23,579 --> 00:00:24,920
+I'm free on Sunday.
+
+15
+00:00:25,350 --> 00:00:26,200
+Let's go to the cinema.
+
+16
+00:00:26,412 --> 00:00:27,800
+I'd like to see the new film.
+
+17
+00:00:28,236 --> 00:00:29,480
+I'll buy the tickets.
+
+18
+00:00:29,815 --> 00:00:30,920
+I'll text you the place.
+
+19
+00:00:31,164 --> 00:00:32,360
+See you on Sunday!
+
+20
+00:00:32,486 --> 00:00:33,640
+Thanks for inviting me.
+

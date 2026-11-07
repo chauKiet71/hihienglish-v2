@@ -1,0 +1,92 @@
+1
+00:00:00,091 --> 00:00:01,640
+It's cold today, isn't it?
+
+2
+00:00:01,983 --> 00:00:03,480
+Yes, I need a coat.
+
+3
+00:00:03,665 --> 00:00:04,840
+How much is this coat?
+
+4
+00:00:05,098 --> 00:00:06,360
+It's thirty dollars.
+
+5
+00:00:06,604 --> 00:00:08,200
+That's a little expensive for me.
+
+6
+00:00:08,531 --> 00:00:09,800
+The blue coat is cheaper.
+
+7
+00:00:10,002 --> 00:00:10,760
+How much is it?
+
+8
+00:00:10,999 --> 00:00:12,200
+It's twenty dollars.
+
+9
+00:00:12,388 --> 00:00:13,560
+I'll try on the blue coat.
+
+10
+00:00:13,761 --> 00:00:14,520
+It's raining.
+
+11
+00:00:14,829 --> 00:00:15,960
+Do you need a raincoat?
+
+12
+00:00:16,334 --> 00:00:16,920
+Yes.
+
+13
+00:00:17,183 --> 00:00:18,760
+How much is the yellow raincoat?
+
+14
+00:00:18,939 --> 00:00:20,840
+That raincoat is fifteen dollars.
+
+15
+00:00:20,986 --> 00:00:22,040
+It's hot today.
+
+16
+00:00:22,280 --> 00:00:23,480
+What would you like to buy?
+
+17
+00:00:23,691 --> 00:00:25,160
+I'd like to buy a light T-shirt.
+
+18
+00:00:25,561 --> 00:00:27,800
+The white T-shirt is ten dollars.
+
+19
+00:00:28,102 --> 00:00:29,320
+I also need a hat.
+
+20
+00:00:29,805 --> 00:00:31,640
+That hat is eight dollars.
+
+21
+00:00:31,903 --> 00:00:33,880
+How much are the T-shirt and hat together?
+
+22
+00:00:34,428 --> 00:00:36,360
+They're eighteen dollars altogether.
+
+23
+00:00:36,609 --> 00:00:37,320
+I'll buy both.
+

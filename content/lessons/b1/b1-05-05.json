@@ -1,0 +1,30 @@
+{
+  "id": "b1-05-05",
+  "level": "B1",
+  "topicNumber": 5,
+  "topic": "Du lịch và khác biệt văn hóa",
+  "lessonNumber": 5,
+  "title": "Ứng xử khi hiểu nhầm",
+  "sentences": [
+    {"id":"b1-05-05-01","vi":"Trong chuyến đi, tôi ghé một quầy bán bánh ở chợ địa phương.","en":"During my trip, I stopped at a cake stall in a local market.","explanation":"‘During my trip’ đặt bối cảnh; ‘stopped at’ diễn tả việc ghé quầy."},
+    {"id":"b1-05-05-02","vi":"Tôi hỏi giá một chiếc bánh nhỏ đặt trên khay.","en":"I asked the price of a small cake on a tray.","explanation":"‘Asked the price of’ là hỏi giá; ‘on a tray’ xác định chiếc bánh."},
+    {"id":"b1-05-05-03","vi":"Người bán nói một con số mà tôi nghe chưa rõ.","en":"The seller gave me a price that I did not hear clearly.","explanation":"‘That I did not hear clearly’ bổ nghĩa cho giá được báo; ‘seller’ là người bán."},
+    {"id":"b1-05-05-04","vi":"Tôi tưởng đó là giá cho một chiếc bánh.","en":"I thought it was the price for one cake.","explanation":"‘I thought’ nêu cách hiểu ban đầu; ‘for one cake’ chỉ đơn vị giá."},
+    {"id":"b1-05-05-05","vi":"Khi tôi đưa tiền, người bán đặt cả hộp bánh trước mặt tôi.","en":"When I handed over the money, the seller put a whole box of cakes in front of me.","explanation":"‘When’ nối hai việc xảy ra liên tiếp; ‘a whole box’ nhấn mạnh số lượng bất ngờ."},
+    {"id":"b1-05-05-06","vi":"Tôi nhận ra có lẽ mình đã hiểu nhầm cách tính giá.","en":"I realized that I might have misunderstood how the cakes were priced.","explanation":"‘Might have misunderstood’ nêu khả năng hiểu nhầm trong quá khứ; ‘how ... were priced’ chỉ cách tính giá."},
+    {"id":"b1-05-05-07","vi":"Tôi không vội nói rằng người bán đã làm sai.","en":"I did not immediately say that the seller had made a mistake.","explanation":"‘Did not immediately’ diễn tả không kết luận vội; ‘had made’ đặt lỗi giả định trước lời nói."},
+    {"id":"b1-05-05-08","vi":"Tôi mỉm cười và hỏi: 'Giá này là cho cả hộp phải không?'.","en":"I smiled and asked, 'Is this price for the whole box?'","explanation":"Câu hỏi với ‘is’ để xác nhận; ‘whole box’ nói rõ đơn vị cần kiểm tra."},
+    {"id":"b1-05-05-09","vi":"Người bán gật đầu rồi chỉ vào dòng chữ nhỏ trên bảng giá.","en":"The seller nodded and pointed to the small print on the price sign.","explanation":"Hai động từ quá khứ ‘nodded’ và ‘pointed’ kể phản ứng; ‘price sign’ là bảng giá."},
+    {"id":"b1-05-05-10","vi":"Tôi nói: 'Xin lỗi, tôi đã đọc thiếu phần đó'.","en":"I said, 'Sorry, I missed that part of the sign.'","explanation":"‘Sorry’ là lời xin lỗi ngắn; ‘missed that part’ nghĩa là đã không chú ý phần ấy."},
+    {"id":"b1-05-05-11","vi":"Người bán cũng nói lại giá thật chậm để tôi hiểu.","en":"The seller repeated the price slowly so that I could understand it.","explanation":"‘So that I could’ nêu mục đích trong quá khứ; ‘repeated’ là nhắc lại."},
+    {"id":"b1-05-05-12","vi":"Tôi hỏi liệu mình có thể mua một chiếc riêng hay không.","en":"I asked whether I could buy just one cake.","explanation":"‘Asked whether’ dẫn câu hỏi gián tiếp; ‘just one’ nhấn mạnh số lượng mong muốn."},
+    {"id":"b1-05-05-13","vi":"Người bán giải thích rằng quầy chỉ bán bánh theo hộp.","en":"The seller explained that the stall only sold the cakes by the box.","explanation":"‘Explained that’ dẫn lời giải thích; ‘by the box’ nghĩa là bán theo hộp."},
+    {"id":"b1-05-05-14","vi":"Tôi cảm ơn vì người bán đã giải thích rõ ràng.","en":"I thanked the seller for explaining it clearly.","explanation":"Sau ‘thank someone for’ dùng động từ thêm ‘-ing’; ‘clearly’ mô tả cách giải thích."},
+    {"id":"b1-05-05-15","vi":"Sau đó, tôi quyết định mua cả hộp để chia với bạn bè.","en":"Then I decided to buy the box to share with my friends.","explanation":"‘Decided to buy’ nêu quyết định; ‘to share’ nêu mục đích mua hộp bánh."},
+    {"id":"b1-05-05-16","vi":"Mọi việc được giải quyết nhanh vì cả hai đều nói chuyện bình tĩnh.","en":"The problem was resolved quickly because we both spoke calmly.","explanation":"‘Was resolved’ là bị động nói vấn đề được giải quyết; ‘because’ nêu lý do."},
+    {"id":"b1-05-05-17","vi":"Tôi học được rằng mình nên kiểm tra giá và số lượng trước khi trả tiền.","en":"I learned that I should check both the price and the quantity before paying.","explanation":"‘Both ... and ...’ nối hai điều cần kiểm tra; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-05-05-18","vi":"Nếu nghe chưa rõ, hỏi lại lịch sự sẽ tốt hơn là đoán.","en":"If I do not hear clearly, asking again politely is better than guessing.","explanation":"‘If’ nêu tình huống; ‘better than’ so sánh hai cách ứng xử."},
+    {"id":"b1-05-05-19","vi":"Một câu hỏi ngắn có thể ngăn hiểu nhầm trở thành tranh cãi.","en":"A short question can prevent a misunderstanding from turning into an argument.","explanation":"‘Prevent ... from’ đi với động từ thêm ‘-ing’; ‘can’ nêu khả năng."},
+    {"id":"b1-05-05-20","vi":"Tôi rời chợ với hộp bánh và một bài học về cách giao tiếp khi đi xa.","en":"I left the market with a box of cakes and a lesson about communicating while travelling.","explanation":"‘Left the market with’ nói điều mang theo; ‘while travelling’ đặt bối cảnh giao tiếp."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-12",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói trời nóng hay lạnh và Hỏi thời tiết hôm nay",
+  "sentences": [
+    {
+      "id": "a1-16-12-01",
+      "vi": "Hãy đọc bảng thời tiết hôm nay.",
+      "en": "Read today's weather chart.",
+      "explanation": "“Today's” chỉ của hôm nay; “weather chart” là bảng thời tiết."
+    },
+    {
+      "id": "a1-16-12-02",
+      "vi": "Bảng ghi buổi sáng trời mát.",
+      "en": "The chart says it's cool in the morning.",
+      "explanation": "“Says” dẫn thông tin trên bảng; “cool” là mát."
+    },
+    {
+      "id": "a1-16-12-03",
+      "vi": "Buổi sáng thời tiết thế nào?",
+      "en": "What is the weather like in the morning?",
+      "explanation": "“What ... like” hỏi đặc điểm thời tiết."
+    },
+    {
+      "id": "a1-16-12-04",
+      "vi": "Buổi sáng trời mát.",
+      "en": "It's cool in the morning.",
+      "explanation": "“It” là chủ ngữ giả cho thời tiết; “in the morning” chỉ thời gian."
+    },
+    {
+      "id": "a1-16-12-05",
+      "vi": "Đến trưa, nhiệt độ tăng.",
+      "en": "By noon, the temperature rises.",
+      "explanation": "“By noon” là đến buổi trưa; “rises” là tăng."
+    },
+    {
+      "id": "a1-16-12-06",
+      "vi": "Buổi trưa trời nóng.",
+      "en": "It's hot at noon.",
+      "explanation": "“Hot” là nóng; “at noon” chỉ buổi trưa."
+    },
+    {
+      "id": "a1-16-12-07",
+      "vi": "Thời điểm nào nóng hơn?",
+      "en": "Which time is hotter?",
+      "explanation": "“Hotter” là dạng so sánh hơn của “hot”."
+    },
+    {
+      "id": "a1-16-12-08",
+      "vi": "Buổi trưa nóng hơn buổi sáng.",
+      "en": "Noon is hotter than the morning.",
+      "explanation": "“Hotter than” là nóng hơn khi so hai thời điểm."
+    },
+    {
+      "id": "a1-16-12-09",
+      "vi": "Hãy đọc câu về buổi tối.",
+      "en": "Read the sentence about the evening.",
+      "explanation": "“About the evening” nêu chủ đề câu."
+    },
+    {
+      "id": "a1-16-12-10",
+      "vi": "Câu ghi: “Buổi tối trời lạnh.”",
+      "en": "The sentence says, “It's cold in the evening.”",
+      "explanation": "“The sentence says” dẫn nội dung đã viết."
+    },
+    {
+      "id": "a1-16-12-11",
+      "vi": "Buổi tối có ấm không?",
+      "en": "Is it warm in the evening?",
+      "explanation": "Đảo “is” lên đầu để hỏi; “warm” là ấm."
+    },
+    {
+      "id": "a1-16-12-12",
+      "vi": "Không, buổi tối trời lạnh.",
+      "en": "No, it's cold in the evening.",
+      "explanation": "“No” phủ định; “cold” nêu thông tin đúng."
+    },
+    {
+      "id": "a1-16-12-13",
+      "vi": "Hãy chọn hình phù hợp với thời tiết buổi trưa.",
+      "en": "Choose the picture that matches the noon weather.",
+      "explanation": "“That matches” nghĩa là phù hợp với thông tin được đọc."
+    },
+    {
+      "id": "a1-16-12-14",
+      "vi": "Hình có mặt trời phù hợp.",
+      "en": "The picture with the sun matches.",
+      "explanation": "“With the sun” chỉ hình có mặt trời; “matches” là phù hợp."
+    },
+    {
+      "id": "a1-16-12-15",
+      "vi": "Bạn cần áo khoác lúc nào?",
+      "en": "When do you need a coat?",
+      "explanation": "“When” hỏi thời điểm; “need a coat” là cần áo khoác."
+    },
+    {
+      "id": "a1-16-12-16",
+      "vi": "Tôi cần áo khoác vào buổi tối.",
+      "en": "I need a coat in the evening.",
+      "explanation": "“In the evening” chỉ lúc cần áo khoác."
+    },
+    {
+      "id": "a1-16-12-17",
+      "vi": "Hãy đọc nhiệt độ ghi trên bảng.",
+      "en": "Read the temperature on the chart.",
+      "explanation": "“Temperature” là nhiệt độ; “on the chart” chỉ nơi ghi."
+    },
+    {
+      "id": "a1-16-12-18",
+      "vi": "Buổi trưa là ba mươi độ.",
+      "en": "It's thirty degrees at noon.",
+      "explanation": "“Thirty degrees” là ba mươi độ; “at noon” là trưa."
+    },
+    {
+      "id": "a1-16-12-19",
+      "vi": "Buổi tối là mười tám độ.",
+      "en": "It's eighteen degrees in the evening.",
+      "explanation": "“Eighteen degrees” là mười tám độ."
+    },
+    {
+      "id": "a1-16-12-20",
+      "vi": "Hãy chọn thời điểm lạnh nhất.",
+      "en": "Choose the coldest time.",
+      "explanation": "“Coldest” là dạng so sánh nhất của “cold”."
+    }
+  ]
+}

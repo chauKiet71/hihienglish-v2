@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-10",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 10,
+  "title": "Kể một ngày ở trường",
+  "sentences": [
+    {
+      "id": "a1-12-10-01",
+      "vi": "Tôi thức dậy lúc sáu giờ.",
+      "en": "I wake up at six.",
+      "explanation": "“Wake up” là thức dậy; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-12-10-02",
+      "vi": "Tôi ăn sáng trước khi đến trường.",
+      "en": "I have breakfast before I go to school.",
+      "explanation": "“Before” nối hai việc theo thứ tự thời gian."
+    },
+    {
+      "id": "a1-12-10-03",
+      "vi": "Tôi đến trường lúc bảy giờ.",
+      "en": "I get to school at seven.",
+      "explanation": "“Get to school” nghĩa là đến trường."
+    },
+    {
+      "id": "a1-12-10-04",
+      "vi": "Tôi gặp bạn ở cổng trường.",
+      "en": "I meet my friends at the school gate.",
+      "explanation": "“At the school gate” chỉ vị trí ở cổng trường."
+    },
+    {
+      "id": "a1-12-10-05",
+      "vi": "Chúng tôi đi vào lớp cùng nhau.",
+      "en": "We go into the classroom together.",
+      "explanation": "“Into” chỉ chuyển động vào trong; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-12-10-06",
+      "vi": "Tiết đầu tiên bắt đầu lúc bảy rưỡi.",
+      "en": "The first class starts at seven thirty.",
+      "explanation": "“Starts” đi với chủ ngữ số ít; “at” chỉ giờ."
+    },
+    {
+      "id": "a1-12-10-07",
+      "vi": "Chúng tôi học tiếng Anh vào buổi sáng.",
+      "en": "We study English in the morning.",
+      "explanation": "“In the morning” chỉ thời gian buổi sáng."
+    },
+    {
+      "id": "a1-12-10-08",
+      "vi": "Tôi đọc một đoạn văn ngắn.",
+      "en": "I read a short passage.",
+      "explanation": "“Short” đứng trước “passage” để tả độ dài."
+    },
+    {
+      "id": "a1-12-10-09",
+      "vi": "Sau đó, tôi có tiết Toán.",
+      "en": "Then I have math.",
+      "explanation": "“Then” nối sự việc tiếp theo trong ngày."
+    },
+    {
+      "id": "a1-12-10-10",
+      "vi": "Tôi giải ba bài toán.",
+      "en": "I solve three math problems.",
+      "explanation": "“Three” đi với danh từ số nhiều “problems”."
+    },
+    {
+      "id": "a1-12-10-11",
+      "vi": "Đến giờ nghỉ, tôi ra sân trường.",
+      "en": "At break time, I go to the schoolyard.",
+      "explanation": "“At break time” là giờ ra chơi; “schoolyard” là sân trường."
+    },
+    {
+      "id": "a1-12-10-12",
+      "vi": "Tôi chơi với bạn bè.",
+      "en": "I play with my friends.",
+      "explanation": "“With” chỉ người cùng tham gia."
+    },
+    {
+      "id": "a1-12-10-13",
+      "vi": "Tôi ăn trưa ở căng tin.",
+      "en": "I have lunch in the cafeteria.",
+      "explanation": "“Have lunch” là ăn trưa; “in the cafeteria” chỉ địa điểm."
+    },
+    {
+      "id": "a1-12-10-14",
+      "vi": "Buổi chiều, chúng tôi học Mĩ thuật.",
+      "en": "In the afternoon, we have art.",
+      "explanation": "“In the afternoon” chỉ buổi chiều; “have art” là có tiết Mĩ thuật."
+    },
+    {
+      "id": "a1-12-10-15",
+      "vi": "Tôi vẽ một bức tranh về ngôi nhà.",
+      "en": "I draw a picture of a house.",
+      "explanation": "“A picture of” chỉ bức tranh có hình gì."
+    },
+    {
+      "id": "a1-12-10-16",
+      "vi": "Giờ học kết thúc lúc ba giờ.",
+      "en": "Classes end at three.",
+      "explanation": "“Classes” số nhiều đi với “end”; “at three” chỉ giờ."
+    },
+    {
+      "id": "a1-12-10-17",
+      "vi": "Tôi lấy cặp và ra cổng.",
+      "en": "I take my bag and go to the gate.",
+      "explanation": "“And” nối hai hành động liên tiếp."
+    },
+    {
+      "id": "a1-12-10-18",
+      "vi": "Mẹ đón tôi ở cổng trường.",
+      "en": "My mother picks me up at the school gate.",
+      "explanation": "“Picks me up” nghĩa là đón tôi."
+    },
+    {
+      "id": "a1-12-10-19",
+      "vi": "Về nhà, tôi làm bài tập.",
+      "en": "At home, I do my homework.",
+      "explanation": "“Do my homework” là làm bài tập về nhà."
+    },
+    {
+      "id": "a1-12-10-20",
+      "vi": "Tôi kể cho gia đình nghe về ngày học của mình.",
+      "en": "I tell my family about my day at school.",
+      "explanation": "“Tell ... about” là kể cho ai nghe về việc gì."
+    }
+  ]
+}

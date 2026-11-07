@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:01,240
+I wake up at six.
+
+2
+00:00:01,490 --> 00:00:03,240
+My alarm clock rings at six.
+
+3
+00:00:03,568 --> 00:00:05,000
+I get out of bed right away.
+
+4
+00:00:05,244 --> 00:00:06,920
+My younger brother wakes up later.
+
+5
+00:00:07,219 --> 00:00:08,360
+What time do you wake up?
+
+6
+00:00:08,653 --> 00:00:10,200
+I usually wake up at seven.
+
+7
+00:00:10,667 --> 00:00:11,960
+I got up early today.
+
+8
+00:00:12,201 --> 00:00:14,040
+I open the curtains after I wake up.
+
+9
+00:00:14,170 --> 00:00:15,640
+I feel sleepy in the evening.
+
+10
+00:00:15,846 --> 00:00:17,000
+I go to bed at nine.
+
+11
+00:00:17,234 --> 00:00:18,600
+What time do you go to bed?
+
+12
+00:00:18,848 --> 00:00:19,880
+I don't go to bed late.
+
+13
+00:00:20,297 --> 00:00:21,800
+My mother reads before bed.
+
+14
+00:00:22,056 --> 00:00:23,880
+I turn off the light before I sleep.
+
+15
+00:00:24,058 --> 00:00:26,360
+My younger sister goes to bed at eight thirty.
+
+16
+00:00:26,647 --> 00:00:28,200
+I wake up later on weekends.
+
+17
+00:00:28,341 --> 00:00:29,960
+I went to bed early last night.
+
+18
+00:00:30,382 --> 00:00:32,119
+I woke up at six thirty this morning.
+
+19
+00:00:32,336 --> 00:00:33,320
+I get enough sleep.
+
+20
+00:00:33,608 --> 00:00:35,560
+A good night's sleep helps me feel better.
+

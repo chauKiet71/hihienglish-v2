@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:02,440
+Read how Mai and Tuan plan their outing.
+
+2
+00:00:02,727 --> 00:00:04,920
+Mai wants to visit the zoo on Sunday morning.
+
+3
+00:00:05,160 --> 00:00:07,000
+Tuan would rather go to the aquarium.
+
+4
+00:00:07,207 --> 00:00:08,600
+Both places are in the city.
+
+5
+00:00:08,808 --> 00:00:11,720
+The zoo is farther from Tuan's home than the aquarium is.
+
+6
+00:00:11,944 --> 00:00:13,800
+The aquarium is near the train station.
+
+7
+00:00:14,011 --> 00:00:16,360
+Mai asks Tuan if he likes looking at fish.
+
+8
+00:00:16,508 --> 00:00:18,680
+Tuan says he really likes sea fish.
+
+9
+00:00:18,846 --> 00:00:20,760
+Mai has never visited the aquarium.
+
+10
+00:00:20,877 --> 00:00:23,080
+So Mai agrees to choose the aquarium.
+
+11
+00:00:23,307 --> 00:00:25,080
+The aquarium opens at nine.
+
+12
+00:00:25,423 --> 00:00:27,400
+Mai wants to arrive when it opens.
+
+13
+00:00:27,743 --> 00:00:29,800
+Tuan has to help his father in the morning.
+
+14
+00:00:30,130 --> 00:00:31,960
+He won't be free until after ten.
+
+15
+00:00:32,319 --> 00:00:34,360
+Mai suggests meeting at ten thirty.
+
+16
+00:00:34,775 --> 00:00:36,840
+Tuan says that time works well for him.
+
+17
+00:00:37,341 --> 00:00:39,000
+They'll meet at the aquarium entrance.
+
+18
+00:00:39,281 --> 00:00:40,680
+Mai will take the bus there.
+
+19
+00:00:41,032 --> 00:00:43,160
+Tuan will walk because he lives nearby.
+
+20
+00:00:43,359 --> 00:00:45,240
+They plan to have lunch after their visit.
+

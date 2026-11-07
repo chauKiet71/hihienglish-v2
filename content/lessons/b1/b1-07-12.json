@@ -1,0 +1,30 @@
+{
+  "id": "b1-07-12",
+  "level": "B1",
+  "topicNumber": 7,
+  "topic": "Thói quen sống lành mạnh",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: Chọn hình thức vận động và Giảm thời gian dùng màn hình",
+  "sentences": [
+    {"id":"b1-07-12-01","vi":"Tôi đọc hai bài viết ngắn về cách thay đổi sinh hoạt hằng ngày.","en":"I read two short articles about changing daily routines.","explanation":"‘Two short articles about’ nêu nguồn và chủ đề; ‘daily routines’ là nếp sinh hoạt hằng ngày."},
+    {"id":"b1-07-12-02","vi":"Bài thứ nhất kể về Hoa, người muốn vận động nhiều hơn sau giờ làm.","en":"The first article is about Hoa, who wants to be more active after work.","explanation":"‘Who wants’ bổ nghĩa cho Hoa; ‘after work’ xác định thời điểm."},
+    {"id":"b1-07-12-03","vi":"Hoa thử một lớp nhảy, nhưng giờ học trùng với giờ cô đón con.","en":"Hoa tries a dance class, but it clashes with the time she picks up her child.","explanation":"‘Clashes with’ nghĩa là trùng lịch; ‘but’ nêu khó khăn của lựa chọn đầu."},
+    {"id":"b1-07-12-04","vi":"Sau đó, cô chọn đi bộ đến thư viện cùng con vào chiều thứ bảy.","en":"She then chooses to walk to the library with her child on Saturday afternoons.","explanation":"‘Then’ sắp xếp lựa chọn tiếp theo; ‘chooses to walk’ nêu quyết định."},
+    {"id":"b1-07-12-05","vi":"Chuyến đi phù hợp với lịch của cả hai và không cần mua dụng cụ.","en":"The trip fits both their schedules and requires no special equipment.","explanation":"‘Fits both their schedules’ nêu sự phù hợp; ‘requires no’ là không cần."},
+    {"id":"b1-07-12-06","vi":"Nếu thư viện đóng cửa, họ vẫn có thể đi dạo quanh công viên gần đó.","en":"If the library is closed, they can still walk around the nearby park.","explanation":"‘If’ nêu tình huống thay đổi; ‘still’ cho biết hoạt động đi bộ vẫn thực hiện được."},
+    {"id":"b1-07-12-07","vi":"Hoa chọn hoạt động dựa trên lịch sinh hoạt của gia đình.","en":"Hoa chooses an activity based on her family's schedule.","explanation":"‘Based on’ nêu căn cứ lựa chọn; ‘family's schedule’ là lịch sinh hoạt của gia đình."},
+    {"id":"b1-07-12-08","vi":"Bài thứ hai nói về Phúc, người muốn bớt xem video ngắn vào buổi tối.","en":"The second article is about Phuc, who wants to watch fewer short videos in the evening.","explanation":"‘The second article’ chuyển nguồn khác; ‘fewer’ dùng với danh từ đếm được ‘videos’."},
+    {"id":"b1-07-12-09","vi":"Phúc cần dùng máy tính để học nên không thể bỏ hoàn toàn màn hình.","en":"Phuc needs a computer for studying, so he cannot avoid screens completely.","explanation":"‘So’ dẫn hệ quả; ‘completely’ nghĩa là hoàn toàn."},
+    {"id":"b1-07-12-10","vi":"Cậu ấy chỉ đặt giới hạn cho ứng dụng xem video sau bữa tối.","en":"He sets a limit only for the video app after dinner.","explanation":"‘Only for’ giới hạn phạm vi; ‘sets a limit’ là đặt giới hạn."},
+    {"id":"b1-07-12-11","vi":"Phúc để sách giấy cạnh ghế để có việc khác làm khi nghỉ học.","en":"Phuc keeps a paper book beside his chair so he has something else to do during study breaks.","explanation":"‘So’ nêu mục đích để sách; ‘during study breaks’ chỉ lúc nghỉ học."},
+    {"id":"b1-07-12-12","vi":"Cậu ấy nói cách này hữu ích với mình, nhưng chưa biết có duy trì lâu được không.","en":"He says this approach works for him, but he does not yet know whether he can keep it up.","explanation":"‘Works for him’ nêu đánh giá cá nhân; ‘whether’ mở điều còn chưa chắc."},
+    {"id":"b1-07-12-13","vi":"Tôi gạch dưới lý do Hoa chọn đi bộ và lý do Phúc đặt giới hạn.","en":"I underline why Hoa chose walking and why Phuc set a limit.","explanation":"Hai mệnh đề ‘why’ nêu thông tin cần tìm; ‘underline’ là gạch dưới."},
+    {"id":"b1-07-12-14","vi":"Cả hai đều thay đổi một phần nhỏ trong lịch sinh hoạt thay vì làm lại toàn bộ.","en":"Both make a small change to their routines instead of changing everything at once.","explanation":"‘Both’ chỉ Hoa và Phúc; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-07-12-15","vi":"Tuy nhiên, Hoa thêm việc đi bộ, còn Phúc giảm thời gian xem video.","en":"However, Hoa adds walking to her routine, whereas Phuc cuts back on watching videos.","explanation":"‘Whereas’ đối chiếu hai hướng thay đổi; ‘cuts back on’ là giảm bớt."},
+    {"id":"b1-07-12-16","vi":"Lịch đón con ảnh hưởng đến lựa chọn của Hoa, còn việc học ảnh hưởng đến giới hạn của Phúc.","en":"Childcare affects Hoa's choice, while studying affects Phuc's limit.","explanation":"‘While’ nối hai hoàn cảnh để đối chiếu; ‘affects’ diễn tả tác động."},
+    {"id":"b1-07-12-17","vi":"Bài viết không cho biết chính xác Hoa đi bộ bao nhiêu phút mỗi tuần.","en":"The article does not say exactly how many minutes Hoa walks each week.","explanation":"‘How many minutes’ là câu hỏi gián tiếp; câu này nêu thông tin bài viết thiếu."},
+    {"id":"b1-07-12-18","vi":"Bài về Phúc cũng không nêu số giờ dùng ứng dụng trước và sau khi đặt giới hạn.","en":"The article about Phuc also gives no screen-time figures from before and after he set the limit.","explanation":"‘Before and after’ nêu hai mốc cần so; ‘screen-time figures’ là số liệu dùng màn hình."},
+    {"id":"b1-07-12-19","vi":"Vì thiếu số liệu, tôi chưa thể đo mức thay đổi của từng người.","en":"Without those figures, I cannot measure how much either person's routine has changed.","explanation":"‘Without those figures’ nêu lý do thiếu căn cứ; ‘how much’ mở câu hỏi gián tiếp về mức thay đổi."},
+    {"id":"b1-07-12-20","vi":"Tôi kết luận rằng cả hai lựa chọn đều gắn với hoàn cảnh riêng của từng người.","en":"I conclude that both choices are shaped by each person's circumstances.","explanation":"‘Conclude that’ dẫn kết luận; ‘are shaped by’ nói hoàn cảnh ảnh hưởng đến lựa chọn."}
+  ]
+}

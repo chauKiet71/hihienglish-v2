@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-15",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Mô tả cuối tuần yêu thích và Giới thiệu câu lạc bộ mình thích",
+  "sentences": [
+    {
+      "id": "a1-15-15-01",
+      "vi": "Cuối tuần bạn thích làm gì nhất?",
+      "en": "What do you like doing most on weekends?",
+      "explanation": "“Most” nhấn mạnh hoạt động thích nhất; “on weekends” chỉ cuối tuần."
+    },
+    {
+      "id": "a1-15-15-02",
+      "vi": "Tôi thích chơi cầu lông với bạn.",
+      "en": "I like playing badminton with my friends.",
+      "explanation": "“Like playing” diễn tả sở thích; “with” chỉ người cùng chơi."
+    },
+    {
+      "id": "a1-15-15-03",
+      "vi": "Bạn chơi ở đâu?",
+      "en": "Where do you play?",
+      "explanation": "“Where” hỏi địa điểm; “do you play” hỏi thói quen."
+    },
+    {
+      "id": "a1-15-15-04",
+      "vi": "Chúng tôi chơi ở nhà thi đấu gần trường.",
+      "en": "We play at the sports hall near school.",
+      "explanation": "“At the sports hall” chỉ địa điểm; “near” là gần."
+    },
+    {
+      "id": "a1-15-15-05",
+      "vi": "Bạn chơi vào ngày nào?",
+      "en": "What day do you play?",
+      "explanation": "“What day” hỏi ngày diễn ra hoạt động."
+    },
+    {
+      "id": "a1-15-15-06",
+      "vi": "Chúng tôi chơi vào sáng thứ Bảy.",
+      "en": "We play on Saturday mornings.",
+      "explanation": "“On Saturday mornings” nói thói quen vào các sáng thứ Bảy."
+    },
+    {
+      "id": "a1-15-15-07",
+      "vi": "Tôi cũng thích đọc sách vào Chủ nhật.",
+      "en": "I also like reading on Sundays.",
+      "explanation": "“Also” bổ sung sở thích; “on Sundays” là các Chủ nhật."
+    },
+    {
+      "id": "a1-15-15-08",
+      "vi": "Bạn tham gia câu lạc bộ đọc sách à?",
+      "en": "Are you in the reading club?",
+      "explanation": "“Are you in” hỏi có tham gia câu lạc bộ không."
+    },
+    {
+      "id": "a1-15-15-09",
+      "vi": "Đúng, tôi đến câu lạc bộ mỗi thứ Tư.",
+      "en": "Yes, I go to the club every Wednesday.",
+      "explanation": "“Every Wednesday” chỉ tần suất hằng tuần."
+    },
+    {
+      "id": "a1-15-15-10",
+      "vi": "Mọi người làm gì ở đó?",
+      "en": "What does everyone do there?",
+      "explanation": "“Everyone” dùng như số ít nên câu hỏi có “does”."
+    },
+    {
+      "id": "a1-15-15-11",
+      "vi": "Chúng tôi chọn sách và kể về câu chuyện.",
+      "en": "We choose books and talk about the stories.",
+      "explanation": "“And” nối hai hoạt động; “talk about” là kể hoặc bàn về."
+    },
+    {
+      "id": "a1-15-15-12",
+      "vi": "Câu lạc bộ có nhiều bạn không?",
+      "en": "Are there many members in the club?",
+      "explanation": "“Are there” hỏi số lượng; “members” là thành viên."
+    },
+    {
+      "id": "a1-15-15-13",
+      "vi": "Có, câu lạc bộ có mười thành viên.",
+      "en": "Yes, the club has ten members.",
+      "explanation": "“Has” đi với “the club” số ít; “members” số nhiều."
+    },
+    {
+      "id": "a1-15-15-14",
+      "vi": "Bạn có muốn tham gia không?",
+      "en": "Would you like to join?",
+      "explanation": "“Would you like to” là lời mời lịch sự; “join” là tham gia."
+    },
+    {
+      "id": "a1-15-15-15",
+      "vi": "Có, tôi thích đọc truyện phiêu lưu.",
+      "en": "Yes, I like reading adventure stories.",
+      "explanation": "“Adventure stories” là truyện phiêu lưu."
+    },
+    {
+      "id": "a1-15-15-16",
+      "vi": "Buổi gặp tiếp theo diễn ra khi nào?",
+      "en": "When is the next meeting?",
+      "explanation": "“When” hỏi thời gian; “next meeting” là buổi gặp kế tiếp."
+    },
+    {
+      "id": "a1-15-15-17",
+      "vi": "Chiều thứ Tư lúc bốn giờ.",
+      "en": "On Wednesday afternoon at four.",
+      "explanation": "“On” chỉ ngày; “at four” chỉ giờ."
+    },
+    {
+      "id": "a1-15-15-18",
+      "vi": "Tôi có thể mang sách của mình không?",
+      "en": "Can I bring my own book?",
+      "explanation": "“Can I” hỏi có thể làm gì; “my own book” là sách của riêng tôi."
+    },
+    {
+      "id": "a1-15-15-19",
+      "vi": "Được, hãy mang cuốn bạn thích nhất.",
+      "en": "Yes, bring your favorite one.",
+      "explanation": "“Favorite one” thay cho cuốn sách yêu thích."
+    },
+    {
+      "id": "a1-15-15-20",
+      "vi": "Cuối tuần này, tôi sẽ kể cho bạn nghe về câu lạc bộ.",
+      "en": "This weekend, I'll tell you more about the club.",
+      "explanation": "“I'll tell you” nói dự định; “about” chỉ chủ đề."
+    }
+  ]
+}

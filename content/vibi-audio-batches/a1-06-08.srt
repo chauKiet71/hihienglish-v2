@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:01,080
+This is my pen.
+
+2
+00:00:01,339 --> 00:00:02,360
+Is that pen yours?
+
+3
+00:00:02,589 --> 00:00:04,040
+Yes, it's mine.
+
+4
+00:00:04,238 --> 00:00:05,720
+No, it isn't mine.
+
+5
+00:00:05,866 --> 00:00:07,000
+Whose notebook is this?
+
+6
+00:00:07,130 --> 00:00:07,960
+It's Lan's.
+
+7
+00:00:08,173 --> 00:00:09,320
+Is this An's bag?
+
+8
+00:00:09,545 --> 00:00:11,480
+Yes, this is An's bag.
+
+9
+00:00:11,690 --> 00:00:12,760
+I found your pencil.
+
+10
+00:00:12,908 --> 00:00:14,360
+This is the teacher's ruler.
+
+11
+00:00:14,477 --> 00:00:15,720
+Our books are on the desk.
+
+12
+00:00:15,838 --> 00:00:17,320
+Their bags are near the door.
+
+13
+00:00:17,453 --> 00:00:18,680
+This is her pencil case.
+
+14
+00:00:18,833 --> 00:00:19,960
+That is his computer.
+
+15
+00:00:20,078 --> 00:00:21,640
+Who does the red pen belong to?
+
+16
+00:00:21,917 --> 00:00:23,480
+The red pen belongs to Mai.
+
+17
+00:00:23,684 --> 00:00:24,760
+The blue pen is mine.
+
+18
+00:00:24,968 --> 00:00:26,360
+These two books are ours.
+
+19
+00:00:26,541 --> 00:00:28,120
+Please don't take my notebook.
+
+20
+00:00:28,348 --> 00:00:29,400
+I'll give your book back.
+

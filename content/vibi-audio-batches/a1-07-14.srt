@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,320
+This apple is red.
+
+2
+00:00:01,556 --> 00:00:02,920
+That apple is green.
+
+3
+00:00:03,193 --> 00:00:04,440
+Which apple is redder?
+
+4
+00:00:04,745 --> 00:00:05,960
+This apple is redder.
+
+5
+00:00:06,227 --> 00:00:07,640
+This leaf is light green.
+
+6
+00:00:07,905 --> 00:00:09,160
+That leaf is dark green.
+
+7
+00:00:09,559 --> 00:00:10,840
+Which leaf is darker?
+
+8
+00:00:11,128 --> 00:00:12,200
+That leaf is darker.
+
+9
+00:00:12,521 --> 00:00:14,280
+The sky is light blue today.
+
+10
+00:00:14,611 --> 00:00:16,040
+My shirt is dark blue.
+
+11
+00:00:16,320 --> 00:00:18,360
+Are the shirt and the sky the same color?
+
+12
+00:00:18,672 --> 00:00:20,360
+No, the shirt is darker.
+
+13
+00:00:20,681 --> 00:00:22,280
+The snow in the picture is white.
+
+14
+00:00:22,519 --> 00:00:24,280
+The cloud in the picture is grey.
+
+15
+00:00:24,574 --> 00:00:25,560
+Which one is lighter?
+
+16
+00:00:25,742 --> 00:00:26,920
+The snow is lighter.
+
+17
+00:00:27,284 --> 00:00:29,480
+The orange cup is next to the orange.
+
+18
+00:00:29,674 --> 00:00:31,160
+Both objects are orange.
+
+19
+00:00:31,428 --> 00:00:32,759
+Write the color of the cup.
+
+20
+00:00:33,112 --> 00:00:35,640
+The cup is orange, but the plate is yellow.
+

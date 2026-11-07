@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,320
+This pen is blue.
+
+2
+00:00:01,464 --> 00:00:02,680
+That notebook is red.
+
+3
+00:00:02,861 --> 00:00:04,200
+My ruler is yellow.
+
+4
+00:00:04,464 --> 00:00:05,960
+What color is your school bag?
+
+5
+00:00:06,159 --> 00:00:07,560
+My school bag is black.
+
+6
+00:00:07,692 --> 00:00:08,840
+The board is white.
+
+7
+00:00:09,095 --> 00:00:10,280
+This is a green pencil.
+
+8
+00:00:10,553 --> 00:00:11,800
+I have a pink eraser.
+
+9
+00:00:11,938 --> 00:00:13,880
+The purple pencil case is on the desk.
+
+10
+00:00:14,029 --> 00:00:15,560
+The grey scissors are in the drawer.
+
+11
+00:00:15,794 --> 00:00:17,240
+This book has an orange cover.
+
+12
+00:00:17,439 --> 00:00:18,760
+My highlighter is yellow.
+
+13
+00:00:19,012 --> 00:00:20,200
+These two pens are blue.
+
+14
+00:00:20,402 --> 00:00:21,880
+Those three notebooks are brown.
+
+15
+00:00:22,127 --> 00:00:23,160
+I like the red pen.
+
+16
+00:00:23,311 --> 00:00:24,680
+Do you want the green notebook?
+
+17
+00:00:24,860 --> 00:00:26,520
+No, I want the white one.
+
+18
+00:00:26,731 --> 00:00:27,800
+Which pen is yours?
+
+19
+00:00:27,985 --> 00:00:29,320
+The black pen is mine.
+
+20
+00:00:29,522 --> 00:00:32,040
+The school bag and pencil case are the same color.
+

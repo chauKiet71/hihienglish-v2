@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-10",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 10,
+  "title": "Đánh giá bữa ăn",
+  "sentences": [
+    {
+      "id": "a2-09-10-01",
+      "vi": "Bữa ăn tối qua ở nhà hàng rất dễ chịu.",
+      "en": "Last night's meal at the restaurant was enjoyable.",
+      "explanation": "“Last night's” chỉ tối qua; “enjoyable” là dễ chịu, thú vị."
+    },
+    {
+      "id": "a2-09-10-02",
+      "vi": "Nhân viên chào chúng tôi khi vào cửa.",
+      "en": "The staff greeted us when we came in.",
+      "explanation": "“Greeted” là đã chào; “when” chỉ lúc vào."
+    },
+    {
+      "id": "a2-09-10-03",
+      "vi": "Chúng tôi được ngồi gần cửa sổ.",
+      "en": "We sat near the window.",
+      "explanation": "“Near the window” chỉ vị trí chỗ ngồi."
+    },
+    {
+      "id": "a2-09-10-04",
+      "vi": "Thực đơn dễ hiểu và có nhiều lựa chọn.",
+      "en": "The menu was easy to understand and had many choices.",
+      "explanation": "“Easy to understand” là dễ hiểu; “many choices” là nhiều lựa chọn."
+    },
+    {
+      "id": "a2-09-10-05",
+      "vi": "Tôi gọi súp rau trước món chính.",
+      "en": "I ordered vegetable soup before the main course.",
+      "explanation": "“Before” chỉ thứ tự món; “main course” là món chính."
+    },
+    {
+      "id": "a2-09-10-06",
+      "vi": "Súp nóng và có vị nhẹ.",
+      "en": "The soup was hot and mild.",
+      "explanation": "“Mild” nói vị nhẹ, không quá đậm hoặc cay."
+    },
+    {
+      "id": "a2-09-10-07",
+      "vi": "Tôi thích rau còn giòn trong súp.",
+      "en": "I liked that the vegetables were still crisp.",
+      "explanation": "“Still crisp” là vẫn còn giòn."
+    },
+    {
+      "id": "a2-09-10-08",
+      "vi": "Bạn tôi chọn cơm cá nướng.",
+      "en": "My friend chose grilled fish with rice.",
+      "explanation": "“Chose” là quá khứ của “choose”; “with rice” là kèm cơm."
+    },
+    {
+      "id": "a2-09-10-09",
+      "vi": "Cá được nướng vừa chín.",
+      "en": "The fish was cooked just right.",
+      "explanation": "“Just right” là vừa đúng mức."
+    },
+    {
+      "id": "a2-09-10-10",
+      "vi": "Phần ăn hơi lớn đối với bạn ấy.",
+      "en": "The portion was a little too large for her.",
+      "explanation": "“Portion” là phần ăn; “too large” là hơi quá nhiều."
+    },
+    {
+      "id": "a2-09-10-11",
+      "vi": "Tôi giúp bạn ăn một ít rau.",
+      "en": "I helped her finish some of the vegetables.",
+      "explanation": "“Helped her finish” là giúp ăn hết; “some of” là một phần."
+    },
+    {
+      "id": "a2-09-10-12",
+      "vi": "Nước chanh của tôi không quá ngọt.",
+      "en": "My lemonade wasn't too sweet.",
+      "explanation": "“Wasn't too sweet” là không quá ngọt."
+    },
+    {
+      "id": "a2-09-10-13",
+      "vi": "Chúng tôi đợi món khoảng mười lăm phút.",
+      "en": "We waited about fifteen minutes for the food.",
+      "explanation": "“Waited ... for” là chờ; “about” là khoảng."
+    },
+    {
+      "id": "a2-09-10-14",
+      "vi": "Khoảng chờ đó hợp lý với chúng tôi.",
+      "en": "That wait was fine for us.",
+      "explanation": "“Fine for us” là chấp nhận được với chúng tôi."
+    },
+    {
+      "id": "a2-09-10-15",
+      "vi": "Nhân viên hỏi liệu chúng tôi có cần gì thêm không.",
+      "en": "The server asked if we needed anything else.",
+      "explanation": "“Asked if” dẫn câu hỏi có hoặc không; “anything else” là gì thêm."
+    },
+    {
+      "id": "a2-09-10-16",
+      "vi": "Chúng tôi xin thêm một bình nước.",
+      "en": "We asked for another jug of water.",
+      "explanation": "“Asked for” là xin; “another” là thêm một bình."
+    },
+    {
+      "id": "a2-09-10-17",
+      "vi": "Giá bữa ăn phù hợp với chất lượng.",
+      "en": "The price was fair for the quality of the meal.",
+      "explanation": "“Fair for” là tương xứng với; “quality” là chất lượng."
+    },
+    {
+      "id": "a2-09-10-18",
+      "vi": "Tôi sẽ quay lại để thử món mì.",
+      "en": "I'll come back to try the noodles.",
+      "explanation": "“To try” nêu mục đích quay lại; “I'll” nói dự định."
+    },
+    {
+      "id": "a2-09-10-19",
+      "vi": "Bạn tôi sẽ chọn phần ăn nhỏ hơn lần tới.",
+      "en": "My friend will choose a smaller portion next time.",
+      "explanation": "“Smaller” so sánh kích cỡ phần ăn; “next time” là lần tới."
+    },
+    {
+      "id": "a2-09-10-20",
+      "vi": "Tôi sẽ giới thiệu nhà hàng này cho gia đình.",
+      "en": "I'll recommend this restaurant to my family.",
+      "explanation": "“Recommend ... to” là giới thiệu, đề xuất cho ai."
+    }
+  ]
+}

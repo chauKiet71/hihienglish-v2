@@ -1,0 +1,84 @@
+1
+00:00:00,091 --> 00:00:02,200
+I'd like to ask about the room facilities.
+
+2
+00:00:02,495 --> 00:00:03,720
+Does the room have Wi-Fi?
+
+3
+00:00:04,128 --> 00:00:07,240
+Yes, Wi-Fi is free in every room.
+
+4
+00:00:07,484 --> 00:00:08,840
+Where can I get the password?
+
+5
+00:00:09,123 --> 00:00:11,160
+The password is printed on the room card.
+
+6
+00:00:11,546 --> 00:00:13,240
+Is there air conditioning in the room?
+
+7
+00:00:13,681 --> 00:00:15,800
+Yes, you can change the temperature.
+
+8
+00:00:16,115 --> 00:00:17,720
+I'd like a room with a desk.
+
+9
+00:00:17,917 --> 00:00:20,040
+We have a room like that on the second floor.
+
+10
+00:00:20,398 --> 00:00:21,720
+Does that room have a kettle?
+
+11
+00:00:22,181 --> 00:00:24,600
+Yes, the kettle is next to the cups.
+
+12
+00:00:24,700 --> 00:00:25,960
+Could I have an extra pillow?
+
+13
+00:00:26,140 --> 00:00:26,840
+Of course.
+
+14
+00:00:27,026 --> 00:00:29,000
+I'll ask a staff member to bring one up.
+
+15
+00:00:29,203 --> 00:00:30,920
+Are there clean towels in the bathroom?
+
+16
+00:00:31,163 --> 00:00:33,880
+There are two bath towels and two face towels.
+
+17
+00:00:34,014 --> 00:00:35,480
+I need a socket near the bed.
+
+18
+00:00:35,676 --> 00:00:38,440
+The room on the right has sockets on both sides of the bed.
+
+19
+00:00:38,587 --> 00:00:39,880
+Does the hotel have a lift?
+
+20
+00:00:40,174 --> 00:00:42,360
+Yes, the lift is at the end of the hall.
+
+21
+00:00:42,683 --> 00:00:44,760
+Thanks, this room has what I need.
+

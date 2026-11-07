@@ -1,0 +1,84 @@
+1
+00:00:00,085 --> 00:00:02,200
+It's cold today, so I'll wear a coat.
+
+2
+00:00:02,486 --> 00:00:03,800
+I also need a scarf.
+
+3
+00:00:04,047 --> 00:00:05,800
+Wear gloves when you go outside.
+
+4
+00:00:06,140 --> 00:00:08,440
+It's warm, so I wear a light sweater.
+
+5
+00:00:08,785 --> 00:00:11,080
+That thick coat is too warm for today.
+
+6
+00:00:11,513 --> 00:00:13,720
+It's sunny today, so wear a hat.
+
+7
+00:00:14,024 --> 00:00:15,240
+I'll wear sunglasses.
+
+8
+00:00:15,512 --> 00:00:17,640
+It's hot, so I choose a T-shirt.
+
+9
+00:00:17,786 --> 00:00:19,560
+I wear shorts when I play outside.
+
+10
+00:00:19,786 --> 00:00:20,520
+It's raining.
+
+11
+00:00:20,811 --> 00:00:21,960
+Do you have a raincoat?
+
+12
+00:00:22,374 --> 00:00:24,600
+Yes, my raincoat is in my bag.
+
+13
+00:00:24,904 --> 00:00:26,600
+I wear boots when it rains heavily.
+
+14
+00:00:26,760 --> 00:00:27,720
+Your shirt is wet.
+
+15
+00:00:28,033 --> 00:00:29,160
+Put on a dry shirt.
+
+16
+00:00:29,424 --> 00:00:31,960
+It's cool in the morning, so I bring a light jacket.
+
+17
+00:00:32,274 --> 00:00:33,880
+I can take off the jacket at noon.
+
+18
+00:00:34,197 --> 00:00:36,360
+Check the forecast before choosing your clothes.
+
+19
+00:00:36,621 --> 00:00:39,240
+It'll be windy tomorrow, so I'll wear a high-neck top.
+
+20
+00:00:39,476 --> 00:00:41,320
+I choose comfortable shoes for walking.
+
+21
+00:00:41,694 --> 00:00:43,480
+The right clothes help me feel comfortable.
+

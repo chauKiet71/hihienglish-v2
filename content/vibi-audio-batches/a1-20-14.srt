@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,720
+Write two activities you like.
+
+2
+00:00:01,918 --> 00:00:03,480
+I like reading and swimming.
+
+3
+00:00:03,731 --> 00:00:05,160
+Which activity do you prefer?
+
+4
+00:00:05,400 --> 00:00:06,440
+I prefer reading.
+
+5
+00:00:06,749 --> 00:00:07,960
+Write a short reason.
+
+6
+00:00:08,217 --> 00:00:10,680
+I like reading because I can learn new things.
+
+7
+00:00:10,954 --> 00:00:13,080
+Ask your mother which activity she likes.
+
+8
+00:00:13,425 --> 00:00:15,800
+My mother prefers gardening to watching movies.
+
+9
+00:00:15,996 --> 00:00:17,800
+She likes taking care of flowers.
+
+10
+00:00:18,065 --> 00:00:19,320
+Write your father's hobby.
+
+11
+00:00:19,606 --> 00:00:20,760
+My father likes cooking.
+
+12
+00:00:20,962 --> 00:00:22,440
+He prefers cooking to shopping.
+
+13
+00:00:22,630 --> 00:00:25,000
+My older sister likes listening to music.
+
+14
+00:00:25,245 --> 00:00:27,160
+She prefers music to movies.
+
+15
+00:00:27,487 --> 00:00:29,560
+My younger brother likes playing soccer.
+
+16
+00:00:29,695 --> 00:00:31,560
+He prefers soccer to basketball.
+
+17
+00:00:31,772 --> 00:00:33,400
+My grandfather likes fishing.
+
+18
+00:00:33,686 --> 00:00:35,160
+My grandmother likes reading.
+
+19
+00:00:35,367 --> 00:00:37,480
+My family has many different hobbies.
+
+20
+00:00:37,671 --> 00:00:39,560
+We still like spending time together.
+

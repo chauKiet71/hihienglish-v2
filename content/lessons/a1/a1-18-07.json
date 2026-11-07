@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-07",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 7,
+  "title": "Hỏi có hàng hay không",
+  "sentences": [
+    {
+      "id": "a1-18-07-01",
+      "vi": "Bạn có bút màu xanh không?",
+      "en": "Do you have blue pens?",
+      "explanation": "“Do you have” hỏi cửa hàng có hàng; “blue pens” là bút xanh."
+    },
+    {
+      "id": "a1-18-07-02",
+      "vi": "Có, chúng tôi còn bút xanh.",
+      "en": "Yes, we have blue pens in stock.",
+      "explanation": "“In stock” nghĩa là còn hàng."
+    },
+    {
+      "id": "a1-18-07-03",
+      "vi": "Bạn có vở kẻ dòng không?",
+      "en": "Do you have lined notebooks?",
+      "explanation": "“Lined notebooks” là vở có dòng kẻ."
+    },
+    {
+      "id": "a1-18-07-04",
+      "vi": "Xin lỗi, vở đó hết hàng rồi.",
+      "en": "Sorry, those notebooks are out of stock.",
+      "explanation": "“Out of stock” nghĩa là hết hàng; “those notebooks” là số nhiều."
+    },
+    {
+      "id": "a1-18-07-05",
+      "vi": "Khi nào cửa hàng có lại?",
+      "en": "When will you have them again?",
+      "explanation": "“Will ... again” hỏi thời điểm có lại; “them” thay cho vở."
+    },
+    {
+      "id": "a1-18-07-06",
+      "vi": "Chúng tôi sẽ có vào thứ Hai.",
+      "en": "We'll have them on Monday.",
+      "explanation": "“On Monday” chỉ ngày; “them” thay cho vở đã hỏi."
+    },
+    {
+      "id": "a1-18-07-07",
+      "vi": "Bạn còn áo cỡ vừa không?",
+      "en": "Do you still have medium shirts?",
+      "explanation": "“Still have” hỏi còn hàng hay không; “medium” chỉ cỡ."
+    },
+    {
+      "id": "a1-18-07-08",
+      "vi": "Chỉ còn một chiếc.",
+      "en": "We only have one left.",
+      "explanation": "“One left” nghĩa là còn một chiếc; “only” nhấn mạnh số lượng."
+    },
+    {
+      "id": "a1-18-07-09",
+      "vi": "Áo màu trắng còn hàng không?",
+      "en": "Is the white shirt in stock?",
+      "explanation": "“In stock” hỏi còn hàng; “white” chỉ màu áo."
+    },
+    {
+      "id": "a1-18-07-10",
+      "vi": "Không, chỉ còn màu đen.",
+      "en": "No, we only have it in black.",
+      "explanation": "“In black” chỉ phiên bản màu đen; “only” là chỉ."
+    },
+    {
+      "id": "a1-18-07-11",
+      "vi": "Bạn có loại màu khác không?",
+      "en": "Do you have it in another color?",
+      "explanation": "“In another color” hỏi phiên bản màu khác."
+    },
+    {
+      "id": "a1-18-07-12",
+      "vi": "Có, chúng tôi có màu xanh lá.",
+      "en": "Yes, we have it in green.",
+      "explanation": "“In green” chỉ món hàng màu xanh lá."
+    },
+    {
+      "id": "a1-18-07-13",
+      "vi": "Đôi giày này có cỡ ba mươi tám không?",
+      "en": "Do you have these shoes in size thirty-eight?",
+      "explanation": "“In size thirty-eight” hỏi giày có cỡ cần tìm."
+    },
+    {
+      "id": "a1-18-07-14",
+      "vi": "Xin lỗi, cỡ đó đã hết.",
+      "en": "Sorry, that size is sold out.",
+      "explanation": "“Sold out” nghĩa là đã bán hết."
+    },
+    {
+      "id": "a1-18-07-15",
+      "vi": "Bạn có thể kiểm tra kho không?",
+      "en": "Can you check the stockroom?",
+      "explanation": "“Can you” là lời nhờ; “stockroom” là kho hàng."
+    },
+    {
+      "id": "a1-18-07-16",
+      "vi": "Để tôi kiểm tra ngay.",
+      "en": "Let me check right away.",
+      "explanation": "“Let me” là để tôi; “right away” là ngay."
+    },
+    {
+      "id": "a1-18-07-17",
+      "vi": "Trong kho còn một đôi.",
+      "en": "There's one pair left in the stockroom.",
+      "explanation": "“One pair left” nghĩa là còn một đôi; “in” chỉ trong kho."
+    },
+    {
+      "id": "a1-18-07-18",
+      "vi": "Tốt quá, tôi muốn thử đôi đó.",
+      "en": "Great, I'd like to try them on.",
+      "explanation": "“Try them on” là đi thử; “them” thay cho đôi giày."
+    },
+    {
+      "id": "a1-18-07-19",
+      "vi": "Bạn có giữ hàng cho tôi đến chiều không?",
+      "en": "Can you hold it for me until this afternoon?",
+      "explanation": "“Hold it for me” là giữ món hàng cho tôi; “until” chỉ đến thời điểm."
+    },
+    {
+      "id": "a1-18-07-20",
+      "vi": "Được, tôi sẽ để riêng món đó.",
+      "en": "Yes, I'll set it aside.",
+      "explanation": "“Set it aside” nghĩa là để riêng món hàng."
+    }
+  ]
+}

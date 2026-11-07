@@ -1,0 +1,80 @@
+1
+00:00:00,099 --> 00:00:01,960
+Thank you for inviting me to the cinema.
+
+2
+00:00:02,403 --> 00:00:04,920
+I'm sorry, but I can't make it tonight.
+
+3
+00:00:05,366 --> 00:00:07,960
+I have to help my younger brother with his homework.
+
+4
+00:00:08,283 --> 00:00:09,800
+I hope we can go another time.
+
+5
+00:00:10,141 --> 00:00:12,360
+It was kind of you to invite me to dinner.
+
+6
+00:00:12,781 --> 00:00:15,560
+But I already have family plans on Friday evening.
+
+7
+00:00:16,001 --> 00:00:18,200
+I'm sorry I won't be able to join you.
+
+8
+00:00:18,566 --> 00:00:20,520
+I hope everyone has a lovely evening.
+
+9
+00:00:20,945 --> 00:00:22,120
+Thanks for thinking of me.
+
+10
+00:00:22,330 --> 00:00:25,240
+I'd love to join the picnic, but I'm busy this Sunday.
+
+11
+00:00:25,629 --> 00:00:27,400
+I need to visit my grandparents.
+
+12
+00:00:27,760 --> 00:00:29,960
+Please let me know if you go again next week.
+
+13
+00:00:30,365 --> 00:00:32,360
+I can't come to the club meeting tomorrow.
+
+14
+00:00:32,730 --> 00:00:34,920
+I have a dentist's appointment at the same time.
+
+15
+00:00:35,402 --> 00:00:36,920
+Could you send me the meeting notes?
+
+16
+00:00:37,204 --> 00:00:38,840
+I'd really appreciate your help.
+
+17
+00:00:39,290 --> 00:00:41,320
+I'm afraid Saturday doesn't work for me.
+
+18
+00:00:41,722 --> 00:00:43,880
+I promised to help my mother clean the house.
+
+19
+00:00:44,008 --> 00:00:45,480
+Could we meet next week instead?
+
+20
+00:00:45,782 --> 00:00:47,080
+Thank you for understanding.
+

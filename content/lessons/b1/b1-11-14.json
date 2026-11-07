@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-14",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 14,
+  "title": "Viết đoạn giải thích về: Giải quyết hiểu lầm và Yêu cầu hỗ trợ",
+  "sentences": [
+    {"id":"b1-11-14-01","vi":"Tôi viết một đoạn giải thích cách xử lý hiểu lầm khi cần nhờ đồng nghiệp hỗ trợ.","en":"I wrote a paragraph explaining how to handle a misunderstanding when asking a coworker for help.","explanation":"‘A paragraph explaining’ là đoạn văn giải thích; ‘ask ... for help’ là nhờ hỗ trợ."},
+    {"id":"b1-11-14-02","vi":"Tôi mở đầu bằng ý rằng hai người có thể hiểu khác nhau về cùng một nhiệm vụ.","en":"I began with the idea that two people can understand the same task differently.","explanation":"‘Began with the idea that’ giới thiệu ý chính; ‘differently’ là theo cách khác nhau."},
+    {"id":"b1-11-14-03","vi":"Điều này dễ xảy ra khi lời giao việc không nêu rõ người phụ trách.","en":"This can happen when an instruction does not clearly name the person responsible.","explanation":"‘Can happen when’ nêu tình huống; ‘person responsible’ là người chịu trách nhiệm."},
+    {"id":"b1-11-14-04","vi":"Trong ví dụ của tôi, hai đồng nghiệp cùng sửa một bảng số liệu.","en":"In my example, two coworkers edited the same spreadsheet.","explanation":"‘In my example’ đưa tình huống minh họa; ‘the same spreadsheet’ là cùng một bảng tính."},
+    {"id":"b1-11-14-05","vi":"Mỗi người tưởng người kia chỉ kiểm tra chứ không thay đổi dữ liệu.","en":"Each thought the other was only checking the file, not changing the data.","explanation":"‘Each thought the other’ diễn tả hiểu nhầm từ hai phía; ‘not changing’ đối chiếu với việc kiểm tra."},
+    {"id":"b1-11-14-06","vi":"Khi phát hiện hai bản khác nhau, họ dừng sửa để tránh mất thông tin.","en":"When they found two different versions, they stopped editing to avoid losing information.","explanation":"‘When’ nêu lúc phát hiện; ‘to avoid losing’ nêu mục đích dừng lại."},
+    {"id":"b1-11-14-07","vi":"Tôi giải thích rằng bước đầu tiên là hỏi lại nhiệm vụ mà không trách móc.","en":"I explained that the first step was to clarify the task without blaming anyone.","explanation":"‘The first step was to’ nêu bước xử lý; ‘without blaming’ là không đổ lỗi."},
+    {"id":"b1-11-14-08","vi":"Một người có thể nói: 'Có lẽ chúng ta đã hiểu phần việc này khác nhau.'","en":"One person could say, 'Perhaps we understood our roles differently.'","explanation":"‘Perhaps’ làm lời nói mềm hơn; ‘understood ... differently’ nêu khác biệt cách hiểu."},
+    {"id":"b1-11-14-09","vi":"Sau đó, cả hai nên nói rõ mình đã sửa những ô nào.","en":"Then both should say which cells they changed.","explanation":"‘Then’ nêu bước tiếp theo; ‘which cells’ hỏi các ô cụ thể đã sửa."},
+    {"id":"b1-11-14-10","vi":"Họ cần so sánh hai bản trước khi chọn dữ liệu giữ lại.","en":"They need to compare the two versions before deciding which data to keep.","explanation":"‘Need to compare’ nêu việc cần làm; ‘before deciding’ chỉ trình tự."},
+    {"id":"b1-11-14-11","vi":"Nếu không biết cách ghép các thay đổi, họ nên nhờ người rành bảng tính.","en":"If they do not know how to combine the changes, they should ask someone skilled with spreadsheets for help.","explanation":"‘If’ nêu điều kiện cần trợ giúp; ‘skilled with spreadsheets’ chỉ người có kỹ năng."},
+    {"id":"b1-11-14-12","vi":"Lời nhờ nên nêu đúng chỗ gặp khó, không chỉ nói 'Bảng bị lỗi'.","en":"The request should describe the exact difficulty, not just say, 'The spreadsheet is broken.'","explanation":"‘Exact difficulty’ là chỗ vướng cụ thể; ‘not just’ đối chiếu với câu nói quá chung."},
+    {"id":"b1-11-14-13","vi":"Ví dụ: 'Bạn có thể giúp chúng tôi ghép hai bản mà vẫn giữ đủ dữ liệu không?'","en":"For example: 'Could you help us combine these two versions without losing any data?'","explanation":"‘Could you help us’ là lời nhờ lịch sự; ‘without losing’ nêu điều cần tránh."},
+    {"id":"b1-11-14-14","vi":"Tôi viết rằng người nhờ nên nói mình đã thử kiểm tra những gì.","en":"I wrote that the person asking for help should explain what they had already checked.","explanation":"‘Should explain what’ nêu thông tin cần nói; ‘had already checked’ là bước đã thử trước khi nhờ."},
+    {"id":"b1-11-14-15","vi":"Thông tin đó giúp đồng nghiệp hỗ trợ nhanh hơn mà không lặp lại bước cũ.","en":"That information helps the coworker respond faster without repeating earlier steps.","explanation":"‘Helps ... respond faster’ nêu lợi ích; ‘without repeating’ là không làm lại."},
+    {"id":"b1-11-14-16","vi":"Sau khi ghép hai bản, hai người nên xác nhận ai sẽ sửa tệp từ lúc đó trở đi.","en":"After combining the two versions, the coworkers should agree on who will edit the file from then on.","explanation":"‘After combining’ nêu bước trước; ‘agree on who’ là thống nhất người phụ trách."},
+    {"id":"b1-11-14-17","vi":"Họ cũng có thể ghi tên người phụ trách bên cạnh nhiệm vụ trong bảng chung.","en":"They can also write the owner's name next to the task in the shared list.","explanation":"‘Owner's name’ là tên người phụ trách; ‘next to’ chỉ vị trí ghi."},
+    {"id":"b1-11-14-18","vi":"Tôi nối ví dụ với ý chính: làm rõ hiểu lầm trước sẽ giúp lời nhờ chính xác hơn.","en":"I linked the example to the main point: clearing up the misunderstanding first makes the request for help more precise.","explanation":"‘Linked ... to’ là nối ví dụ với ý; ‘more precise’ là cụ thể, chính xác hơn."},
+    {"id":"b1-11-14-19","vi":"Tôi đọc lại để chắc đoạn văn nêu đủ nguyên nhân, cách xử lý và cách phòng tránh.","en":"I reread the paragraph to make sure it covered the cause, the solution, and how to prevent the problem.","explanation":"‘To make sure’ nêu mục đích đọc lại; ba cụm chỉ cấu trúc đoạn giải thích."},
+    {"id":"b1-11-14-20","vi":"Đoạn văn kết luận rằng hỏi rõ và nhờ đúng người giúp nhóm hợp tác tốt hơn.","en":"The paragraph concluded that clarifying tasks and asking the right person for help improve teamwork.","explanation":"‘Concluded that’ dẫn kết luận; hai hành động làm chủ ngữ cho ‘improve teamwork’."}
+  ]
+}

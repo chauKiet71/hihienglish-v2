@@ -1,0 +1,80 @@
+1
+00:00:00,067 --> 00:00:01,480
+My father is a teacher.
+
+2
+00:00:01,676 --> 00:00:02,840
+He teaches math.
+
+3
+00:00:03,069 --> 00:00:05,000
+He works at a school near our home.
+
+4
+00:00:05,331 --> 00:00:06,600
+My mother is a doctor.
+
+5
+00:00:06,877 --> 00:00:08,520
+She sees children who are sick.
+
+6
+00:00:08,736 --> 00:00:10,040
+She works at a hospital.
+
+7
+00:00:10,378 --> 00:00:11,480
+What do your parents do?
+
+8
+00:00:11,747 --> 00:00:13,080
+My father drives a bus.
+
+9
+00:00:13,273 --> 00:00:14,840
+My mother bakes at a bakery.
+
+10
+00:00:15,067 --> 00:00:16,520
+My father gets home at six.
+
+11
+00:00:16,664 --> 00:00:18,280
+My mother starts work at eight.
+
+12
+00:00:18,420 --> 00:00:20,200
+Does your father work on Saturdays?
+
+13
+00:00:20,348 --> 00:00:22,680
+No, my father is off on weekends.
+
+14
+00:00:22,849 --> 00:00:24,040
+Does your mother like her job?
+
+15
+00:00:24,251 --> 00:00:26,200
+Yes, she likes helping people.
+
+16
+00:00:26,426 --> 00:00:28,520
+My father is a chef at a restaurant.
+
+17
+00:00:28,780 --> 00:00:30,600
+My mother is a nurse at a hospital.
+
+18
+00:00:30,878 --> 00:00:32,600
+Both my parents go to work by bus.
+
+19
+00:00:32,910 --> 00:00:34,600
+I'm proud of my parents' work.
+
+20
+00:00:34,788 --> 00:00:37,960
+In the evening, my parents talk about their day at work.
+

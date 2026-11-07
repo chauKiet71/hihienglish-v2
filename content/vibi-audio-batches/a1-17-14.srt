@@ -1,0 +1,76 @@
+1
+00:00:00,074 --> 00:00:01,320
+Write where the park is.
+
+2
+00:00:01,556 --> 00:00:03,000
+The park is near my school.
+
+3
+00:00:03,222 --> 00:00:05,480
+It's between the library and the supermarket.
+
+4
+00:00:05,718 --> 00:00:07,640
+The bus stop is opposite the park gate.
+
+5
+00:00:07,982 --> 00:00:09,880
+Write the way from school to the park.
+
+6
+00:00:10,185 --> 00:00:11,640
+Go straight for one block.
+
+7
+00:00:11,882 --> 00:00:13,480
+Then turn left at the bookstore.
+
+8
+00:00:13,825 --> 00:00:15,000
+The park is on the right.
+
+9
+00:00:15,280 --> 00:00:17,320
+Choose a place to meet your friend this afternoon.
+
+10
+00:00:17,701 --> 00:00:18,920
+Let's meet at the park gate.
+
+11
+00:00:19,121 --> 00:00:20,040
+Can you come at four?
+
+12
+00:00:20,469 --> 00:00:22,120
+Yes, I'll be there on time.
+
+13
+00:00:22,297 --> 00:00:23,240
+What if it rains?
+
+14
+00:00:23,501 --> 00:00:25,160
+We can meet at the nearby library.
+
+15
+00:00:25,398 --> 00:00:26,600
+We won't get wet there.
+
+16
+00:00:26,806 --> 00:00:28,680
+Write the backup place in the message.
+
+17
+00:00:28,900 --> 00:00:33,400
+I'll text, “Meet at the library if it rains.” My friend knows the way to the library.
+
+18
+00:00:33,564 --> 00:00:35,160
+We'll meet at one of the two places.
+
+19
+00:00:35,418 --> 00:00:37,400
+I'm looking forward to seeing you this afternoon.
+

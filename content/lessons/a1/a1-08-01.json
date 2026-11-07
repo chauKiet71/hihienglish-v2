@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-01",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 1,
+  "title": "Gọi tên các bộ phận cơ thể",
+  "sentences": [
+    {
+      "id": "a1-08-01-01",
+      "vi": "Đây là đầu của tôi.",
+      "en": "This is my head.",
+      "explanation": "“This is” dùng để chỉ một bộ phận; “my” chỉ của người nói."
+    },
+    {
+      "id": "a1-08-01-02",
+      "vi": "Tôi có hai mắt.",
+      "en": "I have two eyes.",
+      "explanation": "Sau số “two”, danh từ “eye” dùng số nhiều “eyes”."
+    },
+    {
+      "id": "a1-08-01-03",
+      "vi": "Tôi có một cái mũi.",
+      "en": "I have one nose.",
+      "explanation": "Sau số “one”, danh từ “nose” dùng số ít."
+    },
+    {
+      "id": "a1-08-01-04",
+      "vi": "Đây là miệng của tôi.",
+      "en": "This is my mouth.",
+      "explanation": "“Mouth” là miệng; “my” đứng trước danh từ bộ phận cơ thể."
+    },
+    {
+      "id": "a1-08-01-05",
+      "vi": "Tôi có hai tai.",
+      "en": "I have two ears.",
+      "explanation": "“Ears” là số nhiều sau “two”."
+    },
+    {
+      "id": "a1-08-01-06",
+      "vi": "Tóc của tôi màu đen.",
+      "en": "My hair is black.",
+      "explanation": "“Hair” khi nói chung về mái tóc thường là danh từ không đếm được nên dùng “is”."
+    },
+    {
+      "id": "a1-08-01-07",
+      "vi": "Đây là cổ của tôi.",
+      "en": "This is my neck.",
+      "explanation": "“Neck” nghĩa là cổ; “this is” chỉ bộ phận đang được nói tới."
+    },
+    {
+      "id": "a1-08-01-08",
+      "vi": "Đây là vai của tôi.",
+      "en": "This is my shoulder.",
+      "explanation": "“Shoulder” là một bên vai; danh từ số ít dùng sau “this is”."
+    },
+    {
+      "id": "a1-08-01-09",
+      "vi": "Tôi có hai cánh tay.",
+      "en": "I have two arms.",
+      "explanation": "“Arms” số nhiều vì có hai cánh tay."
+    },
+    {
+      "id": "a1-08-01-10",
+      "vi": "Tôi có hai bàn tay.",
+      "en": "I have two hands.",
+      "explanation": "“Hands” là số nhiều của “hand” sau số “two”."
+    },
+    {
+      "id": "a1-08-01-11",
+      "vi": "Tôi có mười ngón tay.",
+      "en": "I have ten fingers.",
+      "explanation": "“Fingers” số nhiều sau số “ten”."
+    },
+    {
+      "id": "a1-08-01-12",
+      "vi": "Đây là ngực của tôi.",
+      "en": "This is my chest.",
+      "explanation": "“Chest” là phần ngực; “my” chỉ bộ phận của người nói."
+    },
+    {
+      "id": "a1-08-01-13",
+      "vi": "Đây là bụng của tôi.",
+      "en": "This is my stomach.",
+      "explanation": "“Stomach” có thể chỉ vùng bụng trong cách nói hằng ngày."
+    },
+    {
+      "id": "a1-08-01-14",
+      "vi": "Đây là lưng của tôi.",
+      "en": "This is my back.",
+      "explanation": "“Back” ở đây là lưng, không phải phía sau của đồ vật."
+    },
+    {
+      "id": "a1-08-01-15",
+      "vi": "Tôi có hai chân.",
+      "en": "I have two legs.",
+      "explanation": "“Legs” số nhiều sau số “two”."
+    },
+    {
+      "id": "a1-08-01-16",
+      "vi": "Đây là đầu gối của tôi.",
+      "en": "This is my knee.",
+      "explanation": "“Knee” nghĩa là đầu gối; chữ k đầu từ không được phát âm."
+    },
+    {
+      "id": "a1-08-01-17",
+      "vi": "Tôi có hai bàn chân.",
+      "en": "I have two feet.",
+      "explanation": "“Feet” là số nhiều bất quy tắc của “foot”."
+    },
+    {
+      "id": "a1-08-01-18",
+      "vi": "Tôi có mười ngón chân.",
+      "en": "I have ten toes.",
+      "explanation": "“Toes” số nhiều sau “ten”; “toe” là ngón chân."
+    },
+    {
+      "id": "a1-08-01-19",
+      "vi": "Tôi có thể cử động các ngón tay.",
+      "en": "I can move my fingers.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “move”."
+    },
+    {
+      "id": "a1-08-01-20",
+      "vi": "Hãy chỉ vào cánh tay trái của bạn.",
+      "en": "Point to your left arm.",
+      "explanation": "“Point to” nghĩa là chỉ vào; “left” đứng trước “arm”."
+    }
+  ]
+}

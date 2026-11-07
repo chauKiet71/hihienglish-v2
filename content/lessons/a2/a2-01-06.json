@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-06",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 6,
+  "title": "Nói việc thường làm",
+  "sentences": [
+    {
+      "id": "a2-01-06-01",
+      "vi": "Tôi thường dậy trước bảy giờ.",
+      "en": "I usually get up before seven.",
+      "explanation": "“Usually” chỉ thói quen; “before seven” là trước bảy giờ."
+    },
+    {
+      "id": "a2-01-06-02",
+      "vi": "Tôi luôn uống nước sau khi thức dậy.",
+      "en": "I always drink water after I wake up.",
+      "explanation": "“Always” nghĩa là luôn; “after” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-06-03",
+      "vi": "Tôi ăn sáng ở nhà vào hầu hết các ngày.",
+      "en": "I have breakfast at home most days.",
+      "explanation": "“Most days” là hầu hết các ngày; “have breakfast” là ăn sáng."
+    },
+    {
+      "id": "a2-01-06-04",
+      "vi": "Tôi đôi khi mua bánh mì trên đường đi học.",
+      "en": "I sometimes buy a sandwich on my way to school.",
+      "explanation": "“Sometimes” chỉ đôi khi; “on my way to” là trên đường đến."
+    },
+    {
+      "id": "a2-01-06-05",
+      "vi": "Tôi thường đi xe buýt đến trường.",
+      "en": "I usually take the bus to school.",
+      "explanation": "“Take the bus” diễn tả đi bằng xe buýt."
+    },
+    {
+      "id": "a2-01-06-06",
+      "vi": "Tôi hiếm khi đến lớp muộn.",
+      "en": "I rarely arrive late for class.",
+      "explanation": "“Rarely” là hiếm khi; “arrive late” là đến muộn."
+    },
+    {
+      "id": "a2-01-06-07",
+      "vi": "Tôi kiểm tra thời khóa biểu trước tiết học đầu tiên.",
+      "en": "I check my timetable before the first class.",
+      "explanation": "“Check” là kiểm tra; “before” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-06-08",
+      "vi": "Tôi ghi chép khi giáo viên giải thích bài.",
+      "en": "I take notes when the teacher explains the lesson.",
+      "explanation": "“Take notes” là ghi chép; “when” chỉ lúc việc xảy ra."
+    },
+    {
+      "id": "a2-01-06-09",
+      "vi": "Tôi thường hỏi khi chưa hiểu.",
+      "en": "I usually ask questions when I don't understand.",
+      "explanation": "“When I don't understand” nói trường hợp tôi hỏi."
+    },
+    {
+      "id": "a2-01-06-10",
+      "vi": "Giữa các tiết học, tôi nói chuyện với bạn.",
+      "en": "Between classes, I talk to my friends.",
+      "explanation": "“Between classes” nghĩa là giữa các tiết học."
+    },
+    {
+      "id": "a2-01-06-11",
+      "vi": "Tôi ăn trưa ở trường ba lần một tuần.",
+      "en": "I have lunch at school three times a week.",
+      "explanation": "“Three times a week” chỉ tần suất mỗi tuần."
+    },
+    {
+      "id": "a2-01-06-12",
+      "vi": "Buổi chiều tôi thường học thêm hai tiết.",
+      "en": "I usually have two more classes in the afternoon.",
+      "explanation": "“Two more classes” là thêm hai tiết; “in the afternoon” chỉ buổi chiều."
+    },
+    {
+      "id": "a2-01-06-13",
+      "vi": "Sau giờ học, tôi về thẳng nhà.",
+      "en": "After school, I go straight home.",
+      "explanation": "“Go straight home” nghĩa là về thẳng nhà."
+    },
+    {
+      "id": "a2-01-06-14",
+      "vi": "Tôi nghỉ ngơi một lát rồi làm bài tập.",
+      "en": "I rest for a while and then do my homework.",
+      "explanation": "“Then” nối việc tiếp theo; “for a while” là một lát."
+    },
+    {
+      "id": "a2-01-06-15",
+      "vi": "Tôi giúp mẹ chuẩn bị bữa tối.",
+      "en": "I help my mother prepare dinner.",
+      "explanation": "Sau “help” có thể dùng động từ nguyên mẫu “prepare”."
+    },
+    {
+      "id": "a2-01-06-16",
+      "vi": "Chúng tôi thường ăn tối cùng nhau.",
+      "en": "We usually have dinner together.",
+      "explanation": "“Together” nhấn mạnh mọi người ăn cùng nhau."
+    },
+    {
+      "id": "a2-01-06-17",
+      "vi": "Tôi ít khi xem tivi vào buổi tối.",
+      "en": "I don't often watch TV in the evening.",
+      "explanation": "“Don't often” diễn tả tần suất thấp."
+    },
+    {
+      "id": "a2-01-06-18",
+      "vi": "Tôi thường đọc sách khoảng nửa tiếng.",
+      "en": "I often read for about half an hour.",
+      "explanation": "“For about half an hour” chỉ khoảng thời gian đọc."
+    },
+    {
+      "id": "a2-01-06-19",
+      "vi": "Trước khi ngủ, tôi đặt báo thức.",
+      "en": "Before I go to bed, I set my alarm.",
+      "explanation": "“Before” nối việc đặt báo thức với giờ đi ngủ."
+    },
+    {
+      "id": "a2-01-06-20",
+      "vi": "Những thói quen này giúp ngày của tôi có trật tự.",
+      "en": "These habits help me keep my day organized.",
+      "explanation": "“These habits” là những thói quen này; “help me keep” là giúp duy trì."
+    }
+  ]
+}

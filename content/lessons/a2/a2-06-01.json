@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-01",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 1,
+  "title": "Hỏi cách đến một nơi",
+  "sentences": [
+    {
+      "id": "a2-06-01-01",
+      "vi": "Xin lỗi, tôi có thể hỏi đường không?",
+      "en": "Excuse me, could I ask for directions?",
+      "explanation": "“Excuse me” mở lời lịch sự; “ask for directions” là hỏi đường."
+    },
+    {
+      "id": "a2-06-01-02",
+      "vi": "Tôi muốn đến bưu điện gần đây.",
+      "en": "I'd like to go to the nearby post office.",
+      "explanation": "“I'd like to” là muốn; “nearby” nghĩa là gần đây."
+    },
+    {
+      "id": "a2-06-01-03",
+      "vi": "Từ đây đến bưu điện đi như thế nào?",
+      "en": "How do I get to the post office from here?",
+      "explanation": "“How do I get to” hỏi cách đến; “from here” là từ đây."
+    },
+    {
+      "id": "a2-06-01-04",
+      "vi": "Bạn có biết bưu điện nằm ở đâu không?",
+      "en": "Do you know where the post office is?",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự “where ... is”."
+    },
+    {
+      "id": "a2-06-01-05",
+      "vi": "Bưu điện ở phía bên kia công viên.",
+      "en": "The post office is on the other side of the park.",
+      "explanation": "“On the other side of” nghĩa là ở phía bên kia."
+    },
+    {
+      "id": "a2-06-01-06",
+      "vi": "Tôi có thể đi bộ đến đó không?",
+      "en": "Can I walk there?",
+      "explanation": "“Can I” hỏi khả năng; “walk there” là đi bộ đến đó."
+    },
+    {
+      "id": "a2-06-01-07",
+      "vi": "Có, chỉ mất khoảng mười phút.",
+      "en": "Yes, it only takes about ten minutes.",
+      "explanation": "“It takes” nói thời gian cần; “about” là khoảng."
+    },
+    {
+      "id": "a2-06-01-08",
+      "vi": "Tôi nên đi theo đường nào?",
+      "en": "Which road should I take?",
+      "explanation": "“Which road” hỏi chọn đường; “should I take” là nên đi."
+    },
+    {
+      "id": "a2-06-01-09",
+      "vi": "Hãy đi theo đường lớn này.",
+      "en": "Take this main road.",
+      "explanation": "“Take” trong chỉ đường nghĩa là đi theo; “main road” là đường lớn."
+    },
+    {
+      "id": "a2-06-01-10",
+      "vi": "Có trạm xe buýt nào gần bưu điện không?",
+      "en": "Is there a bus stop near the post office?",
+      "explanation": "“Is there” hỏi có nơi nào; “near” là gần."
+    },
+    {
+      "id": "a2-06-01-11",
+      "vi": "Có một trạm ngay trước tòa nhà.",
+      "en": "There's one right in front of the building.",
+      "explanation": "“One” thay cho trạm xe; “in front of” là phía trước."
+    },
+    {
+      "id": "a2-06-01-12",
+      "vi": "Tôi muốn đến bảo tàng từ bưu điện.",
+      "en": "I want to go to the museum from the post office.",
+      "explanation": "“From ... to” xác định điểm đầu và điểm đến."
+    },
+    {
+      "id": "a2-06-01-13",
+      "vi": "Bảo tàng có xa không?",
+      "en": "Is the museum far away?",
+      "explanation": "“Far away” nghĩa là ở xa."
+    },
+    {
+      "id": "a2-06-01-14",
+      "vi": "Không, nó cách đó chỉ hai dãy nhà.",
+      "en": "No, it's only two blocks away.",
+      "explanation": "“Two blocks away” là cách hai dãy nhà."
+    },
+    {
+      "id": "a2-06-01-15",
+      "vi": "Bạn có thể chỉ vị trí của nó trên bản đồ không?",
+      "en": "Could you show me where it is on the map?",
+      "explanation": "“Could you” nhờ lịch sự; “where it is” hỏi vị trí của nơi đó."
+    },
+    {
+      "id": "a2-06-01-16",
+      "vi": "Đây là bưu điện, còn kia là bảo tàng.",
+      "en": "Here's the post office, and there's the museum.",
+      "explanation": "“Here's” và “there's” dùng để chỉ hai vị trí."
+    },
+    {
+      "id": "a2-06-01-17",
+      "vi": "Tôi đã hiểu đường đi rồi.",
+      "en": "I understand the way now.",
+      "explanation": "“Now” cho biết đã hiểu sau khi nghe chỉ dẫn."
+    },
+    {
+      "id": "a2-06-01-18",
+      "vi": "Cảm ơn bạn đã giúp tôi.",
+      "en": "Thank you for helping me.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-06-01-19",
+      "vi": "Không có gì, chúc bạn đi đường thuận lợi.",
+      "en": "You're welcome. Have a good trip.",
+      "explanation": "“You're welcome” đáp lời cảm ơn; “have a good trip” là lời chúc."
+    },
+    {
+      "id": "a2-06-01-20",
+      "vi": "Nếu lạc, tôi sẽ xem lại bản đồ.",
+      "en": "If I get lost, I'll check the map again.",
+      "explanation": "“If” nêu tình huống; “get lost” là bị lạc."
+    }
+  ]
+}

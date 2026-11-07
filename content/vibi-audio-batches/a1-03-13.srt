@@ -1,0 +1,80 @@
+1
+00:00:00,069 --> 00:00:01,240
+What day is it today?
+
+2
+00:00:01,409 --> 00:00:02,600
+It's Tuesday today.
+
+3
+00:00:03,034 --> 00:00:04,280
+Are you free on Wednesday?
+
+4
+00:00:04,591 --> 00:00:06,600
+Yes, I'm free on Wednesday.
+
+5
+00:00:06,878 --> 00:00:08,119
+What time do we meet?
+
+6
+00:00:08,459 --> 00:00:09,800
+We meet at four o'clock.
+
+7
+00:00:09,996 --> 00:00:11,400
+Four p.m., right?
+
+8
+00:00:11,771 --> 00:00:13,400
+Yes, four p.m.
+
+9
+00:00:13,478 --> 00:00:14,600
+Are you busy on Thursday?
+
+10
+00:00:14,944 --> 00:00:16,120
+I'm busy in the morning.
+
+11
+00:00:16,439 --> 00:00:17,720
+Are you free in the afternoon?
+
+12
+00:00:18,114 --> 00:00:19,720
+I'm free after two o'clock.
+
+13
+00:00:19,959 --> 00:00:21,800
+What time is your class on Friday?
+
+14
+00:00:22,182 --> 00:00:23,800
+My class starts at eight a.m.
+
+15
+00:00:23,851 --> 00:00:25,240
+What time does your class end?
+
+16
+00:00:25,362 --> 00:00:26,920
+It ends at half past nine.
+
+17
+00:00:27,202 --> 00:00:28,600
+Let's meet after class.
+
+18
+00:00:28,845 --> 00:00:30,840
+Does ten o'clock on Saturday work for you?
+
+19
+00:00:31,061 --> 00:00:32,920
+Yes, that time works for me.
+
+20
+00:00:33,118 --> 00:00:34,920
+See you on Saturday at ten o'clock.
+

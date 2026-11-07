@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,000
+It's hot today.
+
+2
+00:00:01,281 --> 00:00:02,680
+It's very hot at noon.
+
+3
+00:00:03,013 --> 00:00:04,920
+I drink plenty of water when it's hot.
+
+4
+00:00:05,108 --> 00:00:07,000
+Don't stand in the sun for too long.
+
+5
+00:00:07,281 --> 00:00:08,920
+It isn't very hot today.
+
+6
+00:00:09,110 --> 00:00:10,440
+It's cool in the morning.
+
+7
+00:00:10,657 --> 00:00:12,200
+It's warm this afternoon.
+
+8
+00:00:12,472 --> 00:00:13,800
+It was cold yesterday.
+
+9
+00:00:14,017 --> 00:00:15,400
+It may be cold tonight.
+
+10
+00:00:15,657 --> 00:00:17,480
+I close the window when it's cold.
+
+11
+00:00:17,757 --> 00:00:20,280
+My younger sibling wears a sweater because it's cold.
+
+12
+00:00:20,546 --> 00:00:21,400
+Do you feel cold?
+
+13
+00:00:21,622 --> 00:00:23,240
+Yes, my hands are cold.
+
+14
+00:00:23,540 --> 00:00:24,440
+Do you feel hot?
+
+15
+00:00:24,659 --> 00:00:26,280
+No, I feel comfortable.
+
+16
+00:00:26,565 --> 00:00:28,440
+It's hotter outside than inside.
+
+17
+00:00:28,666 --> 00:00:30,360
+This room is cooler than the kitchen.
+
+18
+00:00:30,532 --> 00:00:32,840
+Evenings are often cooler than afternoons.
+
+19
+00:00:33,157 --> 00:00:35,000
+Winter can be very cold here.
+
+20
+00:00:35,202 --> 00:00:37,320
+I like warm weather that isn't too hot.
+

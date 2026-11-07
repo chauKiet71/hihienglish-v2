@@ -1,0 +1,80 @@
+1
+00:00:00,083 --> 00:00:01,080
+When is your birthday?
+
+2
+00:00:01,448 --> 00:00:03,560
+My birthday is on 8 January.
+
+3
+00:00:03,872 --> 00:00:05,000
+I was born in April.
+
+4
+00:00:05,262 --> 00:00:06,920
+I was born on 12 April.
+
+5
+00:00:07,112 --> 00:00:08,280
+Today is my birthday.
+
+6
+00:00:08,551 --> 00:00:10,680
+Tomorrow is my younger brother's birthday.
+
+7
+00:00:10,927 --> 00:00:12,680
+My mother's birthday is in July.
+
+8
+00:00:12,881 --> 00:00:15,480
+My father's birthday is on 20 September.
+
+9
+00:00:15,749 --> 00:00:17,000
+I turn ten on Monday.
+
+10
+00:00:17,285 --> 00:00:18,680
+She turns eighteen today.
+
+11
+00:00:18,965 --> 00:00:20,680
+How old will you be on your birthday?
+
+12
+00:00:20,906 --> 00:00:22,040
+I will be fifteen.
+
+13
+00:00:22,347 --> 00:00:23,880
+What month is your birthday in?
+
+14
+00:00:24,132 --> 00:00:25,640
+My birthday is in November.
+
+15
+00:00:25,798 --> 00:00:27,720
+My birthday is in three days.
+
+16
+00:00:27,938 --> 00:00:29,240
+Has your birthday passed yet?
+
+17
+00:00:29,482 --> 00:00:31,560
+No, my birthday is next week.
+
+18
+00:00:31,693 --> 00:00:33,000
+I remember your birthday.
+
+19
+00:00:33,147 --> 00:00:34,760
+I put your birthday on my calendar.
+
+20
+00:00:34,944 --> 00:00:35,880
+Happy birthday!
+

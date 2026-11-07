@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-14",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Nhận biết chữ viết hoa và Phân biệt âm dễ nhầm",
+  "sentences": [
+    {
+      "id": "a1-02-14-01",
+      "vi": "Tên tôi bắt đầu bằng chữ hoa.",
+      "en": "My name starts with a capital letter.",
+      "explanation": "“My name” là chủ ngữ số ít nên “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-14-02",
+      "vi": "Hãy viết hoa chữ đầu của tên.",
+      "en": "Capitalize the first letter of the name.",
+      "explanation": "“Capitalize” ở đầu câu là mệnh lệnh nghĩa là viết hoa."
+    },
+    {
+      "id": "a1-02-14-03",
+      "vi": "Chữ M trong “Mai” được viết hoa.",
+      "en": "The M in “Mai” is capitalized.",
+      "explanation": "“Is capitalized” mô tả chữ M được viết hoa."
+    },
+    {
+      "id": "a1-02-14-04",
+      "vi": "Các chữ còn lại được viết thường.",
+      "en": "The other letters are lowercase.",
+      "explanation": "“Letters” số nhiều đi với “are”; “lowercase” nghĩa là viết thường."
+    },
+    {
+      "id": "a1-02-14-05",
+      "vi": "Hãy viết “Lan” với chữ L hoa.",
+      "en": "Write “Lan” with a capital L.",
+      "explanation": "“With a capital L” nêu cách viết chữ đầu tên riêng."
+    },
+    {
+      "id": "a1-02-14-06",
+      "vi": "Bạn đã viết chữ l thường.",
+      "en": "You wrote a lowercase l.",
+      "explanation": "“Wrote” là quá khứ của “write”; “lowercase l” chỉ chữ l viết thường."
+    },
+    {
+      "id": "a1-02-14-07",
+      "vi": "Hãy đổi chữ l thành chữ L.",
+      "en": "Change the lowercase l to a capital L.",
+      "explanation": "“Change ... to ...” diễn tả thay chữ viết thường bằng chữ viết hoa."
+    },
+    {
+      "id": "a1-02-14-08",
+      "vi": "Tôi nghe thấy chữ B.",
+      "en": "I hear the letter B.",
+      "explanation": "“Hear” dùng khi nhận biết tên chữ cái qua âm thanh."
+    },
+    {
+      "id": "a1-02-14-09",
+      "vi": "Bạn nói B hay P?",
+      "en": "Did you say B or P?",
+      "explanation": "“Did” hỏi lại điều vừa nói; “or” đưa ra hai chữ dễ nhầm."
+    },
+    {
+      "id": "a1-02-14-10",
+      "vi": "Tôi nói chữ P.",
+      "en": "I said P.",
+      "explanation": "“Said” là quá khứ của “say”, nhắc lại chữ đã nói."
+    },
+    {
+      "id": "a1-02-14-11",
+      "vi": "Tôi nghe nhầm chữ M.",
+      "en": "I misheard the letter M.",
+      "explanation": "“Misheard” là quá khứ của “mishear”, nghĩa là nghe nhầm."
+    },
+    {
+      "id": "a1-02-14-12",
+      "vi": "Chữ đúng là N.",
+      "en": "The correct letter is N.",
+      "explanation": "“Correct” là tính từ đứng trước danh từ “letter”."
+    },
+    {
+      "id": "a1-02-14-13",
+      "vi": "Xin hãy nói lại chữ N.",
+      "en": "Please say N again.",
+      "explanation": "“Again” yêu cầu lặp lại; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-02-14-14",
+      "vi": "Tôi sẽ nói N như trong “name”.",
+      "en": "I'll say N as in “name”.",
+      "explanation": "“As in” đưa một từ ví dụ để làm rõ chữ N khi đánh vần."
+    },
+    {
+      "id": "a1-02-14-15",
+      "vi": "Chữ thứ hai là chữ E.",
+      "en": "The second letter is E.",
+      "explanation": "“Second” là số thứ tự xác định vị trí của chữ E."
+    },
+    {
+      "id": "a1-02-14-16",
+      "vi": "Bạn đã viết chữ I.",
+      "en": "You wrote the letter I.",
+      "explanation": "“Wrote” chỉ hành động đã xảy ra; “the letter I” tránh nhầm với đại từ."
+    },
+    {
+      "id": "a1-02-14-17",
+      "vi": "Hãy thay I bằng E.",
+      "en": "Replace I with E.",
+      "explanation": "“Replace ... with ...” diễn tả thay chữ thứ nhất bằng chữ thứ hai."
+    },
+    {
+      "id": "a1-02-14-18",
+      "vi": "Bây giờ cách viết đã đúng.",
+      "en": "The spelling is correct now.",
+      "explanation": "“Now” cho biết trạng thái sau khi sửa; “correct” là tính từ."
+    },
+    {
+      "id": "a1-02-14-19",
+      "vi": "Bạn có thể kiểm tra một lần nữa không?",
+      "en": "Can you check it one more time?",
+      "explanation": "Sau “can” dùng “check” nguyên mẫu; “one more time” là thêm một lần."
+    },
+    {
+      "id": "a1-02-14-20",
+      "vi": "Vâng, tên này được viết đúng.",
+      "en": "Yes, this name is spelled correctly.",
+      "explanation": "“Is spelled correctly” mô tả tên đã được viết đúng; “correctly” là trạng từ."
+    }
+  ]
+}

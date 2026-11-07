@@ -1,0 +1,80 @@
+1
+00:00:00,057 --> 00:00:03,320
+My goal is to build a small website before the end of the year.
+
+2
+00:00:03,553 --> 00:00:07,000
+I divided the plan into four stages of three months each.
+
+3
+00:00:07,241 --> 00:00:10,360
+By the end of the first stage, I had learned the basics.
+
+4
+00:00:10,638 --> 00:00:13,000
+I had also made a simple introduction page.
+
+5
+00:00:13,217 --> 00:00:16,840
+However, fixing errors took me twice as long as I had expected.
+
+6
+00:00:17,067 --> 00:00:19,400
+That put me about two weeks behind schedule.
+
+7
+00:00:19,519 --> 00:00:23,960
+I did not want to abandon the goal just because the first stage was harder than expected.
+
+8
+00:00:24,214 --> 00:00:27,880
+First, I reviewed how much time I had spent on each task.
+
+9
+00:00:28,064 --> 00:00:31,000
+I realized that I had spent too long choosing colors.
+
+10
+00:00:31,296 --> 00:00:34,520
+Meanwhile, I had not spent enough time on the content.
+
+11
+00:00:34,737 --> 00:00:38,600
+For that reason, I changed the order of tasks in the second stage.
+
+12
+00:00:38,898 --> 00:00:41,240
+Now I write the content before choosing colors.
+
+13
+00:00:41,437 --> 00:00:45,320
+I now set aside one extra session each week to check for errors.
+
+14
+00:00:45,580 --> 00:00:49,960
+I reduced the number of planned features so that the first version could be finished on time.
+
+15
+00:00:50,126 --> 00:00:52,200
+The remaining features can be added later.
+
+16
+00:00:52,407 --> 00:00:55,560
+After a month, I checked whether the new schedule was working.
+
+17
+00:00:55,767 --> 00:01:00,440
+I completed more important tasks even though my total study time had not increased.
+
+18
+00:01:00,565 --> 00:01:02,840
+That result showed that the adjustment had helped me.
+
+19
+00:01:03,173 --> 00:01:07,560
+I am still working toward my final goal, but I change the steps when necessary.
+
+20
+00:01:07,883 --> 00:01:11,400
+Reviewing my progress regularly makes my plan more realistic.
+

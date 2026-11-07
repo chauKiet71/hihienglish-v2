@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-04",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 4,
+  "title": "Mô tả màu quần áo",
+  "sentences": [
+    {
+      "id": "a1-07-04-01",
+      "vi": "Hôm nay tôi mặc áo màu đỏ.",
+      "en": "I'm wearing a red shirt today.",
+      "explanation": "“Am wearing” mô tả trang phục đang mặc; “red” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-07-04-02",
+      "vi": "Bạn ấy mặc áo màu xanh dương.",
+      "en": "She is wearing a blue shirt.",
+      "explanation": "Hiện tại tiếp diễn “is wearing” nói trang phục lúc này."
+    },
+    {
+      "id": "a1-07-04-03",
+      "vi": "Áo khoác của anh ấy màu đen.",
+      "en": "His jacket is black.",
+      "explanation": "“His” chỉ sở hữu của người nam; “black” đứng sau “is”."
+    },
+    {
+      "id": "a1-07-04-04",
+      "vi": "Váy của cô ấy màu vàng.",
+      "en": "Her dress is yellow.",
+      "explanation": "“Her dress” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-07-04-05",
+      "vi": "Quần của tôi màu xanh dương.",
+      "en": "My trousers are blue.",
+      "explanation": "“Trousers” là danh từ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-07-04-06",
+      "vi": "Giày của bạn màu trắng.",
+      "en": "Your shoes are white.",
+      "explanation": "“Shoes” số nhiều đi với “are”; “white” là màu trắng."
+    },
+    {
+      "id": "a1-07-04-07",
+      "vi": "Mũ của tôi màu xanh lá.",
+      "en": "My hat is green.",
+      "explanation": "“My hat” số ít đi với “is”; “green” là xanh lá."
+    },
+    {
+      "id": "a1-07-04-08",
+      "vi": "Khăn quàng của mẹ tôi màu tím.",
+      "en": "My mother's scarf is purple.",
+      "explanation": "Dấu sở hữu “'s” chỉ khăn của mẹ; “scarf” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-04-09",
+      "vi": "Bạn thích chiếc áo màu nào?",
+      "en": "What color shirt do you like?",
+      "explanation": "“What color” hỏi màu; “do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-07-04-10",
+      "vi": "Tôi thích chiếc áo màu hồng.",
+      "en": "I like the pink shirt.",
+      "explanation": "“Pink” đứng trước “shirt”; “the” chỉ chiếc áo đang nói đến."
+    },
+    {
+      "id": "a1-07-04-11",
+      "vi": "Bạn muốn mặc áo trắng không?",
+      "en": "Do you want to wear a white shirt?",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “white” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-07-04-12",
+      "vi": "Không, tôi muốn áo xanh.",
+      "en": "No, I want a blue one.",
+      "explanation": "“One” thay cho “shirt” để tránh lặp; “blue” đứng trước “one”."
+    },
+    {
+      "id": "a1-07-04-13",
+      "vi": "Hai chiếc áo này cùng màu.",
+      "en": "These two shirts are the same color.",
+      "explanation": "“These two shirts” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-07-04-14",
+      "vi": "Áo của tôi nhạt hơn áo bạn.",
+      "en": "My shirt is lighter than yours.",
+      "explanation": "“Lighter than” là so sánh hơn về sắc màu; “yours” thay cho “your shirt”."
+    },
+    {
+      "id": "a1-07-04-15",
+      "vi": "Áo của bạn đậm hơn áo tôi.",
+      "en": "Your shirt is darker than mine.",
+      "explanation": "“Darker than” là đậm hơn; “mine” thay cho “my shirt”."
+    },
+    {
+      "id": "a1-07-04-16",
+      "vi": "Đôi tất này màu xám.",
+      "en": "These socks are grey.",
+      "explanation": "“Socks” số nhiều đi với “are”; “these” chỉ đồ ở gần."
+    },
+    {
+      "id": "a1-07-04-17",
+      "vi": "Găng tay của tôi màu nâu.",
+      "en": "My gloves are brown.",
+      "explanation": "“Gloves” là số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-07-04-18",
+      "vi": "Cô ấy có một chiếc túi màu cam.",
+      "en": "She has an orange bag.",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “orange”; “has” đi với “she”."
+    },
+    {
+      "id": "a1-07-04-19",
+      "vi": "Tôi sẽ chọn áo khoác màu xanh lá.",
+      "en": "I'll choose the green jacket.",
+      "explanation": "“I'll” là “I will”; “green” đứng trước “jacket”."
+    },
+    {
+      "id": "a1-07-04-20",
+      "vi": "Trang phục của chúng tôi rất nhiều màu.",
+      "en": "Our clothes are very colorful.",
+      "explanation": "“Clothes” là danh từ số nhiều nên dùng “are”; “colorful” nghĩa là nhiều màu."
+    }
+  ]
+}

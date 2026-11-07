@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-02",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 2,
+  "title": "Hỏi nơi mua đồ",
+  "sentences": [
+    {
+      "id": "a1-17-02-01",
+      "vi": "Tôi có thể mua bánh mì ở đâu?",
+      "en": "Where can I buy bread?",
+      "explanation": "“Where” hỏi nơi mua; sau “can” dùng “buy” nguyên mẫu."
+    },
+    {
+      "id": "a1-17-02-02",
+      "vi": "Bạn có thể mua bánh mì ở tiệm bánh.",
+      "en": "You can buy bread at the bakery.",
+      "explanation": "“At the bakery” là ở tiệm bánh; “can buy” là có thể mua."
+    },
+    {
+      "id": "a1-17-02-03",
+      "vi": "Tôi mua rau ở đâu?",
+      "en": "Where do I buy vegetables?",
+      "explanation": "“Where” hỏi địa điểm; “do I buy” là tôi mua ở đâu."
+    },
+    {
+      "id": "a1-17-02-04",
+      "vi": "Bạn có thể mua rau ở chợ.",
+      "en": "You can buy vegetables at the market.",
+      "explanation": "“At the market” chỉ nơi bán rau."
+    },
+    {
+      "id": "a1-17-02-05",
+      "vi": "Siêu thị có bán sữa không?",
+      "en": "Does the supermarket sell milk?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “sell”."
+    },
+    {
+      "id": "a1-17-02-06",
+      "vi": "Có, sữa ở quầy đồ uống.",
+      "en": "Yes, the milk is in the drinks section.",
+      "explanation": "“In the drinks section” chỉ khu vực bán đồ uống."
+    },
+    {
+      "id": "a1-17-02-07",
+      "vi": "Tôi có thể mua thuốc ở đâu?",
+      "en": "Where can I buy medicine?",
+      "explanation": "“Can I buy” hỏi nơi có thể mua; “medicine” không đếm được."
+    },
+    {
+      "id": "a1-17-02-08",
+      "vi": "Bạn có thể đến hiệu thuốc.",
+      "en": "You can go to the pharmacy.",
+      "explanation": "“Pharmacy” là hiệu thuốc; “go to” chỉ đến nơi."
+    },
+    {
+      "id": "a1-17-02-09",
+      "vi": "Tôi cần một cuốn vở mới.",
+      "en": "I need a new notebook.",
+      "explanation": "“A new notebook” là một cuốn vở mới; tính từ đứng trước danh từ."
+    },
+    {
+      "id": "a1-17-02-10",
+      "vi": "Hiệu sách ở đâu?",
+      "en": "Where is the bookstore?",
+      "explanation": "“Where” hỏi vị trí; “bookstore” là hiệu sách."
+    },
+    {
+      "id": "a1-17-02-11",
+      "vi": "Hiệu sách ở cạnh thư viện.",
+      "en": "The bookstore is next to the library.",
+      "explanation": "“Next to” nghĩa là ở cạnh."
+    },
+    {
+      "id": "a1-17-02-12",
+      "vi": "Bạn có thể mua vở ở đó.",
+      "en": "You can buy a notebook there.",
+      "explanation": "“There” thay cho hiệu sách vừa nhắc."
+    },
+    {
+      "id": "a1-17-02-13",
+      "vi": "Tôi muốn mua trái cây.",
+      "en": "I want to buy fruit.",
+      "explanation": "“Want to buy” là muốn mua; “fruit” nói chung về trái cây."
+    },
+    {
+      "id": "a1-17-02-14",
+      "vi": "Quầy trái cây ở đầu chợ.",
+      "en": "The fruit stall is at the front of the market.",
+      "explanation": "“Fruit stall” là quầy trái cây; “at the front of” là phía đầu."
+    },
+    {
+      "id": "a1-17-02-15",
+      "vi": "Chúng ta mua quần áo ở đâu?",
+      "en": "Where do we buy clothes?",
+      "explanation": "“Where” hỏi nơi; “clothes” là quần áo số nhiều."
+    },
+    {
+      "id": "a1-17-02-16",
+      "vi": "Chúng ta mua quần áo ở cửa hàng đó.",
+      "en": "We buy clothes at that store.",
+      "explanation": "“That store” chỉ cửa hàng cụ thể đã biết."
+    },
+    {
+      "id": "a1-17-02-17",
+      "vi": "Bố tôi mua báo ở quầy gần trạm xe buýt.",
+      "en": "My father buys a newspaper at the stand near the bus stop.",
+      "explanation": "“Near the bus stop” xác định quầy bán báo."
+    },
+    {
+      "id": "a1-17-02-18",
+      "vi": "Tôi có thể mua nước ở đây không?",
+      "en": "Can I buy water here?",
+      "explanation": "“Here” chỉ nơi đang đứng; “can I” hỏi khả năng."
+    },
+    {
+      "id": "a1-17-02-19",
+      "vi": "Có, cửa hàng này bán nước.",
+      "en": "Yes, this store sells water.",
+      "explanation": "“Sells” đi với “this store” số ít."
+    },
+    {
+      "id": "a1-17-02-20",
+      "vi": "Hãy hỏi người bán trước khi tìm món đồ.",
+      "en": "Ask the shop assistant before looking for the item.",
+      "explanation": "“Before looking for” chỉ hỏi trước khi tìm; “item” là món đồ."
+    }
+  ]
+}

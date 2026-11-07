@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-04",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 4,
+  "title": "Gọi tên môn thể thao",
+  "sentences": [
+    {
+      "id": "a1-15-04-01",
+      "vi": "Đây là bóng đá.",
+      "en": "This is soccer.",
+      "explanation": "“Soccer” là bóng đá trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "a1-15-04-02",
+      "vi": "Chúng tôi chơi bóng đá trên sân.",
+      "en": "We play soccer on the field.",
+      "explanation": "“Play soccer” là chơi bóng đá; “on the field” chỉ sân."
+    },
+    {
+      "id": "a1-15-04-03",
+      "vi": "Đây là bóng rổ.",
+      "en": "This is basketball.",
+      "explanation": "“Basketball” là bóng rổ."
+    },
+    {
+      "id": "a1-15-04-04",
+      "vi": "Bóng rổ dùng một quả bóng lớn.",
+      "en": "Basketball uses a large ball.",
+      "explanation": "“Uses” đi với tên môn số ít; “large ball” là bóng lớn."
+    },
+    {
+      "id": "a1-15-04-05",
+      "vi": "Đây là bóng chuyền.",
+      "en": "This is volleyball.",
+      "explanation": "“Volleyball” là bóng chuyền."
+    },
+    {
+      "id": "a1-15-04-06",
+      "vi": "Hai đội chơi bóng chuyền.",
+      "en": "Two teams play volleyball.",
+      "explanation": "“Two teams” số nhiều nên dùng “play”."
+    },
+    {
+      "id": "a1-15-04-07",
+      "vi": "Đây là quần vợt.",
+      "en": "This is tennis.",
+      "explanation": "“Tennis” là quần vợt."
+    },
+    {
+      "id": "a1-15-04-08",
+      "vi": "Người chơi quần vợt dùng vợt.",
+      "en": "Tennis players use rackets.",
+      "explanation": "“Rackets” là vợt; “players” số nhiều đi với “use”."
+    },
+    {
+      "id": "a1-15-04-09",
+      "vi": "Đây là cầu lông.",
+      "en": "This is badminton.",
+      "explanation": "“Badminton” là cầu lông."
+    },
+    {
+      "id": "a1-15-04-10",
+      "vi": "Tôi chơi cầu lông trong nhà thi đấu.",
+      "en": "I play badminton in the sports hall.",
+      "explanation": "“In the sports hall” chỉ địa điểm chơi trong nhà."
+    },
+    {
+      "id": "a1-15-04-11",
+      "vi": "Đây là bóng bàn.",
+      "en": "This is table tennis.",
+      "explanation": "“Table tennis” là bóng bàn."
+    },
+    {
+      "id": "a1-15-04-12",
+      "vi": "Bóng bàn có một chiếc bàn nhỏ.",
+      "en": "Table tennis uses a small table.",
+      "explanation": "“Uses” nói môn này dùng bàn; “small” tả kích thước."
+    },
+    {
+      "id": "a1-15-04-13",
+      "vi": "Đây là bơi lội.",
+      "en": "This is swimming.",
+      "explanation": "“Swimming” là môn bơi lội."
+    },
+    {
+      "id": "a1-15-04-14",
+      "vi": "Chúng tôi bơi trong hồ bơi.",
+      "en": "We swim in the pool.",
+      "explanation": "“Swim” là bơi; “in the pool” chỉ nơi bơi."
+    },
+    {
+      "id": "a1-15-04-15",
+      "vi": "Đây là chạy bộ.",
+      "en": "This is running.",
+      "explanation": "“Running” là chạy bộ như một môn vận động."
+    },
+    {
+      "id": "a1-15-04-16",
+      "vi": "Tôi chạy trong công viên.",
+      "en": "I run in the park.",
+      "explanation": "“Run” là chạy; “in the park” chỉ địa điểm."
+    },
+    {
+      "id": "a1-15-04-17",
+      "vi": "Đây là đạp xe.",
+      "en": "This is cycling.",
+      "explanation": "“Cycling” là đạp xe."
+    },
+    {
+      "id": "a1-15-04-18",
+      "vi": "Em trai tôi đội mũ bảo hiểm khi đạp xe.",
+      "en": "My younger brother wears a helmet when cycling.",
+      "explanation": "“When cycling” chỉ lúc đạp xe; “wears” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-15-04-19",
+      "vi": "Bạn biết môn thể thao nào nữa?",
+      "en": "What other sports do you know?",
+      "explanation": "“What other sports” hỏi thêm các môn thể thao khác."
+    },
+    {
+      "id": "a1-15-04-20",
+      "vi": "Tôi biết bóng đá, bơi lội và cầu lông.",
+      "en": "I know soccer, swimming, and badminton.",
+      "explanation": "“And” nối môn cuối trong danh sách."
+    }
+  ]
+}

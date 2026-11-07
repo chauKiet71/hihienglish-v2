@@ -1,0 +1,80 @@
+1
+00:00:00,052 --> 00:00:01,400
+My T-shirt is white.
+
+2
+00:00:01,528 --> 00:00:02,760
+Your shirt is blue.
+
+3
+00:00:02,942 --> 00:00:04,280
+His jacket is black.
+
+4
+00:00:04,444 --> 00:00:05,640
+Her sweater is red.
+
+5
+00:00:05,896 --> 00:00:07,320
+My trousers are grey.
+
+6
+00:00:07,652 --> 00:00:09,240
+Her jeans are dark blue.
+
+7
+00:00:09,451 --> 00:00:10,680
+My shorts are brown.
+
+8
+00:00:11,012 --> 00:00:12,600
+Mai's dress is pink.
+
+9
+00:00:12,933 --> 00:00:14,520
+Lan's skirt is purple.
+
+10
+00:00:14,857 --> 00:00:16,200
+My trainers are white.
+
+11
+00:00:16,380 --> 00:00:17,640
+Those shoes are black.
+
+12
+00:00:17,870 --> 00:00:19,160
+My socks are yellow.
+
+13
+00:00:19,504 --> 00:00:21,160
+My father's hat is green.
+
+14
+00:00:21,464 --> 00:00:23,160
+My mother's scarf is orange.
+
+15
+00:00:23,431 --> 00:00:24,840
+What color are your gloves?
+
+16
+00:00:25,203 --> 00:00:26,600
+My gloves are black.
+
+17
+00:00:26,941 --> 00:00:28,280
+My raincoat is yellow.
+
+18
+00:00:28,618 --> 00:00:30,040
+Which color shirt do you like?
+
+19
+00:00:30,412 --> 00:00:31,720
+I like the green shirt.
+
+20
+00:00:32,170 --> 00:00:34,120
+These two shirts are different colors.
+

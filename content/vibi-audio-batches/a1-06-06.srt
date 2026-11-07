@@ -1,0 +1,80 @@
+1
+00:00:00,072 --> 00:00:01,320
+The pen is on the desk.
+
+2
+00:00:01,501 --> 00:00:02,840
+The book is under the desk.
+
+3
+00:00:03,038 --> 00:00:04,840
+The pencil case is in the school bag.
+
+4
+00:00:05,061 --> 00:00:06,760
+The eraser is next to the pen.
+
+5
+00:00:07,125 --> 00:00:08,920
+The ruler is in front of the notebook.
+
+6
+00:00:09,228 --> 00:00:10,840
+The chair is behind the desk.
+
+7
+00:00:11,148 --> 00:00:13,000
+The board is at the front of the classroom.
+
+8
+00:00:13,370 --> 00:00:14,600
+The clock is on the wall.
+
+9
+00:00:14,929 --> 00:00:16,360
+The scissors are in the drawer.
+
+10
+00:00:16,708 --> 00:00:17,960
+The books are on the shelf.
+
+11
+00:00:18,359 --> 00:00:20,040
+The red pen is on the left.
+
+12
+00:00:20,346 --> 00:00:21,880
+The blue pen is on the right.
+
+13
+00:00:22,030 --> 00:00:23,880
+The ruler is between two books.
+
+14
+00:00:24,066 --> 00:00:25,640
+There is an eraser in the box.
+
+15
+00:00:25,842 --> 00:00:27,720
+There are three pencils on the desk.
+
+16
+00:00:27,922 --> 00:00:29,240
+Where did you put your notebook?
+
+17
+00:00:29,410 --> 00:00:30,520
+I put it in my bag.
+
+18
+00:00:30,795 --> 00:00:31,960
+I can't see my pen.
+
+19
+00:00:32,180 --> 00:00:33,320
+Look under the chair.
+
+20
+00:00:33,519 --> 00:00:35,080
+Oh, the pen is there.
+

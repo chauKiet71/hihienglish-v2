@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-09",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 9,
+  "title": "Giới thiệu một người bạn",
+  "sentences": [
+    {
+      "id": "a1-01-09-01",
+      "vi": "Đây là bạn tôi, An.",
+      "en": "This is my friend, An.",
+      "explanation": "“This is” dùng để giới thiệu người ở gần; dấu phẩy tách tên khỏi cụm “my friend”."
+    },
+    {
+      "id": "a1-01-09-02",
+      "vi": "Đây là bạn thân của tôi.",
+      "en": "This is my best friend.",
+      "explanation": "“Best friend” nghĩa là bạn thân nhất; “my” cho biết mối quan hệ với người nói."
+    },
+    {
+      "id": "a1-01-09-03",
+      "vi": "Tên bạn ấy là Lan.",
+      "en": "Her name is Lan.",
+      "explanation": "“Her” chỉ sự sở hữu của một bạn nữ; “her name” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-09-04",
+      "vi": "Tên bạn ấy là Minh.",
+      "en": "His name is Minh.",
+      "explanation": "“His” chỉ sự sở hữu của một bạn nam; tên riêng “Minh” viết hoa."
+    },
+    {
+      "id": "a1-01-09-05",
+      "vi": "Bạn ấy học cùng lớp với tôi.",
+      "en": "She is in my class.",
+      "explanation": "“In my class” diễn tả học cùng lớp; “she” đi với “is”."
+    },
+    {
+      "id": "a1-01-09-06",
+      "vi": "Bạn ấy sống gần nhà tôi.",
+      "en": "He lives near my house.",
+      "explanation": "Chủ ngữ “he” khiến động từ hiện tại đơn “live” thêm “s”."
+    },
+    {
+      "id": "a1-01-09-07",
+      "vi": "Chúng tôi là bạn cùng lớp.",
+      "en": "We are classmates.",
+      "explanation": "“We” là chủ ngữ số nhiều nên dùng “are”; “classmates” cũng ở dạng số nhiều."
+    },
+    {
+      "id": "a1-01-09-08",
+      "vi": "Tôi muốn giới thiệu bạn tôi với bạn.",
+      "en": "I'd like you to meet my friend.",
+      "explanation": "“I'd like you to meet” là cách lịch sự để giới thiệu một người với người khác."
+    },
+    {
+      "id": "a1-01-09-09",
+      "vi": "An, đây là bạn tôi, Hoa.",
+      "en": "An, this is my friend Hoa.",
+      "explanation": "Tên “An” ở đầu câu là người được gọi nên theo sau bằng dấu phẩy."
+    },
+    {
+      "id": "a1-01-09-10",
+      "vi": "Hoa, đây là An.",
+      "en": "Hoa, this is An.",
+      "explanation": "“This is + tên” giới thiệu người đang có mặt; dấu phẩy sau “Hoa” đánh dấu lời gọi."
+    },
+    {
+      "id": "a1-01-09-11",
+      "vi": "Bạn tôi đến từ Đà Lạt.",
+      "en": "My friend is from Da Lat.",
+      "explanation": "“Be from + nơi chốn” nói xuất xứ; “my friend” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-09-12",
+      "vi": "Bạn tôi là người Việt Nam.",
+      "en": "My friend is Vietnamese.",
+      "explanation": "Sau “is” dùng tính từ quốc tịch “Vietnamese”; không cần mạo từ."
+    },
+    {
+      "id": "a1-01-09-13",
+      "vi": "Bạn ấy mười ba tuổi.",
+      "en": "She is thirteen years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” diễn tả tuổi; “she” đi với “is”."
+    },
+    {
+      "id": "a1-01-09-14",
+      "vi": "Bạn ấy thích đọc sách.",
+      "en": "He likes reading books.",
+      "explanation": "“He” khiến “like” thêm “s”; sau “likes” có thể dùng động từ dạng “-ing”."
+    },
+    {
+      "id": "a1-01-09-15",
+      "vi": "Bạn ấy rất thân thiện.",
+      "en": "She is very friendly.",
+      "explanation": "“Very” đứng trước tính từ “friendly” để tăng mức độ."
+    },
+    {
+      "id": "a1-01-09-16",
+      "vi": "Đây là bạn mới của tôi.",
+      "en": "This is my new friend.",
+      "explanation": "Tính từ “new” đứng trước danh từ “friend”."
+    },
+    {
+      "id": "a1-01-09-17",
+      "vi": "Các bạn có thể chào nhau không?",
+      "en": "Can you say hello to each other?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “say”; “each other” chỉ hai người chào nhau."
+    },
+    {
+      "id": "a1-01-09-18",
+      "vi": "Tôi rất vui vì hai bạn đã gặp nhau.",
+      "en": "I'm glad you two met.",
+      "explanation": "“You two” chỉ hai người được nói tới; “met” là quá khứ của “meet”."
+    },
+    {
+      "id": "a1-01-09-19",
+      "vi": "Hãy làm quen với bạn tôi nhé.",
+      "en": "Please meet my friend.",
+      "explanation": "“Please” làm lời mời lịch sự hơn; “meet” ở dạng nguyên mẫu trong câu mệnh lệnh."
+    },
+    {
+      "id": "a1-01-09-20",
+      "vi": "Đây là Nam. Chúng tôi là bạn.",
+      "en": "This is Nam. We are friends.",
+      "explanation": "“This is” giới thiệu tên; “we” số nhiều đi với “are” và “friends”."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,054 --> 00:00:04,360
+I argue that blended learning works best when technology supports the teacher's role.
+
+2
+00:00:04,585 --> 00:00:09,080
+Recorded lectures allow learners to revisit difficult material several times.
+
+3
+00:00:09,225 --> 00:00:12,760
+This can free in-person time for questions that remain unanswered.
+
+4
+00:00:13,040 --> 00:00:17,240
+The teacher can also observe learners' explanations and change examples on the spot.
+
+5
+00:00:17,441 --> 00:00:21,640
+If the course simply replaces meetings with videos, it loses that benefit.
+
+6
+00:00:21,744 --> 00:00:25,720
+Some argue that automated tools can answer questions faster than teachers.
+
+7
+00:00:25,918 --> 00:00:29,480
+That may be true for timetable questions or familiar definitions.
+
+8
+00:00:29,663 --> 00:00:34,280
+But a quick answer may fail to reveal that a learner misunderstood the original question.
+
+9
+00:00:34,479 --> 00:00:39,240
+A teacher can ask follow-up questions to find the precise difficulty before explaining again.
+
+10
+00:00:39,371 --> 00:00:42,680
+I do not claim that teachers must handle every task personally.
+
+11
+00:00:42,889 --> 00:00:47,080
+A tool can mark basic practice tasks and flag repeated errors.
+
+12
+00:00:47,314 --> 00:00:50,920
+Teachers could use those results to choose topics for deeper discussion.
+
+13
+00:00:51,132 --> 00:00:55,640
+However, automated results need review before they inform important decisions.
+
+14
+00:00:55,914 --> 00:01:00,760
+An unusual response should not be marked down merely because it differs from a preset model.
+
+15
+00:01:00,958 --> 00:01:05,960
+A blended model must also account for learners without reliable internet or a quiet study space.
+
+16
+00:01:06,182 --> 00:01:11,000
+If the online part is compulsory but hard to access, the model creates another barrier.
+
+17
+00:01:11,261 --> 00:01:16,600
+Transcripts, downloadable materials and a clear question channel are necessary design choices.
+
+18
+00:01:16,828 --> 00:01:21,960
+Before expanding it, the school should pilot the model and ask who still faces difficulties.
+
+19
+00:01:22,119 --> 00:01:26,040
+Success should be judged by learning and access, not cost alone.
+
+20
+00:01:26,386 --> 00:01:31,960
+In conclusion, technology is most valuable when it broadens choice and helps teachers teach better.
+

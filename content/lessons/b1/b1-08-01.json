@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-01",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 1,
+  "title": "Nhận diện việc gây mất thời gian",
+  "sentences": [
+    {"id":"b1-08-01-01","vi":"Tôi muốn biết điều gì làm một ngày làm việc của mình trôi nhanh.","en":"I want to know what makes my workday pass so quickly.","explanation":"‘Want to know what’ mở câu hỏi gián tiếp; ‘workday’ là ngày làm việc."},
+    {"id":"b1-08-01-02","vi":"Trong ba ngày, tôi ghi thời điểm bắt đầu và kết thúc từng việc.","en":"For three days, I record when I start and finish each task.","explanation":"‘For three days’ chỉ thời gian theo dõi; ‘when’ nêu hai mốc cần ghi."},
+    {"id":"b1-08-01-03","vi":"Tôi không chỉ đo những việc nằm trong danh sách việc cần làm.","en":"I do not measure only the tasks on my to-do list.","explanation":"‘Do not ... only’ cho biết còn ghi việc khác; ‘to-do list’ là danh sách việc cần làm."},
+    {"id":"b1-08-01-04","vi":"Tôi cũng ghi các lần bị ngắt quãng và lý do của chúng.","en":"I also record interruptions and what caused them.","explanation":"‘Also’ bổ sung nội dung ghi; ‘what caused them’ chỉ nguyên nhân ngắt quãng."},
+    {"id":"b1-08-01-05","vi":"Sáng thứ hai, tôi mở hộp thư mỗi khi có thông báo mới.","en":"On Monday morning, I opened my inbox whenever a new notification arrived.","explanation":"‘Whenever’ diễn tả mỗi lần thông báo đến; hai động từ quá khứ kể việc đã xảy ra."},
+    {"id":"b1-08-01-06","vi":"Có những tin cần trả lời ngay, nhưng nhiều tin có thể đợi đến cuối giờ sáng.","en":"Some messages needed an immediate reply, but many could wait until late morning.","explanation":"‘But’ đối chiếu hai loại tin; ‘could wait’ nói việc chưa cần xử lý ngay."},
+    {"id":"b1-08-01-07","vi":"Mỗi lần chuyển từ bản báo cáo sang hộp thư, tôi phải nhớ lại mình đang làm đến đâu.","en":"Each time I switched from the report to my inbox, I had to remember where I had left off.","explanation":"‘Each time’ chỉ việc lặp lại; ‘where I had left off’ là chỗ công việc bị dừng."},
+    {"id":"b1-08-01-08","vi":"Chiều hôm đó, tôi dành mười lăm phút tìm một tệp lưu sai thư mục.","en":"That afternoon, I spent fifteen minutes looking for a file saved in the wrong folder.","explanation":"‘Spent ... looking for’ nói thời gian tìm; ‘saved in’ chỉ nơi tệp được lưu."},
+    {"id":"b1-08-01-09","vi":"Việc tìm tệp là cần thiết, nhưng cách đặt tên tệp chưa rõ đã làm tôi chậm lại.","en":"Finding the file was necessary, but its unclear name slowed me down.","explanation":"‘Finding’ làm chủ ngữ; ‘slowed me down’ nghĩa là làm tôi mất thêm thời gian."},
+    {"id":"b1-08-01-10","vi":"Thứ ba, một cuộc họp bắt đầu muộn vì mọi người chưa có tài liệu.","en":"On Tuesday, a meeting started late because the documents were not ready.","explanation":"‘Because’ nêu nguyên nhân cuộc họp muộn; ‘were not ready’ là chưa sẵn sàng."},
+    {"id":"b1-08-01-11","vi":"Tôi ghi đó là vấn đề chuẩn bị chung, không phải lỗi của riêng một người.","en":"I record it as a shared preparation problem, not one person's fault.","explanation":"‘Record it as’ nói cách phân loại; ‘not one person's fault’ tránh đổ lỗi cá nhân."},
+    {"id":"b1-08-01-12","vi":"Thứ tư, tôi nhận thấy mình kiểm tra điện thoại trong lúc chờ phần mềm tải.","en":"On Wednesday, I noticed that I checked my phone while the software was loading.","explanation":"‘Noticed that’ dẫn quan sát; ‘while’ chỉ hai việc xảy ra đồng thời."},
+    {"id":"b1-08-01-13","vi":"Đôi khi tôi tiếp tục xem điện thoại cả sau khi phần mềm đã sẵn sàng.","en":"Sometimes I kept looking at my phone even after the software was ready.","explanation":"‘Even after’ nhấn mạnh hành động kéo dài quá lúc cần chờ; ‘sometimes’ chỉ tần suất."},
+    {"id":"b1-08-01-14","vi":"Tôi phân biệt thời gian phải chờ với thời gian mình tự dành thêm để xem điện thoại.","en":"I distinguish necessary waiting time from the extra time I spend on my phone.","explanation":"‘Distinguish ... from ...’ là phân biệt; ‘extra time’ chỉ phần thời gian tự kéo dài."},
+    {"id":"b1-08-01-15","vi":"Giờ nghỉ trưa không phải là thời gian lãng phí chỉ vì tôi không làm việc.","en":"My lunch break is not wasted time just because I am not working.","explanation":"‘Just because’ nêu lý do chưa đủ; ‘wasted time’ là thời gian lãng phí."},
+    {"id":"b1-08-01-16","vi":"Tôi cần giữ thời gian nghỉ trong bản ghi để hiểu cả ngày một cách đầy đủ.","en":"I need to include breaks in my record to understand the whole day.","explanation":"‘Include ... in’ là ghi vào; ‘to understand’ nêu mục đích giữ thông tin."},
+    {"id":"b1-08-01-17","vi":"Cuối ba ngày, tôi thấy việc mở hộp thư liên tục là điều lặp lại nhiều nhất.","en":"At the end of three days, I see that checking my inbox repeatedly is the most common pattern.","explanation":"‘The most common’ là so sánh nhất; ‘repeatedly’ nhấn mạnh việc lặp lại."},
+    {"id":"b1-08-01-18","vi":"Tôi quyết định thử đọc thư vào hai khung giờ cố định, trừ khi có việc gấp.","en":"I decide to try checking email at two set times, unless something urgent comes up.","explanation":"‘Unless’ nêu ngoại lệ; ‘two set times’ là hai khung giờ cố định."},
+    {"id":"b1-08-01-19","vi":"Tôi cũng sẽ đặt tên tệp rõ hơn để lần sau tìm nhanh hơn.","en":"I will also give files clearer names so I can find them faster next time.","explanation":"‘So’ nêu mục đích; ‘clearer’ và ‘faster’ so sánh với cách cũ."},
+    {"id":"b1-08-01-20","vi":"Nhận diện việc mất thời gian giúp tôi chọn đúng vấn đề cần thay đổi trước.","en":"Identifying time wasters helps me choose which problem to address first.","explanation":"‘Identifying’ làm chủ ngữ; ‘which problem to address’ là vấn đề cần xử lý."}
+  ]
+}

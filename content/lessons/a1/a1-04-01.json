@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-01",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 1,
+  "title": "Gọi tên thành viên gia đình",
+  "sentences": [
+    {
+      "id": "a1-04-01-01",
+      "vi": "Đây là gia đình tôi.",
+      "en": "This is my family.",
+      "explanation": "“This is” dùng để giới thiệu; “my” chỉ gia đình của người nói."
+    },
+    {
+      "id": "a1-04-01-02",
+      "vi": "Đây là mẹ tôi.",
+      "en": "This is my mother.",
+      "explanation": "“Mother” nghĩa là mẹ; “my” đứng trước danh từ để chỉ quan hệ."
+    },
+    {
+      "id": "a1-04-01-03",
+      "vi": "Đây là bố tôi.",
+      "en": "This is my father.",
+      "explanation": "“Father” nghĩa là bố; “this is” dùng khi chỉ người ở gần."
+    },
+    {
+      "id": "a1-04-01-04",
+      "vi": "Tôi có một anh trai.",
+      "en": "I have an older brother.",
+      "explanation": "“Older brother” là anh trai; “an” đứng trước âm nguyên âm đầu của “older”."
+    },
+    {
+      "id": "a1-04-01-05",
+      "vi": "Tôi có một em trai.",
+      "en": "I have a younger brother.",
+      "explanation": "“Younger brother” là em trai; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-04-01-06",
+      "vi": "Tôi có một chị gái.",
+      "en": "I have an older sister.",
+      "explanation": "“Older sister” là chị gái; “an” đứng trước “older”."
+    },
+    {
+      "id": "a1-04-01-07",
+      "vi": "Tôi có một em gái.",
+      "en": "I have a younger sister.",
+      "explanation": "“Younger sister” là em gái; “a” dùng với danh từ số ít."
+    },
+    {
+      "id": "a1-04-01-08",
+      "vi": "Đây là ông nội tôi.",
+      "en": "This is my grandfather.",
+      "explanation": "“Grandfather” nghĩa là ông; tiếng Anh không phân biệt ông nội và ông ngoại bằng từ này."
+    },
+    {
+      "id": "a1-04-01-09",
+      "vi": "Đây là bà ngoại tôi.",
+      "en": "This is my grandmother.",
+      "explanation": "“Grandmother” nghĩa là bà; tiếng Anh không phân biệt bên nội và bên ngoại bằng từ này."
+    },
+    {
+      "id": "a1-04-01-10",
+      "vi": "Đây là con trai tôi.",
+      "en": "This is my son.",
+      "explanation": "“Son” là con trai; “my” chỉ quan hệ với người nói."
+    },
+    {
+      "id": "a1-04-01-11",
+      "vi": "Đây là con gái tôi.",
+      "en": "This is my daughter.",
+      "explanation": "“Daughter” là con gái; “this is” dùng để giới thiệu."
+    },
+    {
+      "id": "a1-04-01-12",
+      "vi": "Đây là chồng tôi.",
+      "en": "This is my husband.",
+      "explanation": "“Husband” nghĩa là chồng; “my” đứng trước danh từ quan hệ."
+    },
+    {
+      "id": "a1-04-01-13",
+      "vi": "Đây là vợ tôi.",
+      "en": "This is my wife.",
+      "explanation": "“Wife” nghĩa là vợ; “this is” giới thiệu người đang có mặt."
+    },
+    {
+      "id": "a1-04-01-14",
+      "vi": "Tôi có một cô ruột.",
+      "en": "I have an aunt.",
+      "explanation": "“Aunt” là cô hoặc dì; “an” dùng vì “aunt” bắt đầu bằng âm nguyên âm."
+    },
+    {
+      "id": "a1-04-01-15",
+      "vi": "Tôi có một chú ruột.",
+      "en": "I have an uncle.",
+      "explanation": "“Uncle” là chú hoặc bác trai; “an” đứng trước âm nguyên âm."
+    },
+    {
+      "id": "a1-04-01-16",
+      "vi": "Đây là anh họ tôi.",
+      "en": "This is my cousin.",
+      "explanation": "“Cousin” là anh chị em họ; tiếng Anh không chỉ rõ tuổi hoặc giới trong từ này."
+    },
+    {
+      "id": "a1-04-01-17",
+      "vi": "Đây là cháu gái của tôi.",
+      "en": "This is my granddaughter.",
+      "explanation": "“Granddaughter” chỉ cháu gái của ông hoặc bà; “this is” dùng để giới thiệu."
+    },
+    {
+      "id": "a1-04-01-18",
+      "vi": "Mẹ và bố tôi đang ở đây.",
+      "en": "My mother and father are here.",
+      "explanation": "Hai người nối bằng “and” tạo chủ ngữ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-04-01-19",
+      "vi": "Em trai và em gái tôi đang chơi.",
+      "en": "My younger brother and sister are playing.",
+      "explanation": "Hai người là chủ ngữ số nhiều nên dùng “are playing”."
+    },
+    {
+      "id": "a1-04-01-20",
+      "vi": "Tôi yêu gia đình mình.",
+      "en": "I love my family.",
+      "explanation": "“Love” là động từ chỉ tình cảm; “my family” là tân ngữ."
+    }
+  ]
+}

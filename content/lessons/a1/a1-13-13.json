@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-13",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Mô tả việc làm đơn giản và Nói nghề mình thích",
+  "sentences": [
+    {
+      "id": "a1-13-13-01",
+      "vi": "Nghề nào giúp người bệnh?",
+      "en": "Which job helps sick people?",
+      "explanation": "“Which job” hỏi một nghề; “helps” đi với “job” số ít."
+    },
+    {
+      "id": "a1-13-13-02",
+      "vi": "Bác sĩ giúp người bệnh.",
+      "en": "A doctor helps sick people.",
+      "explanation": "“A doctor” nêu một nghề; “helps” là giúp."
+    },
+    {
+      "id": "a1-13-13-03",
+      "vi": "Bác sĩ làm gì mỗi ngày?",
+      "en": "What does a doctor do every day?",
+      "explanation": "“What does ... do” hỏi công việc thường làm."
+    },
+    {
+      "id": "a1-13-13-04",
+      "vi": "Bác sĩ khám bệnh cho bệnh nhân.",
+      "en": "A doctor examines patients.",
+      "explanation": "“Examines” nghĩa là khám bệnh cho ai."
+    },
+    {
+      "id": "a1-13-13-05",
+      "vi": "Bạn có thích nghề bác sĩ không?",
+      "en": "Do you like the job of a doctor?",
+      "explanation": "“Do you like” hỏi sở thích; “the job of” chỉ nghề."
+    },
+    {
+      "id": "a1-13-13-06",
+      "vi": "Có, tôi thích giúp mọi người.",
+      "en": "Yes, I like helping people.",
+      "explanation": "“Like helping” diễn tả sở thích làm việc gì."
+    },
+    {
+      "id": "a1-13-13-07",
+      "vi": "Ai làm bánh mì?",
+      "en": "Who makes bread?",
+      "explanation": "“Who” hỏi người; “bread” không đếm được."
+    },
+    {
+      "id": "a1-13-13-08",
+      "vi": "Thợ làm bánh làm bánh mì.",
+      "en": "A baker makes bread.",
+      "explanation": "“Makes” đi với chủ ngữ số ít “a baker”."
+    },
+    {
+      "id": "a1-13-13-09",
+      "vi": "Bạn có thích làm bánh không?",
+      "en": "Do you like baking?",
+      "explanation": "“Like baking” là thích làm bánh."
+    },
+    {
+      "id": "a1-13-13-10",
+      "vi": "Có, tôi muốn làm thợ làm bánh.",
+      "en": "Yes, I want to be a baker.",
+      "explanation": "“Want to be” chỉ nghề muốn làm."
+    },
+    {
+      "id": "a1-13-13-11",
+      "vi": "Nông dân làm gì trên trang trại?",
+      "en": "What does a farmer do on a farm?",
+      "explanation": "“On a farm” là ở trang trại; “does” tạo câu hỏi."
+    },
+    {
+      "id": "a1-13-13-12",
+      "vi": "Nông dân trồng cây và nuôi động vật.",
+      "en": "A farmer grows plants and raises animals.",
+      "explanation": "“Grows” là trồng; “raises” là nuôi."
+    },
+    {
+      "id": "a1-13-13-13",
+      "vi": "Bạn có muốn làm việc ngoài trời không?",
+      "en": "Do you want to work outdoors?",
+      "explanation": "“Outdoors” là ngoài trời; “want to work” chỉ mong muốn."
+    },
+    {
+      "id": "a1-13-13-14",
+      "vi": "Có, tôi thích làm việc ở trang trại.",
+      "en": "Yes, I like working on a farm.",
+      "explanation": "“Like working” diễn tả sở thích; “on a farm” chỉ nơi."
+    },
+    {
+      "id": "a1-13-13-15",
+      "vi": "Lính cứu hỏa làm gì khi có cháy?",
+      "en": "What does a firefighter do when there's a fire?",
+      "explanation": "“When” chỉ tình huống; “there's a fire” là có cháy."
+    },
+    {
+      "id": "a1-13-13-16",
+      "vi": "Lính cứu hỏa dập lửa và giúp mọi người.",
+      "en": "A firefighter puts out the fire and helps people.",
+      "explanation": "“Puts out” là dập; “and” nối hai hành động."
+    },
+    {
+      "id": "a1-13-13-17",
+      "vi": "Bạn muốn làm lính cứu hỏa à?",
+      "en": "Do you want to be a firefighter?",
+      "explanation": "“Want to be” hỏi nghề muốn làm."
+    },
+    {
+      "id": "a1-13-13-18",
+      "vi": "Tôi thích nghề đó, nhưng tôi muốn làm giáo viên.",
+      "en": "I like that job, but I want to be a teacher.",
+      "explanation": "“But” nối hai ý khác nhau về sở thích và lựa chọn."
+    },
+    {
+      "id": "a1-13-13-19",
+      "vi": "Vì sao bạn thích nghề giáo viên?",
+      "en": "Why do you like teaching?",
+      "explanation": "“Why” hỏi lý do; “teaching” chỉ nghề dạy học."
+    },
+    {
+      "id": "a1-13-13-20",
+      "vi": "Vì tôi thích giúp trẻ em học.",
+      "en": "Because I like helping children learn.",
+      "explanation": "“Because” nêu lý do; “helping ... learn” là giúp ai học."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:04,440
+At the start of the month, I make a budget based on the money I expect to receive.
+
+2
+00:00:04,659 --> 00:00:07,960
+This month, I expect to earn twelve million dong.
+
+3
+00:00:08,169 --> 00:00:11,400
+I list rent first because it has to be paid on a set date.
+
+4
+00:00:11,704 --> 00:00:14,120
+I set aside four million dong for rent.
+
+5
+00:00:14,340 --> 00:00:17,320
+I allow two million dong for groceries during the month.
+
+6
+00:00:17,544 --> 00:00:21,400
+I budget eight hundred thousand dong for bus fares and essential trips.
+
+7
+00:00:21,526 --> 00:00:26,200
+I estimate that electricity and water will cost about seven hundred thousand dong.
+
+8
+00:00:26,378 --> 00:00:29,560
+My phone plan costs two hundred thousand dong a month.
+
+9
+00:00:29,791 --> 00:00:33,640
+These five items add up to seven million seven hundred thousand dong.
+
+10
+00:00:33,838 --> 00:00:39,320
+After those essential costs, I have four million three hundred thousand dong left to allocate.
+
+11
+00:00:39,469 --> 00:00:42,600
+I put one million five hundred thousand dong into savings.
+
+12
+00:00:42,808 --> 00:00:47,480
+I allow one million dong for films, coffee and other leisure activities.
+
+13
+00:00:47,888 --> 00:00:51,960
+I keep the remaining one million eight hundred thousand dong as a reserve.
+
+14
+00:00:52,428 --> 00:00:56,360
+The reserve helps me cover unexpected costs without changing the whole plan.
+
+15
+00:00:56,571 --> 00:01:00,120
+I check again to make sure the allocations equal my expected income.
+
+16
+00:01:00,668 --> 00:01:05,080
+During the month, I record what I actually spend beside the amount I budgeted.
+
+17
+00:01:05,540 --> 00:01:10,600
+If the electricity bill is higher than expected, I will check how much is left in the reserve.
+
+18
+00:01:11,023 --> 00:01:15,320
+I do not increase my leisure budget just because I have money left after the first week.
+
+19
+00:01:15,564 --> 00:01:20,040
+At the end of the month, I compare the budgeted amount with what I spent in each category.
+
+20
+00:01:20,236 --> 00:01:23,800
+My budget is a plan I can adjust when the actual figures change.
+

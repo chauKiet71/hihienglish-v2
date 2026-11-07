@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-11",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Nêu ý tưởng cuối tuần và Hỏi bạn rảnh lúc nào",
+  "sentences": [
+    {
+      "id": "a2-03-11-01",
+      "vi": "Bạn có ý tưởng gì cho cuối tuần không?",
+      "en": "Do you have any ideas for the weekend?",
+      "explanation": "“Any ideas” hỏi có gợi ý nào; “for” chỉ dịp cuối tuần."
+    },
+    {
+      "id": "a2-03-11-02",
+      "vi": "Tôi nghĩ chúng ta có thể đi xem triển lãm ảnh.",
+      "en": "I think we could visit the photo exhibition.",
+      "explanation": "“Could” gợi ý khả năng; “photo exhibition” là triển lãm ảnh."
+    },
+    {
+      "id": "a2-03-11-03",
+      "vi": "Nghe thú vị đấy, nó ở đâu?",
+      "en": "That sounds interesting. Where is it?",
+      "explanation": "“Sounds interesting” là nghe thú vị; “where” hỏi nơi."
+    },
+    {
+      "id": "a2-03-11-04",
+      "vi": "Nó ở thư viện thành phố.",
+      "en": "It's at the city library.",
+      "explanation": "“At” chỉ địa điểm; “city library” là thư viện thành phố."
+    },
+    {
+      "id": "a2-03-11-05",
+      "vi": "Bạn rảnh vào thứ Bảy không?",
+      "en": "Are you free on Saturday?",
+      "explanation": "“Are you free” hỏi có rảnh; “on” đi với ngày."
+    },
+    {
+      "id": "a2-03-11-06",
+      "vi": "Buổi sáng tôi bận, nhưng chiều thì rảnh.",
+      "en": "I'm busy in the morning, but I'm free in the afternoon.",
+      "explanation": "“But” đối chiếu buổi sáng và buổi chiều."
+    },
+    {
+      "id": "a2-03-11-07",
+      "vi": "Vậy hai giờ chiều được không?",
+      "en": "Would two in the afternoon work?",
+      "explanation": "“Would ... work?” hỏi giờ hẹn có phù hợp không."
+    },
+    {
+      "id": "a2-03-11-08",
+      "vi": "Được, tôi có thể đến đó lúc hai giờ.",
+      "en": "Yes, I can get there at two.",
+      "explanation": "“Can get there” là có thể đến nơi; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-03-11-09",
+      "vi": "Triển lãm có cần mua vé không?",
+      "en": "Do we need tickets for the exhibition?",
+      "explanation": "“Need tickets” hỏi có cần vé; “for” chỉ sự kiện."
+    },
+    {
+      "id": "a2-03-11-10",
+      "vi": "Không, vào cửa hoàn toàn miễn phí.",
+      "en": "No, admission is completely free.",
+      "explanation": "“Admission” là việc vào cửa; “completely free” là hoàn toàn miễn phí."
+    },
+    {
+      "id": "a2-03-11-11",
+      "vi": "Chúng ta sẽ ở đó bao lâu?",
+      "en": "How long will we stay there?",
+      "explanation": "“How long” hỏi thời lượng; “will” hỏi kế hoạch."
+    },
+    {
+      "id": "a2-03-11-12",
+      "vi": "Khoảng một tiếng là đủ.",
+      "en": "About an hour should be enough.",
+      "explanation": "“Should be enough” nghĩa là có lẽ đủ."
+    },
+    {
+      "id": "a2-03-11-13",
+      "vi": "Sau đó chúng ta có thể uống cà phê.",
+      "en": "After that, we could get some coffee.",
+      "explanation": "“After that” chỉ việc sau; “could” là lời gợi ý."
+    },
+    {
+      "id": "a2-03-11-14",
+      "vi": "Quán gần thư viện có chỗ ngồi ngoài trời.",
+      "en": "The café near the library has outdoor seats.",
+      "explanation": "“Near the library” chỉ vị trí; “outdoor seats” là chỗ ngồi ngoài trời."
+    },
+    {
+      "id": "a2-03-11-15",
+      "vi": "Nếu trời mưa thì sao?",
+      "en": "What if it rains?",
+      "explanation": "“What if” hỏi cách xử lý một tình huống có thể xảy ra."
+    },
+    {
+      "id": "a2-03-11-16",
+      "vi": "Chúng ta có thể ngồi bên trong quán.",
+      "en": "We can sit inside the café.",
+      "explanation": "“Inside” chỉ vị trí bên trong; “can” nói phương án."
+    },
+    {
+      "id": "a2-03-11-17",
+      "vi": "Tôi có thể rủ em trai đi cùng không?",
+      "en": "Can I invite my younger brother too?",
+      "explanation": "“Can I” hỏi xin ý kiến; “too” là cùng đi thêm."
+    },
+    {
+      "id": "a2-03-11-18",
+      "vi": "Được chứ, em ấy cũng thích chụp ảnh mà.",
+      "en": "Of course. He likes photography too.",
+      "explanation": "“Photography” là việc chụp ảnh; “too” là cũng."
+    },
+    {
+      "id": "a2-03-11-19",
+      "vi": "Tôi sẽ nhắn tin xác nhận giờ với bạn.",
+      "en": "I'll message you to confirm the time.",
+      "explanation": "“To confirm” nêu mục đích nhắn tin; “I'll” nói việc sẽ làm."
+    },
+    {
+      "id": "a2-03-11-20",
+      "vi": "Tốt, hẹn gặp bạn chiều thứ Bảy.",
+      "en": "Great. See you on Saturday afternoon.",
+      "explanation": "“See you” dùng để kết thúc bằng lời hẹn."
+    }
+  ]
+}

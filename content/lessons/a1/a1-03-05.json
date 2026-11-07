@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-05",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 5,
+  "title": "Nói các thứ trong tuần",
+  "sentences": [
+    {
+      "id": "a1-03-05-01",
+      "vi": "Hôm nay là thứ Hai.",
+      "en": "Today is Monday.",
+      "explanation": "Tên ngày trong tuần “Monday” luôn viết hoa."
+    },
+    {
+      "id": "a1-03-05-02",
+      "vi": "Ngày mai là thứ Ba.",
+      "en": "Tomorrow is Tuesday.",
+      "explanation": "“Tomorrow” chỉ ngày mai; tên thứ “Tuesday” viết hoa."
+    },
+    {
+      "id": "a1-03-05-03",
+      "vi": "Hôm qua là Chủ nhật.",
+      "en": "Yesterday was Sunday.",
+      "explanation": "“Yesterday” nói quá khứ nên dùng “was”."
+    },
+    {
+      "id": "a1-03-05-04",
+      "vi": "Bạn học vào thứ Tư à?",
+      "en": "Do you study on Wednesday?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “on” dùng trước ngày trong tuần."
+    },
+    {
+      "id": "a1-03-05-05",
+      "vi": "Tôi học tiếng Anh vào thứ Tư.",
+      "en": "I study English on Wednesday.",
+      "explanation": "“On” dùng với thứ trong tuần; “English” viết hoa vì là tên ngôn ngữ."
+    },
+    {
+      "id": "a1-03-05-06",
+      "vi": "Tôi chơi bóng đá vào thứ Năm.",
+      "en": "I play football on Thursday.",
+      "explanation": "“On Thursday” nêu ngày diễn ra hoạt động."
+    },
+    {
+      "id": "a1-03-05-07",
+      "vi": "Chúng tôi gặp nhau vào thứ Sáu.",
+      "en": "We meet on Friday.",
+      "explanation": "Hiện tại đơn diễn tả lịch thường lệ; “on” đứng trước “Friday”."
+    },
+    {
+      "id": "a1-03-05-08",
+      "vi": "Tôi nghỉ vào thứ Bảy.",
+      "en": "I rest on Saturday.",
+      "explanation": "“Rest” là động từ nói hoạt động nghỉ ngơi; thứ trong tuần viết hoa."
+    },
+    {
+      "id": "a1-03-05-09",
+      "vi": "Tôi thăm bà vào Chủ nhật.",
+      "en": "I visit my grandmother on Sunday.",
+      "explanation": "“Visit” ở hiện tại đơn với “I” không thêm “s”; “on Sunday” chỉ ngày."
+    },
+    {
+      "id": "a1-03-05-10",
+      "vi": "Một tuần có bảy ngày.",
+      "en": "A week has seven days.",
+      "explanation": "“A week” số ít nên dùng “has”; “days” số nhiều."
+    },
+    {
+      "id": "a1-03-05-11",
+      "vi": "Thứ Hai là ngày đầu tiên của tuần học.",
+      "en": "Monday is the first day of the school week.",
+      "explanation": "“First” là số thứ tự; “Monday” viết hoa."
+    },
+    {
+      "id": "a1-03-05-12",
+      "vi": "Thứ Sáu là ngày cuối của tuần học.",
+      "en": "Friday is the last day of the school week.",
+      "explanation": "“The last day” nêu vị trí cuối của tuần học."
+    },
+    {
+      "id": "a1-03-05-13",
+      "vi": "Thứ Bảy và Chủ nhật là những ngày cuối tuần.",
+      "en": "Saturday and Sunday are weekend days.",
+      "explanation": "Hai ngày nối bằng “and” tạo chủ ngữ số nhiều, nên dùng “are”; “days” cũng ở dạng số nhiều."
+    },
+    {
+      "id": "a1-03-05-14",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is it today?",
+      "explanation": "“What day” hỏi thứ trong tuần; “it” là chủ ngữ giả trong câu hỏi."
+    },
+    {
+      "id": "a1-03-05-15",
+      "vi": "Hôm nay là thứ Năm.",
+      "en": "It's Thursday today.",
+      "explanation": "“It's” là “it is”; tên thứ “Thursday” viết hoa."
+    },
+    {
+      "id": "a1-03-05-16",
+      "vi": "Ngày học tiếp theo là thứ Hai.",
+      "en": "The next school day is Monday.",
+      "explanation": "“The next school day” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-03-05-17",
+      "vi": "Bạn rảnh vào thứ Bảy không?",
+      "en": "Are you free on Saturday?",
+      "explanation": "Câu hỏi với “be” đảo “are” lên trước “you”; “on” dùng với thứ."
+    },
+    {
+      "id": "a1-03-05-18",
+      "vi": "Không, tôi bận vào thứ Bảy.",
+      "en": "No, I'm busy on Saturday.",
+      "explanation": "“Busy” là tính từ sau “am”; “No” trả lời phủ định."
+    },
+    {
+      "id": "a1-03-05-19",
+      "vi": "Vậy chúng ta gặp nhau vào Chủ nhật nhé.",
+      "en": "Then let's meet on Sunday.",
+      "explanation": "“Let's + động từ nguyên mẫu” là lời đề nghị; “then” nối với tình huống trước."
+    },
+    {
+      "id": "a1-03-05-20",
+      "vi": "Tôi sẽ ghi thứ đó vào lịch.",
+      "en": "I'll put that day on my calendar.",
+      "explanation": "“I'll” là “I will”; “put ... on my calendar” nghĩa là ghi vào lịch."
+    }
+  ]
+}

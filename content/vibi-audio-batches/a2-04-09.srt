@@ -1,0 +1,84 @@
+1
+00:00:00,092 --> 00:00:02,600
+I'm texting to remind you about our meeting tomorrow.
+
+2
+00:00:02,850 --> 00:00:04,520
+We're meeting on Saturday morning.
+
+3
+00:00:04,837 --> 00:00:06,760
+The meeting time is nine thirty.
+
+4
+00:00:06,963 --> 00:00:09,560
+The meeting place is the east gate of the park.
+
+5
+00:00:09,810 --> 00:00:11,320
+Do you remember the way to that gate?
+
+6
+00:00:11,524 --> 00:00:13,560
+Yes, it's next to the pharmacy.
+
+7
+00:00:13,778 --> 00:00:15,400
+We're bringing lunch, aren't we?
+
+8
+00:00:15,602 --> 00:00:18,040
+Yes, everyone is bringing their own food.
+
+9
+00:00:18,268 --> 00:00:20,120
+I'll bring a large bottle of water.
+
+10
+00:00:20,307 --> 00:00:22,120
+Don't forget your hat and sunscreen.
+
+11
+00:00:22,272 --> 00:00:23,960
+The forecast says it will be sunny.
+
+12
+00:00:24,280 --> 00:00:25,800
+We'll take a walk before lunch.
+
+13
+00:00:25,997 --> 00:00:27,320
+Lan will join us too.
+
+14
+00:00:27,603 --> 00:00:29,320
+I sent Lan the time and place.
+
+15
+00:00:29,633 --> 00:00:32,040
+If it rains, we'll message each other again.
+
+16
+00:00:32,354 --> 00:00:33,960
+My phone number is still the same.
+
+17
+00:00:34,332 --> 00:00:36,280
+I'll arrive early to find a place to sit.
+
+18
+00:00:36,522 --> 00:00:38,120
+You can call if you can't see me.
+
+19
+00:00:38,321 --> 00:00:40,120
+So it's nine thirty at the east gate.
+
+20
+00:00:40,308 --> 00:00:40,840
+That's right.
+
+21
+00:00:41,113 --> 00:00:41,880
+See you tomorrow.
+

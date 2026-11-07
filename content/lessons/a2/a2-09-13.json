@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-13",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Nói yêu cầu ăn kiêng và Đổi món đã gọi",
+  "sentences": [
+    {
+      "id": "a2-09-13-01",
+      "vi": "Tôi đã gọi mì rau nhưng muốn hỏi lại thành phần.",
+      "en": "I ordered the vegetable noodles, but I'd like to check the ingredients.",
+      "explanation": "“But” nêu điều muốn hỏi thêm; “ingredients” là nguyên liệu."
+    },
+    {
+      "id": "a2-09-13-02",
+      "vi": "Bạn cần tránh loại thực phẩm nào?",
+      "en": "Is there anything you need to avoid?",
+      "explanation": "“Need to avoid” là cần tránh; “anything” dùng trong câu hỏi."
+    },
+    {
+      "id": "a2-09-13-03",
+      "vi": "Tôi không ăn được tôm.",
+      "en": "I can't eat shrimp.",
+      "explanation": "“Can't eat” nêu giới hạn ăn uống; “shrimp” là tôm."
+    },
+    {
+      "id": "a2-09-13-04",
+      "vi": "Món mì này có tôm không?",
+      "en": "Does this noodle dish contain shrimp?",
+      "explanation": "“Contain” hỏi một nguyên liệu có trong món không."
+    },
+    {
+      "id": "a2-09-13-05",
+      "vi": "Tôi sẽ hỏi đầu bếp trước khi xác nhận.",
+      "en": "I'll ask the chef before confirming.",
+      "explanation": "“Before confirming” nghĩa là kiểm tra trước khi xác nhận."
+    },
+    {
+      "id": "a2-09-13-06",
+      "vi": "Đầu bếp nói nước sốt có tôm khô.",
+      "en": "The chef says the sauce contains dried shrimp.",
+      "explanation": "“Contains” nghĩa là có chứa; “dried shrimp” là tôm khô."
+    },
+    {
+      "id": "a2-09-13-07",
+      "vi": "Vậy tôi cần đổi sang món khác.",
+      "en": "Then I need to change my order.",
+      "explanation": "“Then” nêu kết quả; “change my order” là đổi món."
+    },
+    {
+      "id": "a2-09-13-08",
+      "vi": "Tôi có thể chọn cơm rau không?",
+      "en": "Could I have the vegetable rice instead?",
+      "explanation": "“Instead” là thay thế; “could I” hỏi lịch sự."
+    },
+    {
+      "id": "a2-09-13-09",
+      "vi": "Để tôi kiểm tra nguyên liệu món cơm.",
+      "en": "Let me check the ingredients in the rice dish.",
+      "explanation": "“Let me check” là để tôi kiểm tra; “ingredients” là nguyên liệu."
+    },
+    {
+      "id": "a2-09-13-10",
+      "vi": "Món cơm không có tôm hoặc nước sốt tôm.",
+      "en": "The rice dish has no shrimp or shrimp sauce.",
+      "explanation": "“No ... or ...” nối hai thứ không có trong món."
+    },
+    {
+      "id": "a2-09-13-11",
+      "vi": "Bếp có thể dùng chảo riêng để làm món đó không?",
+      "en": "Could the kitchen use a separate pan for it?",
+      "explanation": "“Separate pan” là chảo riêng; “could” hỏi khả năng."
+    },
+    {
+      "id": "a2-09-13-12",
+      "vi": "Tôi sẽ hỏi bếp về cách chế biến.",
+      "en": "I'll ask the kitchen how they prepare it.",
+      "explanation": "“How they prepare it” là cách bếp chế biến món."
+    },
+    {
+      "id": "a2-09-13-13",
+      "vi": "Nếu không chắc, xin đừng gọi món đó cho tôi.",
+      "en": "If you're not sure, please don't add it to my order.",
+      "explanation": "“If” nêu điều kiện; “add ... to my order” là thêm vào đơn."
+    },
+    {
+      "id": "a2-09-13-14",
+      "vi": "Đầu bếp xác nhận có thể dùng chảo riêng.",
+      "en": "The chef confirms that a separate pan is available.",
+      "explanation": "“Confirms that” là xác nhận; “available” là có thể dùng."
+    },
+    {
+      "id": "a2-09-13-15",
+      "vi": "Cảm ơn, tôi sẽ đổi sang cơm rau.",
+      "en": "Thanks, I'll change my order to vegetable rice.",
+      "explanation": "“Change ... to” nghĩa là đổi sang món khác."
+    },
+    {
+      "id": "a2-09-13-16",
+      "vi": "Món mì đã được nấu chưa?",
+      "en": "Have the noodles been cooked yet?",
+      "explanation": "“Yet” hỏi việc đã xảy ra đến giờ chưa."
+    },
+    {
+      "id": "a2-09-13-17",
+      "vi": "Chưa, chúng tôi có thể sửa đơn ngay.",
+      "en": "Not yet. We can change the order now.",
+      "explanation": "“Not yet” là chưa; “now” là ngay."
+    },
+    {
+      "id": "a2-09-13-18",
+      "vi": "Xin nhắc lại món mới của tôi.",
+      "en": "Could you repeat my new order?",
+      "explanation": "“Could you” nhờ lịch sự; “new order” là món mới."
+    },
+    {
+      "id": "a2-09-13-19",
+      "vi": "Một phần cơm rau, dùng chảo riêng.",
+      "en": "One vegetable rice dish, made in a separate pan.",
+      "explanation": "“Made in a separate pan” nhắc lại điều kiện chế biến."
+    },
+    {
+      "id": "a2-09-13-20",
+      "vi": "Đúng rồi, cảm ơn vì đã kiểm tra kỹ.",
+      "en": "That's right. Thank you for checking carefully.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

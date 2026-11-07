@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:01,240
+I wake up at six.
+
+2
+00:00:01,565 --> 00:00:03,640
+I have breakfast before I go to school.
+
+3
+00:00:03,839 --> 00:00:05,080
+I get to school at seven.
+
+4
+00:00:05,473 --> 00:00:07,000
+I meet my friends at the school gate.
+
+5
+00:00:07,258 --> 00:00:08,760
+We go into the classroom together.
+
+6
+00:00:08,942 --> 00:00:10,840
+The first class starts at seven thirty.
+
+7
+00:00:11,173 --> 00:00:12,600
+We study English in the morning.
+
+8
+00:00:12,925 --> 00:00:14,280
+I read a short passage.
+
+9
+00:00:14,466 --> 00:00:15,400
+Then I have math.
+
+10
+00:00:15,787 --> 00:00:17,320
+I solve three math problems.
+
+11
+00:00:17,597 --> 00:00:19,480
+At break time, I go to the schoolyard.
+
+12
+00:00:19,878 --> 00:00:21,000
+I play with my friends.
+
+13
+00:00:21,145 --> 00:00:22,440
+I have lunch in the cafeteria.
+
+14
+00:00:22,622 --> 00:00:24,520
+In the afternoon, we have art.
+
+15
+00:00:24,823 --> 00:00:26,360
+I draw a picture of a house.
+
+16
+00:00:26,570 --> 00:00:27,880
+Classes end at three.
+
+17
+00:00:28,088 --> 00:00:30,040
+I take my bag and go to the gate.
+
+18
+00:00:30,319 --> 00:00:32,119
+My mother picks me up at the school gate.
+
+19
+00:00:32,351 --> 00:00:34,120
+At home, I do my homework.
+
+20
+00:00:34,406 --> 00:00:36,360
+I tell my family about my day at school.
+

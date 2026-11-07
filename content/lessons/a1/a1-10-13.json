@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-13",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói bữa sáng và Nói bữa trưa và tối",
+  "sentences": [
+    {
+      "id": "a1-10-13-01",
+      "vi": "Bạn ăn sáng lúc mấy giờ?",
+      "en": "What time do you have breakfast?",
+      "explanation": "“What time” hỏi giờ; “have breakfast” là ăn sáng."
+    },
+    {
+      "id": "a1-10-13-02",
+      "vi": "Tôi ăn sáng lúc bảy giờ.",
+      "en": "I have breakfast at seven.",
+      "explanation": "“At” đứng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-10-13-03",
+      "vi": "Bạn ăn món gì vào bữa sáng?",
+      "en": "What do you eat for breakfast?",
+      "explanation": "“For breakfast” chỉ bữa ăn được hỏi."
+    },
+    {
+      "id": "a1-10-13-04",
+      "vi": "Tôi ăn bánh mì và một quả trứng.",
+      "en": "I eat bread and an egg.",
+      "explanation": "“And” nối hai món; “an” đứng trước “egg”."
+    },
+    {
+      "id": "a1-10-13-05",
+      "vi": "Bạn uống gì với bữa sáng?",
+      "en": "What do you drink with breakfast?",
+      "explanation": "“With breakfast” nghĩa là cùng bữa sáng."
+    },
+    {
+      "id": "a1-10-13-06",
+      "vi": "Tôi uống một cốc sữa.",
+      "en": "I drink a glass of milk.",
+      "explanation": "“A glass of” chỉ một cốc sữa."
+    },
+    {
+      "id": "a1-10-13-07",
+      "vi": "Bạn ăn trưa ở đâu?",
+      "en": "Where do you have lunch?",
+      "explanation": "“Where” hỏi địa điểm ăn trưa."
+    },
+    {
+      "id": "a1-10-13-08",
+      "vi": "Tôi ăn trưa ở nhà.",
+      "en": "I have lunch at home.",
+      "explanation": "“At home” chỉ địa điểm; “have lunch” là ăn trưa."
+    },
+    {
+      "id": "a1-10-13-09",
+      "vi": "Bữa trưa của bạn có gì?",
+      "en": "What do you have for lunch?",
+      "explanation": "“What do you have” hỏi món thường ăn; “for lunch” chỉ bữa trưa."
+    },
+    {
+      "id": "a1-10-13-10",
+      "vi": "Tôi ăn cơm với rau và cá.",
+      "en": "I have rice with vegetables and fish.",
+      "explanation": "“With” giới thiệu món ăn kèm cơm."
+    },
+    {
+      "id": "a1-10-13-11",
+      "vi": "Bạn có uống nước vào bữa trưa không?",
+      "en": "Do you drink water with lunch?",
+      "explanation": "“Do you” hỏi thói quen; “with lunch” là cùng bữa trưa."
+    },
+    {
+      "id": "a1-10-13-12",
+      "vi": "Có, tôi uống nước.",
+      "en": "Yes, I drink water.",
+      "explanation": "“Yes” trả lời khẳng định; “water” không đếm được."
+    },
+    {
+      "id": "a1-10-13-13",
+      "vi": "Gia đình bạn ăn tối lúc mấy giờ?",
+      "en": "What time does your family have dinner?",
+      "explanation": "“Does” đi với “your family” số ít; động từ chính là “have”."
+    },
+    {
+      "id": "a1-10-13-14",
+      "vi": "Chúng tôi ăn tối lúc sáu rưỡi.",
+      "en": "We have dinner at six thirty.",
+      "explanation": "“At six thirty” là lúc sáu giờ ba mươi."
+    },
+    {
+      "id": "a1-10-13-15",
+      "vi": "Bữa tối nay có món gì?",
+      "en": "What's for dinner tonight?",
+      "explanation": "“What's for dinner?” hỏi món trong bữa tối; “tonight” là tối nay."
+    },
+    {
+      "id": "a1-10-13-16",
+      "vi": "Chúng tôi có súp gà.",
+      "en": "We're having chicken soup.",
+      "explanation": "“Are having” nói món ăn dự định cho bữa tối nay."
+    },
+    {
+      "id": "a1-10-13-17",
+      "vi": "Bạn có ăn trái cây sau bữa tối không?",
+      "en": "Do you eat fruit after dinner?",
+      "explanation": "“After dinner” chỉ thời điểm sau bữa tối."
+    },
+    {
+      "id": "a1-10-13-18",
+      "vi": "Có, tôi thường ăn một quả táo.",
+      "en": "Yes, I usually eat an apple.",
+      "explanation": "“Usually” chỉ thói quen; “an” đứng trước “apple”."
+    },
+    {
+      "id": "a1-10-13-19",
+      "vi": "Bữa nào bạn thích nhất?",
+      "en": "Which meal do you like best?",
+      "explanation": "“Which meal” hỏi chọn một bữa; “best” chỉ thích nhất."
+    },
+    {
+      "id": "a1-10-13-20",
+      "vi": "Tôi thích bữa tối nhất vì cả nhà ăn cùng nhau.",
+      "en": "I like dinner best because we eat together.",
+      "explanation": "“Because” đưa ra lý do thích bữa tối nhất."
+    }
+  ]
+}

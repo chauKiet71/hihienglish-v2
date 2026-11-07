@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-08",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 8,
+  "title": "Lựa chọn tập thể",
+  "sentences": [
+    {
+      "id": "c2-04-08-01",
+      "vi": "Một khu phố phải chọn giữa mở đường xe và giữ sân chơi chung.",
+      "en": "A neighbourhood must choose between widening the road and preserving its shared playground.",
+      "explanation": "‘Choose between ... and’ nêu hai phương án tranh chấp."
+    },
+    {
+      "id": "c2-04-08-02",
+      "vi": "Những người lái xe và những gia đình có trẻ nhỏ chịu tác động khác nhau.",
+      "en": "Drivers and families with young children bear different consequences.",
+      "explanation": "‘Bear different consequences’ nêu phân phối tác động trong lựa chọn tập thể."
+    },
+    {
+      "id": "c2-04-08-03",
+      "vi": "Nếu chỉ đếm tổng phiếu, nhu cầu của nhóm ít người nhưng bị ảnh hưởng nặng có thể bị chìm.",
+      "en": "If we count votes alone, the needs of a smaller but heavily affected group may be overlooked.",
+      "explanation": "Câu điều kiện nêu giới hạn của bỏ phiếu đơn thuần."
+    },
+    {
+      "id": "c2-04-08-04",
+      "vi": "Điều đó không có nghĩa nhóm ấy luôn được quyền phủ quyết.",
+      "en": "That does not mean the group should always have a veto.",
+      "explanation": "‘Does not mean’ giới hạn kết luận sau khi nhắc quyền thiểu số."
+    },
+    {
+      "id": "c2-04-08-05",
+      "vi": "Nó có nghĩa quá trình quyết định nên cho họ cơ hội trình bày mức tổn thất.",
+      "en": "It means the process should let them explain the scale of their loss.",
+      "explanation": "‘Should let’ nêu quyền được trình bày trước quyết định."
+    },
+    {
+      "id": "c2-04-08-06",
+      "vi": "Một cuộc họp tổ chức ban ngày có thể bỏ sót người làm ca tối.",
+      "en": "A daytime meeting may exclude residents who work evening shifts.",
+      "explanation": "‘May exclude’ chỉ sự thiên lệch do thời gian họp."
+    },
+    {
+      "id": "c2-04-08-07",
+      "vi": "Mở kênh góp ý khác có thể khiến quyết định phản ánh nhiều người hơn.",
+      "en": "Providing other ways to comment may make the decision more representative.",
+      "explanation": "‘May make’ nêu tác dụng của thiết kế tham gia."
+    },
+    {
+      "id": "c2-04-08-08",
+      "vi": "Nhưng thu thập ý kiến mà không nói cách ý kiến ảnh hưởng quyết định cũng gây mất tin cậy.",
+      "en": "Yet collecting comments without explaining how they affect the outcome can erode trust.",
+      "explanation": "‘Without explaining’ chỉ điều kiện còn thiếu của tham vấn."
+    },
+    {
+      "id": "c2-04-08-09",
+      "vi": "Tập thể cần tiêu chí công khai trước khi biết phương án nào đang thắng.",
+      "en": "A group needs public criteria before knowing which option is winning.",
+      "explanation": "‘Before’ nêu cách tránh đổi tiêu chí theo kết quả."
+    },
+    {
+      "id": "c2-04-08-10",
+      "vi": "Tiêu chí có thể gồm chi phí, an toàn và khả năng đảo ngược.",
+      "en": "Those criteria may include cost, safety and reversibility.",
+      "explanation": "‘May include’ đưa bộ tiêu chí minh họa, không cố định."
+    },
+    {
+      "id": "c2-04-08-11",
+      "vi": "Một phương án thử trong ba tháng có thể giảm rủi ro của quyết định không thể đảo ngược.",
+      "en": "A three-month trial may reduce the risk of an irreversible decision.",
+      "explanation": "‘May reduce’ nêu vai trò của thử nghiệm."
+    },
+    {
+      "id": "c2-04-08-12",
+      "vi": "Khi thử nghiệm, cần đo cả thời gian di chuyển lẫn mức sử dụng sân chơi.",
+      "en": "During the trial, we should measure both travel times and playground use.",
+      "explanation": "‘Both ... and’ yêu cầu đo tác động lên hai nhóm."
+    },
+    {
+      "id": "c2-04-08-13",
+      "vi": "Nếu chỉ đo điều thuận tiện cho một phía, kết quả thử nghiệm cũng thiên lệch.",
+      "en": "If we measure only what suits one side, the trial's findings will be biased too.",
+      "explanation": "Câu điều kiện chỉ thiên lệch đo lường trong quyết định tập thể."
+    },
+    {
+      "id": "c2-04-08-14",
+      "vi": "Một quyết định chung không cần làm mọi cá nhân hài lòng như nhau.",
+      "en": "A collective decision need not satisfy every individual equally.",
+      "explanation": "‘Need not’ nêu giới hạn thực tế của đồng thuận."
+    },
+    {
+      "id": "c2-04-08-15",
+      "vi": "Nó cần có lý do mà người chịu thiệt có thể hiểu và chất vấn.",
+      "en": "It does need reasons that those disadvantaged can understand and challenge.",
+      "explanation": "‘Does need’ nhấn tiêu chí giải trình dù không có đồng thuận."
+    },
+    {
+      "id": "c2-04-08-16",
+      "vi": "Người được lợi cũng nên biết ai đã gánh chi phí để lợi ích ấy xuất hiện.",
+      "en": "Beneficiaries should also know who bore the cost of their gain.",
+      "explanation": "‘Who’ hỏi về phân phối chi phí ẩn sau lợi ích."
+    },
+    {
+      "id": "c2-04-08-17",
+      "vi": "Bồi thường hoặc thiết kế lại có thể giảm phần mất của nhóm chịu tác động nhiều.",
+      "en": "Compensation or redesign may lessen the burden on those most affected.",
+      "explanation": "‘May lessen’ nêu hai cách điều chỉnh sau lựa chọn."
+    },
+    {
+      "id": "c2-04-08-18",
+      "vi": "Tuy nhiên, tiền không thay thế được mọi giá trị của một nơi chốn chung.",
+      "en": "Money, however, cannot replace every value attached to a shared place.",
+      "explanation": "‘However’ giới hạn giải pháp bồi thường bằng tiền."
+    },
+    {
+      "id": "c2-04-08-19",
+      "vi": "Sau quyết định, tập thể nên công bố điều sẽ được theo dõi và khi nào xét lại.",
+      "en": "After deciding, the group should state what will be monitored and when the choice will be reviewed.",
+      "explanation": "Hai từ hỏi gián tiếp nêu trách nhiệm theo dõi và xét lại."
+    },
+    {
+      "id": "c2-04-08-20",
+      "vi": "Lựa chọn tập thể tốt cho phép bất đồng tiếp tục tồn tại mà vẫn tạo được hành động chung.",
+      "en": "A sound collective choice allows disagreement to persist while enabling common action.",
+      "explanation": "‘While’ kết luận khả năng cùng hành động dù chưa đồng ý hoàn toàn."
+    }
+  ]
+}

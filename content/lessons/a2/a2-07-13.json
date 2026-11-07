@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-13",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 13,
+  "title": "Trao đổi theo cặp về: Hỏi giờ khởi hành và Nói nơi cần xuống",
+  "sentences": [
+    {
+      "id": "a2-07-13-01",
+      "vi": "Chuyến xe đến bến cảng khởi hành lúc mấy giờ?",
+      "en": "What time does the bus to the harbor leave?",
+      "explanation": "“What time” hỏi giờ; “to the harbor” chỉ hướng tuyến."
+    },
+    {
+      "id": "a2-07-13-02",
+      "vi": "Chuyến sớm nhất đi lúc tám giờ bốn mươi lăm.",
+      "en": "The earliest bus leaves at eight forty-five.",
+      "explanation": "“Earliest” là sớm nhất; “leaves” là khởi hành."
+    },
+    {
+      "id": "a2-07-13-03",
+      "vi": "Tôi không kịp chuyến đó.",
+      "en": "I can't catch that one.",
+      "explanation": "“Catch” nghĩa là kịp lên chuyến xe; “that one” thay cho chuyến đó."
+    },
+    {
+      "id": "a2-07-13-04",
+      "vi": "Chuyến tiếp theo đi lúc chín giờ mười lăm.",
+      "en": "The next one leaves at nine fifteen.",
+      "explanation": "“The next one” là chuyến kế; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-07-13-05",
+      "vi": "Chuyến đó phù hợp với tôi.",
+      "en": "That bus works for me.",
+      "explanation": "“Works for me” là phù hợp với lịch của tôi."
+    },
+    {
+      "id": "a2-07-13-06",
+      "vi": "Chúng ta cần xuống trạm nào?",
+      "en": "Which stop do we need to get off at?",
+      "explanation": "“Get off at” là xuống ở trạm nào."
+    },
+    {
+      "id": "a2-07-13-07",
+      "vi": "Hãy xuống ở trạm Bến cảng phía Đông.",
+      "en": "Get off at East Harbor stop.",
+      "explanation": "“Get off at” là xuống tại; tên trạm làm điểm đích."
+    },
+    {
+      "id": "a2-07-13-08",
+      "vi": "Trạm đó là trạm cuối à?",
+      "en": "Is that the last stop?",
+      "explanation": "“Last stop” nghĩa là trạm cuối của tuyến."
+    },
+    {
+      "id": "a2-07-13-09",
+      "vi": "Không, còn hai trạm sau đó.",
+      "en": "No, there are two more stops after it.",
+      "explanation": "“Two more stops” là thêm hai trạm; “after it” là sau đó."
+    },
+    {
+      "id": "a2-07-13-10",
+      "vi": "Xe mất bao lâu để đến bến cảng?",
+      "en": "How long does the bus take to reach the harbor?",
+      "explanation": "“How long” hỏi thời lượng; “reach” là đến."
+    },
+    {
+      "id": "a2-07-13-11",
+      "vi": "Khoảng ba mươi lăm phút nếu đường không đông.",
+      "en": "About thirty-five minutes if traffic is light.",
+      "explanation": "“If” nêu điều kiện; “traffic is light” là đường ít xe."
+    },
+    {
+      "id": "a2-07-13-12",
+      "vi": "Vậy chúng ta sẽ đến khoảng chín giờ năm mươi.",
+      "en": "Then we'll arrive at about nine fifty.",
+      "explanation": "“At about” nghĩa là khoảng giờ đó; 9:15 cộng 35 phút."
+    },
+    {
+      "id": "a2-07-13-13",
+      "vi": "Tôi sẽ mở bản đồ để theo dõi trạm.",
+      "en": "I'll open the map to follow the stops.",
+      "explanation": "“To follow” nêu mục đích mở bản đồ."
+    },
+    {
+      "id": "a2-07-13-14",
+      "vi": "Trạm trước bến cảng tên là gì?",
+      "en": "What is the stop before the harbor called?",
+      "explanation": "“What ... called” hỏi tên; “before” chỉ trạm trước."
+    },
+    {
+      "id": "a2-07-13-15",
+      "vi": "Nó tên là Chợ Cá.",
+      "en": "It's called Fish Market.",
+      "explanation": "“Is called” nghĩa là được gọi là."
+    },
+    {
+      "id": "a2-07-13-16",
+      "vi": "Khi thấy Chợ Cá, tôi sẽ chuẩn bị xuống.",
+      "en": "When I see Fish Market, I'll get ready to get off.",
+      "explanation": "“When” chỉ mốc; “get ready to” là chuẩn bị."
+    },
+    {
+      "id": "a2-07-13-17",
+      "vi": "Tôi có cần báo tài xế dừng không?",
+      "en": "Do I need to tell the driver to stop?",
+      "explanation": "“Tell ... to stop” là báo ai dừng; “need to” hỏi sự cần thiết."
+    },
+    {
+      "id": "a2-07-13-18",
+      "vi": "Có, hãy bấm nút báo dừng trên xe.",
+      "en": "Yes, press the stop button on the bus.",
+      "explanation": "“Press” là bấm; “stop button” là nút báo dừng."
+    },
+    {
+      "id": "a2-07-13-19",
+      "vi": "Từ trạm đi bộ đến bến tàu gần không?",
+      "en": "Is the ferry terminal close to the stop?",
+      "explanation": "“Close to” nghĩa là gần; “ferry terminal” là bến tàu."
+    },
+    {
+      "id": "a2-07-13-20",
+      "vi": "Có, lối vào ở ngay bên kia đường.",
+      "en": "Yes, the entrance is just across the street.",
+      "explanation": "“Just across the street” là ngay bên kia đường."
+    }
+  ]
+}

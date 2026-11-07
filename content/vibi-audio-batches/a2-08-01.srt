@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,960
+I'm looking for a room for two people.
+
+2
+00:00:02,270 --> 00:00:04,440
+Do you have a room with two single beds?
+
+3
+00:00:04,850 --> 00:00:07,640
+Yes, we have one room like that available.
+
+4
+00:00:08,166 --> 00:00:11,160
+I'd prefer one large bed instead of two small ones.
+
+5
+00:00:11,475 --> 00:00:13,160
+Then you need a room with a double bed.
+
+6
+00:00:13,604 --> 00:00:15,160
+Does the double room have a window?
+
+7
+00:00:15,760 --> 00:00:18,280
+Yes, its window faces the courtyard.
+
+8
+00:00:18,764 --> 00:00:20,040
+We're traveling with a baby.
+
+9
+00:00:20,420 --> 00:00:21,960
+Can the hotel add a baby cot?
+
+10
+00:00:22,344 --> 00:00:24,760
+Yes, please tell us before check-in.
+
+11
+00:00:24,883 --> 00:00:26,760
+I need a quiet room to sleep in.
+
+12
+00:00:27,036 --> 00:00:29,400
+The rooms at the back are usually quieter.
+
+13
+00:00:29,816 --> 00:00:31,800
+Can I choose a room on the ground floor?
+
+14
+00:00:32,138 --> 00:00:34,440
+There is one room left on the ground floor.
+
+15
+00:00:34,810 --> 00:00:36,680
+Does that room have a private bathroom?
+
+16
+00:00:37,132 --> 00:00:40,040
+Yes, every room here has its own bathroom.
+
+17
+00:00:40,416 --> 00:00:41,960
+I'd like a room near the lift.
+
+18
+00:00:42,263 --> 00:00:44,520
+A room near the lift may be a little noisy.
+
+19
+00:00:44,845 --> 00:00:46,760
+Then I'll choose a quiet room at the back.
+
+20
+00:00:46,886 --> 00:00:48,360
+Could you show me a photo of the room?
+

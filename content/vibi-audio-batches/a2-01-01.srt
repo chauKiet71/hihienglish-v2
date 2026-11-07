@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:02,280
+I usually wake up at half past six.
+
+2
+00:00:02,490 --> 00:00:05,000
+After I wake up, I drink a glass of water.
+
+3
+00:00:05,133 --> 00:00:07,080
+I brush my teeth before breakfast.
+
+4
+00:00:07,340 --> 00:00:09,800
+I have breakfast with my family on weekdays.
+
+5
+00:00:09,994 --> 00:00:13,000
+My younger sister usually has breakfast later than I do.
+
+6
+00:00:13,340 --> 00:00:15,000
+We leave home at seven fifteen.
+
+7
+00:00:15,238 --> 00:00:17,160
+I walk to the bus stop near my house.
+
+8
+00:00:17,358 --> 00:00:19,480
+The bus arrives on time most mornings.
+
+9
+00:00:19,757 --> 00:00:21,400
+I start studying at eight o'clock.
+
+10
+00:00:21,611 --> 00:00:23,720
+I take a short break after two classes.
+
+11
+00:00:23,936 --> 00:00:26,600
+At noon, I eat in the school cafeteria.
+
+12
+00:00:26,905 --> 00:00:29,160
+Classes finish at four in the afternoon.
+
+13
+00:00:29,403 --> 00:00:32,040
+I sometimes stop by the library on my way home.
+
+14
+00:00:32,284 --> 00:00:35,160
+When I get home, I do my homework before dinner.
+
+15
+00:00:35,571 --> 00:00:37,720
+My family usually has dinner at seven.
+
+16
+00:00:38,039 --> 00:00:40,120
+After dinner, we talk for a while.
+
+17
+00:00:40,435 --> 00:00:42,440
+I prepare my schoolbag for the next day.
+
+18
+00:00:42,809 --> 00:00:44,920
+I read a few pages before I go to sleep.
+
+19
+00:00:45,397 --> 00:00:47,240
+I usually go to bed at ten o'clock.
+
+20
+00:00:47,428 --> 00:00:50,120
+On weekends, my routine is more relaxed.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:03,800
+Before the presentation, the meeting room projector showed no image.
+
+2
+00:00:04,245 --> 00:00:07,320
+I reconnected the cable because I thought it might be loose.
+
+3
+00:00:07,545 --> 00:00:11,640
+The screen stayed dark, so the first attempt did not solve the problem.
+
+4
+00:00:11,922 --> 00:00:15,320
+I told the host instead of continuing to troubleshoot in silence.
+
+5
+00:00:15,594 --> 00:00:18,520
+I said, 'The projector is not showing an image;
+
+6
+00:00:18,839 --> 00:00:24,920
+I have tried reconnecting the cable, but it did not help.' The host asked whether we could begin without the visuals.
+
+7
+00:00:25,436 --> 00:00:27,720
+I had brought printed copies of the key charts.
+
+8
+00:00:28,170 --> 00:00:32,119
+I suggested handing out the copies and giving the introduction without slides.
+
+9
+00:00:32,732 --> 00:00:36,280
+Meanwhile, the host asked a technician to check the projector.
+
+10
+00:00:36,555 --> 00:00:40,760
+We did not keep everyone waiting just to try the same cable again and again.
+
+11
+00:00:41,212 --> 00:00:44,040
+I gave each small group a copy so they could follow along.
+
+12
+00:00:44,249 --> 00:00:48,840
+I explained that the handouts contained the latest figures, which had already been checked.
+
+13
+00:00:49,418 --> 00:00:53,560
+After ten minutes, the technician said the projector was still not working.
+
+14
+00:00:53,752 --> 00:00:57,560
+The host decided to continue with the printed copies for the rest of the session.
+
+15
+00:00:57,751 --> 00:01:02,120
+I adjusted my explanation to describe the charts instead of pointing at a screen.
+
+16
+00:01:02,398 --> 00:01:06,760
+When someone asked about a figure, I pointed to the correct row on the handout.
+
+17
+00:01:06,971 --> 00:01:10,840
+The presentation finished on time even though we could not use the projector.
+
+18
+00:01:10,991 --> 00:01:15,480
+Afterward, I sent the digital file so everyone could view the charts more clearly.
+
+19
+00:01:15,834 --> 00:01:20,680
+I noted that reconnecting the cable had failed, while the handouts had kept the meeting going.
+
+20
+00:01:21,381 --> 00:01:26,200
+When the first approach fails, a simple backup plan can still keep things on track.
+

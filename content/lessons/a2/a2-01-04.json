@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-04",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 4,
+  "title": "Kể việc đã làm buổi chiều",
+  "sentences": [
+    {
+      "id": "a2-01-04-01",
+      "vi": "Chiều qua tôi học xong lúc bốn giờ.",
+      "en": "Yesterday afternoon, I finished class at four.",
+      "explanation": "“Yesterday afternoon” chỉ chiều hôm qua; “finished” là quá khứ."
+    },
+    {
+      "id": "a2-01-04-02",
+      "vi": "Tôi cất sách vào cặp trước khi ra về.",
+      "en": "I put my books in my bag before leaving.",
+      "explanation": "“Put” ở quá khứ không đổi dạng; “before leaving” là trước khi đi."
+    },
+    {
+      "id": "a2-01-04-03",
+      "vi": "Một người bạn rủ tôi đến thư viện.",
+      "en": "A friend invited me to the library.",
+      "explanation": "“Invited” nghĩa là đã mời; “to” chỉ nơi đến."
+    },
+    {
+      "id": "a2-01-04-04",
+      "vi": "Chúng tôi tìm một cuốn sách về thiên nhiên.",
+      "en": "We looked for a book about nature.",
+      "explanation": "“Looked for” nghĩa là đã tìm kiếm."
+    },
+    {
+      "id": "a2-01-04-05",
+      "vi": "Tôi mượn sách bằng thẻ thư viện.",
+      "en": "I borrowed a book with my library card.",
+      "explanation": "“Borrowed” là mượn; “with” chỉ công cụ dùng để mượn."
+    },
+    {
+      "id": "a2-01-04-06",
+      "vi": "Bạn tôi trả lại hai cuốn sách cũ.",
+      "en": "My friend returned two old books.",
+      "explanation": "“Returned” diễn tả hành động trả lại đã xảy ra."
+    },
+    {
+      "id": "a2-01-04-07",
+      "vi": "Sau đó chúng tôi mua nước ở cửa hàng nhỏ.",
+      "en": "After that, we bought drinks at a small shop.",
+      "explanation": "“After that” nối các sự việc; “bought” là quá khứ của “buy”."
+    },
+    {
+      "id": "a2-01-04-08",
+      "vi": "Trời khá nóng nên tôi chọn nước lạnh.",
+      "en": "It was quite hot, so I chose a cold drink.",
+      "explanation": "“So” nêu kết quả; “chose” là quá khứ của “choose”."
+    },
+    {
+      "id": "a2-01-04-09",
+      "vi": "Tôi về nhà bằng xe buýt lúc năm giờ.",
+      "en": "I took the bus home at five.",
+      "explanation": "“Took the bus” là đã đi xe buýt."
+    },
+    {
+      "id": "a2-01-04-10",
+      "vi": "Xe buýt đông nhưng tôi vẫn tìm được chỗ ngồi.",
+      "en": "The bus was crowded, but I still found a seat.",
+      "explanation": "“But” nối ý trái ngược; “found” là quá khứ của “find”."
+    },
+    {
+      "id": "a2-01-04-11",
+      "vi": "Khi về đến nhà, tôi tưới cây trên ban công.",
+      "en": "When I got home, I watered the plants on the balcony.",
+      "explanation": "“When” chỉ thời điểm; “watered” là đã tưới."
+    },
+    {
+      "id": "a2-01-04-12",
+      "vi": "Tôi thấy một bông hoa mới nở.",
+      "en": "I saw a new flower in bloom.",
+      "explanation": "“Saw” là quá khứ của “see”; “in bloom” là đang nở."
+    },
+    {
+      "id": "a2-01-04-13",
+      "vi": "Em gái tôi giúp tôi cho mèo ăn.",
+      "en": "My younger sister helped me feed the cat.",
+      "explanation": "“Helped me feed” nghĩa là giúp tôi cho ăn."
+    },
+    {
+      "id": "a2-01-04-14",
+      "vi": "Con mèo ăn hết thức ăn rất nhanh.",
+      "en": "The cat ate all its food very quickly.",
+      "explanation": "“Ate” là đã ăn; “very quickly” chỉ tốc độ."
+    },
+    {
+      "id": "a2-01-04-15",
+      "vi": "Tôi làm bài tập toán trước bữa tối.",
+      "en": "I did my math homework before dinner.",
+      "explanation": "“Did” là quá khứ của “do”; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-04-16",
+      "vi": "Có một bài khó nên tôi hỏi bố.",
+      "en": "One question was difficult, so I asked my father.",
+      "explanation": "“So” chỉ lý do dẫn đến việc hỏi bố."
+    },
+    {
+      "id": "a2-01-04-17",
+      "vi": "Bố giải thích bài đó cho tôi từng bước.",
+      "en": "My father explained it to me step by step.",
+      "explanation": "“Explained ... to me” là giải thích cho tôi; “step by step” là từng bước."
+    },
+    {
+      "id": "a2-01-04-18",
+      "vi": "Cuối cùng tôi đã tự giải được bài.",
+      "en": "In the end, I solved it by myself.",
+      "explanation": "“In the end” nêu kết quả cuối; “by myself” là tự mình."
+    },
+    {
+      "id": "a2-01-04-19",
+      "vi": "Tôi nghỉ một lát sau khi xong bài tập.",
+      "en": "I rested for a while after finishing my homework.",
+      "explanation": "“After finishing” chỉ việc nghỉ xảy ra sau khi làm xong."
+    },
+    {
+      "id": "a2-01-04-20",
+      "vi": "Buổi chiều ấy bận rộn nhưng vui.",
+      "en": "That afternoon was busy but enjoyable.",
+      "explanation": "“Was” kể về một buổi chiều đã qua; “but” nối hai đặc điểm."
+    }
+  ]
+}

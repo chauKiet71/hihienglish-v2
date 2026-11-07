@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,720
+I just missed the eight o'clock train.
+
+2
+00:00:01,909 --> 00:00:03,320
+When does the next train leave?
+
+3
+00:00:03,740 --> 00:00:05,720
+The next one leaves at eight thirty.
+
+4
+00:00:06,090 --> 00:00:07,720
+Do I need to buy a new ticket?
+
+5
+00:00:08,247 --> 00:00:10,120
+Ask the staff at the ticket counter.
+
+6
+00:00:10,493 --> 00:00:12,600
+Can I use this ticket for the next train?
+
+7
+00:00:13,124 --> 00:00:15,240
+The clerk says my ticket is still valid.
+
+8
+00:00:15,549 --> 00:00:17,080
+Which platform should I wait on?
+
+9
+00:00:17,269 --> 00:00:19,640
+The eight thirty train leaves from platform two.
+
+10
+00:00:20,005 --> 00:00:21,640
+I'll check the display before boarding.
+
+11
+00:00:21,799 --> 00:00:23,480
+My friend missed the bus too.
+
+12
+00:00:23,712 --> 00:00:26,040
+She asks how long until the next bus.
+
+13
+00:00:26,165 --> 00:00:28,520
+The next bus arrives in fifteen minutes.
+
+14
+00:00:28,681 --> 00:00:30,600
+She can wait under the bus stop shelter.
+
+15
+00:00:30,753 --> 00:00:33,800
+While waiting, she texts the person who is expecting her.
+
+16
+00:00:33,996 --> 00:00:35,560
+She says she'll be a little late.
+
+17
+00:00:35,760 --> 00:00:37,880
+The other person replies that it's okay.
+
+18
+00:00:38,177 --> 00:00:40,760
+My friend checks the route number when the bus arrives.
+
+19
+00:00:40,874 --> 00:00:43,080
+This time, she got on the right bus.
+
+20
+00:00:43,284 --> 00:00:45,080
+I'll set an earlier alarm next time.
+

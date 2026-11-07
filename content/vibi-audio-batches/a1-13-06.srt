@@ -1,0 +1,80 @@
+1
+00:00:00,080 --> 00:00:01,320
+Which job do you like?
+
+2
+00:00:01,666 --> 00:00:02,680
+I like teaching.
+
+3
+00:00:03,074 --> 00:00:04,280
+I want to be a teacher.
+
+4
+00:00:04,619 --> 00:00:06,600
+I like helping children learn to read.
+
+5
+00:00:06,908 --> 00:00:08,920
+My younger sister wants to be a doctor.
+
+6
+00:00:09,138 --> 00:00:10,600
+She likes taking care of people.
+
+7
+00:00:10,796 --> 00:00:12,520
+My friend likes cooking as a job.
+
+8
+00:00:12,710 --> 00:00:14,680
+My friend enjoys cooking new dishes.
+
+9
+00:00:14,867 --> 00:00:16,600
+I also like the job of a baker.
+
+10
+00:00:16,852 --> 00:00:18,520
+I like the smell of fresh bread.
+
+11
+00:00:18,865 --> 00:00:20,280
+Do you want to be a firefighter?
+
+12
+00:00:20,585 --> 00:00:22,440
+Yes, I want to help people.
+
+13
+00:00:22,633 --> 00:00:24,280
+My older brother likes farming.
+
+14
+00:00:24,570 --> 00:00:26,040
+He wants to grow plants.
+
+15
+00:00:26,208 --> 00:00:28,360
+Do you like working indoors or outdoors?
+
+16
+00:00:28,664 --> 00:00:30,120
+I like working outdoors.
+
+17
+00:00:30,389 --> 00:00:31,880
+I want to be a veterinarian.
+
+18
+00:00:32,208 --> 00:00:33,320
+I love animals.
+
+19
+00:00:33,699 --> 00:00:35,800
+Every job is useful in its own way.
+
+20
+00:00:36,243 --> 00:00:38,120
+I want to choose a job that suits me.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,066 --> 00:00:01,640
+Can you meet me at two o'clock?
+
+2
+00:00:01,929 --> 00:00:03,560
+I'll still be in class at two.
+
+3
+00:00:03,834 --> 00:00:05,480
+Would three o'clock work instead?
+
+4
+00:00:05,797 --> 00:00:08,039
+Yes, my class will be over by then.
+
+5
+00:00:08,248 --> 00:00:10,440
+Could we move our meeting to Thursday afternoon?
+
+6
+00:00:10,690 --> 00:00:12,680
+I have to work on Thursday afternoon.
+
+7
+00:00:12,838 --> 00:00:14,680
+How about the same time on Friday?
+
+8
+00:00:14,995 --> 00:00:16,440
+Friday works better for me.
+
+9
+00:00:16,798 --> 00:00:18,200
+The class starts at nine.
+
+10
+00:00:18,422 --> 00:00:20,920
+I suggest arriving fifteen minutes early.
+
+11
+00:00:21,065 --> 00:00:22,680
+I can't get there before nine.
+
+12
+00:00:22,890 --> 00:00:24,840
+Then let's meet right after class.
+
+13
+00:00:25,187 --> 00:00:26,840
+Are you free on Sunday morning?
+
+14
+00:00:27,243 --> 00:00:28,680
+I can meet after eleven.
+
+15
+00:00:29,045 --> 00:00:30,920
+Is eleven thirty early enough?
+
+16
+00:00:31,236 --> 00:00:33,880
+Yes, we'll still have time for lunch together.
+
+17
+00:00:34,259 --> 00:00:36,280
+I'll change the time in my phone calendar.
+
+18
+00:00:36,675 --> 00:00:38,600
+I'll tell Lan about the new time too.
+
+19
+00:00:39,030 --> 00:00:41,000
+Please confirm by tomorrow evening.
+
+20
+00:00:41,367 --> 00:00:44,280
+The new time is three on Friday afternoon, right?
+

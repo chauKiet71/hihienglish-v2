@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-06",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 6,
+  "title": "Mô tả gia đình nhỏ",
+  "sentences": [
+    {
+      "id": "a1-04-06-01",
+      "vi": "Gia đình tôi nhỏ.",
+      "en": "My family is small.",
+      "explanation": "“My family” được xem là một đơn vị nên đi với “is”; “small” mô tả quy mô."
+    },
+    {
+      "id": "a1-04-06-02",
+      "vi": "Nhà tôi có ba người.",
+      "en": "There are three people in my family.",
+      "explanation": "“There are” giới thiệu ba người; “people” là danh từ số nhiều."
+    },
+    {
+      "id": "a1-04-06-03",
+      "vi": "Gia đình tôi gồm bố, mẹ và tôi.",
+      "en": "My family includes my father, my mother, and me.",
+      "explanation": "“Includes” đi với chủ ngữ số ít “my family”; “me” dùng ở cuối danh sách sau động từ."
+    },
+    {
+      "id": "a1-04-06-04",
+      "vi": "Tôi là con một.",
+      "en": "I'm an only child.",
+      "explanation": "“An only child” là cụm chỉ con một; “an” đứng trước âm nguyên âm đầu."
+    },
+    {
+      "id": "a1-04-06-05",
+      "vi": "Tôi sống cùng bố mẹ.",
+      "en": "I live with my parents.",
+      "explanation": "“Live with” nghĩa là sống cùng; “parents” chỉ bố mẹ."
+    },
+    {
+      "id": "a1-04-06-06",
+      "vi": "Chúng tôi sống trong một căn hộ.",
+      "en": "We live in an apartment.",
+      "explanation": "“In” chỉ nơi cư trú; “an” dùng trước âm nguyên âm của “apartment”."
+    },
+    {
+      "id": "a1-04-06-07",
+      "vi": "Căn hộ của chúng tôi có ba phòng ngủ.",
+      "en": "Our apartment has three bedrooms.",
+      "explanation": "“Our apartment” số ít nên dùng “has”; “bedrooms” số nhiều sau “three”."
+    },
+    {
+      "id": "a1-04-06-08",
+      "vi": "Bố tôi là giáo viên.",
+      "en": "My father is a teacher.",
+      "explanation": "Danh từ nghề nghiệp số ít “teacher” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-06-09",
+      "vi": "Mẹ tôi là y tá.",
+      "en": "My mother is a nurse.",
+      "explanation": "“My mother” đi với “is”; “a nurse” là một người làm nghề y tá."
+    },
+    {
+      "id": "a1-04-06-10",
+      "vi": "Tôi là học sinh.",
+      "en": "I'm a student.",
+      "explanation": "“I'm” là “I am”; “student” số ít cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-06-11",
+      "vi": "Chúng tôi ăn tối cùng nhau.",
+      "en": "We have dinner together.",
+      "explanation": "“Have dinner” là cách nói tự nhiên về việc ăn tối; “together” nghĩa là cùng nhau."
+    },
+    {
+      "id": "a1-04-06-12",
+      "vi": "Bố tôi thường nấu ăn.",
+      "en": "My father often cooks.",
+      "explanation": "“Often” chỉ tần suất; chủ ngữ số ít làm “cook” thêm “s”."
+    },
+    {
+      "id": "a1-04-06-13",
+      "vi": "Mẹ tôi thích trồng cây.",
+      "en": "My mother likes gardening.",
+      "explanation": "“Likes” đi với “my mother”; “gardening” là hoạt động làm vườn."
+    },
+    {
+      "id": "a1-04-06-14",
+      "vi": "Tôi giúp bố mẹ dọn bàn.",
+      "en": "I help my parents set the table.",
+      "explanation": "Sau “help + người” có thể dùng động từ nguyên mẫu “set”."
+    },
+    {
+      "id": "a1-04-06-15",
+      "vi": "Chúng tôi xem phim vào thứ Bảy.",
+      "en": "We watch films on Saturday.",
+      "explanation": "“On” dùng trước thứ trong tuần; “films” là nhiều bộ phim nói chung."
+    },
+    {
+      "id": "a1-04-06-16",
+      "vi": "Chúng tôi có một con mèo.",
+      "en": "We have a cat.",
+      "explanation": "“A cat” là danh từ đếm được số ít nên dùng “a”."
+    },
+    {
+      "id": "a1-04-06-17",
+      "vi": "Con mèo cũng sống cùng chúng tôi.",
+      "en": "The cat lives with us too.",
+      "explanation": "“The cat” số ít làm “live” thêm “s”; “too” nghĩa là cũng."
+    },
+    {
+      "id": "a1-04-06-18",
+      "vi": "Mỗi người đều có phòng riêng.",
+      "en": "Everyone has their own room.",
+      "explanation": "“Everyone” là chủ ngữ số ít nên dùng “has”; “their” có thể chỉ từng người không nêu giới."
+    },
+    {
+      "id": "a1-04-06-19",
+      "vi": "Tôi thích ngôi nhà nhỏ của mình.",
+      "en": "I like our small home.",
+      "explanation": "“Small” đứng trước danh từ “home”; “our” chỉ nhà chung của gia đình."
+    },
+    {
+      "id": "a1-04-06-20",
+      "vi": "Chúng tôi rất thân thiết.",
+      "en": "We are very close.",
+      "explanation": "“We” đi với “are”; “close” là tính từ diễn tả quan hệ thân thiết."
+    }
+  ]
+}

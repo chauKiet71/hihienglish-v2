@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:02,280
+How long does it take to walk to the library?
+
+2
+00:00:02,464 --> 00:00:04,360
+It takes about ten minutes on foot.
+
+3
+00:00:04,636 --> 00:00:07,720
+If I walk slowly, I need five more minutes.
+
+4
+00:00:07,978 --> 00:00:10,440
+How long is the walk from the hotel to the beach?
+
+5
+00:00:10,616 --> 00:00:12,520
+It's only about a seven-minute walk.
+
+6
+00:00:12,780 --> 00:00:15,160
+How long does it take you to walk to school each morning?
+
+7
+00:00:15,408 --> 00:00:17,320
+It usually takes me twelve minutes.
+
+8
+00:00:17,529 --> 00:00:19,400
+It took longer today because it rained.
+
+9
+00:00:19,613 --> 00:00:22,760
+How many minutes does it take to walk from the stop to the museum?
+
+10
+00:00:22,937 --> 00:00:24,680
+It's about twenty minutes on foot.
+
+11
+00:00:24,877 --> 00:00:26,520
+Can we get there before it closes?
+
+12
+00:00:26,811 --> 00:00:29,560
+Yes, the museum is open for another hour.
+
+13
+00:00:29,861 --> 00:00:32,600
+Is it faster to walk to the restaurant or take the bus?
+
+14
+00:00:32,805 --> 00:00:35,560
+Walking is faster because we'd have to wait for the bus.
+
+15
+00:00:35,851 --> 00:00:38,680
+If we walk, we'll arrive in about fifteen minutes.
+
+16
+00:00:38,914 --> 00:00:41,480
+What time should I leave home to walk there on time?
+
+17
+00:00:41,667 --> 00:00:43,240
+Leave home at eight forty-five.
+
+18
+00:00:43,490 --> 00:00:44,920
+The meeting starts at nine.
+
+19
+00:00:45,121 --> 00:00:47,080
+That gives you fifteen minutes to walk.
+
+20
+00:00:47,498 --> 00:00:49,800
+If you need a break on the way, leave earlier.
+

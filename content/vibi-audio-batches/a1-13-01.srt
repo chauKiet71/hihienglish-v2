@@ -1,0 +1,80 @@
+1
+00:00:00,058 --> 00:00:01,400
+My mother is a teacher.
+
+2
+00:00:01,757 --> 00:00:03,320
+Teachers teach students.
+
+3
+00:00:03,778 --> 00:00:05,240
+My father is a doctor.
+
+4
+00:00:05,705 --> 00:00:07,480
+Doctors take care of sick people.
+
+5
+00:00:07,989 --> 00:00:09,320
+My aunt is a nurse.
+
+6
+00:00:09,621 --> 00:00:11,080
+Nurses work in hospitals.
+
+7
+00:00:11,410 --> 00:00:12,760
+My uncle is a chef.
+
+8
+00:00:13,051 --> 00:00:14,120
+Chefs cook food.
+
+9
+00:00:14,552 --> 00:00:16,360
+My older brother is a bus driver.
+
+10
+00:00:16,885 --> 00:00:18,840
+Bus drivers take people to places.
+
+11
+00:00:19,293 --> 00:00:21,240
+My older sister is a shop assistant.
+
+12
+00:00:21,647 --> 00:00:23,400
+Shop assistants help customers.
+
+13
+00:00:23,838 --> 00:00:25,560
+My friend wants to be a firefighter.
+
+14
+00:00:25,958 --> 00:00:27,560
+Firefighters put out fires.
+
+15
+00:00:27,774 --> 00:00:29,400
+My grandfather was a farmer.
+
+16
+00:00:29,643 --> 00:00:31,160
+Farmers grow vegetables.
+
+17
+00:00:31,433 --> 00:00:32,759
+She is a police officer.
+
+18
+00:00:32,972 --> 00:00:35,160
+Police officers help keep people safe.
+
+19
+00:00:35,355 --> 00:00:36,360
+He is a baker.
+
+20
+00:00:36,584 --> 00:00:38,520
+Bakers make bread every morning.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-04",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 4,
+  "title": "Hỏi món người khác thích",
+  "sentences": [
+    {
+      "id": "a1-10-04-01",
+      "vi": "Bạn thích ăn gì?",
+      "en": "What do you like to eat?",
+      "explanation": "“What” hỏi món ăn; “do you like to eat” hỏi sở thích."
+    },
+    {
+      "id": "a1-10-04-02",
+      "vi": "Tôi thích ăn mì.",
+      "en": "I like to eat noodles.",
+      "explanation": "“Like to eat” nêu sở thích; “noodles” là mì sợi."
+    },
+    {
+      "id": "a1-10-04-03",
+      "vi": "Bạn thích uống gì?",
+      "en": "What do you like to drink?",
+      "explanation": "“What” hỏi đồ uống; “like to drink” là thích uống."
+    },
+    {
+      "id": "a1-10-04-04",
+      "vi": "Tôi thích uống nước cam.",
+      "en": "I like to drink orange juice.",
+      "explanation": "“Orange juice” không đếm được nên không dùng “a”."
+    },
+    {
+      "id": "a1-10-04-05",
+      "vi": "Bạn có thích ăn cá không?",
+      "en": "Do you like fish?",
+      "explanation": "“Do you like” hỏi sở thích; “fish” nói chung về món cá."
+    },
+    {
+      "id": "a1-10-04-06",
+      "vi": "Có, tôi thích cá.",
+      "en": "Yes, I like fish.",
+      "explanation": "“Yes” trả lời khẳng định; “like” là thích."
+    },
+    {
+      "id": "a1-10-04-07",
+      "vi": "Bạn có thích súp này không?",
+      "en": "Do you like this soup?",
+      "explanation": "“This soup” chỉ món súp cụ thể trước mặt."
+    },
+    {
+      "id": "a1-10-04-08",
+      "vi": "Không, nó quá mặn.",
+      "en": "No, it's too salty.",
+      "explanation": "“Too salty” nghĩa là mặn quá mức; “it” thay cho súp."
+    },
+    {
+      "id": "a1-10-04-09",
+      "vi": "Em gái bạn thích món gì?",
+      "en": "What food does your sister like?",
+      "explanation": "“Does” đi với chủ ngữ số ít; động từ chính giữ dạng “like”."
+    },
+    {
+      "id": "a1-10-04-10",
+      "vi": "Em ấy thích thịt gà.",
+      "en": "She likes chicken.",
+      "explanation": "“Likes” thêm “s” với chủ ngữ “she”."
+    },
+    {
+      "id": "a1-10-04-11",
+      "vi": "Bố bạn có thích trà không?",
+      "en": "Does your father like tea?",
+      "explanation": "“Does” tạo câu hỏi với “your father”; “tea” nói chung."
+    },
+    {
+      "id": "a1-10-04-12",
+      "vi": "Không, bố tôi thích cà phê.",
+      "en": "No, he prefers coffee.",
+      "explanation": "“Prefers” nghĩa là thích hơn và thêm “s” với “he”."
+    },
+    {
+      "id": "a1-10-04-13",
+      "vi": "Hai bạn thích trái cây nào?",
+      "en": "Which fruit do you two like?",
+      "explanation": "“Which fruit” hỏi chọn loại trái cây; “you two” là hai bạn."
+    },
+    {
+      "id": "a1-10-04-14",
+      "vi": "Chúng tôi thích táo và chuối.",
+      "en": "We like apples and bananas.",
+      "explanation": "“And” nối hai loại quả; số nhiều chỉ món ăn nói chung."
+    },
+    {
+      "id": "a1-10-04-15",
+      "vi": "Mẹ bạn thích ăn bánh mì với gì?",
+      "en": "What does your mother like with bread?",
+      "explanation": "“With bread” hỏi món ăn kèm; “does” đi với “mother”."
+    },
+    {
+      "id": "a1-10-04-16",
+      "vi": "Mẹ tôi thích ăn bánh mì với trứng.",
+      "en": "She likes bread with eggs.",
+      "explanation": "“With” nêu món ăn kèm; “likes” đi với “she”."
+    },
+    {
+      "id": "a1-10-04-17",
+      "vi": "Bạn thích cơm hay mì hơn?",
+      "en": "Do you prefer rice or noodles?",
+      "explanation": "“Prefer” hỏi thích món nào hơn; “or” đưa ra hai lựa chọn."
+    },
+    {
+      "id": "a1-10-04-18",
+      "vi": "Tôi thích cơm hơn.",
+      "en": "I prefer rice.",
+      "explanation": "“Prefer” thể hiện lựa chọn món yêu thích hơn."
+    },
+    {
+      "id": "a1-10-04-19",
+      "vi": "Bạn của bạn có thích món cay không?",
+      "en": "Does your friend like spicy food?",
+      "explanation": "“Spicy food” là món cay; “does” đi với “your friend”."
+    },
+    {
+      "id": "a1-10-04-20",
+      "vi": "Có, bạn ấy rất thích món cay.",
+      "en": "Yes, my friend really likes spicy food.",
+      "explanation": "“Really” nhấn mạnh; “likes” thêm “s” với chủ ngữ số ít."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-13",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói số lượng cần mua và Chọn giữa hai món",
+  "sentences": [
+    {
+      "id": "a1-18-13-01",
+      "vi": "Bạn cần mua bao nhiêu quả táo?",
+      "en": "How many apples do you need to buy?",
+      "explanation": "“How many” hỏi số quả đếm được."
+    },
+    {
+      "id": "a1-18-13-02",
+      "vi": "Tôi cần ba quả táo.",
+      "en": "I need three apples.",
+      "explanation": "“Three” đi với “apples” số nhiều."
+    },
+    {
+      "id": "a1-18-13-03",
+      "vi": "Bạn thích táo đỏ hay táo xanh?",
+      "en": "Do you prefer red apples or green apples?",
+      "explanation": "“Or” đưa ra hai lựa chọn; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-18-13-04",
+      "vi": "Tôi chọn táo đỏ.",
+      "en": "I'll take the red apples.",
+      "explanation": "“I'll take” dùng khi quyết định mua."
+    },
+    {
+      "id": "a1-18-13-05",
+      "vi": "Bạn cần bao nhiêu quyển vở?",
+      "en": "How many notebooks do you need?",
+      "explanation": "“How many” hỏi số lượng “notebooks” đếm được."
+    },
+    {
+      "id": "a1-18-13-06",
+      "vi": "Tôi cần hai quyển vở.",
+      "en": "I need two notebooks.",
+      "explanation": "“Two” đi với danh từ số nhiều."
+    },
+    {
+      "id": "a1-18-13-07",
+      "vi": "Bạn muốn vở nhỏ hay vở lớn?",
+      "en": "Would you like small or large notebooks?",
+      "explanation": "“Small or large” đưa ra hai cỡ để chọn."
+    },
+    {
+      "id": "a1-18-13-08",
+      "vi": "Tôi muốn hai quyển vở lớn.",
+      "en": "I'd like two large notebooks.",
+      "explanation": "“Large” đứng trước “notebooks”; “I'd like” lịch sự."
+    },
+    {
+      "id": "a1-18-13-09",
+      "vi": "Bạn cần bao nhiêu chai nước?",
+      "en": "How many bottles of water do you need?",
+      "explanation": "“Bottles of” đếm nước theo chai."
+    },
+    {
+      "id": "a1-18-13-10",
+      "vi": "Tôi chỉ cần một chai.",
+      "en": "I only need one bottle.",
+      "explanation": "“Only” giới hạn số lượng; “one bottle” là một chai."
+    },
+    {
+      "id": "a1-18-13-11",
+      "vi": "Bạn muốn nước lạnh hay nước thường?",
+      "en": "Would you like cold water or room-temperature water?",
+      "explanation": "“Or” nêu hai lựa chọn; “room-temperature” là nước ở nhiệt độ phòng."
+    },
+    {
+      "id": "a1-18-13-12",
+      "vi": "Tôi chọn nước lạnh.",
+      "en": "I'll take the cold water.",
+      "explanation": "“I'll take” là chọn mua; “the cold water” chỉ lựa chọn đã nêu."
+    },
+    {
+      "id": "a1-18-13-13",
+      "vi": "Bạn cần mấy chiếc bút?",
+      "en": "How many pens do you need?",
+      "explanation": "“How many” hỏi số bút đếm được."
+    },
+    {
+      "id": "a1-18-13-14",
+      "vi": "Tôi cần bốn chiếc bút xanh.",
+      "en": "I need four blue pens.",
+      "explanation": "“Four” đi với “pens” số nhiều; “blue” đứng trước danh từ."
+    },
+    {
+      "id": "a1-18-13-15",
+      "vi": "Bạn muốn loại bút này hay loại kia?",
+      "en": "Do you want this pen or that one?",
+      "explanation": "“That one” thay cho chiếc bút kia để tránh lặp."
+    },
+    {
+      "id": "a1-18-13-16",
+      "vi": "Tôi thích loại này hơn.",
+      "en": "I prefer this one.",
+      "explanation": "“Prefer” nghĩa là thích hơn; “one” thay cho bút."
+    },
+    {
+      "id": "a1-18-13-17",
+      "vi": "Chúng ta có đủ tiền mua tất cả không?",
+      "en": "Do we have enough money to buy everything?",
+      "explanation": "“Enough money” là đủ tiền; “everything” là mọi thứ."
+    },
+    {
+      "id": "a1-18-13-18",
+      "vi": "Có, tổng cộng là mười đô la.",
+      "en": "Yes, the total is ten dollars.",
+      "explanation": "“The total” là tổng tiền của các món."
+    },
+    {
+      "id": "a1-18-13-19",
+      "vi": "Hãy kiểm tra lại số lượng trước khi trả.",
+      "en": "Check the quantities before paying.",
+      "explanation": "“Before paying” chỉ việc kiểm tra trước lúc thanh toán."
+    },
+    {
+      "id": "a1-18-13-20",
+      "vi": "Chúng ta có ba quả táo, hai quyển vở và bốn chiếc bút.",
+      "en": "We have three apples, two notebooks, and four pens.",
+      "explanation": "“And” nối nhóm cuối của danh sách số lượng."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-04",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 4,
+  "title": "Nói vị trí đồ đạc",
+  "sentences": [
+    {
+      "id": "a1-11-04-01",
+      "vi": "Quyển sách ở trên bàn.",
+      "en": "The book is on the table.",
+      "explanation": "“On” chỉ vật nằm trên bề mặt bàn."
+    },
+    {
+      "id": "a1-11-04-02",
+      "vi": "Chiếc ghế ở dưới bàn.",
+      "en": "The chair is under the table.",
+      "explanation": "“Under” chỉ vị trí phía dưới."
+    },
+    {
+      "id": "a1-11-04-03",
+      "vi": "Chiếc đèn ở cạnh giường.",
+      "en": "The lamp is next to the bed.",
+      "explanation": "“Next to” nghĩa là bên cạnh."
+    },
+    {
+      "id": "a1-11-04-04",
+      "vi": "Ghế sofa ở trước cửa sổ.",
+      "en": "The sofa is in front of the window.",
+      "explanation": "“In front of” chỉ vị trí phía trước."
+    },
+    {
+      "id": "a1-11-04-05",
+      "vi": "Chiếc bàn ở sau ghế sofa.",
+      "en": "The table is behind the sofa.",
+      "explanation": "“Behind” nghĩa là phía sau."
+    },
+    {
+      "id": "a1-11-04-06",
+      "vi": "Kệ sách ở giữa hai cửa sổ.",
+      "en": "The bookshelf is between the two windows.",
+      "explanation": "“Between” dùng khi đồ vật ở giữa hai vị trí."
+    },
+    {
+      "id": "a1-11-04-07",
+      "vi": "Chiếc gương ở trên tường.",
+      "en": "The mirror is on the wall.",
+      "explanation": "“On the wall” chỉ gương được treo trên tường."
+    },
+    {
+      "id": "a1-11-04-08",
+      "vi": "Đồng hồ ở phía trên cửa.",
+      "en": "The clock is above the door.",
+      "explanation": "“Above” chỉ vị trí cao hơn và không nhất thiết chạm vào vật dưới."
+    },
+    {
+      "id": "a1-11-04-09",
+      "vi": "Đôi giày ở gần cửa.",
+      "en": "The shoes are near the door.",
+      "explanation": "“Shoes” số nhiều đi với “are”; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-11-04-10",
+      "vi": "Áo khoác ở trong tủ.",
+      "en": "The coat is in the wardrobe.",
+      "explanation": "“In” chỉ vị trí bên trong tủ."
+    },
+    {
+      "id": "a1-11-04-11",
+      "vi": "Điều khiển ở trên ghế sofa.",
+      "en": "The remote is on the sofa.",
+      "explanation": "“Remote” là điều khiển; “on” chỉ trên ghế."
+    },
+    {
+      "id": "a1-11-04-12",
+      "vi": "Chiếc cốc ở cạnh đĩa.",
+      "en": "The cup is beside the plate.",
+      "explanation": "“Beside” nghĩa là ở ngay bên cạnh."
+    },
+    {
+      "id": "a1-11-04-13",
+      "vi": "Chìa khóa ở trong ngăn kéo.",
+      "en": "The keys are in the drawer.",
+      "explanation": "“Keys” số nhiều nên dùng “are”; “drawer” là ngăn kéo."
+    },
+    {
+      "id": "a1-11-04-14",
+      "vi": "Tủ lạnh ở bên trái bếp nấu.",
+      "en": "The refrigerator is to the left of the stove.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-11-04-15",
+      "vi": "Bồn rửa ở bên phải bếp nấu.",
+      "en": "The sink is to the right of the stove.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-11-04-16",
+      "vi": "Có một chiếc ghế trước bàn làm việc.",
+      "en": "There is a chair in front of the desk.",
+      "explanation": "“There is” giới thiệu một vật; “in front of” chỉ phía trước."
+    },
+    {
+      "id": "a1-11-04-17",
+      "vi": "Bức tranh treo phía trên ghế sofa.",
+      "en": "The picture hangs above the sofa.",
+      "explanation": "“Hangs” nghĩa là treo; “above” chỉ phía trên."
+    },
+    {
+      "id": "a1-11-04-18",
+      "vi": "Đèn ngủ ở trên tủ đầu giường.",
+      "en": "The bedside lamp is on the nightstand.",
+      "explanation": "“Nightstand” là tủ đầu giường; “on” chỉ trên mặt tủ."
+    },
+    {
+      "id": "a1-11-04-19",
+      "vi": "Chiếc bàn nhỏ ở góc phòng.",
+      "en": "The small table is in the corner of the room.",
+      "explanation": "“In the corner of” chỉ vị trí ở góc phòng."
+    },
+    {
+      "id": "a1-11-04-20",
+      "vi": "Chiếc thảm nằm dưới bàn.",
+      "en": "The rug is under the table.",
+      "explanation": "“Under the table” chỉ vị trí của thảm phía dưới bàn."
+    }
+  ]
+}

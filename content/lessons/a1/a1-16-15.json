@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-15",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Nói hoạt động ngày nắng và Kể thời tiết nơi mình sống",
+  "sentences": [
+    {
+      "id": "a1-16-15-01",
+      "vi": "Hôm nay nơi bạn sống có nắng không?",
+      "en": "Is it sunny where you live today?",
+      "explanation": "“Where you live” chỉ nơi ở; đảo “is” để hỏi thời tiết."
+    },
+    {
+      "id": "a1-16-15-02",
+      "vi": "Có, hôm nay trời nắng đẹp.",
+      "en": "Yes, it's sunny and pleasant today.",
+      "explanation": "“Sunny and pleasant” là nắng dễ chịu."
+    },
+    {
+      "id": "a1-16-15-03",
+      "vi": "Bạn thường làm gì vào ngày nắng?",
+      "en": "What do you usually do on sunny days?",
+      "explanation": "“Usually” hỏi thói quen; “on sunny days” chỉ ngày nắng."
+    },
+    {
+      "id": "a1-16-15-04",
+      "vi": "Tôi thường đạp xe đến công viên.",
+      "en": "I usually cycle to the park.",
+      "explanation": "“Cycle to” là đạp xe đến; “usually” chỉ thói quen."
+    },
+    {
+      "id": "a1-16-15-05",
+      "vi": "Bạn đi cùng ai?",
+      "en": "Who do you go with?",
+      "explanation": "“Who ... with” hỏi người đi cùng; giới từ ở cuối câu tự nhiên."
+    },
+    {
+      "id": "a1-16-15-06",
+      "vi": "Tôi đi cùng em trai.",
+      "en": "I go with my younger brother.",
+      "explanation": "“With” chỉ người đi cùng."
+    },
+    {
+      "id": "a1-16-15-07",
+      "vi": "Hai bạn làm gì ở công viên?",
+      "en": "What do you two do at the park?",
+      "explanation": "“You two” chỉ hai người; “at the park” chỉ địa điểm."
+    },
+    {
+      "id": "a1-16-15-08",
+      "vi": "Chúng tôi chơi cầu lông dưới bóng cây.",
+      "en": "We play badminton in the shade of the trees.",
+      "explanation": "“In the shade of” là dưới bóng mát của cây."
+    },
+    {
+      "id": "a1-16-15-09",
+      "vi": "Hãy nhớ mang nước.",
+      "en": "Remember to bring water.",
+      "explanation": "“Remember to” là nhớ làm việc gì; “bring” là mang theo."
+    },
+    {
+      "id": "a1-16-15-10",
+      "vi": "Tất nhiên, tôi luôn mang một chai nước.",
+      "en": "Of course. I always bring a water bottle.",
+      "explanation": "“Always” chỉ thói quen; “water bottle” là chai nước."
+    },
+    {
+      "id": "a1-16-15-11",
+      "vi": "Mùa hè ở nơi bạn sống thế nào?",
+      "en": "What is summer like where you live?",
+      "explanation": "“What ... like” hỏi đặc điểm; “where you live” chỉ địa điểm."
+    },
+    {
+      "id": "a1-16-15-12",
+      "vi": "Mùa hè thường nóng và có mưa.",
+      "en": "Summer is usually hot and rainy.",
+      "explanation": "“Usually” chỉ thường xảy ra; “hot and rainy” là nóng và có mưa."
+    },
+    {
+      "id": "a1-16-15-13",
+      "vi": "Buổi sáng mùa hè có nắng không?",
+      "en": "Is it sunny on summer mornings?",
+      "explanation": "“On summer mornings” chỉ các buổi sáng mùa hè."
+    },
+    {
+      "id": "a1-16-15-14",
+      "vi": "Có, nhưng buổi chiều có thể mưa.",
+      "en": "Yes, but it may rain in the afternoon.",
+      "explanation": "“But” nối hai ý; “may rain” chỉ khả năng mưa."
+    },
+    {
+      "id": "a1-16-15-15",
+      "vi": "Vậy bạn đi công viên lúc nào?",
+      "en": "So when do you go to the park?",
+      "explanation": "“So” nối với thông tin trước; “when” hỏi thời gian."
+    },
+    {
+      "id": "a1-16-15-16",
+      "vi": "Tôi đi vào buổi sáng khi trời chưa nóng lắm.",
+      "en": "I go in the morning when it isn't too hot.",
+      "explanation": "“When” chỉ lúc; “too hot” là nóng quá."
+    },
+    {
+      "id": "a1-16-15-17",
+      "vi": "Mùa đông ở chỗ bạn có lạnh không?",
+      "en": "Is winter cold where you live?",
+      "explanation": "“Where you live” giới hạn nơi đang hỏi."
+    },
+    {
+      "id": "a1-16-15-18",
+      "vi": "Có, tôi mặc áo khoác vào mùa đông.",
+      "en": "Yes, I wear a coat in winter.",
+      "explanation": "“In winter” chỉ mùa; “wear a coat” là mặc áo khoác."
+    },
+    {
+      "id": "a1-16-15-19",
+      "vi": "Bạn thích thời tiết nào nhất?",
+      "en": "What kind of weather do you like best?",
+      "explanation": "“What kind of weather” hỏi kiểu thời tiết; “best” là thích nhất."
+    },
+    {
+      "id": "a1-16-15-20",
+      "vi": "Tôi thích ngày nắng mát vì có thể chơi ngoài trời.",
+      "en": "I like cool, sunny days because I can play outside.",
+      "explanation": "“Because” nêu lý do; “can play” là có thể chơi."
+    }
+  ]
+}

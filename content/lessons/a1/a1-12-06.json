@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-06",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 6,
+  "title": "Giới thiệu giáo viên",
+  "sentences": [
+    {
+      "id": "a1-12-06-01",
+      "vi": "Đây là cô giáo của tôi.",
+      "en": "This is my teacher.",
+      "explanation": "“This is” dùng để giới thiệu người; “my” chỉ mối quan hệ."
+    },
+    {
+      "id": "a1-12-06-02",
+      "vi": "Cô ấy tên là cô Lan.",
+      "en": "Her name is Ms. Lan.",
+      "explanation": "“Her name is” giới thiệu tên; “Ms.” là cách gọi lịch sự."
+    },
+    {
+      "id": "a1-12-06-03",
+      "vi": "Cô Lan dạy tiếng Anh.",
+      "en": "Ms. Lan teaches English.",
+      "explanation": "“Teaches” đi với chủ ngữ số ít; “English” viết hoa."
+    },
+    {
+      "id": "a1-12-06-04",
+      "vi": "Cô ấy rất tốt bụng.",
+      "en": "She is very kind.",
+      "explanation": "“Very” nhấn mạnh tính từ “kind”, tốt bụng."
+    },
+    {
+      "id": "a1-12-06-05",
+      "vi": "Cô ấy nói chậm trong lớp.",
+      "en": "She speaks slowly in class.",
+      "explanation": "“Slowly” bổ nghĩa cho cách nói; “speaks” đi với “she”."
+    },
+    {
+      "id": "a1-12-06-06",
+      "vi": "Chúng tôi hiểu bài học của cô.",
+      "en": "We understand her lessons.",
+      "explanation": "“Her” chỉ bài học của cô; “lessons” là số nhiều."
+    },
+    {
+      "id": "a1-12-06-07",
+      "vi": "Thầy dạy Toán của tôi tên là thầy Minh.",
+      "en": "My math teacher is Mr. Minh.",
+      "explanation": "“Math teacher” là thầy dạy Toán; “Mr.” là cách gọi lịch sự."
+    },
+    {
+      "id": "a1-12-06-08",
+      "vi": "Thầy ấy thích đặt câu hỏi.",
+      "en": "He likes asking questions.",
+      "explanation": "“Likes asking” nói điều thầy thường thích làm."
+    },
+    {
+      "id": "a1-12-06-09",
+      "vi": "Thầy ấy viết lên bảng.",
+      "en": "He writes on the board.",
+      "explanation": "“Writes” đi với chủ ngữ số ít; “on the board” là lên bảng."
+    },
+    {
+      "id": "a1-12-06-10",
+      "vi": "Chúng tôi trả lời các câu hỏi của thầy.",
+      "en": "We answer his questions.",
+      "explanation": "“His” chỉ các câu hỏi của thầy; “answer” là trả lời."
+    },
+    {
+      "id": "a1-12-06-11",
+      "vi": "Cô dạy Mĩ thuật của chúng tôi vẽ rất đẹp.",
+      "en": "Our art teacher draws very well.",
+      "explanation": "“Well” là trạng từ bổ nghĩa cho “draws”."
+    },
+    {
+      "id": "a1-12-06-12",
+      "vi": "Cô ấy cho chúng tôi xem tranh.",
+      "en": "She shows us pictures.",
+      "explanation": "“Shows us” nghĩa là cho chúng tôi xem; “pictures” là tranh."
+    },
+    {
+      "id": "a1-12-06-13",
+      "vi": "Thầy dạy Thể dục của tôi rất vui vẻ.",
+      "en": "My PE teacher is cheerful.",
+      "explanation": "“Cheerful” tả tính cách vui vẻ; “PE” là Thể dục."
+    },
+    {
+      "id": "a1-12-06-14",
+      "vi": "Thầy ấy dạy chúng tôi chơi bóng.",
+      "en": "He teaches us to play ball games.",
+      "explanation": "“Teaches us to” nghĩa là dạy chúng tôi làm gì."
+    },
+    {
+      "id": "a1-12-06-15",
+      "vi": "Giáo viên chủ nhiệm của bạn là ai?",
+      "en": "Who is your homeroom teacher?",
+      "explanation": "“Who” hỏi người; “homeroom teacher” là giáo viên chủ nhiệm."
+    },
+    {
+      "id": "a1-12-06-16",
+      "vi": "Giáo viên chủ nhiệm của tôi là cô Hương.",
+      "en": "My homeroom teacher is Ms. Huong.",
+      "explanation": "“Is” nối chức danh với tên cô giáo."
+    },
+    {
+      "id": "a1-12-06-17",
+      "vi": "Cô ấy dạy lớp 5A.",
+      "en": "She teaches class 5A.",
+      "explanation": "“Teaches” đi với “she”; “class 5A” là lớp được dạy."
+    },
+    {
+      "id": "a1-12-06-18",
+      "vi": "Cô ấy giúp chúng tôi khi cần.",
+      "en": "She helps us when we need it.",
+      "explanation": "“Helps” đi với “she”; “when” chỉ lúc cần giúp đỡ."
+    },
+    {
+      "id": "a1-12-06-19",
+      "vi": "Tôi chào giáo viên mỗi buổi sáng.",
+      "en": "I greet my teachers every morning.",
+      "explanation": "“Every morning” chỉ thói quen; “teachers” là các thầy cô."
+    },
+    {
+      "id": "a1-12-06-20",
+      "vi": "Tôi rất quý các thầy cô của mình.",
+      "en": "I like my teachers very much.",
+      "explanation": "“Very much” tăng mức độ của “like”."
+    }
+  ]
+}

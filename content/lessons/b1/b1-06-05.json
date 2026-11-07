@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-05",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 5,
+  "title": "Nói về giao thông",
+  "sentences": [
+    {"id":"b1-06-05-01","vi":"Giao thông ảnh hưởng lớn đến cách tôi sắp xếp một ngày.","en":"Transport has a big effect on how I plan my day.","explanation":"‘Has a big effect on’ nói mức ảnh hưởng; ‘how I plan’ là cách tôi sắp xếp."},
+    {"id":"b1-06-05-02","vi":"Ở khu tôi sống, có ba tuyến xe buýt gần nhà.","en":"In my neighbourhood, there are three bus routes near my home.","explanation":"‘There are’ giới thiệu số lượng; ‘bus routes’ là tuyến xe buýt."},
+    {"id":"b1-06-05-03","vi":"Tôi có thể chọn tuyến phù hợp với giờ bắt đầu làm việc.","en":"I can choose the route that fits my work start time.","explanation":"‘That fits’ xác định tuyến phù hợp; ‘can choose’ nêu khả năng lựa chọn."},
+    {"id":"b1-06-05-04","vi":"Vào giờ cao điểm, xe đến thường xuyên nhưng đường rất đông.","en":"At rush hour, buses come frequently, but the roads are very busy.","explanation":"‘At rush hour’ đặt thời điểm; ‘but’ đối chiếu tần suất xe với đường đông."},
+    {"id":"b1-06-05-05","vi":"Một chuyến đi ngắn có thể mất nhiều thời gian hơn tôi dự tính.","en":"A short journey can take longer than I expect.","explanation":"‘Can’ nêu khả năng; ‘longer than’ so sánh thời gian thực tế với dự tính."},
+    {"id":"b1-06-05-06","vi":"Tôi thường kiểm tra tình hình đường trước khi ra khỏi nhà.","en":"I usually check traffic conditions before leaving home.","explanation":"‘Usually’ nêu thói quen; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-06-05-07","vi":"Nếu trời đẹp, tôi đi bộ đến ga thay vì đợi xe buýt để đi một quãng ngắn.","en":"If the weather is good, I walk to the station instead of waiting for a short bus ride.","explanation":"‘If’ nêu điều kiện; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-06-05-08","vi":"Ở làng của anh họ tôi, đường ít xe hơn trong phần lớn thời gian.","en":"In my cousin's village, there is less traffic most of the time.","explanation":"‘Less traffic’ so sánh lượng xe; ‘most of the time’ giới hạn thời gian."},
+    {"id":"b1-06-05-09","vi":"Anh ấy có thể đạp xe đến cửa hàng và nhà một người bạn ở gần đó.","en":"He can cycle to the shop and to a friend's house nearby.","explanation":"‘Can cycle to’ nêu khả năng di chuyển; hai điểm đến được nối bằng ‘and’."},
+    {"id":"b1-06-05-10","vi":"Tuy nhiên, xe buýt qua làng chỉ đến vài lần mỗi ngày.","en":"However, the village bus comes only a few times each day.","explanation":"‘However’ chuyển sang bất tiện; ‘only a few times’ chỉ tần suất ít."},
+    {"id":"b1-06-05-11","vi":"Nếu lỡ một chuyến, anh ấy có thể phải đợi khá lâu.","en":"If he misses one, he may have to wait quite a long time.","explanation":"‘If’ nêu điều kiện; ‘may have to’ nói khả năng phải chờ."},
+    {"id":"b1-06-05-12","vi":"Anh ấy cần lên kế hoạch kỹ khi có cuộc hẹn ở thị trấn.","en":"He needs to plan carefully when he has an appointment in town.","explanation":"‘Needs to’ nêu việc cần làm; ‘when’ nêu tình huống."},
+    {"id":"b1-06-05-13","vi":"Thành phố cho tôi nhiều lựa chọn hơn khi một tuyến bị gián đoạn.","en":"The city gives me more options when one route is disrupted.","explanation":"‘More options’ so sánh số lựa chọn; ‘is disrupted’ là bị gián đoạn."},
+    {"id":"b1-06-05-14","vi":"Tôi có thể đi tuyến khác hoặc đi bộ một đoạn.","en":"I can take another route or walk part of the way.","explanation":"‘Or’ đưa hai phương án; ‘part of the way’ là một đoạn đường."},
+    {"id":"b1-06-05-15","vi":"Nhưng nhiều lựa chọn không có nghĩa là lúc nào tôi cũng đến đúng giờ.","en":"But having more options does not mean I always arrive on time.","explanation":"‘Having more options’ làm chủ ngữ; ‘does not mean’ bác bỏ suy luận quá mức."},
+    {"id":"b1-06-05-16","vi":"Ở làng, anh họ tôi dễ tìm chỗ đỗ xe hơn gần nhà.","en":"In the village, my cousin finds it easier to park near home.","explanation":"‘Finds it easier to’ nói việc dễ hơn; ‘near home’ chỉ vị trí."},
+    {"id":"b1-06-05-17","vi":"Ở trung tâm thành phố, tôi thường không muốn lái xe vì khó đỗ.","en":"In the city centre, I often avoid driving because parking is difficult.","explanation":"Sau ‘avoid’ dùng động từ thêm ‘-ing’; ‘because’ nêu lý do."},
+    {"id":"b1-06-05-18","vi":"Cách đi lại phù hợp phụ thuộc vào nơi làm việc và lịch sinh hoạt.","en":"The best way to travel depends on where you work and your daily schedule.","explanation":"‘Depends on’ là phụ thuộc vào; ‘where you work’ là mệnh đề chỉ địa điểm làm việc."},
+    {"id":"b1-06-05-19","vi":"Tôi so cả thời gian, chi phí và độ tin cậy của mỗi cách.","en":"I compare the time, cost, and reliability of each option.","explanation":"‘Compare’ nêu hành động đối chiếu; ba tiêu chí được liệt kê song song."},
+    {"id":"b1-06-05-20","vi":"Không có một phương tiện nào thuận tiện nhất cho mọi hành trình.","en":"No single form of transport is the most convenient for every journey.","explanation":"‘No single’ phủ định một lựa chọn chung; ‘for every journey’ giới hạn kết luận."}
+  ]
+}

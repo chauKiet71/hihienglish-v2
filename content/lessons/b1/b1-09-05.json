@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-05",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 5,
+  "title": "Lập mục tiêu tiết kiệm",
+  "sentences": [
+    {"id":"b1-09-05-01","vi":"Tôi muốn dành tiền cho một khóa học thiết kế vào năm sau.","en":"I want to save for a design course next year.","explanation":"‘Want to save for’ nêu mục đích tiết kiệm; ‘next year’ chỉ thời điểm dự định học."},
+    {"id":"b1-09-05-02","vi":"Tôi hỏi nơi tổ chức về học phí để biết cần chuẩn bị bao nhiêu.","en":"I ask the course provider about the fee so I know how much I need.","explanation":"‘Ask ... about’ là hỏi về; ‘so I know how much’ nêu mục đích xác định số tiền."},
+    {"id":"b1-09-05-03","vi":"Học phí được báo là ba triệu đồng, nhưng tôi sẽ kiểm tra lại trước khi đăng ký.","en":"The quoted fee is three million dong, but I will check it again before enrolling.","explanation":"‘Quoted fee’ là học phí được báo; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-05-04","vi":"Tôi đặt mục tiêu tiết kiệm ba triệu đồng trong năm tháng.","en":"I set a goal of saving three million dong in five months.","explanation":"‘Set a goal of’ là đặt mục tiêu; sau ‘of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-05-05","vi":"Như vậy, mỗi tháng tôi cần để dành sáu trăm nghìn đồng.","en":"That means I need to put aside six hundred thousand dong each month.","explanation":"‘That means’ dẫn kết quả chia tiền theo tháng; ‘put aside’ là để dành."},
+    {"id":"b1-09-05-06","vi":"Tôi xem ngân sách để chắc khoản này không làm thiếu tiền chi thiết yếu.","en":"I check my budget to make sure this amount does not leave me short of money for essentials.","explanation":"‘To make sure’ nêu mục đích kiểm tra; ‘short of money for’ là thiếu tiền cho khoản cần thiết."},
+    {"id":"b1-09-05-07","vi":"Hiện tại, tôi có thể dành sáu trăm nghìn đồng mà vẫn trả đủ các hóa đơn.","en":"At present, I can save six hundred thousand dong and still pay all my bills.","explanation":"‘At present’ giới hạn tình hình hiện tại; ‘still pay’ nhấn mạnh các hóa đơn vẫn được trả."},
+    {"id":"b1-09-05-08","vi":"Tôi mở một mục riêng trong sổ cho khoản tiền học.","en":"I create a separate section in my notebook for the course fund.","explanation":"‘A separate section’ là mục riêng; ‘course fund’ chỉ tiền để dành cho khóa học."},
+    {"id":"b1-09-05-09","vi":"Ngay sau khi nhận lương, tôi chuyển số tiền dự định vào tài khoản tiết kiệm.","en":"As soon as I get paid, I transfer the planned amount to my savings account.","explanation":"‘As soon as’ nêu thời điểm chuyển tiền; ‘planned amount’ là số đã dự định để dành."},
+    {"id":"b1-09-05-10","vi":"Tôi ghi ngày và số tiền của mỗi lần chuyển để theo dõi tiến độ.","en":"I record the date and amount of each transfer to track my progress.","explanation":"‘Each transfer’ là mỗi lần chuyển; ‘to track my progress’ nêu mục đích ghi chép."},
+    {"id":"b1-09-05-11","vi":"Sau tháng đầu tiên, tôi đã để dành đúng sáu trăm nghìn đồng.","en":"After the first month, I have saved exactly six hundred thousand dong.","explanation":"‘Have saved’ nhấn mạnh số tiền tích lũy đến hiện tại; ‘exactly’ là đúng bằng mục tiêu."},
+    {"id":"b1-09-05-12","vi":"Tôi còn bốn tháng và hai triệu bốn trăm nghìn đồng để đạt mục tiêu.","en":"I still have four months to save the remaining two million four hundred thousand dong.","explanation":"‘Still have four months’ nêu thời gian còn lại; ‘remaining’ là số tiền chưa để dành."},
+    {"id":"b1-09-05-13","vi":"Nếu có khoản chi bất ngờ, tôi sẽ xem lại mức có thể để dành trong tháng đó.","en":"If I have an unexpected expense, I will review how much I can save that month.","explanation":"‘If’ nêu tình huống có thể phát sinh; ‘how much I can save’ là số tiền có thể để dành."},
+    {"id":"b1-09-05-14","vi":"Tôi không muốn vay tiền chỉ để đạt đúng mốc tiết kiệm đã ghi.","en":"I do not want to borrow money just to meet the savings target I wrote down.","explanation":"‘Do not want to borrow’ nêu lựa chọn cá nhân; ‘just to meet’ nêu mục đích bị phủ định."},
+    {"id":"b1-09-05-15","vi":"Nếu cần, tôi có thể lùi ngày đăng ký thay vì bỏ khoản chi thiết yếu.","en":"If necessary, I can delay enrolling instead of cutting an essential expense.","explanation":"‘If necessary’ nêu điều kiện; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-05-16","vi":"Tôi cũng sẽ hỏi nơi tổ chức liệu có phí tài liệu ngoài học phí không.","en":"I will also ask the provider whether materials cost extra.","explanation":"‘Ask ... whether’ dẫn câu hỏi có hoặc không; ‘cost extra’ nghĩa là phát sinh phí thêm."},
+    {"id":"b1-09-05-17","vi":"Nếu có phí thêm, tôi cần cập nhật con số mục tiêu trước khi nộp tiền.","en":"If there is an extra fee, I need to update my target before paying.","explanation":"‘If’ nêu điều kiện; ‘update my target’ là sửa lại số tiền cần đạt."},
+    {"id":"b1-09-05-18","vi":"Mỗi cuối tháng, tôi so sánh số đã để dành với số mình dự định.","en":"At the end of each month, I compare what I have saved with what I planned to save.","explanation":"‘Compare ... with ...’ là đối chiếu thực tế và kế hoạch; ‘have saved’ chỉ số tích lũy."},
+    {"id":"b1-09-05-19","vi":"Một mục tiêu có thời hạn và số tiền rõ ràng giúp tôi nhìn thấy tiến độ.","en":"A goal with a clear amount and deadline helps me see my progress.","explanation":"‘With a clear amount and deadline’ xác định mục tiêu cụ thể; ‘helps me see’ nêu lợi ích."},
+    {"id":"b1-09-05-20","vi":"Tôi sẽ điều chỉnh kế hoạch nếu hoàn cảnh đổi, nhưng vẫn nhớ vì sao mình muốn học.","en":"I will adjust the plan if my circumstances change, but I will remember why I want to take the course.","explanation":"‘If’ nêu điều kiện điều chỉnh; ‘but’ nhấn mạnh động lực học vẫn được giữ."}
+  ]
+}

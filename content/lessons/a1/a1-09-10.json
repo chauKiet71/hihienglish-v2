@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-10",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 10,
+  "title": "Xếp quần áo vào hành lý",
+  "sentences": [
+    {
+      "id": "a1-09-10-01",
+      "vi": "Tôi cần xếp quần áo vào vali.",
+      "en": "I need to pack my clothes in my suitcase.",
+      "explanation": "“Need to + động từ” chỉ việc cần làm; “suitcase” là vali."
+    },
+    {
+      "id": "a1-09-10-02",
+      "vi": "Chuyến đi kéo dài ba ngày.",
+      "en": "The trip is three days long.",
+      "explanation": "“Three days long” diễn tả độ dài chuyến đi."
+    },
+    {
+      "id": "a1-09-10-03",
+      "vi": "Tôi sẽ mang ba chiếc áo phông.",
+      "en": "I'll bring three T-shirts.",
+      "explanation": "“I'll bring” nói món đồ dự định mang theo; số đếm đứng trước danh từ số nhiều."
+    },
+    {
+      "id": "a1-09-10-04",
+      "vi": "Hãy gấp áo trước khi bỏ vào vali.",
+      "en": "Fold the shirts before you put them in the suitcase.",
+      "explanation": "“Before” chỉ hành động gấp xảy ra trước khi bỏ vào vali."
+    },
+    {
+      "id": "a1-09-10-05",
+      "vi": "Tôi đặt áo ở đáy vali.",
+      "en": "I put the shirts at the bottom of the suitcase.",
+      "explanation": "“At the bottom of” chỉ vị trí ở đáy."
+    },
+    {
+      "id": "a1-09-10-06",
+      "vi": "Tôi cũng cần hai chiếc quần.",
+      "en": "I also need two pairs of pants.",
+      "explanation": "“Two pairs of pants” là hai chiếc quần; “also” nghĩa là cũng."
+    },
+    {
+      "id": "a1-09-10-07",
+      "vi": "Chiếc quần jean này quá nặng.",
+      "en": "These jeans are too heavy.",
+      "explanation": "“Jeans” thường dùng dạng số nhiều nên đi với “these” và “are”."
+    },
+    {
+      "id": "a1-09-10-08",
+      "vi": "Tôi sẽ mang chiếc quần nhẹ hơn.",
+      "en": "I'll bring the lighter pair of pants.",
+      "explanation": "“Lighter” là nhẹ hơn; “pair of pants” chỉ một chiếc quần."
+    },
+    {
+      "id": "a1-09-10-09",
+      "vi": "Đừng quên mang tất.",
+      "en": "Don't forget to pack socks.",
+      "explanation": "“Don't forget to” nhắc người nghe nhớ làm việc gì."
+    },
+    {
+      "id": "a1-09-10-10",
+      "vi": "Tôi đã bỏ tất vào túi nhỏ.",
+      "en": "I've put my socks in a small bag.",
+      "explanation": "Hiện tại hoàn thành “I've put” nói việc đã làm xong và còn kết quả."
+    },
+    {
+      "id": "a1-09-10-11",
+      "vi": "Bạn đã mang đủ đồ lót chưa?",
+      "en": "Have you packed enough underwear?",
+      "explanation": "“Enough” nghĩa là đủ; “underwear” là đồ lót, thường không đếm trực tiếp."
+    },
+    {
+      "id": "a1-09-10-12",
+      "vi": "Rồi, tôi đã xếp chúng vào vali.",
+      "en": "Yes, I've packed them in my suitcase.",
+      "explanation": "“Them” thay cho những món đồ lót; “I've packed” là đã xếp."
+    },
+    {
+      "id": "a1-09-10-13",
+      "vi": "Tôi nên mang áo khoác không?",
+      "en": "Should I bring a jacket?",
+      "explanation": "“Should I” hỏi lời khuyên; “bring” là mang theo."
+    },
+    {
+      "id": "a1-09-10-14",
+      "vi": "Có, buổi tối có thể lạnh.",
+      "en": "Yes, it may be cold at night.",
+      "explanation": "“May” chỉ khả năng có thể xảy ra; “at night” là buổi tối."
+    },
+    {
+      "id": "a1-09-10-15",
+      "vi": "Tôi sẽ đặt áo khoác lên trên cùng.",
+      "en": "I'll put the jacket on top.",
+      "explanation": "“On top” chỉ vị trí trên cùng trong vali."
+    },
+    {
+      "id": "a1-09-10-16",
+      "vi": "Đôi giày này không vừa trong vali.",
+      "en": "These shoes don't fit in the suitcase.",
+      "explanation": "“Don't fit” nghĩa là không vừa chỗ; “in” chỉ bên trong vali."
+    },
+    {
+      "id": "a1-09-10-17",
+      "vi": "Tôi sẽ đi đôi giày đó.",
+      "en": "I'll wear those shoes.",
+      "explanation": "“Wear” nói giày mang trên chân; “those” chỉ đôi giày đã nhắc."
+    },
+    {
+      "id": "a1-09-10-18",
+      "vi": "Vali của tôi gần đầy rồi.",
+      "en": "My suitcase is almost full.",
+      "explanation": "“Almost” nghĩa là gần như; “full” là đầy."
+    },
+    {
+      "id": "a1-09-10-19",
+      "vi": "Tôi cần kiểm tra lại danh sách đồ mang theo.",
+      "en": "I need to check my packing list again.",
+      "explanation": "“Packing list” là danh sách đồ cần mang; “again” là lần nữa."
+    },
+    {
+      "id": "a1-09-10-20",
+      "vi": "Bây giờ mọi thứ đã sẵn sàng.",
+      "en": "Everything is ready now.",
+      "explanation": "“Everything” đi với “is”; “ready” nghĩa là sẵn sàng."
+    }
+  ]
+}

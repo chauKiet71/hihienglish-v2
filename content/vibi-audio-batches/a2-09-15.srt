@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:03,560
+Last night, I ate at a new restaurant with my older sister.
+
+2
+00:00:03,934 --> 00:00:06,680
+We ordered a noodle dish and grilled fish with rice.
+
+3
+00:00:07,225 --> 00:00:10,200
+I liked the noodles because the vegetables were still crisp.
+
+4
+00:00:10,770 --> 00:00:13,240
+My sister said the fish was cooked just right.
+
+5
+00:00:13,661 --> 00:00:15,960
+However, our drinks arrived a little late.
+
+6
+00:00:16,392 --> 00:00:19,240
+The server apologized and brought the drinks right away.
+
+7
+00:00:19,545 --> 00:00:21,640
+After the meal, I asked for the bill.
+
+8
+00:00:22,057 --> 00:00:24,120
+The bill included a soup we didn't order.
+
+9
+00:00:24,251 --> 00:00:26,200
+I asked the server about that soup.
+
+10
+00:00:26,509 --> 00:00:28,520
+The server checked the order on the computer.
+
+11
+00:00:28,716 --> 00:00:31,240
+She saw that the soup belonged to another table.
+
+12
+00:00:31,504 --> 00:00:33,240
+The server removed it from our bill.
+
+13
+00:00:33,545 --> 00:00:35,880
+The new total was lower than the first bill.
+
+14
+00:00:36,212 --> 00:00:38,360
+I checked the dish names and prices again.
+
+15
+00:00:38,613 --> 00:00:39,880
+Then we paid in cash.
+
+16
+00:00:40,098 --> 00:00:42,200
+The server asked how we liked the meal.
+
+17
+00:00:42,498 --> 00:00:45,080
+I said the food was good, but the drinks came late.
+
+18
+00:00:45,207 --> 00:00:47,960
+My sister praised the fish and the friendly service.
+
+19
+00:00:48,138 --> 00:00:50,120
+The server thanked us for our feedback.
+
+20
+00:00:50,315 --> 00:00:51,960
+We'll come back if we have the chance.
+

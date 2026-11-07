@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-15",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Ghép màu với vật quen thuộc và Mô tả một bức tranh đơn giản",
+  "sentences": [
+    {
+      "id": "a1-07-15-01",
+      "vi": "Bạn thấy gì trong bức tranh?",
+      "en": "What do you see in the picture?",
+      "explanation": "“What” hỏi sự vật; “do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-07-15-02",
+      "vi": "Tôi thấy một ngôi nhà.",
+      "en": "I see a house.",
+      "explanation": "“A house” là một ngôi nhà chưa được nhắc đến trước đó."
+    },
+    {
+      "id": "a1-07-15-03",
+      "vi": "Ngôi nhà màu gì?",
+      "en": "What color is the house?",
+      "explanation": "“What color” hỏi màu; “the house” là ngôi nhà vừa nói."
+    },
+    {
+      "id": "a1-07-15-04",
+      "vi": "Ngôi nhà màu vàng nhạt.",
+      "en": "The house is light yellow.",
+      "explanation": "“Light yellow” là màu vàng nhạt; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-15-05",
+      "vi": "Mái nhà màu gì?",
+      "en": "What color is the roof?",
+      "explanation": "“The roof” là mái của ngôi nhà trong tranh; “is” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-07-15-06",
+      "vi": "Mái nhà màu đỏ.",
+      "en": "The roof is red.",
+      "explanation": "“Red” là tính từ màu sắc đứng sau “is”."
+    },
+    {
+      "id": "a1-07-15-07",
+      "vi": "Có cái cây nào không?",
+      "en": "Is there a tree?",
+      "explanation": "“Is there” hỏi xem có một vật hiện diện hay không."
+    },
+    {
+      "id": "a1-07-15-08",
+      "vi": "Có, một cái cây ở bên trái.",
+      "en": "Yes, there is a tree on the left.",
+      "explanation": "“There is” giới thiệu một cây; “on the left” chỉ vị trí."
+    },
+    {
+      "id": "a1-07-15-09",
+      "vi": "Lá cây màu xanh lá.",
+      "en": "The leaves are green.",
+      "explanation": "“Leaves” số nhiều nên dùng “are”; “green” là màu xanh lá."
+    },
+    {
+      "id": "a1-07-15-10",
+      "vi": "Có quả táo nào trên cây không?",
+      "en": "Are there any apples on the tree?",
+      "explanation": "“Any” thường dùng trong câu hỏi; “apples” số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-07-15-11",
+      "vi": "Có, có hai quả táo đỏ.",
+      "en": "Yes, there are two red apples.",
+      "explanation": "“There are” đi với “two apples”; “red” đứng trước danh từ."
+    },
+    {
+      "id": "a1-07-15-12",
+      "vi": "Bạn thấy bầu trời màu gì?",
+      "en": "What color is the sky?",
+      "explanation": "“What color” hỏi màu; “the sky” là bầu trời trong tranh."
+    },
+    {
+      "id": "a1-07-15-13",
+      "vi": "Bầu trời màu xanh dương nhạt.",
+      "en": "The sky is light blue.",
+      "explanation": "“Light” đứng trước màu “blue” để chỉ sắc độ nhạt."
+    },
+    {
+      "id": "a1-07-15-14",
+      "vi": "Mặt trời hình gì?",
+      "en": "What shape is the sun?",
+      "explanation": "“What shape” hỏi hình dạng; “the sun” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-15-15",
+      "vi": "Mặt trời hình tròn.",
+      "en": "The sun is round.",
+      "explanation": "“Round” là tính từ chỉ hình tròn sau “is”."
+    },
+    {
+      "id": "a1-07-15-16",
+      "vi": "Con mèo ở đâu?",
+      "en": "Where is the cat?",
+      "explanation": "“Where” hỏi vị trí; “the cat” chỉ con mèo trong tranh."
+    },
+    {
+      "id": "a1-07-15-17",
+      "vi": "Nó ở trước ngôi nhà.",
+      "en": "It's in front of the house.",
+      "explanation": "“In front of” chỉ vị trí phía trước; “it” thay cho con mèo."
+    },
+    {
+      "id": "a1-07-15-18",
+      "vi": "Con mèo màu đen hay màu trắng?",
+      "en": "Is the cat black or white?",
+      "explanation": "“Or” đưa ra hai lựa chọn màu; câu hỏi với “be” bắt đầu bằng “is”."
+    },
+    {
+      "id": "a1-07-15-19",
+      "vi": "Nó màu đen.",
+      "en": "It's black.",
+      "explanation": "“It's” là “it is”; “black” là tính từ chỉ màu."
+    },
+    {
+      "id": "a1-07-15-20",
+      "vi": "Bức tranh có nhiều màu đẹp.",
+      "en": "The picture has many beautiful colors.",
+      "explanation": "“The picture” số ít dùng “has”; “colors” số nhiều sau “many”."
+    }
+  ]
+}

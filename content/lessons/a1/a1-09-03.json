@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-03",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 3,
+  "title": "Hỏi kích cỡ",
+  "sentences": [
+    {
+      "id": "a1-09-03-01",
+      "vi": "Bạn mặc cỡ nào?",
+      "en": "What size do you wear?",
+      "explanation": "“What size” hỏi kích cỡ; “do you wear” hỏi cỡ quần áo thường mặc."
+    },
+    {
+      "id": "a1-09-03-02",
+      "vi": "Tôi mặc cỡ nhỏ.",
+      "en": "I wear a small.",
+      "explanation": "“A small” thay cho “a small size” khi ngữ cảnh là quần áo."
+    },
+    {
+      "id": "a1-09-03-03",
+      "vi": "Chiếc áo này có cỡ vừa không?",
+      "en": "Do you have this shirt in medium?",
+      "explanation": "“In medium” hỏi mặt hàng đó có cỡ vừa hay không."
+    },
+    {
+      "id": "a1-09-03-04",
+      "vi": "Có, chúng tôi có cỡ vừa.",
+      "en": "Yes, we have it in medium.",
+      "explanation": "“It” thay cho chiếc áo đã nhắc; “in medium” chỉ kích cỡ."
+    },
+    {
+      "id": "a1-09-03-05",
+      "vi": "Tôi muốn thử cỡ lớn.",
+      "en": "I'd like to try a large.",
+      "explanation": "“I'd like to” diễn đạt mong muốn lịch sự; “a large” là cỡ lớn."
+    },
+    {
+      "id": "a1-09-03-06",
+      "vi": "Cỡ này quá nhỏ đối với tôi.",
+      "en": "This size is too small for me.",
+      "explanation": "“Too small” nghĩa là nhỏ quá mức; “for me” cho biết người mặc."
+    },
+    {
+      "id": "a1-09-03-07",
+      "vi": "Cỡ kia có vừa với bạn không?",
+      "en": "Does that size fit you?",
+      "explanation": "“Does” tạo câu hỏi hiện tại đơn; “fit” nghĩa là vừa người."
+    },
+    {
+      "id": "a1-09-03-08",
+      "vi": "Có, nó vừa với tôi.",
+      "en": "Yes, it fits me.",
+      "explanation": "Với chủ ngữ “it”, động từ hiện tại đơn thêm “s”: “fits”."
+    },
+    {
+      "id": "a1-09-03-09",
+      "vi": "Chiếc váy này hơi rộng.",
+      "en": "This dress is a little loose.",
+      "explanation": "“A little” chỉ mức độ nhẹ; “loose” là rộng, không ôm người."
+    },
+    {
+      "id": "a1-09-03-10",
+      "vi": "Bạn có cỡ nhỏ hơn không?",
+      "en": "Do you have a smaller size?",
+      "explanation": "“Smaller” là dạng so sánh hơn của “small”."
+    },
+    {
+      "id": "a1-09-03-11",
+      "vi": "Chiếc quần này dài quá.",
+      "en": "These pants are too long.",
+      "explanation": "“Pants” là danh từ số nhiều nên đi với “these” và “are”."
+    },
+    {
+      "id": "a1-09-03-12",
+      "vi": "Tôi cần một chiếc quần ngắn hơn.",
+      "en": "I need a shorter pair of pants.",
+      "explanation": "“A pair of pants” chỉ một chiếc quần; “shorter” nghĩa là ngắn hơn."
+    },
+    {
+      "id": "a1-09-03-13",
+      "vi": "Đôi giày này có vừa chân bạn không?",
+      "en": "Do these shoes fit you?",
+      "explanation": "“Shoes” số nhiều nên dùng “these” và động từ “fit”."
+    },
+    {
+      "id": "a1-09-03-14",
+      "vi": "Không, chúng hơi chật.",
+      "en": "No, they're a little tight.",
+      "explanation": "“They're” thay cho đôi giày; “tight” nghĩa là chật."
+    },
+    {
+      "id": "a1-09-03-15",
+      "vi": "Bạn đi giày cỡ bao nhiêu?",
+      "en": "What shoe size do you wear?",
+      "explanation": "“Shoe size” là cỡ giày; “what” hỏi số cỡ."
+    },
+    {
+      "id": "a1-09-03-16",
+      "vi": "Tôi đi giày cỡ ba mươi tám.",
+      "en": "I wear size thirty-eight shoes.",
+      "explanation": "Số cỡ đứng trước “shoes” trong cách nói này."
+    },
+    {
+      "id": "a1-09-03-17",
+      "vi": "Bạn có đôi này cỡ ba mươi tám không?",
+      "en": "Do you have these in size thirty-eight?",
+      "explanation": "“These” thay cho đôi giày; “in size thirty-eight” chỉ cỡ cần tìm."
+    },
+    {
+      "id": "a1-09-03-18",
+      "vi": "Cỡ này vừa khít.",
+      "en": "This size fits perfectly.",
+      "explanation": "“Fits” đi với chủ ngữ số ít “this size”; “perfectly” nghĩa là rất vừa."
+    },
+    {
+      "id": "a1-09-03-19",
+      "vi": "Tôi sẽ lấy cỡ này.",
+      "en": "I'll take this size.",
+      "explanation": "“I'll take” dùng khi quyết định mua; “this size” là cỡ đã thử."
+    },
+    {
+      "id": "a1-09-03-20",
+      "vi": "Tôi muốn đổi sang cỡ lớn hơn.",
+      "en": "I'd like to exchange it for a larger size.",
+      "explanation": "“Exchange it for” nghĩa là đổi món này lấy món khác; “larger” là lớn hơn."
+    }
+  ]
+}

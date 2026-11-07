@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-02",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 2,
+  "title": "Hỏi bạn rảnh lúc nào",
+  "sentences": [
+    {
+      "id": "a2-03-02-01",
+      "vi": "Bạn có rảnh vào cuối tuần này không?",
+      "en": "Are you free this weekend?",
+      "explanation": "“Are you free” hỏi có thời gian rảnh không."
+    },
+    {
+      "id": "a2-03-02-02",
+      "vi": "Tôi bận sáng thứ Bảy nhưng rảnh buổi chiều.",
+      "en": "I'm busy on Saturday morning but free in the afternoon.",
+      "explanation": "“But” nối hai khoảng thời gian trái ngược."
+    },
+    {
+      "id": "a2-03-02-03",
+      "vi": "Bạn sẽ rảnh từ mấy giờ?",
+      "en": "What time will you be free?",
+      "explanation": "“What time” hỏi mốc bắt đầu rảnh; “will” nói về thời gian sắp tới."
+    },
+    {
+      "id": "a2-03-02-04",
+      "vi": "Tôi rảnh từ hai giờ.",
+      "en": "I'm free from two o'clock.",
+      "explanation": "“From two o'clock” là bắt đầu từ hai giờ."
+    },
+    {
+      "id": "a2-03-02-05",
+      "vi": "Bạn có thể gặp tôi lúc ba giờ không?",
+      "en": "Can you meet me at three?",
+      "explanation": "“Can you” hỏi khả năng sắp xếp; “at three” chỉ giờ."
+    },
+    {
+      "id": "a2-03-02-06",
+      "vi": "Ba giờ được, nhưng tôi phải về trước sáu giờ.",
+      "en": "Three works, but I have to be home before six.",
+      "explanation": "“Have to” diễn tả việc phải làm; “before six” là trước sáu giờ."
+    },
+    {
+      "id": "a2-03-02-07",
+      "vi": "Vậy chúng ta có khoảng ba tiếng.",
+      "en": "So we have about three hours.",
+      "explanation": "“So” nêu kết quả; “about” là khoảng."
+    },
+    {
+      "id": "a2-03-02-08",
+      "vi": "Chủ nhật bạn có lịch gì không?",
+      "en": "Do you have any plans for Sunday?",
+      "explanation": "“Any plans” hỏi có kế hoạch nào không."
+    },
+    {
+      "id": "a2-03-02-09",
+      "vi": "Tôi sẽ thăm ông bà vào buổi sáng.",
+      "en": "I'm going to visit my grandparents in the morning.",
+      "explanation": "“Be going to” nói kế hoạch đã định."
+    },
+    {
+      "id": "a2-03-02-10",
+      "vi": "Buổi chiều Chủ nhật tôi chưa có kế hoạch.",
+      "en": "I don't have plans for Sunday afternoon yet.",
+      "explanation": "“Yet” nghĩa là chưa, dùng ở cuối câu phủ định."
+    },
+    {
+      "id": "a2-03-02-11",
+      "vi": "Bạn muốn đi bảo tàng khi nào?",
+      "en": "When would you like to go to the museum?",
+      "explanation": "“When” hỏi thời điểm; “would you like to” lịch sự."
+    },
+    {
+      "id": "a2-03-02-12",
+      "vi": "Tôi thích chiều thứ Bảy hơn.",
+      "en": "I'd prefer Saturday afternoon.",
+      "explanation": "“I'd prefer” nghĩa là tôi muốn chọn hơn."
+    },
+    {
+      "id": "a2-03-02-13",
+      "vi": "Bảo tàng đóng cửa lúc mấy giờ?",
+      "en": "What time does the museum close?",
+      "explanation": "“Does” đi với “museum” số ít; “close” là đóng cửa."
+    },
+    {
+      "id": "a2-03-02-14",
+      "vi": "Nó đóng cửa lúc năm giờ.",
+      "en": "It closes at five o'clock.",
+      "explanation": "“Closes” thêm “-s” vì chủ ngữ “it” số ít."
+    },
+    {
+      "id": "a2-03-02-15",
+      "vi": "Nếu gặp lúc ba giờ, chúng ta còn hai tiếng.",
+      "en": "If we meet at three, we'll have two hours.",
+      "explanation": "“If” nêu điều kiện; “we'll have” nói kết quả."
+    },
+    {
+      "id": "a2-03-02-16",
+      "vi": "Hai tiếng có đủ để xem triển lãm không?",
+      "en": "Is two hours enough to see the exhibition?",
+      "explanation": "“Enough to” nghĩa là đủ để làm việc gì."
+    },
+    {
+      "id": "a2-03-02-17",
+      "vi": "Có lẽ đủ, nếu chúng ta đi thẳng đến đó.",
+      "en": "Probably, if we go straight there.",
+      "explanation": "“Go straight there” là đi thẳng đến nơi đó."
+    },
+    {
+      "id": "a2-03-02-18",
+      "vi": "Tôi sẽ mua vé trực tuyến trước.",
+      "en": "I'll buy the tickets online first.",
+      "explanation": "“I'll” nói dự định; “online” là qua mạng."
+    },
+    {
+      "id": "a2-03-02-19",
+      "vi": "Tôi sẽ đợi bạn ở cổng chính.",
+      "en": "I'll wait for you at the main entrance.",
+      "explanation": "“Wait for you” là chờ bạn; “main entrance” là cổng chính."
+    },
+    {
+      "id": "a2-03-02-20",
+      "vi": "Hẹn gặp bạn lúc ba giờ chiều thứ Bảy.",
+      "en": "See you at three on Saturday afternoon.",
+      "explanation": "“See you” dùng để hẹn; “at” chỉ giờ và “on” chỉ ngày."
+    }
+  ]
+}

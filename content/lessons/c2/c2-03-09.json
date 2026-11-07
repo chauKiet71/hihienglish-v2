@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-09",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 9,
+  "title": "Phê bình một lập luận nhận thức",
+  "sentences": [
+    {
+      "id": "c2-03-09-01",
+      "vi": "Lập luận tôi xem xét nói rằng vì giác quan đôi khi sai, ta không thể biết điều gì từ quan sát.",
+      "en": "The argument I examine claims that because our senses sometimes mislead us, observation can yield no knowledge.",
+      "explanation": "‘Because’ nêu tiền đề; ‘no knowledge’ chỉ kết luận tuyệt đối."
+    },
+    {
+      "id": "c2-03-09-02",
+      "vi": "Tiền đề đầu có cơ sở: một vật thẳng có thể trông cong trong nước.",
+      "en": "The first premise has merit: a straight object can appear bent in water.",
+      "explanation": "Dấu hai chấm đưa ví dụ hỗ trợ tiền đề."
+    },
+    {
+      "id": "c2-03-09-03",
+      "vi": "Nhưng kết luận đi xa hơn điều tiền đề cho phép.",
+      "en": "The conclusion goes further than the premise warrants.",
+      "explanation": "‘Goes further than ... warrants’ nêu lỗi suy luận từ đôi khi sang luôn."
+    },
+    {
+      "id": "c2-03-09-04",
+      "vi": "Từ việc một cách nhìn có thể sai không suy ra mọi cách kiểm tra đều vô ích.",
+      "en": "The fact that one observation can mislead does not imply that every check is useless.",
+      "explanation": "‘Does not imply’ chặn bước suy luận thiếu căn cứ."
+    },
+    {
+      "id": "c2-03-09-05",
+      "vi": "Ta có thể nhấc vật khỏi nước và so nó với thước.",
+      "en": "We can lift the object from the water and compare it with a ruler.",
+      "explanation": "‘Compare ... with’ đưa phép kiểm tra độc lập cho ví dụ."
+    },
+    {
+      "id": "c2-03-09-06",
+      "vi": "Người bênh vực lập luận có thể đáp rằng thước cũng được đọc bằng mắt.",
+      "en": "A defender might reply that we also read the ruler with our eyes.",
+      "explanation": "‘Might reply’ nêu phản biện mạnh đối với cách kiểm tra."
+    },
+    {
+      "id": "c2-03-09-07",
+      "vi": "Đó là điểm đáng chú ý, nhưng phép đo khác điều kiện có thể phát hiện một sai lệch cụ thể.",
+      "en": "That is a fair point, yet a measurement under different conditions can reveal a particular error.",
+      "explanation": "‘Yet’ đáp rằng kiểm tra không cần thoát hoàn toàn giác quan."
+    },
+    {
+      "id": "c2-03-09-08",
+      "vi": "Lập luận còn nhầm lẫn giữa khả năng có lỗi và sự bất lực phải có lỗi.",
+      "en": "The argument also confuses the possibility of error with the necessity of error.",
+      "explanation": "‘Confuses ... with’ xác định lỗi khái niệm trung tâm."
+    },
+    {
+      "id": "c2-03-09-09",
+      "vi": "Một bác sĩ có thể chẩn đoán sai không có nghĩa mọi chẩn đoán đều sai.",
+      "en": "The possibility of a wrong diagnosis does not mean that every diagnosis is wrong.",
+      "explanation": "‘Does not mean’ dùng ví dụ tương tự để thử suy luận."
+    },
+    {
+      "id": "c2-03-09-10",
+      "vi": "Muốn bảo vệ kết luận mạnh, tác giả cần giải thích vì sao kiểm chứng chéo không thể giúp.",
+      "en": "To defend the stronger conclusion, the author must explain why cross-checking cannot help.",
+      "explanation": "‘To defend’ nêu gánh nặng chứng minh của tác giả."
+    },
+    {
+      "id": "c2-03-09-11",
+      "vi": "Tác giả chỉ lặp rằng 'mọi giác quan đều có thể lừa', không xét cách chúng hỗ trợ lẫn nhau.",
+      "en": "The author merely repeats that 'all senses can deceive' without considering how they can corroborate one another.",
+      "explanation": "‘Without considering’ chỉ phần lập luận bị bỏ sót."
+    },
+    {
+      "id": "c2-03-09-12",
+      "vi": "Sự lặp lại tiền đề không làm nó đủ sức nâng một kết luận rộng hơn.",
+      "en": "Repeating a premise does not make it sufficient for a broader conclusion.",
+      "explanation": "‘Does not make ... sufficient’ nêu vấn đề sức chứng minh."
+    },
+    {
+      "id": "c2-03-09-13",
+      "vi": "Một cách sửa hợp lý là kết luận rằng tri thức từ quan sát luôn có thể được sửa.",
+      "en": "A defensible revision would conclude that observational knowledge remains revisable.",
+      "explanation": "‘Would conclude’ đề xuất kết luận yếu hơn và hợp dữ kiện."
+    },
+    {
+      "id": "c2-03-09-14",
+      "vi": "Cách sửa ấy giữ bài học về sai lầm mà không phủ nhận mọi hiểu biết.",
+      "en": "That revision preserves the lesson about error without denying all understanding.",
+      "explanation": "‘Without denying’ giữ giá trị tiền đề và bỏ cực đoan."
+    },
+    {
+      "id": "c2-03-09-15",
+      "vi": "Tuy vậy, tác giả có thể từ chối vì họ định nghĩa 'biết' là hoàn toàn không thể sai.",
+      "en": "The author may resist because they define 'knowledge' as something that cannot possibly be mistaken.",
+      "explanation": "‘Because’ nêu nguồn bất đồng trong định nghĩa."
+    },
+    {
+      "id": "c2-03-09-16",
+      "vi": "Nếu vậy, cuộc tranh luận cần chuyển sang câu hỏi định nghĩa ấy có ích hay không.",
+      "en": "If so, the dispute shifts to whether that definition is useful.",
+      "explanation": "‘If so’ chỉ đổi cấp tranh luận từ chứng cứ sang khái niệm."
+    },
+    {
+      "id": "c2-03-09-17",
+      "vi": "Một định nghĩa khiến không ai biết điều gì có thể quá xa cách dùng thông thường.",
+      "en": "A definition under which no one knows anything may be too remote from ordinary use.",
+      "explanation": "‘Under which’ nêu hệ quả của định nghĩa quá mạnh."
+    },
+    {
+      "id": "c2-03-09-18",
+      "vi": "Nhưng cách dùng thông thường cũng cần được xét, không thể tự quyết định vấn đề triết học.",
+      "en": "Ordinary usage needs examination too; it cannot settle the philosophical issue by itself.",
+      "explanation": "‘Too’ ngăn việc lấy thói quen dùng từ làm phán quyết cuối."
+    },
+    {
+      "id": "c2-03-09-19",
+      "vi": "Phê bình công bằng tách phần tiền đề có lý khỏi bước suy luận không được chứng minh.",
+      "en": "A fair critique separates a plausible premise from an unsupported inference.",
+      "explanation": "‘Separates ... from’ tóm cách phê bình lập luận."
+    },
+    {
+      "id": "c2-03-09-20",
+      "vi": "Lập luận tốt hơn sẽ coi giới hạn giác quan là lý do để kiểm tra, không phải để bỏ cuộc.",
+      "en": "A better argument would treat sensory limits as a reason for testing rather than surrender.",
+      "explanation": "‘Rather than’ kết luận theo hướng cải thiện lập luận."
+    }
+  ]
+}

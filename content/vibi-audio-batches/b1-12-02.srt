@@ -1,0 +1,84 @@
+1
+00:00:00,097 --> 00:00:05,320
+This week, I arrived late for class three times even though I left home at my usual time.
+
+2
+00:00:05,685 --> 00:00:09,160
+At first, I thought roadworks were making the bus slower.
+
+3
+00:00:09,663 --> 00:00:14,120
+I did not jump to a conclusion because I had not checked how long I waited for the bus.
+
+4
+00:00:14,580 --> 00:00:20,120
+For three days, I recorded when I left home, when I reached the stop, and when the bus arrived.
+
+5
+00:00:20,317 --> 00:00:23,320
+I found that I still reached the stop at 7:10 a.m.
+
+6
+00:00:23,450 --> 00:00:26,760
+But the first bus I could catch arrived at 7:30 a.m.
+
+7
+00:00:26,955 --> 00:00:29,160
+I used to take a bus at 7:15 a.m.
+
+8
+00:00:29,317 --> 00:00:32,200
+I checked the new timetable on the bus company's website.
+
+9
+00:00:32,421 --> 00:00:35,800
+It showed that my old bus now left the stop at 7:05 a.m.
+
+10
+00:00:35,807 --> 00:00:39,480
+Because I arrived at 7:10, I missed that bus by five minutes.
+
+11
+00:00:39,739 --> 00:00:41,880
+The next bus arrived twenty-five minutes later.
+
+12
+00:00:41,999 --> 00:00:46,200
+I compared the travel times and found that the journey was no slower than before.
+
+13
+00:00:46,346 --> 00:00:49,560
+So missing the earlier bus was the main reason I was late.
+
+14
+00:00:49,749 --> 00:00:53,320
+The roadworks were real, but they had not made my bus journey longer.
+
+15
+00:00:53,643 --> 00:00:57,400
+I checked when the timetable took effect to make sure the change was recent.
+
+16
+00:00:57,503 --> 00:01:00,680
+The new timetable had come into effect at the start of this week.
+
+17
+00:01:00,834 --> 00:01:03,800
+I decided to reach the stop before 7:05 a.m.
+
+18
+00:01:03,879 --> 00:01:04,600
+the next morning.
+
+19
+00:01:04,907 --> 00:01:08,760
+That day, I caught the earlier bus and arrived at class on time.
+
+20
+00:01:09,015 --> 00:01:12,760
+That result gave me more confidence that the timetable change was the cause.
+
+21
+00:01:13,086 --> 00:01:17,720
+Recording the times and checking an official source helped me separate a guess from the real cause.
+

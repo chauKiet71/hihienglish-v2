@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-06",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 6,
+  "title": "Nói nơi cần xuống",
+  "sentences": [
+    {
+      "id": "a2-07-06-01",
+      "vi": "Tôi cần xuống ở trạm Bệnh viện Trung tâm.",
+      "en": "I need to get off at the Central Hospital stop.",
+      "explanation": "“Get off at” nghĩa là xuống xe tại một trạm."
+    },
+    {
+      "id": "a2-07-06-02",
+      "vi": "Trạm đó là trạm thứ mấy?",
+      "en": "Which stop is that?",
+      "explanation": "“Which stop” hỏi trạm cụ thể trong tuyến."
+    },
+    {
+      "id": "a2-07-06-03",
+      "vi": "Đó là trạm thứ năm trên tuyến này.",
+      "en": "It's the fifth stop on this route.",
+      "explanation": "“Fifth” là số thứ tự thứ năm; “route” là tuyến."
+    },
+    {
+      "id": "a2-07-06-04",
+      "vi": "Tôi có phải đổi xe trước khi đến đó không?",
+      "en": "Do I have to change buses before we get there?",
+      "explanation": "“Have to” hỏi sự cần thiết; “change buses” là đổi xe."
+    },
+    {
+      "id": "a2-07-06-05",
+      "vi": "Không, xe này đi thẳng đến bệnh viện.",
+      "en": "No, this bus goes straight to the hospital.",
+      "explanation": "“Goes straight to” nghĩa là đến thẳng nơi đó."
+    },
+    {
+      "id": "a2-07-06-06",
+      "vi": "Xin nhắc tôi khi trạm đó đến gần.",
+      "en": "Please let me know when we're near that stop.",
+      "explanation": "“Let me know” là báo cho tôi; “near” là gần."
+    },
+    {
+      "id": "a2-07-06-07",
+      "vi": "Tôi sẽ để ý bảng thông báo trên xe.",
+      "en": "I'll watch the display on the bus.",
+      "explanation": "“Watch the display” là theo dõi bảng hiển thị."
+    },
+    {
+      "id": "a2-07-06-08",
+      "vi": "Trạm tiếp theo là Công viên Hoa.",
+      "en": "The next stop is Flower Park.",
+      "explanation": "“Next stop” là trạm ngay sau trạm hiện tại."
+    },
+    {
+      "id": "a2-07-06-09",
+      "vi": "Sau Công viên Hoa còn mấy trạm nữa?",
+      "en": "How many stops are left after Flower Park?",
+      "explanation": "“How many stops are left” hỏi số trạm còn lại."
+    },
+    {
+      "id": "a2-07-06-10",
+      "vi": "Chỉ còn một trạm nữa là đến bệnh viện.",
+      "en": "There's just one more stop until the hospital.",
+      "explanation": "“One more stop” là còn một trạm nữa; “until” chỉ điểm đến."
+    },
+    {
+      "id": "a2-07-06-11",
+      "vi": "Tôi sẽ chuẩn bị túi trước khi xuống.",
+      "en": "I'll get my bag ready before getting off.",
+      "explanation": "“Get ... ready” là chuẩn bị sẵn; “before getting off” chỉ thứ tự."
+    },
+    {
+      "id": "a2-07-06-12",
+      "vi": "Tôi cần bấm nút báo dừng không?",
+      "en": "Do I need to press the stop button?",
+      "explanation": "“Press the stop button” là bấm nút báo dừng."
+    },
+    {
+      "id": "a2-07-06-13",
+      "vi": "Có, hãy bấm trước khi xe đến trạm.",
+      "en": "Yes, press it before the bus reaches the stop.",
+      "explanation": "“Before” chỉ thời điểm; “reaches” là đến."
+    },
+    {
+      "id": "a2-07-06-14",
+      "vi": "Tôi nghe loa gọi tên Bệnh viện Trung tâm rồi.",
+      "en": "I just heard the Central Hospital stop announced.",
+      "explanation": "“Heard ... announced” là nghe tên trạm được thông báo."
+    },
+    {
+      "id": "a2-07-06-15",
+      "vi": "Tôi nên xuống cửa trước hay cửa sau?",
+      "en": "Should I get off at the front or back door?",
+      "explanation": "“Front or back” đưa ra hai cửa để chọn."
+    },
+    {
+      "id": "a2-07-06-16",
+      "vi": "Hãy xuống ở cửa sau của xe.",
+      "en": "Use the back door to get off.",
+      "explanation": "“Back door” là cửa sau; “to get off” nêu mục đích."
+    },
+    {
+      "id": "a2-07-06-17",
+      "vi": "Từ trạm này đi bộ đến bệnh viện gần không?",
+      "en": "Is the hospital close to this stop?",
+      "explanation": "“Close to” nghĩa là gần."
+    },
+    {
+      "id": "a2-07-06-18",
+      "vi": "Có, bệnh viện ở ngay bên kia đường.",
+      "en": "Yes, the hospital is just across the street.",
+      "explanation": "“Just across the street” là ngay bên kia đường."
+    },
+    {
+      "id": "a2-07-06-19",
+      "vi": "Tôi sẽ chờ đèn xanh rồi qua đường.",
+      "en": "I'll wait for the green light before crossing.",
+      "explanation": "“Before crossing” chỉ việc chờ trước khi qua đường."
+    },
+    {
+      "id": "a2-07-06-20",
+      "vi": "Cảm ơn, tôi đã xuống đúng trạm.",
+      "en": "Thanks, I got off at the right stop.",
+      "explanation": "“Got off” là đã xuống xe; “right stop” là đúng trạm."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-09",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 9,
+  "title": "Hỏi hóa đơn",
+  "sentences": [
+    {
+      "id": "a2-09-09-01",
+      "vi": "Xin lỗi, chúng tôi có thể xin hóa đơn không?",
+      "en": "Excuse me, could we have the bill, please?",
+      "explanation": "“Could we have” là cách xin lịch sự; “bill” là hóa đơn."
+    },
+    {
+      "id": "a2-09-09-02",
+      "vi": "Tất nhiên, tôi sẽ mang ra ngay.",
+      "en": "Of course. I'll bring it right away.",
+      "explanation": "“Right away” nghĩa là ngay; “it” thay cho hóa đơn."
+    },
+    {
+      "id": "a2-09-09-03",
+      "vi": "Chúng tôi gọi hai phần mì và hai ly nước cam.",
+      "en": "We ordered two noodle dishes and two orange juices.",
+      "explanation": "“Ordered” là đã gọi; số lượng được nêu rõ."
+    },
+    {
+      "id": "a2-09-09-04",
+      "vi": "Mỗi phần mì là sáu mươi nghìn đồng.",
+      "en": "Each noodle dish costs sixty thousand dong.",
+      "explanation": "“Each” dùng với động từ số ít “costs”."
+    },
+    {
+      "id": "a2-09-09-05",
+      "vi": "Mỗi ly nước cam là hai mươi lăm nghìn đồng.",
+      "en": "Each orange juice is twenty-five thousand dong.",
+      "explanation": "“Each” là mỗi ly; “is” nêu giá."
+    },
+    {
+      "id": "a2-09-09-06",
+      "vi": "Chúng tôi cũng gọi một món tráng miệng.",
+      "en": "We also ordered one dessert.",
+      "explanation": "“Also” nghĩa là cũng; “dessert” là món tráng miệng."
+    },
+    {
+      "id": "a2-09-09-07",
+      "vi": "Món tráng miệng giá ba mươi nghìn đồng.",
+      "en": "The dessert costs thirty thousand dong.",
+      "explanation": "“Costs” nêu giá của món tráng miệng."
+    },
+    {
+      "id": "a2-09-09-08",
+      "vi": "Tổng cộng là hai trăm nghìn đồng.",
+      "en": "The total is two hundred thousand dong.",
+      "explanation": "“Total” là tổng; 120 nghìn cộng 50 nghìn cộng 30 nghìn."
+    },
+    {
+      "id": "a2-09-09-09",
+      "vi": "Bạn có thể cho tôi xem hóa đơn chi tiết không?",
+      "en": "Could you show me an itemized bill?",
+      "explanation": "“Itemized bill” ghi rõ từng món và giá."
+    },
+    {
+      "id": "a2-09-09-10",
+      "vi": "Đây là hóa đơn với từng món.",
+      "en": "Here is the bill with each item listed.",
+      "explanation": "“Each item listed” nghĩa là liệt kê từng món."
+    },
+    {
+      "id": "a2-09-09-11",
+      "vi": "Tôi thấy có ba ly nước cam trên hóa đơn.",
+      "en": "I see three orange juices on the bill.",
+      "explanation": "“On the bill” là được ghi trên hóa đơn."
+    },
+    {
+      "id": "a2-09-09-12",
+      "vi": "Nhưng chúng tôi chỉ gọi hai ly.",
+      "en": "But we only ordered two.",
+      "explanation": "“Only” nhấn mạnh số đúng; “but” nêu sai khác."
+    },
+    {
+      "id": "a2-09-09-13",
+      "vi": "Tôi xin lỗi, tôi sẽ sửa lại hóa đơn.",
+      "en": "I'm sorry. I'll correct the bill.",
+      "explanation": "“Correct the bill” là sửa hóa đơn cho đúng."
+    },
+    {
+      "id": "a2-09-09-14",
+      "vi": "Hóa đơn mới ghi hai ly nước cam.",
+      "en": "The new bill lists two orange juices.",
+      "explanation": "“Lists” nghĩa là ghi trong danh sách món."
+    },
+    {
+      "id": "a2-09-09-15",
+      "vi": "Bây giờ tổng tiền đã đúng.",
+      "en": "Now the total is correct.",
+      "explanation": "“Now” chỉ sau khi sửa; “correct” là đúng."
+    },
+    {
+      "id": "a2-09-09-16",
+      "vi": "Chúng tôi muốn chia đều hóa đơn.",
+      "en": "We'd like to split the bill equally.",
+      "explanation": "“Split the bill equally” là chia tiền đều."
+    },
+    {
+      "id": "a2-09-09-17",
+      "vi": "Mỗi người sẽ trả một trăm nghìn đồng.",
+      "en": "Each of us will pay one hundred thousand dong.",
+      "explanation": "“Each of us” là mỗi người; tổng hai người nhân 100 nghìn."
+    },
+    {
+      "id": "a2-09-09-18",
+      "vi": "Chúng tôi có thể trả bằng thẻ không?",
+      "en": "Can we pay by card?",
+      "explanation": "“Pay by card” là thanh toán bằng thẻ."
+    },
+    {
+      "id": "a2-09-09-19",
+      "vi": "Được, tôi sẽ mang máy thanh toán đến.",
+      "en": "Yes, I'll bring the card machine over.",
+      "explanation": "“Card machine” là máy thanh toán thẻ; “over” là đến bàn."
+    },
+    {
+      "id": "a2-09-09-20",
+      "vi": "Cảm ơn bạn đã sửa hóa đơn giúp.",
+      "en": "Thank you for fixing the bill.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

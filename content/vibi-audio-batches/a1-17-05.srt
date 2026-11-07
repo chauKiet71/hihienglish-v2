@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:01,880
+This sign says “Hospital”.
+
+2
+00:00:02,256 --> 00:00:03,480
+The arrow points left.
+
+3
+00:00:03,677 --> 00:00:05,400
+Turn left to get to the hospital.
+
+4
+00:00:05,702 --> 00:00:07,480
+That sign says “Library”.
+
+5
+00:00:07,788 --> 00:00:09,320
+The library is on the right.
+
+6
+00:00:09,563 --> 00:00:11,320
+The blue sign points to the park.
+
+7
+00:00:11,718 --> 00:00:13,400
+Go straight and follow the sign.
+
+8
+00:00:13,702 --> 00:00:15,320
+The “Entrance” sign is ahead.
+
+9
+00:00:15,533 --> 00:00:16,920
+We go in through this door.
+
+10
+00:00:17,134 --> 00:00:19,240
+The “Exit” sign is next to the stairs.
+
+11
+00:00:19,512 --> 00:00:21,000
+Look at the “Bus Stop” sign.
+
+12
+00:00:21,265 --> 00:00:22,520
+The bus stops here.
+
+13
+00:00:22,780 --> 00:00:24,600
+The “Post Office” sign points ahead.
+
+14
+00:00:24,726 --> 00:00:26,760
+We go straight for one more block.
+
+15
+00:00:27,103 --> 00:00:29,240
+This sign says “No Parking”.
+
+16
+00:00:29,551 --> 00:00:30,840
+We can't park here.
+
+17
+00:00:31,281 --> 00:00:33,640
+The “Crosswalk” sign is near the traffic light.
+
+18
+00:00:33,956 --> 00:00:35,160
+Cross at the crosswalk.
+
+19
+00:00:35,389 --> 00:00:37,080
+Signs help us find our way.
+
+20
+00:00:37,429 --> 00:00:39,160
+I read the sign before I turn.
+

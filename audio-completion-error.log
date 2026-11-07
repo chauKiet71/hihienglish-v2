@@ -1,0 +1,14 @@
+a1-03-15: SRT does not match 20 sentences; saved batch for review
+a1-06-07: SRT does not match 20 sentences; saved batch for review
+a1-06-11: SRT does not match 20 sentences; saved batch for review
+file:///D:/Code/HihiEnglish_v2/scripts/complete-vibi-audio.mjs:12
+    child.on("close", code => code === 0 ? resolve() : reject(new Error(`${script} exited ${code}`)));
+                                                              ^
+
+Error: generate-vibi-batches.mjs exited 4294967295
+    at ChildProcess.<anonymous> (file:///D:/Code/HihiEnglish_v2/scripts/complete-vibi-audio.mjs:12:63)
+    at ChildProcess.emit (node:events:508:28)
+    at maybeClose (node:internal/child_process:1101:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:305:5)
+
+Node.js v24.11.1

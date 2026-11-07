@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,320
+The book is on the table.
+
+2
+00:00:01,590 --> 00:00:03,080
+The chair is under the table.
+
+3
+00:00:03,226 --> 00:00:04,760
+The lamp is next to the bed.
+
+4
+00:00:04,948 --> 00:00:06,760
+The sofa is in front of the window.
+
+5
+00:00:07,027 --> 00:00:08,680
+The table is behind the sofa.
+
+6
+00:00:08,887 --> 00:00:11,000
+The bookshelf is between the two windows.
+
+7
+00:00:11,203 --> 00:00:12,600
+The mirror is on the wall.
+
+8
+00:00:12,783 --> 00:00:14,200
+The clock is above the door.
+
+9
+00:00:14,412 --> 00:00:15,800
+The shoes are near the door.
+
+10
+00:00:16,002 --> 00:00:17,400
+The coat is in the wardrobe.
+
+11
+00:00:17,610 --> 00:00:19,000
+The remote is on the sofa.
+
+12
+00:00:19,279 --> 00:00:20,680
+The cup is beside the plate.
+
+13
+00:00:20,891 --> 00:00:22,200
+The keys are in the drawer.
+
+14
+00:00:22,395 --> 00:00:24,680
+The refrigerator is to the left of the stove.
+
+15
+00:00:24,873 --> 00:00:26,920
+The sink is to the right of the stove.
+
+16
+00:00:27,137 --> 00:00:29,080
+There is a chair in front of the desk.
+
+17
+00:00:29,267 --> 00:00:31,080
+The picture hangs above the sofa.
+
+18
+00:00:31,295 --> 00:00:33,240
+The bedside lamp is on the nightstand.
+
+19
+00:00:33,518 --> 00:00:35,800
+The small table is in the corner of the room.
+
+20
+00:00:36,015 --> 00:00:37,400
+The rug is under the table.
+

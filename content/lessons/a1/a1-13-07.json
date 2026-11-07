@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-07",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 7,
+  "title": "Hỏi nơi làm việc",
+  "sentences": [
+    {
+      "id": "a1-13-07-01",
+      "vi": "Mẹ bạn làm việc ở đâu?",
+      "en": "Where does your mother work?",
+      "explanation": "“Where” hỏi địa điểm; sau “does” dùng “work”."
+    },
+    {
+      "id": "a1-13-07-02",
+      "vi": "Mẹ tôi làm việc ở bệnh viện.",
+      "en": "My mother works at a hospital.",
+      "explanation": "“Works at” nêu nơi làm việc; “works” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-07-03",
+      "vi": "Mẹ bạn là bác sĩ à?",
+      "en": "Is your mother a doctor?",
+      "explanation": "Đảo “is” để hỏi nghề; “a doctor” là bác sĩ."
+    },
+    {
+      "id": "a1-13-07-04",
+      "vi": "Không, mẹ tôi là y tá.",
+      "en": "No, she's a nurse.",
+      "explanation": "“She's” là “she is”; “a nurse” chỉ nghề y tá."
+    },
+    {
+      "id": "a1-13-07-05",
+      "vi": "Bố bạn làm việc ở trường nào?",
+      "en": "Which school does your father work at?",
+      "explanation": "“Which school” hỏi trường cụ thể; giới từ “at” ở cuối câu tự nhiên."
+    },
+    {
+      "id": "a1-13-07-06",
+      "vi": "Bố tôi làm việc ở trường Hoa Sen.",
+      "en": "He works at Hoa Sen School.",
+      "explanation": "“Works at” chỉ nơi làm việc; tên trường là tên riêng."
+    },
+    {
+      "id": "a1-13-07-07",
+      "vi": "Đầu bếp làm việc ở đâu?",
+      "en": "Where does the chef work?",
+      "explanation": "“Does” đi với chủ ngữ số ít; “work” giữ nguyên dạng."
+    },
+    {
+      "id": "a1-13-07-08",
+      "vi": "Đầu bếp làm việc trong nhà hàng.",
+      "en": "The chef works in a restaurant.",
+      "explanation": "“In a restaurant” chỉ bên trong nhà hàng."
+    },
+    {
+      "id": "a1-13-07-09",
+      "vi": "Bạn của bạn làm việc ở tiệm bánh à?",
+      "en": "Does your friend work at a bakery?",
+      "explanation": "“Does ... work” hỏi nơi làm việc của một người."
+    },
+    {
+      "id": "a1-13-07-10",
+      "vi": "Có, bạn ấy là thợ làm bánh.",
+      "en": "Yes, my friend is a baker.",
+      "explanation": "“A baker” nêu nghề của bạn ấy."
+    },
+    {
+      "id": "a1-13-07-11",
+      "vi": "Cảnh sát làm việc ở đâu?",
+      "en": "Where do police officers work?",
+      "explanation": "“Police officers” số nhiều nên dùng trợ động từ “do”."
+    },
+    {
+      "id": "a1-13-07-12",
+      "vi": "Họ làm việc ở đồn cảnh sát và ngoài đường.",
+      "en": "They work at a police station and on the streets.",
+      "explanation": "“At” chỉ đồn; “on the streets” chỉ ngoài đường."
+    },
+    {
+      "id": "a1-13-07-13",
+      "vi": "Chú bạn làm việc trên xe buýt à?",
+      "en": "Does your uncle work on a bus?",
+      "explanation": "“On a bus” chỉ nơi làm việc của tài xế xe buýt."
+    },
+    {
+      "id": "a1-13-07-14",
+      "vi": "Đúng, chú tôi lái xe buýt.",
+      "en": "Yes, my uncle drives a bus.",
+      "explanation": "“Drives” đi với chủ ngữ số ít; “a bus” là xe buýt."
+    },
+    {
+      "id": "a1-13-07-15",
+      "vi": "Bà bạn làm việc ở trang trại không?",
+      "en": "Does your grandmother work on a farm?",
+      "explanation": "Tiếng Anh dùng “on a farm” khi nói làm việc ở trang trại."
+    },
+    {
+      "id": "a1-13-07-16",
+      "vi": "Không, bà tôi đã nghỉ hưu.",
+      "en": "No, she's retired.",
+      "explanation": "“Retired” nghĩa là đã nghỉ hưu."
+    },
+    {
+      "id": "a1-13-07-17",
+      "vi": "Bạn muốn làm việc ở đâu sau này?",
+      "en": "Where would you like to work one day?",
+      "explanation": "“Would you like” hỏi mong muốn lịch sự; “one day” chỉ tương lai."
+    },
+    {
+      "id": "a1-13-07-18",
+      "vi": "Tôi muốn làm việc ở trường học.",
+      "en": "I'd like to work at a school.",
+      "explanation": "“I'd like to work” nói nơi muốn làm việc."
+    },
+    {
+      "id": "a1-13-07-19",
+      "vi": "Em tôi muốn làm việc với động vật.",
+      "en": "My younger sibling wants to work with animals.",
+      "explanation": "“Work with animals” là làm việc cùng hoặc chăm sóc động vật."
+    },
+    {
+      "id": "a1-13-07-20",
+      "vi": "Một phòng khám thú y phù hợp với em ấy.",
+      "en": "A veterinary clinic would suit my younger sibling.",
+      "explanation": "“Would suit” diễn tả nơi làm việc có thể phù hợp."
+    }
+  ]
+}

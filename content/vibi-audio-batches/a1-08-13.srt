@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:00,920
+Where does it hurt?
+
+2
+00:00:01,081 --> 00:00:02,280
+My left leg hurts.
+
+3
+00:00:02,484 --> 00:00:04,040
+When did your leg start hurting?
+
+4
+00:00:04,277 --> 00:00:05,880
+It started hurting this morning.
+
+5
+00:00:06,157 --> 00:00:07,560
+Can you point to the sore spot?
+
+6
+00:00:07,888 --> 00:00:09,080
+It hurts at the knee.
+
+7
+00:00:09,516 --> 00:00:10,600
+Can you stand up?
+
+8
+00:00:10,979 --> 00:00:12,680
+Yes, I can stand.
+
+9
+00:00:12,958 --> 00:00:14,440
+Take one slow step.
+
+10
+00:00:14,688 --> 00:00:15,800
+I can take a step.
+
+11
+00:00:16,106 --> 00:00:17,320
+Sit down on the chair.
+
+12
+00:00:17,613 --> 00:00:18,600
+I'll sit for a while.
+
+13
+00:00:18,894 --> 00:00:19,800
+Does your arm hurt?
+
+14
+00:00:20,066 --> 00:00:21,880
+No, my arm doesn't hurt.
+
+15
+00:00:22,224 --> 00:00:23,560
+Can you raise your right hand?
+
+16
+00:00:23,877 --> 00:00:26,120
+Yes, I can raise my right hand.
+
+17
+00:00:26,443 --> 00:00:27,800
+Do you want to tell the teacher?
+
+18
+00:00:28,121 --> 00:00:29,880
+Yes, I want to tell her.
+
+19
+00:00:30,165 --> 00:00:31,000
+I'll go with you.
+
+20
+00:00:31,261 --> 00:00:32,520
+Thank you for helping me.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,056 --> 00:00:01,400
+My family is small.
+
+2
+00:00:01,580 --> 00:00:03,400
+There are three people in my family.
+
+3
+00:00:03,649 --> 00:00:07,000
+My family includes my father, my mother, and me.
+
+4
+00:00:07,198 --> 00:00:08,440
+I'm an only child.
+
+5
+00:00:08,717 --> 00:00:09,960
+I live with my parents.
+
+6
+00:00:10,226 --> 00:00:11,400
+We live in an apartment.
+
+7
+00:00:11,694 --> 00:00:13,400
+Our apartment has three bedrooms.
+
+8
+00:00:13,682 --> 00:00:14,920
+My father is a teacher.
+
+9
+00:00:15,122 --> 00:00:16,360
+My mother is a nurse.
+
+10
+00:00:16,609 --> 00:00:17,400
+I'm a student.
+
+11
+00:00:17,689 --> 00:00:18,760
+We have dinner together.
+
+12
+00:00:18,978 --> 00:00:20,280
+My father often cooks.
+
+13
+00:00:20,490 --> 00:00:21,800
+My mother likes gardening.
+
+14
+00:00:22,020 --> 00:00:23,720
+I help my parents set the table.
+
+15
+00:00:23,922 --> 00:00:25,640
+We watch films on Saturday.
+
+16
+00:00:25,888 --> 00:00:26,840
+We have a cat.
+
+17
+00:00:27,098 --> 00:00:28,440
+The cat lives with us too.
+
+18
+00:00:28,806 --> 00:00:30,360
+Everyone has their own room.
+
+19
+00:00:30,555 --> 00:00:31,800
+I like our small home.
+
+20
+00:00:32,111 --> 00:00:33,480
+We are very close.
+

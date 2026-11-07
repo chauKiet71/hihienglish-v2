@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-11",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 11,
+  "title": "Nghe và tóm tắt: Tìm thông tin tuyển dụng và Đọc yêu cầu công việc",
+  "sentences": [
+    {"id":"b1-10-11-01","vi":"Tôi nghe một bản ghi âm của trung tâm hỗ trợ tìm việc ở địa phương.","en":"I listened to a recording from the local job center.","explanation":"‘Listened to’ là nghe có chủ ý; ‘job center’ là trung tâm hỗ trợ tìm việc."},
+    {"id":"b1-10-11-02","vi":"Người tư vấn giới thiệu hai nơi đang tuyển nhân viên.","en":"The adviser introduced two employers that were hiring.","explanation":"‘Employers’ là các đơn vị tuyển dụng; ‘were hiring’ nghĩa là đang tuyển người."},
+    {"id":"b1-10-11-03","vi":"Lần nghe đầu, tôi chỉ ghi tên vị trí và nơi làm việc.","en":"On my first listen, I wrote down only the job titles and workplaces.","explanation":"‘On my first listen’ nêu lượt nghe đầu; ‘wrote down’ là ghi lại."},
+    {"id":"b1-10-11-04","vi":"Vị trí thứ nhất là trợ lý tại thư viện cộng đồng.","en":"The first position was an assistant at a community library.","explanation":"‘The first position’ nêu tin đầu; ‘community library’ là thư viện phục vụ cộng đồng."},
+    {"id":"b1-10-11-05","vi":"Vị trí thứ hai là người viết nội dung cho một cửa hàng sách trực tuyến.","en":"The second position was a content writer for an online bookshop.","explanation":"‘Content writer’ là người viết nội dung; ‘online bookshop’ là cửa hàng sách trực tuyến."},
+    {"id":"b1-10-11-06","vi":"Lần nghe thứ hai, tôi chú ý đến thời gian làm việc và yêu cầu của từng vị trí.","en":"On my second listen, I focused on the hours and requirements for each role.","explanation":"‘Focused on’ là tập trung vào; ‘each role’ chỉ từng vị trí được giới thiệu."},
+    {"id":"b1-10-11-07","vi":"Công việc ở thư viện kéo dài hai mươi giờ mỗi tuần.","en":"The library job was for twenty hours a week.","explanation":"‘Was for twenty hours a week’ nêu số giờ làm mỗi tuần."},
+    {"id":"b1-10-11-08","vi":"Ứng viên cần thích giúp mọi người tìm thông tin.","en":"Applicants needed to enjoy helping people find information.","explanation":"‘Needed to’ nêu yêu cầu; sau ‘enjoy’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-10-11-09","vi":"Kinh nghiệm làm việc với khách hàng được ưu tiên nhưng không bắt buộc.","en":"Customer service experience was preferred but not required.","explanation":"‘Preferred’ là được ưu tiên; ‘not required’ là không bắt buộc."},
+    {"id":"b1-10-11-10","vi":"Người tư vấn nói nhân viên thư viện phải làm một số buổi sáng thứ Bảy.","en":"The adviser said library staff had to work some Saturday mornings.","explanation":"‘Had to work’ nêu điều phải làm; ‘some Saturday mornings’ nghĩa là một số sáng thứ Bảy."},
+    {"id":"b1-10-11-11","vi":"Công việc ở cửa hàng sách là toàn thời gian và cho phép nhân viên làm ở nhà hai ngày mỗi tuần.","en":"The bookshop job was full-time and allowed employees to work from home two days a week.","explanation":"‘Full-time’ là toàn thời gian; ‘allowed employees to work from home’ nêu quyền làm tại nhà."},
+    {"id":"b1-10-11-12","vi":"Ứng viên phải có ít nhất một năm kinh nghiệm viết bài.","en":"Applicants had to have at least one year of writing experience.","explanation":"‘Had to have’ nêu điều kiện bắt buộc; ‘at least’ nghĩa là tối thiểu."},
+    {"id":"b1-10-11-13","vi":"Họ cũng cần gửi hai bài viết mẫu cùng hồ sơ.","en":"They also needed to send two writing samples with their résumé.","explanation":"‘Writing samples’ là bài viết mẫu; ‘with their résumé’ nêu tài liệu nộp kèm."},
+    {"id":"b1-10-11-14","vi":"Tôi nghe lại đoạn về hạn nộp vì người tư vấn nhắc đến cả hai ngày khá nhanh.","en":"I replayed the part about the deadlines because the adviser mentioned both dates quite quickly.","explanation":"‘Replayed’ là nghe lại; ‘because’ nêu lý do cần nghe thêm."},
+    {"id":"b1-10-11-15","vi":"Hồ sơ cho thư viện phải nộp chậm nhất vào thứ Sáu, còn cửa hàng sách nhận đến Chủ nhật.","en":"The library application was due by Friday, while the bookshop accepted applications until Sunday.","explanation":"‘Due by Friday’ là hạn chót vào thứ Sáu; ‘while’ đối chiếu hai hạn nộp."},
+    {"id":"b1-10-11-16","vi":"Tôi kiểm tra lại thông tin trên trang chính thức của từng nơi.","en":"I checked the information on each employer's official website.","explanation":"‘Each employer's’ dùng sở hữu cách cho từng nơi; ‘official website’ là trang chính thức."},
+    {"id":"b1-10-11-17","vi":"Trong bản tóm tắt, tôi tách yêu cầu bắt buộc khỏi điều được ưu tiên.","en":"In my summary, I separated essential requirements from preferences.","explanation":"‘Separated ... from’ là tách hai nhóm; ‘essential requirements’ là yêu cầu bắt buộc."},
+    {"id":"b1-10-11-18","vi":"Tôi viết rằng công việc ở thư viện hợp với người muốn làm bán thời gian.","en":"I wrote that the library job suited someone looking for part-time work.","explanation":"‘Suited’ nghĩa là phù hợp; ‘part-time work’ là công việc bán thời gian."},
+    {"id":"b1-10-11-19","vi":"Tôi cũng ghi rằng vị trí viết nội dung đòi hỏi kinh nghiệm và bài viết mẫu.","en":"I also noted that the writing role required experience and writing samples.","explanation":"‘Required’ nêu điều kiện; ‘writing samples’ là bài viết mẫu để chứng minh khả năng."},
+    {"id":"b1-10-11-20","vi":"Bản tóm tắt ngắn giúp tôi so sánh hai tin mà không phải nghe lại toàn bộ.","en":"The short summary helped me compare the two listings without replaying the whole recording.","explanation":"‘Helped me compare’ nêu lợi ích; ‘without replaying’ là không cần nghe lại."}
+  ]
+}

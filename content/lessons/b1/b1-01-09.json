@@ -1,0 +1,25 @@
+{
+  "id":"b1-01-09","level":"B1","topicNumber":1,"topic":"Những trải nghiệm đáng nhớ","lessonNumber":9,"title":"Đặt câu hỏi về trải nghiệm",
+  "sentences":[
+    {"id":"b1-01-09-01","vi":"Lần đầu bạn đi du lịch một mình là khi nào?","en":"When did you first travel on your own?","explanation":"“When did you ...?” hỏi thời điểm trong quá khứ; động từ chính trở về dạng nguyên mẫu sau “did”."},
+    {"id":"b1-01-09-02","vi":"Điều gì khiến bạn quyết định thực hiện chuyến đi đó?","en":"What made you decide to take that trip?","explanation":"“What made you decide” hỏi nguyên nhân dẫn đến quyết định; sau “make” dùng động từ nguyên mẫu không “to”."},
+    {"id":"b1-01-09-03","vi":"Bạn đã chuẩn bị những gì trước khi lên đường?","en":"What did you do to prepare before you left?","explanation":"“What did you do to prepare” hỏi hành động chuẩn bị; “before” xác định việc xảy ra trước khi đi."},
+    {"id":"b1-01-09-04","vi":"Bạn cảm thấy thế nào khi đến nơi?","en":"How did you feel when you arrived?","explanation":"“How did you feel?” hỏi cảm xúc; “when you arrived” nêu thời điểm cụ thể."},
+    {"id":"b1-01-09-05","vi":"Có điều gì xảy ra khác với kế hoạch không?","en":"Did anything happen that was different from your plan?","explanation":"Câu hỏi “Did anything happen ...?” hỏi sự kiện bất ngờ; “anything” thường dùng trong câu hỏi."},
+    {"id":"b1-01-09-06","vi":"Ai là người đầu tiên bạn gặp ở đó?","en":"Who was the first person you met there?","explanation":"“Who was the first person” hỏi một người cụ thể; “you met there” bổ nghĩa cho người ấy."},
+    {"id":"b1-01-09-07","vi":"Bạn đã làm gì khi nhận ra mình đi nhầm đường?","en":"What did you do when you realized you had taken the wrong road?","explanation":"“Had taken” là quá khứ hoàn thành vì việc đi nhầm xảy ra trước lúc nhận ra."},
+    {"id":"b1-01-09-08","vi":"Lúc đó, bạn có nhờ ai giúp đỡ không?","en":"Did you ask anyone for help at the time?","explanation":"“Ask someone for help” là cụm tự nhiên để nói nhờ giúp; “anyone” phù hợp với câu hỏi."},
+    {"id":"b1-01-09-09","vi":"Người đó đã phản ứng ra sao khi nghe chuyện?","en":"How did that person react when they heard the story?","explanation":"“How did ... react?” hỏi cách phản ứng; “they” có thể thay cho một người chưa xác định giới tính."},
+    {"id":"b1-01-09-10","vi":"Điều gì làm bạn ngạc nhiên nhất trong ngày hôm ấy?","en":"What surprised you most that day?","explanation":"“What surprised you most?” hỏi sự kiện nổi bật nhất; “what” làm chủ ngữ nên không cần “did”."},
+    {"id":"b1-01-09-11","vi":"Bạn có nhớ rõ thời tiết hôm đó không?","en":"Do you remember what the weather was like that day?","explanation":"“What the weather was like” là câu hỏi gián tiếp nên giữ trật tự chủ ngữ trước động từ."},
+    {"id":"b1-01-09-12","vi":"Bạn đã nghĩ gì ngay trước khi mọi chuyện thay đổi?","en":"What were you thinking just before everything changed?","explanation":"Quá khứ tiếp diễn “were you thinking” hỏi suy nghĩ đang diễn ra trước một sự kiện khác."},
+    {"id":"b1-01-09-13","vi":"Mọi chuyện kết thúc như thế nào?","en":"How did everything turn out in the end?","explanation":"“Turn out” hỏi kết quả sau cùng; “in the end” nhấn mạnh đoạn kết câu chuyện."},
+    {"id":"b1-01-09-14","vi":"Nếu được làm lại, bạn có thay đổi điều gì không?","en":"If you could do it again, would you change anything?","explanation":"Câu điều kiện loại hai hỏi lựa chọn giả định; “would” đặt ở đầu mệnh đề hỏi."},
+    {"id":"b1-01-09-15","vi":"Trải nghiệm ấy đã thay đổi cách bạn nhìn nhận bản thân như thế nào?","en":"How did that experience change the way you see yourself?","explanation":"“The way you see yourself” nói cách tự nhìn nhận; quá khứ đơn hỏi tác động của sự kiện."},
+    {"id":"b1-01-09-16","vi":"Bạn học được điều gì từ người đã giúp mình?","en":"What did you learn from the person who helped you?","explanation":"“Learn from” chỉ nguồn của bài học; “who helped you” xác định người được nhắc đến."},
+    {"id":"b1-01-09-17","vi":"Vì sao ký ức này vẫn rõ ràng với bạn?","en":"Why is this memory still so clear to you?","explanation":"“Why” hỏi nguyên nhân; hiện tại đơn diễn tả ký ức vẫn còn rõ đến bây giờ."},
+    {"id":"b1-01-09-18","vi":"Bạn đã kể câu chuyện này cho ai trước tiên?","en":"Who did you tell this story to first?","explanation":"“Who did you tell ... to?” hỏi người nhận câu chuyện; “first” chỉ thứ tự."},
+    {"id":"b1-01-09-19","vi":"Bạn muốn chia sẻ phần nào của câu chuyện nhất?","en":"Which part of the story do you most want to share?","explanation":"“Which part” hỏi lựa chọn trong một câu chuyện; “want to share” nêu phần người kể muốn chia sẻ."},
+    {"id":"b1-01-09-20","vi":"Bạn sẽ khuyên gì cho người sắp có trải nghiệm tương tự?","en":"What advice would you give someone about to have a similar experience?","explanation":"“Would you give” hỏi lời khuyên giả định; “about to” chỉ người sắp trải qua việc gì."}
+  ]
+}

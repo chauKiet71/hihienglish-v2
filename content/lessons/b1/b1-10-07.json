@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-07",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 7,
+  "title": "Trả lời câu hỏi phỏng vấn",
+  "sentences": [
+    {"id":"b1-10-07-01","vi":"Trước buổi phỏng vấn, tôi luyện trả lời một vài câu hỏi thường gặp.","en":"Before the interview, I practiced answering a few common questions.","explanation":"‘Practiced answering’ là luyện trả lời; sau ‘practice’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-10-07-02","vi":"Tôi không học thuộc từng câu vì muốn nói tự nhiên.","en":"I did not memorize every sentence because I wanted to sound natural.","explanation":"‘Because’ dẫn lý do; ‘sound natural’ nghĩa là nói nghe tự nhiên."},
+    {"id":"b1-10-07-03","vi":"Người phỏng vấn hỏi: 'Bạn có thể giới thiệu ngắn gọn về bản thân không?'","en":"The interviewer asked, 'Could you tell me a little about yourself?'","explanation":"‘Could you’ là cách hỏi lịch sự; ‘a little about yourself’ yêu cầu giới thiệu ngắn."},
+    {"id":"b1-10-07-04","vi":"Tôi nêu kinh nghiệm liên quan thay vì kể lại toàn bộ cuộc đời mình.","en":"I focused on relevant experience instead of telling my whole life story.","explanation":"‘Focused on’ là tập trung vào; ‘instead of’ nêu điều được tránh khi trả lời."},
+    {"id":"b1-10-07-05","vi":"Tôi nói rằng mình từng chuẩn bị nội dung mạng xã hội cho một cửa hàng sách.","en":"I said that I had prepared social media content for a bookshop.","explanation":"‘Said that’ dẫn câu trả lời; ‘had prepared’ nêu công việc đã làm trước buổi phỏng vấn."},
+    {"id":"b1-10-07-06","vi":"Sau đó, họ hỏi vì sao tôi muốn làm việc tại công ty này.","en":"Then they asked why I wanted to work for this company.","explanation":"‘Asked why’ dẫn câu hỏi gián tiếp; ‘work for’ chỉ làm việc cho công ty."},
+    {"id":"b1-10-07-07","vi":"Tôi nhắc đến những dự án thiết kế cho cộng đồng mà mình đã tìm hiểu.","en":"I mentioned the community design projects I had learned about.","explanation":"‘Mentioned’ là nhắc đến; ‘had learned about’ chỉ việc tìm hiểu trước khi trả lời."},
+    {"id":"b1-10-07-08","vi":"Tôi giải thích rằng mình thích làm ra hình ảnh dễ hiểu cho nhiều người.","en":"I explained that I enjoy creating images that many people can understand.","explanation":"‘Explained that’ dẫn lý do; ‘images that ...’ có mệnh đề bổ nghĩa cho hình ảnh."},
+    {"id":"b1-10-07-09","vi":"Khi được hỏi về điểm mạnh, tôi chọn một kỹ năng phù hợp với vị trí.","en":"When asked about my strengths, I chose a skill relevant to the role.","explanation":"‘When asked about’ rút gọn tình huống được hỏi; ‘relevant to’ là phù hợp với."},
+    {"id":"b1-10-07-10","vi":"Tôi nói mình chú ý đến chi tiết và đưa ra ví dụ từ một áp phích đã làm.","en":"I said I paid attention to detail and gave an example from a poster I had made.","explanation":"‘Paid attention to detail’ diễn tả sự cẩn thận; ‘gave an example’ bổ sung chứng cứ."},
+    {"id":"b1-10-07-11","vi":"Người phỏng vấn cũng muốn biết tôi xử lý góp ý như thế nào.","en":"The interviewer also wanted to know how I handled feedback.","explanation":"‘Wanted to know how’ dẫn điều muốn hỏi; ‘handled feedback’ là cách tiếp nhận và xử lý góp ý."},
+    {"id":"b1-10-07-12","vi":"Tôi kể về lần mình sửa một thiết kế sau khi nghe ý kiến của giáo viên.","en":"I described a time when I revised a design after listening to my teacher's comments.","explanation":"‘A time when’ giới thiệu một tình huống cụ thể; ‘after listening to’ nêu thứ tự hành động."},
+    {"id":"b1-10-07-13","vi":"Tôi nói rõ thay đổi mình đã làm và lý do của thay đổi đó.","en":"I explained what I changed and why I changed it.","explanation":"Hai mệnh đề ‘what’ và ‘why’ giúp câu trả lời nêu cả việc làm lẫn lý do."},
+    {"id":"b1-10-07-14","vi":"Khi câu hỏi chưa rõ, tôi xin người phỏng vấn giải thích thêm.","en":"When a question was unclear, I asked the interviewer to explain it further.","explanation":"‘When’ nêu tình huống; ‘asked ... to explain’ là nhờ người khác giải thích."},
+    {"id":"b1-10-07-15","vi":"Tôi dành vài giây suy nghĩ trước khi trả lời câu hỏi khó.","en":"I took a few seconds to think before answering a difficult question.","explanation":"‘Took a few seconds to think’ là dành thời gian suy nghĩ; sau ‘before’ dùng ‘-ing’."},
+    {"id":"b1-10-07-16","vi":"Nếu chưa có kinh nghiệm về một việc, tôi nói thật điều đó.","en":"If I had no experience with a task, I said so honestly.","explanation":"‘If’ nêu trường hợp; ‘said so honestly’ là thừa nhận trung thực điều vừa nêu."},
+    {"id":"b1-10-07-17","vi":"Tôi thêm rằng mình sẵn sàng học cách làm việc đó.","en":"I added that I was willing to learn how to do it.","explanation":"‘Added that’ bổ sung ý; ‘willing to learn’ diễn tả sự sẵn lòng học."},
+    {"id":"b1-10-07-18","vi":"Tôi giữ câu trả lời ngắn và dừng lại khi đã nêu đủ ý.","en":"I kept my answers brief and stopped once I had made my point.","explanation":"‘Kept ... brief’ là trả lời ngắn gọn; ‘once’ chỉ lúc đã trình bày đủ ý."},
+    {"id":"b1-10-07-19","vi":"Cuối buổi, tôi hỏi khi nào công ty dự kiến thông báo kết quả.","en":"At the end, I asked when the company expected to share its decision.","explanation":"‘Asked when’ dẫn câu hỏi gián tiếp; ‘expected to’ chỉ thời điểm dự kiến."},
+    {"id":"b1-10-07-20","vi":"Tôi nhận ra câu trả lời cụ thể giúp người phỏng vấn hiểu rõ khả năng của mình.","en":"I realized that specific answers helped the interviewer understand my abilities better.","explanation":"‘Realized that’ dẫn điều rút ra; ‘helped ... understand’ nêu tác dụng của câu trả lời."}
+  ]
+}

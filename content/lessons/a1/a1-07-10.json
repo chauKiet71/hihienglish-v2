@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-10",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 10,
+  "title": "Mô tả một bức tranh đơn giản",
+  "sentences": [
+    {
+      "id": "a1-07-10-01",
+      "vi": "Trong tranh có một ngôi nhà.",
+      "en": "There is a house in the picture.",
+      "explanation": "“There is” giới thiệu một vật; “in the picture” nêu bối cảnh."
+    },
+    {
+      "id": "a1-07-10-02",
+      "vi": "Ngôi nhà màu trắng.",
+      "en": "The house is white.",
+      "explanation": "“The house” chỉ ngôi nhà vừa nói; “white” là màu trắng."
+    },
+    {
+      "id": "a1-07-10-03",
+      "vi": "Mái nhà màu đỏ.",
+      "en": "The roof is red.",
+      "explanation": "“The roof” là mái nhà xác định trong tranh; “red” đứng sau “is”."
+    },
+    {
+      "id": "a1-07-10-04",
+      "vi": "Cửa ra vào màu xanh dương.",
+      "en": "The door is blue.",
+      "explanation": "“The door” số ít nên đi với “is”; “blue” chỉ màu."
+    },
+    {
+      "id": "a1-07-10-05",
+      "vi": "Có hai cửa sổ hình vuông.",
+      "en": "There are two square windows.",
+      "explanation": "“There are” dùng với số nhiều; “square” đứng trước “windows”."
+    },
+    {
+      "id": "a1-07-10-06",
+      "vi": "Bên trái nhà có một cái cây.",
+      "en": "There is a tree to the left of the house.",
+      "explanation": "“To the left of” chỉ vị trí bên trái của nhà."
+    },
+    {
+      "id": "a1-07-10-07",
+      "vi": "Lá cây màu xanh lá.",
+      "en": "The leaves are green.",
+      "explanation": "“Leaves” số nhiều nên đi với “are”."
+    },
+    {
+      "id": "a1-07-10-08",
+      "vi": "Bên phải nhà có một chiếc xe.",
+      "en": "There is a car to the right of the house.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-07-10-09",
+      "vi": "Chiếc xe màu vàng.",
+      "en": "The car is yellow.",
+      "explanation": "“The car” chỉ xe đã nhắc; “yellow” mô tả màu."
+    },
+    {
+      "id": "a1-07-10-10",
+      "vi": "Trên trời có một mặt trời hình tròn.",
+      "en": "There is a round sun in the sky.",
+      "explanation": "“Round” đứng trước “sun”; “in the sky” nêu vị trí."
+    },
+    {
+      "id": "a1-07-10-11",
+      "vi": "Mặt trời màu cam.",
+      "en": "The sun is orange.",
+      "explanation": "“Orange” ở đây là tính từ màu sắc đứng sau “is”."
+    },
+    {
+      "id": "a1-07-10-12",
+      "vi": "Có ba đám mây trắng.",
+      "en": "There are three white clouds.",
+      "explanation": "“There are” đi với số nhiều; “white” đứng trước “clouds”."
+    },
+    {
+      "id": "a1-07-10-13",
+      "vi": "Dưới cái cây có một con mèo.",
+      "en": "There is a cat under the tree.",
+      "explanation": "“Under” chỉ vị trí phía dưới; “there is” giới thiệu một con mèo."
+    },
+    {
+      "id": "a1-07-10-14",
+      "vi": "Con mèo màu đen.",
+      "en": "The cat is black.",
+      "explanation": "“The cat” chỉ con mèo vừa nhắc; “black” là màu đen."
+    },
+    {
+      "id": "a1-07-10-15",
+      "vi": "Có một quả bóng cạnh con mèo.",
+      "en": "There is a ball next to the cat.",
+      "explanation": "“Next to” nghĩa là ngay bên cạnh; “a ball” là một quả bóng."
+    },
+    {
+      "id": "a1-07-10-16",
+      "vi": "Quả bóng màu hồng.",
+      "en": "The ball is pink.",
+      "explanation": "“The ball” là quả bóng đã nhắc; “pink” đứng sau “is”."
+    },
+    {
+      "id": "a1-07-10-17",
+      "vi": "Bạn thấy bao nhiêu người trong tranh?",
+      "en": "How many people do you see in the picture?",
+      "explanation": "“How many” hỏi số lượng; “do” tạo câu hỏi với “you”."
+    },
+    {
+      "id": "a1-07-10-18",
+      "vi": "Tôi thấy hai người.",
+      "en": "I see two people.",
+      "explanation": "“People” là danh từ số nhiều sau “two”."
+    },
+    {
+      "id": "a1-07-10-19",
+      "vi": "Một người đứng trước nhà.",
+      "en": "One person is standing in front of the house.",
+      "explanation": "“In front of” chỉ vị trí phía trước; “is standing” mô tả hành động trong tranh."
+    },
+    {
+      "id": "a1-07-10-20",
+      "vi": "Người kia đứng cạnh xe.",
+      "en": "The other person is standing next to the car.",
+      "explanation": "“The other person” chỉ người còn lại; “next to” là bên cạnh."
+    }
+  ]
+}

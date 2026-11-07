@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:02,360
+I need to get off at the Central Hospital stop.
+
+2
+00:00:02,643 --> 00:00:03,800
+Which stop is that?
+
+3
+00:00:04,079 --> 00:00:05,880
+It's the fifth stop on this route.
+
+4
+00:00:06,071 --> 00:00:08,280
+Do I have to change buses before we get there?
+
+5
+00:00:08,560 --> 00:00:10,920
+No, this bus goes straight to the hospital.
+
+6
+00:00:11,179 --> 00:00:13,160
+Please let me know when we're near that stop.
+
+7
+00:00:13,363 --> 00:00:14,920
+I'll watch the display on the bus.
+
+8
+00:00:15,164 --> 00:00:16,920
+The next stop is Flower Park.
+
+9
+00:00:17,221 --> 00:00:19,400
+How many stops are left after Flower Park?
+
+10
+00:00:19,623 --> 00:00:21,880
+There's just one more stop until the hospital.
+
+11
+00:00:22,084 --> 00:00:23,880
+I'll get my bag ready before getting off.
+
+12
+00:00:24,293 --> 00:00:26,040
+Do I need to press the stop button?
+
+13
+00:00:26,262 --> 00:00:28,840
+Yes, press it before the bus reaches the stop.
+
+14
+00:00:29,281 --> 00:00:31,640
+I just heard the Central Hospital stop announced.
+
+15
+00:00:31,852 --> 00:00:33,720
+Should I get off at the front or back door?
+
+16
+00:00:33,971 --> 00:00:35,560
+Use the back door to get off.
+
+17
+00:00:35,816 --> 00:00:37,480
+Is the hospital close to this stop?
+
+18
+00:00:37,791 --> 00:00:40,440
+Yes, the hospital is just across the street.
+
+19
+00:00:40,728 --> 00:00:42,680
+I'll wait for the green light before crossing.
+
+20
+00:00:43,033 --> 00:00:45,000
+Thanks, I got off at the right stop.
+

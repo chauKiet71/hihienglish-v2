@@ -1,0 +1,80 @@
+1
+00:00:00,059 --> 00:00:01,640
+This tag says one dollar.
+
+2
+00:00:01,918 --> 00:00:03,800
+I read that price as one dollar.
+
+3
+00:00:04,001 --> 00:00:05,800
+That tag says two dollars.
+
+4
+00:00:06,008 --> 00:00:07,560
+The pen costs two dollars.
+
+5
+00:00:07,771 --> 00:00:09,880
+The price on the sign is five dollars.
+
+6
+00:00:10,125 --> 00:00:11,880
+I see the number five on the tag.
+
+7
+00:00:12,107 --> 00:00:14,360
+A notebook is three dollars and fifty cents.
+
+8
+00:00:14,571 --> 00:00:18,040
+Three dollars and fifty cents is written as $3.50.
+
+9
+00:00:18,252 --> 00:00:19,880
+Half a dollar is fifty cents.
+
+10
+00:00:20,020 --> 00:00:21,960
+One dollar has one hundred cents.
+
+11
+00:00:22,180 --> 00:00:23,720
+This item is ten dollars.
+
+12
+00:00:23,916 --> 00:00:25,880
+That item is fifteen dollars.
+
+13
+00:00:26,160 --> 00:00:27,720
+Read the price on the red tag.
+
+14
+00:00:28,021 --> 00:00:30,040
+The red tag says twenty dollars.
+
+15
+00:00:30,194 --> 00:00:32,040
+This price has a zero at the end.
+
+16
+00:00:32,301 --> 00:00:34,120
+Read $25 aloud.
+
+17
+00:00:34,502 --> 00:00:35,960
+I say twenty-five dollars.
+
+18
+00:00:36,180 --> 00:00:38,520
+Nineteen dollars is less than twenty dollars.
+
+19
+00:00:38,656 --> 00:00:40,120
+Check the currency on the tag.
+
+20
+00:00:40,397 --> 00:00:41,800
+The tag has a dollar sign.
+

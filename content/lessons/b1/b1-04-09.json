@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-09",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 9,
+  "title": "Đưa lời khuyên cho người mới",
+  "sentences": [
+    {"id":"b1-04-09-01","vi":"Nếu bạn mới học tiếng Anh, hãy bắt đầu bằng một mục tiêu nhỏ.","en":"If you are new to English, start with a small goal.","explanation":"Mệnh đề ‘if’ nêu đối tượng áp dụng; ‘start with’ dùng để khuyên bước đầu."},
+    {"id":"b1-04-09-02","vi":"Bạn có thể đặt mục tiêu giới thiệu bản thân bằng năm câu.","en":"You could aim to introduce yourself in five sentences.","explanation":"‘Could’ đưa gợi ý nhẹ nhàng; ‘aim to’ nghĩa là đặt mục tiêu làm gì."},
+    {"id":"b1-04-09-03","vi":"Đừng cố học một trăm từ mới trong một ngày.","en":"Do not try to learn a hundred new words in one day.","explanation":"Câu mệnh lệnh phủ định dùng ‘Do not’; ‘try to learn’ nói nỗ lực học."},
+    {"id":"b1-04-09-04","vi":"Hãy chọn vài từ mà bạn thực sự có thể dùng trong cuộc sống.","en":"Choose a few words that you can actually use in daily life.","explanation":"‘That you can actually use’ xác định nhóm từ hữu ích; câu mệnh lệnh dùng ‘Choose’."},
+    {"id":"b1-04-09-05","vi":"Viết một câu riêng với mỗi từ sẽ giúp bạn nhớ cách dùng.","en":"Writing your own sentence with each word will help you remember how to use it.","explanation":"‘Writing’ làm chủ ngữ; ‘how to use it’ diễn tả cách dùng từ."},
+    {"id":"b1-04-09-06","vi":"Bạn nên dành chút thời gian nghe tiếng Anh mỗi ngày, dù chỉ năm phút.","en":"You should spend a little time listening to English every day, even if it is only five minutes.","explanation":"‘Should’ đưa lời khuyên; sau ‘spend time’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-09-07","vi":"Lúc đầu, hãy chọn đoạn nghe chậm và rõ.","en":"At first, choose recordings with slow, clear speech.","explanation":"‘At first’ đặt giai đoạn bắt đầu; ‘with slow, clear speech’ mô tả bài nghe phù hợp."},
+    {"id":"b1-04-09-08","vi":"Bạn không cần hiểu từng từ để nắm ý chính.","en":"You do not need to understand every word to get the main idea.","explanation":"‘Do not need to’ nói điều không bắt buộc; ‘to get’ nêu mục đích hiểu ý chính."},
+    {"id":"b1-04-09-09","vi":"Nếu một bài nghe quá khó, hãy thử bài dễ hơn trước.","en":"If a recording is too difficult, try an easier one first.","explanation":"‘If’ nêu tình huống; ‘an easier one’ thay cho một bài nghe dễ hơn."},
+    {"id":"b1-04-09-10","vi":"Hãy đọc to những câu ngắn để quen với âm của tiếng Anh.","en":"Read short sentences aloud to get used to the sounds of English.","explanation":"‘Aloud’ nghĩa là thành tiếng; ‘to get used to’ nêu mục đích làm quen."},
+    {"id":"b1-04-09-11","vi":"Nếu có bạn học, hai người có thể luyện một đoạn hội thoại đơn giản.","en":"If you have a study partner, you can practise a simple conversation together.","explanation":"‘If’ đặt điều kiện; ‘together’ cho thấy hai người luyện chung."},
+    {"id":"b1-04-09-12","vi":"Đừng đợi đến khi nói hoàn hảo mới bắt đầu trò chuyện.","en":"Do not wait until you speak perfectly before starting a conversation.","explanation":"‘Do not wait until’ khuyên không trì hoãn; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-09-13","vi":"Khi mắc lỗi, hãy hỏi cách nói đúng rồi thử lại.","en":"When you make a mistake, ask for the correct expression and try again.","explanation":"‘When’ nêu tình huống; hai động từ mệnh lệnh ‘ask’ và ‘try’ chỉ bước xử lý."},
+    {"id":"b1-04-09-14","vi":"Bạn có thể ghi lại một lỗi thường gặp để ôn vào cuối tuần.","en":"You can write down one common mistake to review at the weekend.","explanation":"‘Can’ nêu cách làm khả thi; ‘to review’ nêu mục đích ghi lại."},
+    {"id":"b1-04-09-15","vi":"Hãy dùng tài liệu bạn thấy thú vị, không chỉ tài liệu người khác chọn.","en":"Use materials you find interesting, not just materials other people choose.","explanation":"‘You find interesting’ bổ nghĩa cho ‘materials’; ‘not just’ giới hạn lựa chọn theo người khác."},
+    {"id":"b1-04-09-16","vi":"Một câu chuyện ngắn về sở thích có thể khiến bạn muốn học tiếp.","en":"A short story about your interests may make you want to keep learning.","explanation":"‘May’ nêu khả năng; ‘make you want to’ diễn tả tác động đến động lực."},
+    {"id":"b1-04-09-17","vi":"Hãy dành một ngày mỗi tuần để xem lại những gì đã học.","en":"Set aside one day a week to review what you have learned.","explanation":"‘Set aside’ là dành riêng thời gian; ‘what you have learned’ chỉ nội dung đã học."},
+    {"id":"b1-04-09-18","vi":"Đừng so tốc độ học của mình với người khác.","en":"Do not compare your learning speed with other people's.","explanation":"‘Compare ... with’ là so sánh với; ‘other people's’ thay cho tốc độ học của người khác."},
+    {"id":"b1-04-09-19","vi":"Hãy chú ý những việc hôm nay bạn làm tốt hơn tháng trước.","en":"Notice what you can do better today than you could last month.","explanation":"‘Better ... than’ so sánh khả năng theo thời gian; ‘could’ thay cho ‘could do’."},
+    {"id":"b1-04-09-20","vi":"Quan trọng nhất, hãy chọn nhịp học mà bạn có thể duy trì lâu dài.","en":"Most importantly, choose a study pace that you can maintain over time.","explanation":"‘Most importantly’ giới thiệu lời khuyên chính; ‘that you can maintain’ xác định nhịp học phù hợp."}
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:02,280
+Write the name of the dish you want to order.
+
+2
+00:00:02,702 --> 00:00:04,440
+I'd like to order chicken soup.
+
+3
+00:00:04,820 --> 00:00:06,280
+Add a drink to the order.
+
+4
+00:00:06,555 --> 00:00:07,960
+I'd like a glass of water.
+
+5
+00:00:08,370 --> 00:00:10,440
+I'd also like a plate of vegetables.
+
+6
+00:00:10,825 --> 00:00:13,000
+Write a question about the price of the soup.
+
+7
+00:00:13,446 --> 00:00:14,600
+How much is the soup?
+
+8
+00:00:15,018 --> 00:00:16,920
+The soup is five dollars.
+
+9
+00:00:17,321 --> 00:00:19,720
+Ask the price of a glass of orange juice.
+
+10
+00:00:20,106 --> 00:00:22,120
+How much is a glass of orange juice?
+
+11
+00:00:22,437 --> 00:00:24,600
+The orange juice is three dollars.
+
+12
+00:00:24,731 --> 00:00:26,760
+Write the total price of the two items.
+
+13
+00:00:27,054 --> 00:00:29,960
+The soup and orange juice are eight dollars altogether.
+
+14
+00:00:30,201 --> 00:00:31,640
+Write a request for a dessert.
+
+15
+00:00:31,882 --> 00:00:33,720
+A slice of cake, please.
+
+16
+00:00:34,078 --> 00:00:35,960
+A slice of cake is two dollars.
+
+17
+00:00:36,153 --> 00:00:37,160
+May I see the menu?
+
+18
+00:00:37,590 --> 00:00:38,920
+I'd like to change my order.
+
+19
+00:00:39,330 --> 00:00:40,920
+I'll have fish instead of chicken.
+
+20
+00:00:41,237 --> 00:00:42,520
+This is my final order.
+

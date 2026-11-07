@@ -1,0 +1,80 @@
+1
+00:00:00,082 --> 00:00:02,280
+Read the passage about Lan's way to school.
+
+2
+00:00:02,499 --> 00:00:04,040
+Lan lives near the school.
+
+3
+00:00:04,297 --> 00:00:05,800
+How does Lan get to school?
+
+4
+00:00:06,096 --> 00:00:07,400
+Lan walks to school.
+
+5
+00:00:07,659 --> 00:00:09,640
+First, Lan passes a park.
+
+6
+00:00:09,843 --> 00:00:11,160
+Is the park near Lan's home?
+
+7
+00:00:11,429 --> 00:00:13,880
+Yes, the park is opposite Lan's home.
+
+8
+00:00:14,036 --> 00:00:16,040
+After the park, Lan turns right.
+
+9
+00:00:16,420 --> 00:00:18,360
+Which place does Lan pass next?
+
+10
+00:00:18,530 --> 00:00:19,960
+Lan passes the library.
+
+11
+00:00:20,248 --> 00:00:21,960
+The library is next to the school.
+
+12
+00:00:22,180 --> 00:00:23,880
+Choose the picture showing Lan's route.
+
+13
+00:00:24,083 --> 00:00:26,040
+Read the passage about Binh's neighborhood.
+
+14
+00:00:26,296 --> 00:00:28,120
+Binh's house is near the supermarket.
+
+15
+00:00:28,273 --> 00:00:29,320
+Where is the bakery?
+
+16
+00:00:29,573 --> 00:00:32,520
+The bakery is between the supermarket and the post office.
+
+17
+00:00:32,729 --> 00:00:34,120
+Where does Binh buy bread?
+
+18
+00:00:34,363 --> 00:00:35,960
+Binh buys bread at the bakery.
+
+19
+00:00:36,287 --> 00:00:37,720
+Is the park near Binh's house?
+
+20
+00:00:37,899 --> 00:00:40,520
+No, the park is farther away than the library.
+

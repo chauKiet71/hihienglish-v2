@@ -1,0 +1,84 @@
+1
+00:00:00,108 --> 00:00:02,600
+Excuse me, could I ask for directions?
+
+2
+00:00:02,842 --> 00:00:05,000
+I'd like to go to the nearby post office.
+
+3
+00:00:05,195 --> 00:00:07,240
+How do I get to the post office from here?
+
+4
+00:00:07,554 --> 00:00:09,320
+Do you know where the post office is?
+
+5
+00:00:09,576 --> 00:00:11,880
+The post office is on the other side of the park.
+
+6
+00:00:12,080 --> 00:00:13,080
+Can I walk there?
+
+7
+00:00:13,327 --> 00:00:15,880
+Yes, it only takes about ten minutes.
+
+8
+00:00:16,147 --> 00:00:17,320
+Which road should I take?
+
+9
+00:00:17,616 --> 00:00:19,000
+Take this main road.
+
+10
+00:00:19,354 --> 00:00:21,320
+Is there a bus stop near the post office?
+
+11
+00:00:21,633 --> 00:00:23,560
+There's one right in front of the building.
+
+12
+00:00:23,757 --> 00:00:26,200
+I want to go to the museum from the post office.
+
+13
+00:00:26,442 --> 00:00:27,880
+Is the museum far away?
+
+14
+00:00:28,079 --> 00:00:30,120
+No, it's only two blocks away.
+
+15
+00:00:30,379 --> 00:00:32,040
+Could you show me where it is on the map?
+
+16
+00:00:32,239 --> 00:00:34,600
+Here's the post office, and there's the museum.
+
+17
+00:00:34,844 --> 00:00:36,360
+I understand the way now.
+
+18
+00:00:36,539 --> 00:00:37,720
+Thank you for helping me.
+
+19
+00:00:37,934 --> 00:00:38,600
+You're welcome.
+
+20
+00:00:38,755 --> 00:00:39,640
+Have a good trip.
+
+21
+00:00:39,797 --> 00:00:41,960
+If I get lost, I'll check the map again.
+

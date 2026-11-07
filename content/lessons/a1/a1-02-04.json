@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-04",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 4,
+  "title": "Đánh vần tên",
+  "sentences": [
+    {
+      "id": "a1-02-04-01",
+      "vi": "Tên tôi là An.",
+      "en": "My name is An.",
+      "explanation": "“My name” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-04-02",
+      "vi": "Tên tôi viết là A-N.",
+      "en": "My name is spelled A-N.",
+      "explanation": "“Is spelled” diễn tả cách đánh vần; mỗi chữ cái được đọc riêng."
+    },
+    {
+      "id": "a1-02-04-03",
+      "vi": "Tôi tên là Mai.",
+      "en": "I'm Mai.",
+      "explanation": "“I'm” rút gọn từ “I am” khi tự giới thiệu tên."
+    },
+    {
+      "id": "a1-02-04-04",
+      "vi": "Mai được đánh vần là M-A-I.",
+      "en": "Mai is spelled M-A-I.",
+      "explanation": "“Is spelled” nêu thứ tự các chữ cái tạo thành tên Mai."
+    },
+    {
+      "id": "a1-02-04-05",
+      "vi": "Tên anh ấy là Ben.",
+      "en": "His name is Ben.",
+      "explanation": "“His” chỉ người nam; “his name” số ít đi với “is”."
+    },
+    {
+      "id": "a1-02-04-06",
+      "vi": "Ben được viết là B-E-N.",
+      "en": "Ben is spelled B-E-N.",
+      "explanation": "Tên riêng “Ben” viết hoa; các chữ cái tách nhau bằng dấu gạch nối."
+    },
+    {
+      "id": "a1-02-04-07",
+      "vi": "Tên cô ấy là Lan.",
+      "en": "Her name is Lan.",
+      "explanation": "“Her” chỉ người nữ; “Lan” là tên riêng nên viết hoa."
+    },
+    {
+      "id": "a1-02-04-08",
+      "vi": "Lan được viết là L-A-N.",
+      "en": "Lan is spelled L-A-N.",
+      "explanation": "“Is spelled” là cấu trúc bị động nói cách viết một từ hoặc tên."
+    },
+    {
+      "id": "a1-02-04-09",
+      "vi": "Tên bạn tôi là Tom.",
+      "en": "My friend's name is Tom.",
+      "explanation": "Dấu sở hữu “'s” sau “friend” diễn tả tên thuộc về người bạn."
+    },
+    {
+      "id": "a1-02-04-10",
+      "vi": "Tom được viết là T-O-M.",
+      "en": "Tom is spelled T-O-M.",
+      "explanation": "Ba chữ cái được nêu theo đúng thứ tự trong tên Tom."
+    },
+    {
+      "id": "a1-02-04-11",
+      "vi": "Tên tôi bắt đầu bằng chữ H.",
+      "en": "My name starts with H.",
+      "explanation": "“My name” số ít nên động từ “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-04-12",
+      "vi": "Tên tôi kết thúc bằng chữ Y.",
+      "en": "My name ends with Y.",
+      "explanation": "“Ends with” diễn tả chữ cái cuối cùng của tên."
+    },
+    {
+      "id": "a1-02-04-13",
+      "vi": "Tên tôi có ba chữ cái.",
+      "en": "My name has three letters.",
+      "explanation": "“My name” số ít đi với “has”; sau “three” dùng “letters” số nhiều."
+    },
+    {
+      "id": "a1-02-04-14",
+      "vi": "Tên bạn có bốn chữ cái.",
+      "en": "Your name has four letters.",
+      "explanation": "“Your name” là chủ ngữ số ít nên dùng “has”."
+    },
+    {
+      "id": "a1-02-04-15",
+      "vi": "Chữ đầu tiên là M.",
+      "en": "The first letter is M.",
+      "explanation": "“First” là số thứ tự; chủ ngữ số ít “the first letter” đi với “is”."
+    },
+    {
+      "id": "a1-02-04-16",
+      "vi": "Chữ cuối cùng là N.",
+      "en": "The last letter is N.",
+      "explanation": "“Last” nói vị trí cuối; “the” xác định chữ cuối của tên."
+    },
+    {
+      "id": "a1-02-04-17",
+      "vi": "Hãy nói từng chữ cái một.",
+      "en": "Say each letter one by one.",
+      "explanation": "“One by one” nghĩa là lần lượt từng cái; câu mệnh lệnh bắt đầu bằng “Say”."
+    },
+    {
+      "id": "a1-02-04-18",
+      "vi": "Hãy nói chậm hơn nhé.",
+      "en": "Please say it more slowly.",
+      "explanation": "“More slowly” là dạng so sánh hơn của trạng từ “slowly”."
+    },
+    {
+      "id": "a1-02-04-19",
+      "vi": "Tôi đã nghe chữ A rồi.",
+      "en": "I heard the letter A.",
+      "explanation": "“Heard” là quá khứ của “hear”, nói điều vừa nghe thấy."
+    },
+    {
+      "id": "a1-02-04-20",
+      "vi": "Tôi đã ghi lại tên bạn.",
+      "en": "I wrote down your name.",
+      "explanation": "“Wrote down” là quá khứ của “write down”, nghĩa là ghi lại."
+    }
+  ]
+}

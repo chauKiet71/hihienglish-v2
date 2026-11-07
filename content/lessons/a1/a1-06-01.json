@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-01",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 1,
+  "title": "Gọi tên đồ dùng học tập",
+  "sentences": [
+    {
+      "id": "a1-06-01-01",
+      "vi": "Đây là một cây bút mực.",
+      "en": "This is a pen.",
+      "explanation": "“A pen” là một cây bút mực; danh từ đếm được số ít cần “a”."
+    },
+    {
+      "id": "a1-06-01-02",
+      "vi": "Đó là một cây bút chì.",
+      "en": "That is a pencil.",
+      "explanation": "“That is” dùng để chỉ đồ vật ở xa hơn; “a pencil” là bút chì."
+    },
+    {
+      "id": "a1-06-01-03",
+      "vi": "Tôi có một quyển vở.",
+      "en": "I have a notebook.",
+      "explanation": "“A notebook” là danh từ đếm được số ít nên có “a”."
+    },
+    {
+      "id": "a1-06-01-04",
+      "vi": "Bạn ấy có một quyển sách.",
+      "en": "She has a book.",
+      "explanation": "“She” đi với “has”; “a book” là một quyển sách."
+    },
+    {
+      "id": "a1-06-01-05",
+      "vi": "Đây là cặp sách của tôi.",
+      "en": "This is my school bag.",
+      "explanation": "“My” chỉ sự sở hữu; “school bag” là cặp dùng đi học."
+    },
+    {
+      "id": "a1-06-01-06",
+      "vi": "Thước kẻ ở trên bàn.",
+      "en": "The ruler is on the desk.",
+      "explanation": "“On” chỉ vị trí trên bề mặt; “the ruler” là thước đã biết."
+    },
+    {
+      "id": "a1-06-01-07",
+      "vi": "Tôi cần một cục tẩy.",
+      "en": "I need an eraser.",
+      "explanation": "Dùng “an” trước âm nguyên âm đầu của “eraser”."
+    },
+    {
+      "id": "a1-06-01-08",
+      "vi": "Bạn có đồ gọt bút chì không?",
+      "en": "Do you have a pencil sharpener?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-06-01-09",
+      "vi": "Cái kéo ở trong hộp.",
+      "en": "The scissors are in the box.",
+      "explanation": "“Scissors” luôn ở dạng số nhiều khi chỉ cái kéo nên dùng “are”."
+    },
+    {
+      "id": "a1-06-01-10",
+      "vi": "Tôi có một cây bút đánh dấu.",
+      "en": "I have a highlighter.",
+      "explanation": "“A highlighter” là bút đánh dấu; danh từ số ít dùng “a”."
+    },
+    {
+      "id": "a1-06-01-11",
+      "vi": "Giấy ở bên cạnh máy tính.",
+      "en": "The paper is next to the computer.",
+      "explanation": "“Next to” nghĩa là bên cạnh; “paper” là giấy nói chung."
+    },
+    {
+      "id": "a1-06-01-12",
+      "vi": "Đây là một tờ giấy.",
+      "en": "This is a sheet of paper.",
+      "explanation": "“A sheet of paper” là một tờ giấy; “paper” thường không đếm trực tiếp."
+    },
+    {
+      "id": "a1-06-01-13",
+      "vi": "Giáo viên có một cái bảng.",
+      "en": "The teacher has a board.",
+      "explanation": "“The teacher” số ít nên dùng “has”; “a board” là một cái bảng."
+    },
+    {
+      "id": "a1-06-01-14",
+      "vi": "Tôi viết bằng bút mực.",
+      "en": "I write with a pen.",
+      "explanation": "“With a pen” chỉ dụng cụ dùng để viết."
+    },
+    {
+      "id": "a1-06-01-15",
+      "vi": "Bạn ấy vẽ bằng bút chì.",
+      "en": "He draws with a pencil.",
+      "explanation": "“He” làm “draw” thêm “s”; “with” chỉ dụng cụ."
+    },
+    {
+      "id": "a1-06-01-16",
+      "vi": "Tôi có một hộp bút.",
+      "en": "I have a pencil case.",
+      "explanation": "“Pencil case” là hộp bút; danh từ số ít cần “a”."
+    },
+    {
+      "id": "a1-06-01-17",
+      "vi": "Tập tài liệu ở trên ghế.",
+      "en": "The folder is on the chair.",
+      "explanation": "“Folder” là tập đựng tài liệu; “on” chỉ vị trí trên ghế."
+    },
+    {
+      "id": "a1-06-01-18",
+      "vi": "Chúng tôi dùng máy tính trong lớp.",
+      "en": "We use computers in class.",
+      "explanation": "“Computers” số nhiều chỉ máy tính nói chung; “in class” là trong giờ học."
+    },
+    {
+      "id": "a1-06-01-19",
+      "vi": "Tôi mở sách giáo khoa.",
+      "en": "I open my textbook.",
+      "explanation": "“Textbook” là sách giáo khoa; “my” chỉ cuốn của người nói."
+    },
+    {
+      "id": "a1-06-01-20",
+      "vi": "Xin hãy cất đồ dùng học tập.",
+      "en": "Please put away your school supplies.",
+      "explanation": "“Put away” nghĩa là cất gọn; “please” làm lời yêu cầu lịch sự."
+    }
+  ]
+}

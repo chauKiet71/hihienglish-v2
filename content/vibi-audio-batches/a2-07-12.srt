@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:03,000
+Ha needs to buy train tickets for herself and her mother.
+
+2
+00:00:03,249 --> 00:00:05,160
+They go to the ticket counter at the station.
+
+3
+00:00:05,352 --> 00:00:07,320
+Ha asks the fare to the next town.
+
+4
+00:00:07,509 --> 00:00:10,440
+The clerk says an adult ticket is thirty thousand dong.
+
+5
+00:00:10,686 --> 00:00:12,680
+Ha asks if there is a student discount.
+
+6
+00:00:12,883 --> 00:00:15,560
+The clerk says a student ticket is twenty thousand dong.
+
+7
+00:00:15,772 --> 00:00:17,640
+Ha shows the clerk her student card.
+
+8
+00:00:17,858 --> 00:00:19,320
+Ha's mother needs an adult ticket.
+
+9
+00:00:19,512 --> 00:00:22,520
+The two tickets cost fifty thousand dong in total.
+
+10
+00:00:22,769 --> 00:00:24,840
+Ha asks if she can pay by card.
+
+11
+00:00:25,106 --> 00:00:27,640
+The clerk points to the machine beside the counter.
+
+12
+00:00:27,901 --> 00:00:30,120
+Ha taps her card on the machine to pay.
+
+13
+00:00:30,521 --> 00:00:32,040
+The machine prints a receipt.
+
+14
+00:00:32,443 --> 00:00:34,280
+The clerk gives Ha two tickets.
+
+15
+00:00:34,663 --> 00:00:36,920
+Ha checks the date and time on the tickets.
+
+16
+00:00:37,436 --> 00:00:40,760
+One ticket has her mother's name, and the other has Ha's.
+
+17
+00:00:41,418 --> 00:00:43,960
+Ha asks which platform the train leaves from.
+
+18
+00:00:44,144 --> 00:00:46,920
+The clerk says the train leaves from platform three.
+
+19
+00:00:47,196 --> 00:00:49,720
+Ha thanks the clerk and puts the tickets in her bag.
+
+20
+00:00:49,929 --> 00:00:51,880
+They go to the platform before departure.
+

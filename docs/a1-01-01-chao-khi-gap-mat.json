@@ -1,0 +1,28 @@
+{
+  "id": "a1-01-01",
+  "level": "A1",
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "title": "Chào khi gặp mặt",
+  "sentences": [
+    {"id":"a1-01-01-01","vi":"Xin chào!","en":"Hello!","explanation":"“Hello” là lời chào phổ biến, dùng được khi gặp người quen hoặc người mới."},
+    {"id":"a1-01-01-02","vi":"Chào bạn!","en":"Hi!","explanation":"“Hi” thân mật hơn “Hello”, phù hợp khi chào bạn bè hoặc người cùng tuổi."},
+    {"id":"a1-01-01-03","vi":"Chào buổi sáng!","en":"Good morning!","explanation":"“Good morning” dùng để chào vào buổi sáng; “morning” là danh từ chỉ buổi sáng."},
+    {"id":"a1-01-01-04","vi":"Chào buổi chiều!","en":"Good afternoon!","explanation":"“Good afternoon” là lời chào dùng từ sau buổi trưa đến trước buổi tối."},
+    {"id":"a1-01-01-05","vi":"Chào buổi tối!","en":"Good evening!","explanation":"Dùng “Good evening” khi gặp ai đó vào buổi tối. “Good night” thường dùng lúc chia tay hoặc đi ngủ."},
+    {"id":"a1-01-01-06","vi":"Chào Anna!","en":"Hello, Anna!","explanation":"Đặt dấu phẩy trước tên người được chào; tên riêng “Anna” viết hoa."},
+    {"id":"a1-01-01-07","vi":"Chào mọi người!","en":"Hello, everyone!","explanation":"“Everyone” dùng để gọi cả nhóm. Dấu phẩy tách lời chào và người được chào."},
+    {"id":"a1-01-01-08","vi":"Chào buổi sáng, cô Lan!","en":"Good morning, Ms. Lan!","explanation":"“Good morning” là lời chào lịch sự vào buổi sáng; “Ms.” là cách xưng hô lịch sự trước tên phụ nữ."},
+    {"id":"a1-01-01-09","vi":"Rất vui được gặp bạn.","en":"Nice to meet you.","explanation":"“Nice to meet you” là cách nói tự nhiên khi gặp ai đó lần đầu; cụm “to meet you” nêu người mình gặp."},
+    {"id":"a1-01-01-10","vi":"Tôi cũng rất vui được gặp bạn.","en":"Nice to meet you too.","explanation":"Thêm “too” ở cuối câu để đáp lại lời “Nice to meet you” và diễn đạt ý “tôi cũng vậy”."},
+    {"id":"a1-01-01-11","vi":"Bạn khỏe không?","en":"How are you?","explanation":"“How are you?” là câu hỏi thăm sau lời chào; động từ “are” đứng trước chủ ngữ “you” trong câu hỏi."},
+    {"id":"a1-01-01-12","vi":"Tôi khỏe, cảm ơn bạn.","en":"I'm fine, thank you.","explanation":"“I'm” là dạng rút gọn của “I am”. “Fine” diễn tả trạng thái khỏe hoặc ổn trong lời đáp thông thường."},
+    {"id":"a1-01-01-13","vi":"Còn bạn thì sao?","en":"And you?","explanation":"“And you?” là cách hỏi lại ngắn gọn sau khi đã trả lời câu “How are you?”."},
+    {"id":"a1-01-01-14","vi":"Tôi cũng khỏe.","en":"I'm fine too.","explanation":"“I'm” viết tắt của “I am”; “too” đặt cuối câu để diễn đạt ý “cũng”."},
+    {"id":"a1-01-01-15","vi":"Hôm nay bạn thế nào?","en":"How are you today?","explanation":"Thêm “today” vào cuối câu hỏi “How are you?” để hỏi riêng về tình trạng hôm nay."},
+    {"id":"a1-01-01-16","vi":"Hôm nay tôi rất vui.","en":"I'm very happy today.","explanation":"“Very” đứng trước tính từ “happy” để tăng mức độ; “today” cho biết thời điểm."},
+    {"id":"a1-01-01-17","vi":"Thật vui khi gặp lại bạn!","en":"It's good to see you again!","explanation":"“See you again” nói về việc gặp lại; “It's” là dạng rút gọn của “It is”."},
+    {"id":"a1-01-01-18","vi":"Lâu rồi không gặp!","en":"Long time no see!","explanation":"“Long time no see” là câu chào cố định, thân mật, dùng khi gặp lại sau một thời gian dài."},
+    {"id":"a1-01-01-19","vi":"Chào mừng bạn đến lớp học!","en":"Welcome to the class!","explanation":"“Welcome to + địa điểm hoặc sự kiện” dùng để chào đón ai đó; “the class” chỉ lớp học đang nói đến."},
+    {"id":"a1-01-01-20","vi":"Rất vui vì bạn có mặt ở đây.","en":"I'm glad you're here.","explanation":"“I'm glad” diễn tả niềm vui; “you're” là dạng rút gọn của “you are”."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-03",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 3,
+  "title": "Kể việc đã làm buổi sáng",
+  "sentences": [
+    {
+      "id": "a2-01-03-01",
+      "vi": "Sáng nay tôi thức dậy lúc sáu giờ.",
+      "en": "I woke up at six this morning.",
+      "explanation": "“Woke up” là quá khứ của “wake up”; “this morning” chỉ sáng nay."
+    },
+    {
+      "id": "a2-01-03-02",
+      "vi": "Tôi tắt chuông báo thức ngay.",
+      "en": "I turned off my alarm right away.",
+      "explanation": "“Turned off” nói hành động tắt đã xảy ra."
+    },
+    {
+      "id": "a2-01-03-03",
+      "vi": "Tôi mở cửa sổ để phòng thoáng hơn.",
+      "en": "I opened the window to let some fresh air in.",
+      "explanation": "“To let” nêu mục đích; “fresh air” là không khí trong lành."
+    },
+    {
+      "id": "a2-01-03-04",
+      "vi": "Sau đó tôi rửa mặt bằng nước lạnh.",
+      "en": "Then I washed my face with cold water.",
+      "explanation": "“Then” chỉ việc tiếp theo; “washed” là dạng quá khứ."
+    },
+    {
+      "id": "a2-01-03-05",
+      "vi": "Tôi đánh răng trước khi ăn sáng.",
+      "en": "I brushed my teeth before breakfast.",
+      "explanation": "“Brushed” kể việc đã làm; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-03-06",
+      "vi": "Tôi mặc áo sơ mi màu xanh.",
+      "en": "I put on a blue shirt.",
+      "explanation": "“Put on” nghĩa là mặc; dạng quá khứ của “put” vẫn là “put”."
+    },
+    {
+      "id": "a2-01-03-07",
+      "vi": "Mẹ tôi đã làm bánh mì cho cả nhà.",
+      "en": "My mother made sandwiches for the family.",
+      "explanation": "“Made” là quá khứ của “make”; “for” chỉ người nhận."
+    },
+    {
+      "id": "a2-01-03-08",
+      "vi": "Tôi ăn một chiếc bánh mì và một quả chuối.",
+      "en": "I ate a sandwich and a banana.",
+      "explanation": "“Ate” là quá khứ của “eat”."
+    },
+    {
+      "id": "a2-01-03-09",
+      "vi": "Tôi uống một cốc sữa trước khi ra khỏi nhà.",
+      "en": "I drank a glass of milk before leaving home.",
+      "explanation": "“Drank” là quá khứ của “drink”; “before leaving” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-03-10",
+      "vi": "Em trai tôi đã không ăn sáng.",
+      "en": "My younger brother didn't have breakfast.",
+      "explanation": "Sau “didn't” dùng động từ nguyên mẫu “have”."
+    },
+    {
+      "id": "a2-01-03-11",
+      "vi": "Tôi đã nhắc em ấy mang theo hộp cơm.",
+      "en": "I reminded him to take his lunchbox.",
+      "explanation": "“Reminded him to” diễn tả nhắc ai làm gì."
+    },
+    {
+      "id": "a2-01-03-12",
+      "vi": "Chúng tôi rời nhà lúc bảy giờ.",
+      "en": "We left home at seven.",
+      "explanation": "“Left” là quá khứ của “leave”; “at” đứng trước giờ."
+    },
+    {
+      "id": "a2-01-03-13",
+      "vi": "Trên đường đi, tôi gặp một người bạn.",
+      "en": "On the way, I met a friend.",
+      "explanation": "“Met” là quá khứ của “meet”; “on the way” nghĩa là trên đường."
+    },
+    {
+      "id": "a2-01-03-14",
+      "vi": "Bạn ấy hỏi: “Bạn ngủ ngon không?”",
+      "en": "She asked, “Did you sleep well?”",
+      "explanation": "“Did” mở câu hỏi về giấc ngủ đêm trước; “asked” là đã hỏi."
+    },
+    {
+      "id": "a2-01-03-15",
+      "vi": "Tôi đáp: “Tôi ngủ rất ngon.”",
+      "en": "I replied, “I slept very well.”",
+      "explanation": "“Slept” là quá khứ của “sleep”; “replied” là đã trả lời."
+    },
+    {
+      "id": "a2-01-03-16",
+      "vi": "Chúng tôi đi bộ cùng nhau đến trạm xe buýt.",
+      "en": "We walked to the bus stop together.",
+      "explanation": "“Walked” kể hành động đã xảy ra; “together” là cùng nhau."
+    },
+    {
+      "id": "a2-01-03-17",
+      "vi": "Xe buýt đến sớm hơn thường lệ.",
+      "en": "The bus arrived earlier than usual.",
+      "explanation": "“Earlier than usual” nghĩa là sớm hơn thường lệ."
+    },
+    {
+      "id": "a2-01-03-18",
+      "vi": "Tôi đến trường lúc bảy giờ ba mươi.",
+      "en": "I got to school at seven thirty.",
+      "explanation": "“Got to” là đã đến một nơi; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-01-03-19",
+      "vi": "Trước giờ học, tôi đọc lại ghi chú của mình.",
+      "en": "Before class, I read over my notes.",
+      "explanation": "“Read over” là xem lại; “read” ở quá khứ vẫn viết giống hiện tại."
+    },
+    {
+      "id": "a2-01-03-20",
+      "vi": "Buổi sáng của tôi bắt đầu khá suôn sẻ.",
+      "en": "My morning started quite smoothly.",
+      "explanation": "“Started” là quá khứ; “quite smoothly” nghĩa là khá suôn sẻ."
+    }
+  ]
+}

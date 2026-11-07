@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-15",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Sắp xếp hoạt động theo giờ và Kể lịch sinh hoạt của mình",
+  "sentences": [
+    {
+      "id": "a1-14-15-01",
+      "vi": "Chúng ta hãy lập lịch sinh hoạt cho ngày mai.",
+      "en": "Let's make a schedule for tomorrow.",
+      "explanation": "“Let's” rủ cùng làm; “for tomorrow” chỉ ngày cần lên lịch."
+    },
+    {
+      "id": "a1-14-15-02",
+      "vi": "Bạn muốn thức dậy lúc mấy giờ?",
+      "en": "What time do you want to wake up?",
+      "explanation": "“What time” hỏi giờ; “want to wake up” hỏi dự định."
+    },
+    {
+      "id": "a1-14-15-03",
+      "vi": "Tôi muốn thức dậy lúc sáu giờ.",
+      "en": "I want to wake up at six.",
+      "explanation": "“At six” chỉ giờ thức dậy."
+    },
+    {
+      "id": "a1-14-15-04",
+      "vi": "Sau khi thức dậy, bạn làm gì?",
+      "en": "What do you do after you wake up?",
+      "explanation": "“After” hỏi việc xảy ra tiếp theo."
+    },
+    {
+      "id": "a1-14-15-05",
+      "vi": "Tôi rửa mặt rồi đánh răng.",
+      "en": "I wash my face and then brush my teeth.",
+      "explanation": "“And then” nối hai hành động theo thứ tự."
+    },
+    {
+      "id": "a1-14-15-06",
+      "vi": "Bạn ăn sáng lúc mấy giờ?",
+      "en": "What time do you have breakfast?",
+      "explanation": "“Have breakfast” là ăn sáng; “what time” hỏi giờ."
+    },
+    {
+      "id": "a1-14-15-07",
+      "vi": "Tôi ăn sáng lúc sáu giờ rưỡi.",
+      "en": "I have breakfast at six thirty.",
+      "explanation": "“At six thirty” chỉ sáu giờ ba mươi."
+    },
+    {
+      "id": "a1-14-15-08",
+      "vi": "Việc nào diễn ra trước: ăn sáng hay đi học?",
+      "en": "Which comes first, breakfast or school?",
+      "explanation": "“Which comes first” hỏi việc nào xảy ra trước."
+    },
+    {
+      "id": "a1-14-15-09",
+      "vi": "Ăn sáng diễn ra trước khi đi học.",
+      "en": "Breakfast comes before school.",
+      "explanation": "“Before” chỉ thứ tự thời gian."
+    },
+    {
+      "id": "a1-14-15-10",
+      "vi": "Tôi rời nhà lúc bảy giờ.",
+      "en": "I leave home at seven.",
+      "explanation": "“Leave home” nghĩa là rời nhà; “at seven” chỉ giờ."
+    },
+    {
+      "id": "a1-14-15-11",
+      "vi": "Bạn học buổi sáng đến mấy giờ?",
+      "en": "What time do your morning classes end?",
+      "explanation": "“End” là kết thúc; “morning classes” là các tiết buổi sáng."
+    },
+    {
+      "id": "a1-14-15-12",
+      "vi": "Các tiết buổi sáng kết thúc lúc mười hai giờ.",
+      "en": "My morning classes end at twelve.",
+      "explanation": "“Classes” số nhiều đi với “end”; “at twelve” chỉ giờ."
+    },
+    {
+      "id": "a1-14-15-13",
+      "vi": "Tôi ăn trưa sau giờ học.",
+      "en": "I have lunch after class.",
+      "explanation": "“After class” chỉ sau giờ học; “have lunch” là ăn trưa."
+    },
+    {
+      "id": "a1-14-15-14",
+      "vi": "Buổi chiều bạn làm gì?",
+      "en": "What do you do in the afternoon?",
+      "explanation": "“In the afternoon” chỉ buổi chiều."
+    },
+    {
+      "id": "a1-14-15-15",
+      "vi": "Tôi làm bài tập rồi chơi bóng.",
+      "en": "I do my homework and then play ball.",
+      "explanation": "“And then” nêu thứ tự hai hoạt động."
+    },
+    {
+      "id": "a1-14-15-16",
+      "vi": "Chúng ta ăn tối lúc sáu giờ nhé.",
+      "en": "Let's have dinner at six.",
+      "explanation": "“Let's” là lời rủ; “at six” chỉ giờ."
+    },
+    {
+      "id": "a1-14-15-17",
+      "vi": "Sau bữa tối, tôi đọc sách.",
+      "en": "After dinner, I read a book.",
+      "explanation": "“After dinner” chỉ việc xảy ra sau bữa tối."
+    },
+    {
+      "id": "a1-14-15-18",
+      "vi": "Bạn đi ngủ lúc mấy giờ?",
+      "en": "What time do you go to bed?",
+      "explanation": "“Go to bed” là đi ngủ; “what time” hỏi giờ."
+    },
+    {
+      "id": "a1-14-15-19",
+      "vi": "Tôi đi ngủ lúc chín giờ.",
+      "en": "I go to bed at nine.",
+      "explanation": "“At nine” chỉ chín giờ."
+    },
+    {
+      "id": "a1-14-15-20",
+      "vi": "Bây giờ lịch sinh hoạt của chúng ta đã xong.",
+      "en": "Our schedule is ready now.",
+      "explanation": "“Ready now” nghĩa là đã sẵn sàng lúc này."
+    }
+  ]
+}

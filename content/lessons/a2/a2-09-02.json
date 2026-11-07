@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-02",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 2,
+  "title": "Hỏi món đặc biệt",
+  "sentences": [
+    {
+      "id": "a2-09-02-01",
+      "vi": "Hôm nay nhà hàng có món đặc biệt nào không?",
+      "en": "Do you have any specials today?",
+      "explanation": "“Specials” là các món đặc biệt trong ngày."
+    },
+    {
+      "id": "a2-09-02-02",
+      "vi": "Hôm nay chúng tôi có cá nướng với rau.",
+      "en": "Today we have grilled fish with vegetables.",
+      "explanation": "“Grilled fish” là cá nướng; “with” chỉ món ăn kèm."
+    },
+    {
+      "id": "a2-09-02-03",
+      "vi": "Món đó khác món cá trong thực đơn thế nào?",
+      "en": "How is it different from the fish on the menu?",
+      "explanation": "“Different from” hỏi điểm khác giữa hai món."
+    },
+    {
+      "id": "a2-09-02-04",
+      "vi": "Cá hôm nay được nướng với chanh và rau thơm.",
+      "en": "Today's fish is grilled with lemon and herbs.",
+      "explanation": "“Is grilled with” nêu cách chế biến và nguyên liệu."
+    },
+    {
+      "id": "a2-09-02-05",
+      "vi": "Món đặc biệt có kèm cơm không?",
+      "en": "Does the special come with rice?",
+      "explanation": "“Come with” hỏi món có ăn kèm gì."
+    },
+    {
+      "id": "a2-09-02-06",
+      "vi": "Có, món này có một bát cơm nhỏ.",
+      "en": "Yes, it comes with a small bowl of rice.",
+      "explanation": "“Comes with” là được phục vụ kèm."
+    },
+    {
+      "id": "a2-09-02-07",
+      "vi": "Món đó giá bao nhiêu?",
+      "en": "How much is that special?",
+      "explanation": "“How much” hỏi giá món."
+    },
+    {
+      "id": "a2-09-02-08",
+      "vi": "Nó giá một trăm hai mươi nghìn đồng.",
+      "en": "It's one hundred and twenty thousand dong.",
+      "explanation": "“It's” nối món với giá tiền."
+    },
+    {
+      "id": "a2-09-02-09",
+      "vi": "Có món đặc biệt không có thịt không?",
+      "en": "Is there a meat-free special?",
+      "explanation": "“Meat-free” nghĩa là không có thịt; “is there” hỏi có."
+    },
+    {
+      "id": "a2-09-02-10",
+      "vi": "Có, chúng tôi có mì xào nấm.",
+      "en": "Yes, we have stir-fried noodles with mushrooms.",
+      "explanation": "“Stir-fried noodles” là mì xào; “with mushrooms” là có nấm."
+    },
+    {
+      "id": "a2-09-02-11",
+      "vi": "Mì xào nấm có cay không?",
+      "en": "Are the mushroom noodles spicy?",
+      "explanation": "“Are” đi với “noodles” số nhiều; “spicy” là cay."
+    },
+    {
+      "id": "a2-09-02-12",
+      "vi": "Không, nhưng bạn có thể thêm ớt.",
+      "en": "No, but you can add chili.",
+      "explanation": "“But” nêu lựa chọn thêm; “add” là thêm vào."
+    },
+    {
+      "id": "a2-09-02-13",
+      "vi": "Món đó có phục vụ vào bữa tối không?",
+      "en": "Is that dish available for dinner?",
+      "explanation": "“Available for dinner” là có phục vụ vào bữa tối."
+    },
+    {
+      "id": "a2-09-02-14",
+      "vi": "Có, chúng tôi phục vụ món này cả ngày.",
+      "en": "Yes, we serve it all day.",
+      "explanation": "“All day” nghĩa là cả ngày; “serve” là phục vụ."
+    },
+    {
+      "id": "a2-09-02-15",
+      "vi": "Món đặc biệt còn trong bao lâu?",
+      "en": "How long is the special available?",
+      "explanation": "“How long” hỏi khoảng thời gian còn phục vụ."
+    },
+    {
+      "id": "a2-09-02-16",
+      "vi": "Chỉ đến hết ngày hôm nay.",
+      "en": "Only until the end of today.",
+      "explanation": "“Until” nêu mốc kết thúc; “only” nhấn mạnh."
+    },
+    {
+      "id": "a2-09-02-17",
+      "vi": "Bạn muốn gọi món cá hay món mì?",
+      "en": "Would you like the fish or the noodles?",
+      "explanation": "“Would you like” hỏi lựa chọn lịch sự; “or” nối hai món."
+    },
+    {
+      "id": "a2-09-02-18",
+      "vi": "Tôi sẽ chọn mì xào nấm.",
+      "en": "I'll have the mushroom noodles.",
+      "explanation": "“I'll have” là cách gọi món tự nhiên."
+    },
+    {
+      "id": "a2-09-02-19",
+      "vi": "Bạn muốn thêm nước uống không?",
+      "en": "Would you like a drink with that?",
+      "explanation": "“With that” là dùng cùng món vừa gọi."
+    },
+    {
+      "id": "a2-09-02-20",
+      "vi": "Cho tôi một cốc nước lọc.",
+      "en": "A glass of water, please.",
+      "explanation": "“A glass of” là một cốc; “please” làm yêu cầu lịch sự."
+    }
+  ]
+}

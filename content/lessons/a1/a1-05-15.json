@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-15",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Kể về một người bạn và Viết lời nhắn cho bạn",
+  "sentences": [
+    {
+      "id": "a1-05-15-01",
+      "vi": "Tôi muốn giới thiệu bạn thân của mình.",
+      "en": "I'd like to introduce my best friend.",
+      "explanation": "“I'd like to” là cách nói lịch sự; “best friend” là bạn thân nhất."
+    },
+    {
+      "id": "a1-05-15-02",
+      "vi": "Bạn ấy tên là Nhi.",
+      "en": "Her name is Nhi.",
+      "explanation": "“Her” chỉ bạn nữ; “her name” số ít đi với “is”."
+    },
+    {
+      "id": "a1-05-15-03",
+      "vi": "Nhi học cùng lớp với tôi.",
+      "en": "Nhi is in my class.",
+      "explanation": "“In my class” diễn tả học cùng lớp; tên riêng số ít đi với “is”."
+    },
+    {
+      "id": "a1-05-15-04",
+      "vi": "Bạn ấy sống gần nhà tôi.",
+      "en": "She lives near my house.",
+      "explanation": "“She” làm “live” thêm “s”; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-05-15-05",
+      "vi": "Bạn ấy có tóc dài và đen.",
+      "en": "She has long black hair.",
+      "explanation": "Hai tính từ “long” và “black” đứng trước danh từ không đếm được “hair”."
+    },
+    {
+      "id": "a1-05-15-06",
+      "vi": "Nhi rất tốt bụng.",
+      "en": "Nhi is very kind.",
+      "explanation": "“Very” tăng mức độ của tính từ “kind”."
+    },
+    {
+      "id": "a1-05-15-07",
+      "vi": "Bạn ấy thích chơi cầu lông.",
+      "en": "She likes playing badminton.",
+      "explanation": "Chủ ngữ số ít làm “like” thêm “s”; “playing” chỉ sở thích."
+    },
+    {
+      "id": "a1-05-15-08",
+      "vi": "Chúng tôi thường chơi cùng nhau.",
+      "en": "We often play together.",
+      "explanation": "“Often” chỉ tần suất và đứng trước động từ “play”."
+    },
+    {
+      "id": "a1-05-15-09",
+      "vi": "Tôi muốn mời Nhi đi chơi.",
+      "en": "I want to invite Nhi out.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “invite ... out” là rủ đi chơi."
+    },
+    {
+      "id": "a1-05-15-10",
+      "vi": "Tôi sẽ viết lời nhắn cho bạn ấy.",
+      "en": "I'll write her a message.",
+      "explanation": "“I'll” là “I will”; “write her a message” là viết lời nhắn cho cô ấy."
+    },
+    {
+      "id": "a1-05-15-11",
+      "vi": "Chào Nhi, bạn rảnh vào thứ Bảy không?",
+      "en": "Hi Nhi, are you free on Saturday?",
+      "explanation": "“Are you free” hỏi có rảnh không; “on” dùng với ngày trong tuần."
+    },
+    {
+      "id": "a1-05-15-12",
+      "vi": "Chúng ta đi công viên nhé.",
+      "en": "Let's go to the park.",
+      "explanation": "“Let's + động từ nguyên mẫu” đưa ra lời đề nghị cùng đi."
+    },
+    {
+      "id": "a1-05-15-13",
+      "vi": "Tôi có thể gặp bạn lúc ba giờ.",
+      "en": "I can meet you at three o'clock.",
+      "explanation": "Sau “can” dùng “meet” nguyên mẫu; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-05-15-14",
+      "vi": "Hãy nhắn lại cho tôi nhé.",
+      "en": "Please text me back.",
+      "explanation": "“Text me back” nghĩa là nhắn trả lời; “please” làm lời nhờ lịch sự."
+    },
+    {
+      "id": "a1-05-15-15",
+      "vi": "Nhi trả lời rằng bạn ấy rảnh.",
+      "en": "Nhi says she is free.",
+      "explanation": "“Says” đi với “Nhi” số ít; mệnh đề sau nêu lời đáp."
+    },
+    {
+      "id": "a1-05-15-16",
+      "vi": "Bạn ấy muốn rủ thêm Mai.",
+      "en": "She wants to invite Mai too.",
+      "explanation": "“Wants to” đi với “she”; “too” nghĩa là cũng."
+    },
+    {
+      "id": "a1-05-15-17",
+      "vi": "Tôi sẽ nhắn địa điểm cho Mai.",
+      "en": "I'll text Mai the place.",
+      "explanation": "“Text + người + thông tin” nghĩa là nhắn thông tin cho người đó."
+    },
+    {
+      "id": "a1-05-15-18",
+      "vi": "Chúng tôi sẽ gặp nhau trước cổng công viên.",
+      "en": "We will meet in front of the park gate.",
+      "explanation": "“Will meet” nói kế hoạch tương lai; “in front of” là phía trước."
+    },
+    {
+      "id": "a1-05-15-19",
+      "vi": "Tôi rất vui khi được đi cùng bạn bè.",
+      "en": "I'm happy to go with my friends.",
+      "explanation": "“Happy to + động từ nguyên mẫu” diễn tả niềm vui khi làm một việc."
+    },
+    {
+      "id": "a1-05-15-20",
+      "vi": "Tôi sẽ mang theo một cây vợt cầu lông.",
+      "en": "I'll bring a badminton racket.",
+      "explanation": "“I'll” nói việc sẽ làm; “a badminton racket” là một cây vợt cầu lông."
+    }
+  ]
+}

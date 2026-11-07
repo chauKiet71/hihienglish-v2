@@ -1,0 +1,80 @@
+1
+00:00:00,095 --> 00:00:03,080
+Hi An, I'm writing this postcard from Nha Trang.
+
+2
+00:00:03,505 --> 00:00:05,480
+I arrived here with my family on Monday.
+
+3
+00:00:05,827 --> 00:00:07,480
+The weather is warm and sunny.
+
+4
+00:00:07,833 --> 00:00:09,480
+Our hotel is near the sea.
+
+5
+00:00:09,808 --> 00:00:11,480
+I can hear the waves every morning.
+
+6
+00:00:11,948 --> 00:00:13,720
+Yesterday I walked along the beach.
+
+7
+00:00:14,073 --> 00:00:15,320
+I found a small shell.
+
+8
+00:00:15,659 --> 00:00:17,240
+Then we took a boat to an island.
+
+9
+00:00:17,612 --> 00:00:19,240
+The sea there was very clear.
+
+10
+00:00:19,592 --> 00:00:21,400
+I took lots of photos to show you.
+
+11
+00:00:21,678 --> 00:00:23,800
+For lunch, we had rice and fish.
+
+12
+00:00:23,975 --> 00:00:26,440
+The fish smelled great and tasted delicious.
+
+13
+00:00:26,666 --> 00:00:29,080
+This afternoon, I plan to visit a market.
+
+14
+00:00:29,324 --> 00:00:31,160
+I want to buy a small gift for you.
+
+15
+00:00:31,405 --> 00:00:33,160
+Tomorrow we're going home by train.
+
+16
+00:00:33,506 --> 00:00:35,240
+I can't wait to tell you about the trip.
+
+17
+00:00:35,539 --> 00:00:37,160
+I hope you're having a good week too.
+
+18
+00:00:37,469 --> 00:00:39,400
+Please keep this postcard as a souvenir.
+
+19
+00:00:39,588 --> 00:00:40,520
+See you next week.
+
+20
+00:00:40,790 --> 00:00:42,120
+I'll tell you more when we meet.
+

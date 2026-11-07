@@ -1,0 +1,80 @@
+1
+00:00:00,051 --> 00:00:03,240
+I am writing an English self-study plan for the next three months.
+
+2
+00:00:03,482 --> 00:00:06,600
+My main goal is to speak more confidently in meetings.
+
+3
+00:00:06,728 --> 00:00:10,040
+I also want to understand simple questions from my colleagues.
+
+4
+00:00:10,304 --> 00:00:13,640
+I can spend thirty minutes a day studying from Monday to Friday.
+
+5
+00:00:13,847 --> 00:00:17,160
+On Mondays, I will learn phrases for giving opinions.
+
+6
+00:00:17,454 --> 00:00:21,400
+On Tuesdays, I will listen to a short meeting and note the main points.
+
+7
+00:00:21,636 --> 00:00:25,000
+Wednesdays are for practising how to answer questions with a classmate.
+
+8
+00:00:25,447 --> 00:00:28,680
+On Thursdays, I will read a short article about work.
+
+9
+00:00:28,968 --> 00:00:31,800
+I will choose three useful phrases from that article.
+
+10
+00:00:32,187 --> 00:00:35,960
+On Fridays, I will review the week's work and record a short answer.
+
+11
+00:00:36,339 --> 00:00:39,960
+At the weekend, I will study more only if I have enough energy.
+
+12
+00:00:40,306 --> 00:00:42,680
+I will keep all my recordings in the same folder.
+
+13
+00:00:42,889 --> 00:00:47,560
+Every two weeks, I will listen to an old recording to see how I have improved.
+
+14
+00:00:48,199 --> 00:00:51,320
+I will note which questions take me a long time to answer.
+
+15
+00:00:52,009 --> 00:00:57,080
+If I miss a day, I will continue the next day instead of trying to catch up all at once.
+
+16
+00:00:57,213 --> 00:01:00,920
+I will not choose so many materials that I cannot use them all.
+
+17
+00:01:01,313 --> 00:01:06,600
+After the first month, I will ask a classmate whether my speech is easier to understand.
+
+18
+00:01:07,005 --> 00:01:11,400
+If an activity is not helpful, I will replace it with a different exercise.
+
+19
+00:01:11,767 --> 00:01:16,680
+By the end of three months, I want to express a brief opinion without reading from notes.
+
+20
+00:01:17,002 --> 00:01:20,440
+This plan is specific enough for me to know what to do each day.
+

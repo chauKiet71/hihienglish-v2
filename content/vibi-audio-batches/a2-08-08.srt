@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:02,040
+I need to change the dates of my stay.
+
+2
+00:00:02,391 --> 00:00:04,680
+I booked a room from Friday to Sunday.
+
+3
+00:00:04,873 --> 00:00:07,000
+Now I'd like to arrive one day earlier.
+
+4
+00:00:07,445 --> 00:00:08,840
+Could I check in on Thursday?
+
+5
+00:00:09,218 --> 00:00:11,480
+Let me check availability for Thursday night.
+
+6
+00:00:11,740 --> 00:00:14,120
+There is still a room of the same type available.
+
+7
+00:00:14,444 --> 00:00:16,760
+Then I'd like to add Thursday night to my booking.
+
+8
+00:00:17,079 --> 00:00:18,840
+You'll stay for three nights in total.
+
+9
+00:00:19,237 --> 00:00:21,480
+Your check-out date is still Sunday, right?
+
+10
+00:00:21,683 --> 00:00:24,040
+Yes, I'm not changing my departure date.
+
+11
+00:00:24,396 --> 00:00:26,920
+I'd also like to ask about moving the whole trip.
+
+12
+00:00:27,236 --> 00:00:29,960
+If I'm busy this week, can I move it to next week?
+
+13
+00:00:30,311 --> 00:00:32,600
+We have rooms on similar dates next week.
+
+14
+00:00:32,810 --> 00:00:34,760
+I need to decide by tomorrow evening.
+
+15
+00:00:35,096 --> 00:00:37,320
+Please keep the change for Thursday night for now.
+
+16
+00:00:37,700 --> 00:00:39,960
+I'll call again if I need to move it to next week.
+
+17
+00:00:40,279 --> 00:00:42,200
+Could you email me the updated details?
+
+18
+00:00:42,325 --> 00:00:44,520
+I'll check the check-in and check-out dates again.
+
+19
+00:00:44,789 --> 00:00:47,000
+Is the new price higher because of the extra night?
+
+20
+00:00:47,342 --> 00:00:50,200
+Yes, the total goes up by the cost of one night.
+

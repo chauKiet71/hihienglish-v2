@@ -1,0 +1,76 @@
+1
+00:00:00,069 --> 00:00:05,000
+I wrote a paragraph explaining how to handle a misunderstanding when asking a coworker for help.
+
+2
+00:00:05,546 --> 00:00:09,880
+I began with the idea that two people can understand the same task differently.
+
+3
+00:00:10,169 --> 00:00:14,200
+This can happen when an instruction does not clearly name the person responsible.
+
+4
+00:00:14,479 --> 00:00:18,200
+In my example, two coworkers edited the same spreadsheet.
+
+5
+00:00:18,635 --> 00:00:22,280
+Each thought the other was only checking the file, not changing the data.
+
+6
+00:00:22,375 --> 00:00:27,080
+When they found two different versions, they stopped editing to avoid losing information.
+
+7
+00:00:27,352 --> 00:00:31,720
+I explained that the first step was to clarify the task without blaming anyone.
+
+8
+00:00:31,921 --> 00:00:38,520
+One person could say, 'Perhaps we understood our roles differently.' Then both should say which cells they changed.
+
+9
+00:00:38,963 --> 00:00:42,680
+They need to compare the two versions before deciding which data to keep.
+
+10
+00:00:42,805 --> 00:00:48,200
+If they do not know how to combine the changes, they should ask someone skilled with spreadsheets for help.
+
+11
+00:00:48,545 --> 00:00:55,160
+The request should describe the exact difficulty, not just say, 'The spreadsheet is broken.' For example:
+
+12
+00:00:55,403 --> 00:01:03,000
+'Could you help us combine these two versions without losing any data?' I wrote that the person asking for help should explain what they had already checked.
+
+13
+00:01:03,256 --> 00:01:07,640
+That information helps the coworker respond faster without repeating earlier steps.
+
+14
+00:01:07,943 --> 00:01:13,160
+After combining the two versions, the coworkers should agree on who will edit the file from then on.
+
+15
+00:01:13,367 --> 00:01:17,000
+They can also write the owner's name next to the task in the shared list.
+
+16
+00:01:17,360 --> 00:01:19,480
+I linked the example to the main point:
+
+17
+00:01:19,857 --> 00:01:23,960
+clearing up the misunderstanding first makes the request for help more precise.
+
+18
+00:01:24,266 --> 00:01:29,800
+I reread the paragraph to make sure it covered the cause, the solution, and how to prevent the problem.
+
+19
+00:01:29,975 --> 00:01:35,480
+The paragraph concluded that clarifying tasks and asking the right person for help improve teamwork.
+

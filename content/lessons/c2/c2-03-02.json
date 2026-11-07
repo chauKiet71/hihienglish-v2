@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-02",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 2,
+  "title": "Bằng chứng và sự chắc chắn",
+  "sentences": [
+    {
+      "id": "c2-03-02-01",
+      "vi": "Một bức ảnh cho thấy con đường ngập vào buổi sáng, nhưng không chứng minh nó ngập cả tuần.",
+      "en": "A photograph shows the road flooded that morning, but it does not establish that it was flooded all week.",
+      "explanation": "‘But ... does not establish’ giới hạn phạm vi chứng cứ ảnh."
+    },
+    {
+      "id": "c2-03-02-02",
+      "vi": "Dấu thời gian của ảnh quan trọng vì kết luận đang nói về một khoảng dài hơn.",
+      "en": "The photograph's timestamp matters because the conclusion concerns a longer period.",
+      "explanation": "‘Because’ giải thích sự lệch phạm vi giữa chứng cứ và kết luận."
+    },
+    {
+      "id": "c2-03-02-03",
+      "vi": "Ba nhân chứng độc lập có thể củng cố lời kể, song sự độc lập ấy cần được kiểm tra.",
+      "en": "Three independent witnesses can strengthen an account, although their independence must be checked.",
+      "explanation": "‘Although’ giữ yêu cầu kiểm chứng điều kiện độc lập."
+    },
+    {
+      "id": "c2-03-02-04",
+      "vi": "Nếu cả ba chỉ nghe từ cùng một nguồn, họ không tạo ra ba chứng cứ riêng.",
+      "en": "If all three heard the story from one source, they do not provide three separate pieces of evidence.",
+      "explanation": "Câu điều kiện chỉ lỗi đếm lặp một nguồn."
+    },
+    {
+      "id": "c2-03-02-05",
+      "vi": "Sự chắc chắn của người nói không tự làm chứng cứ mạnh hơn.",
+      "en": "The speaker's confidence does not by itself make the evidence stronger.",
+      "explanation": "‘By itself’ tách cảm giác chắc chắn khỏi giá trị chứng cứ."
+    },
+    {
+      "id": "c2-03-02-06",
+      "vi": "Một người có thể nhớ rất rõ chi tiết mà sau đó hóa ra sai.",
+      "en": "Someone can recall a detail vividly and still turn out to be mistaken.",
+      "explanation": "‘And still’ chỉ ký ức sống động không bảo đảm đúng."
+    },
+    {
+      "id": "c2-03-02-07",
+      "vi": "Ngược lại, người dè dặt có thể đưa ra dữ liệu rất đáng tin.",
+      "en": "Conversely, a cautious person may present highly reliable data.",
+      "explanation": "‘Conversely’ thử chiều ngược của liên hệ giữa giọng điệu và độ đúng."
+    },
+    {
+      "id": "c2-03-02-08",
+      "vi": "Khi bằng chứng đến từ một phép đo, ta cần biết dụng cụ đã được hiệu chuẩn chưa.",
+      "en": "When evidence comes from a measurement, we need to know whether the instrument was calibrated.",
+      "explanation": "‘Whether’ mở câu hỏi về chất lượng phép đo."
+    },
+    {
+      "id": "c2-03-02-09",
+      "vi": "Sai số nhỏ có thể không quan trọng với một kết luận rộng nhưng quyết định kết luận ở ranh giới.",
+      "en": "A small error may not matter to a broad claim but may decide a borderline one.",
+      "explanation": "‘May ... but may’ đánh giá vai trò sai số theo kết luận."
+    },
+    {
+      "id": "c2-03-02-10",
+      "vi": "Một biểu đồ đẹp không thể thay cho việc công bố cách thu thập số liệu.",
+      "en": "An attractive chart cannot replace disclosure of how the data were collected.",
+      "explanation": "‘Cannot replace’ tách trình bày khỏi phương pháp."
+    },
+    {
+      "id": "c2-03-02-11",
+      "vi": "Ta nên phân biệt chứng cứ phản bác giả thuyết với chứng cứ chỉ chưa ủng hộ nó.",
+      "en": "We should distinguish evidence against a hypothesis from a mere lack of support for it.",
+      "explanation": "‘Distinguish ... from’ tách phản chứng và thiếu chứng cứ."
+    },
+    {
+      "id": "c2-03-02-12",
+      "vi": "Chưa tìm thấy dấu vết không có nghĩa chắc chắn không có sự kiện, nếu nơi tìm kiếm còn quá hẹp.",
+      "en": "Failure to find a trace is not proof that nothing happened if the search was too narrow.",
+      "explanation": "‘Not proof ... if’ chỉ điều kiện làm kết luận từ sự vắng mặt yếu."
+    },
+    {
+      "id": "c2-03-02-13",
+      "vi": "Nhưng sau một cuộc tìm kiếm đủ rộng, sự vắng mặt có thể trở nên đáng kể.",
+      "en": "After a sufficiently broad search, however, absence may become significant.",
+      "explanation": "‘However’ nêu điều kiện khiến không tìm thấy là chứng cứ."
+    },
+    {
+      "id": "c2-03-02-14",
+      "vi": "Mức chứng cứ cần thiết thay đổi theo mức độ nghiêm trọng của quyết định.",
+      "en": "The evidence required varies with the seriousness of the decision.",
+      "explanation": "‘Varies with’ chỉ mối liên hệ giữa tiêu chuẩn và hệ quả."
+    },
+    {
+      "id": "c2-03-02-15",
+      "vi": "Một dự báo thời tiết có thể đủ để mang ô, nhưng chưa đủ để hủy một cuộc sơ tán.",
+      "en": "A weather forecast may justify carrying an umbrella but not cancelling an evacuation.",
+      "explanation": "‘May justify ... but not’ so hai quyết định khác mức rủi ro."
+    },
+    {
+      "id": "c2-03-02-16",
+      "vi": "Đòi chắc chắn tuyệt đối trước mọi hành động có thể khiến ta không làm gì cả.",
+      "en": "Demanding absolute certainty before every action can leave us unable to act.",
+      "explanation": "Danh động từ ‘Demanding’ làm chủ ngữ; ‘can’ nêu hệ quả."
+    },
+    {
+      "id": "c2-03-02-17",
+      "vi": "Hành động có trách nhiệm thường dựa trên chứng cứ tốt nhất hiện có và kế hoạch sửa khi sai.",
+      "en": "Responsible action often rests on the best available evidence and a plan to correct mistakes.",
+      "explanation": "‘Rests on’ nêu nền tảng quyết định trong bất định."
+    },
+    {
+      "id": "c2-03-02-18",
+      "vi": "Khi trình bày kết quả, nhà nghiên cứu nên nói cả điều dữ liệu cho thấy lẫn điều nó chưa thể cho thấy.",
+      "en": "When presenting findings, researchers should state both what the data show and what they cannot yet show.",
+      "explanation": "‘Both ... and’ yêu cầu nêu sức mạnh và giới hạn dữ liệu."
+    },
+    {
+      "id": "c2-03-02-19",
+      "vi": "Giới hạn rõ ràng giúp người đọc đánh giá thay vì phải tin vào giọng điệu chắc nịch.",
+      "en": "Clear limits let readers judge rather than rely on a confident tone.",
+      "explanation": "‘Rather than’ đối chiếu đánh giá chứng cứ với tin vào cách nói."
+    },
+    {
+      "id": "c2-03-02-20",
+      "vi": "Sự chắc chắn hợp lý là kết quả của kiểm tra, không phải cách nói lớn tiếng nhất.",
+      "en": "Reasonable certainty is an outcome of scrutiny, not of speaking most forcefully.",
+      "explanation": "‘Not of’ kết luận tách chuẩn nhận thức khỏi sức thuyết phục tu từ."
+    }
+  ]
+}

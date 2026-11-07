@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-08",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 8,
+  "title": "Đọc lịch hẹn",
+  "sentences": [
+    {
+      "id": "a1-03-08-01",
+      "vi": "Cuộc hẹn của tôi là vào thứ Hai.",
+      "en": "My appointment is on Monday.",
+      "explanation": "“On” dùng trước ngày trong tuần; “appointment” là cuộc hẹn."
+    },
+    {
+      "id": "a1-03-08-02",
+      "vi": "Cuộc hẹn bắt đầu lúc chín giờ.",
+      "en": "The appointment starts at nine o'clock.",
+      "explanation": "“At” dùng trước giờ; “appointment” số ít nên “start” thêm “s”."
+    },
+    {
+      "id": "a1-03-08-03",
+      "vi": "Tôi có lịch hẹn vào ngày 5 tháng 6.",
+      "en": "I have an appointment on 5 June.",
+      "explanation": "“On” đứng trước ngày cụ thể; “an” dùng trước âm nguyên âm đầu của “appointment”."
+    },
+    {
+      "id": "a1-03-08-04",
+      "vi": "Tên trên phiếu hẹn là An.",
+      "en": "The name on the appointment card is An.",
+      "explanation": "“On the appointment card” chỉ tên được ghi trên phiếu hẹn; “name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-08-05",
+      "vi": "Địa điểm là phòng số hai.",
+      "en": "The place is room two.",
+      "explanation": "“Room two” là phòng số hai; “the place” số ít đi với “is”."
+    },
+    {
+      "id": "a1-03-08-06",
+      "vi": "Giờ hẹn là mười giờ rưỡi.",
+      "en": "The appointment time is half past ten.",
+      "explanation": "“Half past ten” nghĩa là mười giờ ba mươi; “time” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-08-07",
+      "vi": "Xin hãy đến sớm mười phút.",
+      "en": "Please arrive ten minutes early.",
+      "explanation": "“Ten minutes early” nghĩa là sớm hơn giờ hẹn mười phút."
+    },
+    {
+      "id": "a1-03-08-08",
+      "vi": "Tôi cần mang theo giấy tờ tùy thân.",
+      "en": "I need to bring my ID.",
+      "explanation": "“Need to + động từ nguyên mẫu” diễn tả việc cần làm; “ID” là giấy tờ tùy thân."
+    },
+    {
+      "id": "a1-03-08-09",
+      "vi": "Lịch ghi thứ Ba, không phải thứ Tư.",
+      "en": "The calendar says Tuesday, not Wednesday.",
+      "explanation": "“The calendar says” nghĩa là lịch ghi; tên các thứ viết hoa."
+    },
+    {
+      "id": "a1-03-08-10",
+      "vi": "Ngày trên lịch là ngày 12 tháng 8.",
+      "en": "The date on the calendar is 12 August.",
+      "explanation": "“On the calendar” chỉ nơi ghi thông tin; “date” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-08-11",
+      "vi": "Tôi có hai cuộc hẹn hôm nay.",
+      "en": "I have two appointments today.",
+      "explanation": "Sau số “two”, danh từ “appointment” dùng số nhiều."
+    },
+    {
+      "id": "a1-03-08-12",
+      "vi": "Cuộc hẹn đầu tiên là lúc tám giờ.",
+      "en": "The first appointment is at eight o'clock.",
+      "explanation": "“First” là số thứ tự; “at” dùng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-03-08-13",
+      "vi": "Cuộc hẹn thứ hai là lúc ba giờ chiều.",
+      "en": "The second appointment is at three p.m.",
+      "explanation": "“Second” là số thứ tự; “p.m.” chỉ buổi chiều."
+    },
+    {
+      "id": "a1-03-08-14",
+      "vi": "Giữa hai cuộc hẹn có một giờ nghỉ.",
+      "en": "There is a one-hour break between the appointments.",
+      "explanation": "“One-hour” là tính từ ghép đứng trước “break”; “between” chỉ khoảng giữa."
+    },
+    {
+      "id": "a1-03-08-15",
+      "vi": "Tôi sẽ ghi giờ hẹn vào điện thoại.",
+      "en": "I'll put the appointment time on my phone.",
+      "explanation": "“I'll” là “I will”; “put ... on my phone” nghĩa là lưu thông tin vào điện thoại."
+    },
+    {
+      "id": "a1-03-08-16",
+      "vi": "Xin hãy kiểm tra lại ngày hẹn.",
+      "en": "Please check the appointment date again.",
+      "explanation": "“Again” yêu cầu kiểm tra thêm lần nữa; “please” làm câu lịch sự."
+    },
+    {
+      "id": "a1-03-08-17",
+      "vi": "Tôi đọc được thứ Sáu trên lịch.",
+      "en": "I can see Friday on the calendar.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “see”; “on the calendar” chỉ nơi hiển thị."
+    },
+    {
+      "id": "a1-03-08-18",
+      "vi": "Lịch hẹn đã đổi sang thứ Sáu.",
+      "en": "The appointment has moved to Friday.",
+      "explanation": "“Has moved to” nói cuộc hẹn đã chuyển sang ngày mới."
+    },
+    {
+      "id": "a1-03-08-19",
+      "vi": "Cuộc hẹn của chúng ta vẫn là lúc hai giờ.",
+      "en": "Our appointment is still at two o'clock.",
+      "explanation": "“Still” diễn tả giờ chưa thay đổi; “at” dùng với thời điểm."
+    },
+    {
+      "id": "a1-03-08-20",
+      "vi": "Tôi đã xác nhận lịch hẹn rồi.",
+      "en": "I have confirmed the appointment.",
+      "explanation": "Hiện tại hoàn thành “have confirmed” nhấn mạnh việc xác nhận đã xong."
+    }
+  ]
+}

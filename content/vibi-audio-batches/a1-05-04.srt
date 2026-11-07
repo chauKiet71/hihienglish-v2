@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,240
+My friend is tall.
+
+2
+00:00:01,511 --> 00:00:02,920
+She is not very tall.
+
+3
+00:00:03,275 --> 00:00:04,520
+He is shorter than me.
+
+4
+00:00:04,845 --> 00:00:05,960
+She has black hair.
+
+5
+00:00:06,215 --> 00:00:07,400
+She has long hair.
+
+6
+00:00:07,643 --> 00:00:08,680
+He has short hair.
+
+7
+00:00:08,936 --> 00:00:10,120
+She has curly hair.
+
+8
+00:00:10,331 --> 00:00:11,400
+He has straight hair.
+
+9
+00:00:11,699 --> 00:00:12,840
+She has brown eyes.
+
+10
+00:00:13,175 --> 00:00:14,200
+He has blue eyes.
+
+11
+00:00:14,431 --> 00:00:15,560
+She wears glasses.
+
+12
+00:00:15,891 --> 00:00:17,160
+He is wearing a white shirt.
+
+13
+00:00:17,361 --> 00:00:18,600
+She has a nice smile.
+
+14
+00:00:18,805 --> 00:00:19,960
+His face is round.
+
+15
+00:00:20,261 --> 00:00:21,480
+She has blonde hair.
+
+16
+00:00:21,666 --> 00:00:22,920
+He is still very young.
+
+17
+00:00:23,180 --> 00:00:24,760
+She looks like her older sister.
+
+18
+00:00:25,010 --> 00:00:26,840
+In the photo, he is on the left.
+
+19
+00:00:27,062 --> 00:00:29,080
+She is wearing a red jacket in the photo.
+
+20
+00:00:29,258 --> 00:00:30,920
+I can recognize him easily.
+

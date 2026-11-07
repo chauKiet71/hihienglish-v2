@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-14",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 14,
+  "title": "Viết đoạn ngắn về: Hỏi khi món đến chậm và Yêu cầu thêm nước",
+  "sentences": [
+    {
+      "id": "a2-09-14-01",
+      "vi": "Tối qua tôi ăn tối cùng ba người bạn.",
+      "en": "Last night, I had dinner with three friends.",
+      "explanation": "“Had dinner” là đã ăn tối; “with” chỉ người cùng ăn."
+    },
+    {
+      "id": "a2-09-14-02",
+      "vi": "Lúc bảy giờ, chúng tôi gọi cá, hai phần mì và một phần cơm rau.",
+      "en": "At seven, we ordered fish, two noodle dishes, and vegetable rice.",
+      "explanation": "“At seven” chỉ giờ gọi; bốn món chính dành cho bốn người."
+    },
+    {
+      "id": "a2-09-14-03",
+      "vi": "Sau hai mươi phút, chúng tôi vẫn chưa có món.",
+      "en": "After twenty minutes, we still didn't have our food.",
+      "explanation": "“Still didn't have” nhấn mạnh tiếp tục phải chờ."
+    },
+    {
+      "id": "a2-09-14-04",
+      "vi": "Tôi gọi nhân viên đến bàn để hỏi.",
+      "en": "I called the server over to our table to ask.",
+      "explanation": "“Called ... over” là gọi người đến gần; “to ask” nêu mục đích."
+    },
+    {
+      "id": "a2-09-14-05",
+      "vi": "Tôi hỏi món của chúng tôi còn bao lâu.",
+      "en": "I asked how much longer our food would take.",
+      "explanation": "“How much longer” hỏi còn bao lâu nữa."
+    },
+    {
+      "id": "a2-09-14-06",
+      "vi": "Nhân viên xin lỗi và đi kiểm tra bếp.",
+      "en": "The server apologized and went to check with the kitchen.",
+      "explanation": "“Apologized” là xin lỗi; “check with” là hỏi xác nhận."
+    },
+    {
+      "id": "a2-09-14-07",
+      "vi": "Món cá cần thêm khoảng năm phút.",
+      "en": "The fish needed about five more minutes.",
+      "explanation": "“Five more minutes” là thêm khoảng năm phút."
+    },
+    {
+      "id": "a2-09-14-08",
+      "vi": "Món mì của hai bạn tôi đã làm xong.",
+      "en": "My two friends' noodle dishes were ready.",
+      "explanation": "“Friends'” chỉ sở hữu số nhiều; “were ready” là đã xong."
+    },
+    {
+      "id": "a2-09-14-09",
+      "vi": "Chúng tôi muốn nhận món cùng một lúc.",
+      "en": "We wanted all the food to come out together.",
+      "explanation": "“Come out together” là được mang ra cùng lúc."
+    },
+    {
+      "id": "a2-09-14-10",
+      "vi": "Nhân viên nói sẽ mang tất cả ra khi cá xong.",
+      "en": "The server said she'd bring everything out when the fish was ready.",
+      "explanation": "“When” chỉ mốc thời gian; “everything” là tất cả món."
+    },
+    {
+      "id": "a2-09-14-11",
+      "vi": "Trong lúc chờ, cả nhóm uống hết nước trong bình.",
+      "en": "While we waited, we finished the water in the jug.",
+      "explanation": "“While” chỉ lúc chờ; “finished the water” là uống hết nước."
+    },
+    {
+      "id": "a2-09-14-12",
+      "vi": "Tôi xin thêm nước cho cả nhóm.",
+      "en": "I asked for more water for the group.",
+      "explanation": "“Asked for” là xin; “more water” là thêm nước."
+    },
+    {
+      "id": "a2-09-14-13",
+      "vi": "Nhân viên mang bình mới và bốn chiếc cốc.",
+      "en": "The server brought a fresh jug and four glasses.",
+      "explanation": "“Brought” là đã mang; “four glasses” là bốn cốc."
+    },
+    {
+      "id": "a2-09-14-14",
+      "vi": "Một người bạn muốn nước không có đá.",
+      "en": "One friend wanted water without ice.",
+      "explanation": "“Without ice” nghĩa là không có đá."
+    },
+    {
+      "id": "a2-09-14-15",
+      "vi": "Nhân viên rót nước thường cho bạn ấy.",
+      "en": "The server poured room-temperature water for her.",
+      "explanation": "“Poured” là rót; “room-temperature” là nước thường."
+    },
+    {
+      "id": "a2-09-14-16",
+      "vi": "Cuối cùng tất cả món ăn đều được mang ra.",
+      "en": "At last, all the dishes were brought out.",
+      "explanation": "“At last” là cuối cùng; “were brought out” là được mang ra."
+    },
+    {
+      "id": "a2-09-14-17",
+      "vi": "Nhân viên hỏi chúng tôi có cần gì thêm không.",
+      "en": "The server asked if we needed anything else.",
+      "explanation": "“Asked if” dẫn câu hỏi có hoặc không; “anything else” là gì thêm."
+    },
+    {
+      "id": "a2-09-14-18",
+      "vi": "Chúng tôi nói hiện giờ đã đủ.",
+      "en": "We said we had everything we needed.",
+      "explanation": "“Everything we needed” là mọi thứ cần thiết."
+    },
+    {
+      "id": "a2-09-14-19",
+      "vi": "Món ăn còn nóng và chúng tôi bắt đầu ăn.",
+      "en": "The food was still hot, and we started eating.",
+      "explanation": "“Still hot” là vẫn nóng; “started eating” là bắt đầu ăn."
+    },
+    {
+      "id": "a2-09-14-20",
+      "vi": "Trước khi về, tôi cảm ơn nhân viên đã hỗ trợ.",
+      "en": "Before leaving, I thanked the server for her help.",
+      "explanation": "Sau “thanked ... for” dùng danh từ chỉ lý do cảm ơn."
+    }
+  ]
+}

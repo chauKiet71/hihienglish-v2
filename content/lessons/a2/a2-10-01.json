@@ -1,0 +1,130 @@
+{
+  "id": "a2-10-01",
+  "level": "A2",
+  "topicNumber": 10,
+  "topic": "Mua sắm và đổi trả hàng",
+  "lessonNumber": 1,
+  "title": "Tìm sản phẩm",
+  "sentences": [
+    {
+      "id": "a2-10-01-01",
+      "vi": "Tôi đang tìm một chiếc áo khoác nhẹ.",
+      "en": "I'm looking for a light jacket.",
+      "explanation": "“Looking for” nghĩa là đang tìm; “light jacket” là áo khoác nhẹ."
+    },
+    {
+      "id": "a2-10-01-02",
+      "vi": "Khu bán áo khoác ở đâu?",
+      "en": "Where is the jacket section?",
+      "explanation": "“Where” hỏi vị trí; “section” là khu bán hàng."
+    },
+    {
+      "id": "a2-10-01-03",
+      "vi": "Áo khoác nằm ở cuối cửa hàng.",
+      "en": "The jackets are at the back of the shop.",
+      "explanation": "“At the back of” nghĩa là ở cuối, phía sau cửa hàng."
+    },
+    {
+      "id": "a2-10-01-04",
+      "vi": "Tôi muốn màu xanh đậm.",
+      "en": "I'd like a dark blue one.",
+      "explanation": "“One” thay cho chiếc áo khoác; “dark blue” là xanh đậm."
+    },
+    {
+      "id": "a2-10-01-05",
+      "vi": "Chúng tôi có hai mẫu màu xanh đậm.",
+      "en": "We have two styles in dark blue.",
+      "explanation": "“Styles” là mẫu; “in dark blue” chỉ màu."
+    },
+    {
+      "id": "a2-10-01-06",
+      "vi": "Mẫu này có mũ trùm đầu không?",
+      "en": "Does this style have a hood?",
+      "explanation": "“Hood” là mũ liền áo; “does ... have” hỏi đặc điểm."
+    },
+    {
+      "id": "a2-10-01-07",
+      "vi": "Có, mũ có thể tháo ra.",
+      "en": "Yes, the hood can be removed.",
+      "explanation": "“Can be removed” nghĩa là có thể tháo ra."
+    },
+    {
+      "id": "a2-10-01-08",
+      "vi": "Tôi cũng cần một chiếc ô nhỏ.",
+      "en": "I also need a small umbrella.",
+      "explanation": "“Also” là cũng; “umbrella” là ô."
+    },
+    {
+      "id": "a2-10-01-09",
+      "vi": "Ô được bày ở quầy gần cửa.",
+      "en": "Umbrellas are displayed near the entrance.",
+      "explanation": "“Are displayed” là được bày; “near” chỉ vị trí."
+    },
+    {
+      "id": "a2-10-01-10",
+      "vi": "Tôi muốn loại gấp được.",
+      "en": "I'd like a folding one.",
+      "explanation": "“Folding one” là loại gấp; “one” thay cho ô."
+    },
+    {
+      "id": "a2-10-01-11",
+      "vi": "Loại này có nhiều màu.",
+      "en": "This one comes in several colors.",
+      "explanation": "“Comes in” dùng để nói sản phẩm có những màu nào."
+    },
+    {
+      "id": "a2-10-01-12",
+      "vi": "Bạn có màu vàng không?",
+      "en": "Do you have it in yellow?",
+      "explanation": "“In yellow” hỏi phiên bản màu vàng của món đó."
+    },
+    {
+      "id": "a2-10-01-13",
+      "vi": "Có, tôi sẽ lấy một chiếc cho bạn xem.",
+      "en": "Yes, I'll get one for you to see.",
+      "explanation": "“For you to see” nêu mục đích lấy sản phẩm."
+    },
+    {
+      "id": "a2-10-01-14",
+      "vi": "Chiếc ô có vừa trong túi không?",
+      "en": "Will the umbrella fit in my bag?",
+      "explanation": "“Fit in” nghĩa là vừa trong; “will” hỏi khả năng."
+    },
+    {
+      "id": "a2-10-01-15",
+      "vi": "Khi gấp lại, nó khá nhỏ.",
+      "en": "When folded, it's quite small.",
+      "explanation": "“When folded” là khi gấp; “quite” là khá."
+    },
+    {
+      "id": "a2-10-01-16",
+      "vi": "Tôi muốn mua thêm một chai nước.",
+      "en": "I'd also like to buy a bottle of water.",
+      "explanation": "“I'd like to buy” là muốn mua; “also” thêm món."
+    },
+    {
+      "id": "a2-10-01-17",
+      "vi": "Nước uống nằm ở quầy cạnh máy tính tiền.",
+      "en": "Drinks are by the checkout counter.",
+      "explanation": "“By” nghĩa là cạnh; “checkout counter” là quầy tính tiền."
+    },
+    {
+      "id": "a2-10-01-18",
+      "vi": "Bạn có thể chỉ cho tôi quầy đó không?",
+      "en": "Could you show me where it is?",
+      "explanation": "“Could you” nhờ lịch sự; “where it is” là vị trí của quầy."
+    },
+    {
+      "id": "a2-10-01-19",
+      "vi": "Đi thẳng rồi rẽ trái ở cuối dãy.",
+      "en": "Go straight and turn left at the end of the aisle.",
+      "explanation": "“Aisle” là lối giữa các dãy hàng; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a2-10-01-20",
+      "vi": "Cảm ơn, giờ tôi đã tìm được mọi thứ cần mua.",
+      "en": "Thanks, I've found everything I need now.",
+      "explanation": "“Everything I need” là mọi thứ cần; “now” là hiện giờ."
+    }
+  ]
+}

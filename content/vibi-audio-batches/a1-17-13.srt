@@ -1,0 +1,80 @@
+1
+00:00:00,053 --> 00:00:01,320
+Which sign do you see ahead?
+
+2
+00:00:01,633 --> 00:00:03,160
+I see a “Library” sign.
+
+3
+00:00:03,626 --> 00:00:05,160
+Which way does the arrow point?
+
+4
+00:00:05,417 --> 00:00:06,760
+The arrow points left.
+
+5
+00:00:06,994 --> 00:00:08,440
+Then turn left at the corner.
+
+6
+00:00:08,750 --> 00:00:10,680
+I also see a “Restroom” sign.
+
+7
+00:00:10,950 --> 00:00:12,040
+Where is the restroom?
+
+8
+00:00:12,319 --> 00:00:13,720
+The sign says it's on the right.
+
+9
+00:00:14,008 --> 00:00:15,960
+Is it before or after the elevator?
+
+10
+00:00:16,264 --> 00:00:17,560
+It's after the elevator.
+
+11
+00:00:17,684 --> 00:00:19,080
+Do you see the “Entrance” sign?
+
+12
+00:00:19,455 --> 00:00:21,160
+Yes, it's above the door.
+
+13
+00:00:21,463 --> 00:00:22,760
+We go in through that door.
+
+14
+00:00:23,081 --> 00:00:24,360
+Where is the “Exit” sign?
+
+15
+00:00:24,483 --> 00:00:25,640
+It's next to the stairs.
+
+16
+00:00:25,921 --> 00:00:28,040
+Excuse me, is the restroom on this floor?
+
+17
+00:00:28,364 --> 00:00:29,880
+No, it's upstairs.
+
+18
+00:00:30,150 --> 00:00:31,160
+Can I take the stairs?
+
+19
+00:00:31,433 --> 00:00:33,240
+Yes, follow the blue sign.
+
+20
+00:00:33,477 --> 00:00:35,400
+Thanks, I can see the sign now.
+

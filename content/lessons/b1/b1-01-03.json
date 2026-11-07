@@ -1,0 +1,30 @@
+{
+  "id": "b1-01-03",
+  "level": "B1",
+  "topicNumber": 1,
+  "topic": "Những trải nghiệm đáng nhớ",
+  "lessonNumber": 3,
+  "title": "Kể sự kiện bất ngờ",
+  "sentences": [
+    {"id":"b1-01-03-01","vi":"Tôi đang đi bộ về nhà thì nghe thấy tiếng gọi tên mình.","en":"I was walking home when I heard someone call my name.","explanation":"Quá khứ tiếp diễn dựng hành động đang diễn ra; “when” giới thiệu sự kiện đột ngột xen vào."},
+    {"id":"b1-01-03-02","vi":"Ban đầu, tôi nghĩ mình nghe nhầm.","en":"At first, I thought I had misheard.","explanation":"“At first” nêu phản ứng đầu tiên; quá khứ hoàn thành “had misheard” chỉ điều người kể nghĩ đã xảy ra."},
+    {"id":"b1-01-03-03","vi":"Khi quay lại, tôi nhìn thấy một người bạn cũ.","en":"When I turned around, I saw an old friend.","explanation":"“When” sắp xếp hai hành động liên tiếp; “turned around” nghĩa là quay người lại."},
+    {"id":"b1-01-03-04","vi":"Chúng tôi đã không gặp nhau suốt gần năm năm.","en":"We had not seen each other for almost five years.","explanation":"Quá khứ hoàn thành “had not seen” diễn tả khoảng thời gian không gặp trước cuộc hội ngộ."},
+    {"id":"b1-01-03-05","vi":"Điều khiến tôi ngạc nhiên nhất là cô ấy vừa chuyển đến khu phố này.","en":"What surprised me most was that she had just moved to this neighborhood.","explanation":"“What surprised me most was that” nhấn mạnh thông tin bất ngờ; “had just moved” nêu việc vừa xảy ra."},
+    {"id":"b1-01-03-06","vi":"Tôi không ngờ lại gặp cô ấy ngay trước tiệm sách.","en":"I had not expected to run into her outside the bookshop.","explanation":"“Run into” nghĩa là tình cờ gặp; quá khứ hoàn thành nhấn mạnh điều không dự đoán trước cuộc gặp."},
+    {"id":"b1-01-03-07","vi":"Cô ấy bật cười khi nhìn thấy vẻ mặt sửng sốt của tôi.","en":"She laughed when she saw the surprised look on my face.","explanation":"“The look on my face” chỉ nét mặt; mệnh đề “when” cho biết điều khiến cô ấy cười."},
+    {"id":"b1-01-03-08","vi":"Chúng tôi quyết định ghé quán cà phê gần đó để trò chuyện.","en":"We decided to stop at a nearby café for a chat.","explanation":"“Decided to” theo sau bằng động từ nguyên mẫu; “for a chat” nêu mục đích ghé quán."},
+    {"id":"b1-01-03-09","vi":"Tôi vừa ngồi xuống thì cô ấy lấy ra một bức ảnh cũ.","en":"I had barely sat down when she took out an old photograph.","explanation":"“Had barely ... when” diễn tả việc thứ hai xảy ra gần như ngay sau việc thứ nhất."},
+    {"id":"b1-01-03-10","vi":"Trong ảnh là cả nhóm bạn thời trung học của chúng tôi.","en":"The photograph showed our whole group of friends from secondary school.","explanation":"“Showed” là cách tự nhiên để nói ảnh có hình ai; “from secondary school” xác định giai đoạn."},
+    {"id":"b1-01-03-11","vi":"Hóa ra cô ấy đã gặp lại vài người trong nhóm vào tuần trước.","en":"It turned out that she had met several of them again the week before.","explanation":"“It turned out that” mở thông tin được phát hiện sau; “had met” chỉ việc xảy ra trước cuộc trò chuyện."},
+    {"id":"b1-01-03-12","vi":"Cô ấy mời tôi đến buổi gặp mặt vào thứ bảy.","en":"She invited me to a reunion on Saturday.","explanation":"“Invited me to” dùng khi mời ai đến một sự kiện; “reunion” là buổi gặp lại."},
+    {"id":"b1-01-03-13","vi":"Tôi đồng ý ngay vì đã lâu không gặp mọi người.","en":"I agreed immediately because I had not seen the others in a long time.","explanation":"“Because” đưa ra lý do đồng ý; quá khứ hoàn thành chỉ thời gian không gặp trước lúc nhận lời."},
+    {"id":"b1-01-03-14","vi":"Một cuộc đi bộ bình thường bỗng trở thành khởi đầu của một kế hoạch thú vị.","en":"An ordinary walk suddenly turned into the start of an exciting plan.","explanation":"“Turned into” nói sự chuyển biến; “suddenly” nhấn mạnh tính bất ngờ của câu chuyện."},
+    {"id":"b1-01-03-15","vi":"Nếu cô ấy không gọi tên tôi, có lẽ chúng tôi đã đi ngang qua nhau.","en":"If she had not called my name, we might have walked past each other.","explanation":"Câu điều kiện loại ba nói khả năng khác trong quá khứ; “might have walked past” diễn tả điều có thể đã xảy ra."},
+    {"id":"b1-01-03-16","vi":"Tối hôm đó, tôi kể ngay chuyện này cho em gái.","en":"That evening, I told my younger sister about it straight away.","explanation":"“That evening” đặt mốc tiếp theo; “straight away” cho biết người kể kể lại ngay lập tức."},
+    {"id":"b1-01-03-17","vi":"Em ấy còn ngạc nhiên hơn cả tôi.","en":"She was even more surprised than I was.","explanation":"“Even more ... than” nhấn mạnh mức so sánh cảm xúc giữa hai người."},
+    {"id":"b1-01-03-18","vi":"Tôi nhận ra một chi tiết bất ngờ có thể thay đổi cả câu chuyện.","en":"I realized that one unexpected detail can change the whole story.","explanation":"“Realized that” giới thiệu điều rút ra; “can” diễn tả khả năng nói chung."},
+    {"id":"b1-01-03-19","vi":"Để người nghe hiểu rõ, tôi kể việc đang làm trước khi nói về cuộc gặp.","en":"To make the story clear, I describe what I was doing before I mention the meeting.","explanation":"“To make” nêu mục đích; “what I was doing” là mệnh đề tả hành động nền trước sự kiện chính."},
+    {"id":"b1-01-03-20","vi":"Tôi để dành thông tin thú vị nhất đến gần cuối câu chuyện.","en":"I save the most interesting detail until near the end of the story.","explanation":"“Save ... until” nghĩa là giữ lại để nói sau; so sánh nhất “most interesting” nhấn mạnh chi tiết nổi bật."}
+  ]
+}

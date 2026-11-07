@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-02",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 2,
+  "title": "Nói không thích món ăn",
+  "sentences": [
+    {
+      "id": "a1-20-02-01",
+      "vi": "Tôi không thích hành tây.",
+      "en": "I don't like onions.",
+      "explanation": "“Don't like” phủ định sở thích; “onions” số nhiều nói chung."
+    },
+    {
+      "id": "a1-20-02-02",
+      "vi": "Hành tây có mùi quá mạnh đối với tôi.",
+      "en": "Onions smell too strong for me.",
+      "explanation": "“Too strong” nghĩa là quá nồng; “for me” nêu cảm nhận riêng."
+    },
+    {
+      "id": "a1-20-02-03",
+      "vi": "Tôi không thích món súp mặn này.",
+      "en": "I don't like this salty soup.",
+      "explanation": "“This” chỉ món cụ thể; “salty” là mặn."
+    },
+    {
+      "id": "a1-20-02-04",
+      "vi": "Nó quá mặn.",
+      "en": "It's too salty.",
+      "explanation": "“Too salty” nghĩa là mặn quá mức."
+    },
+    {
+      "id": "a1-20-02-05",
+      "vi": "Tôi không thích cà phê đắng.",
+      "en": "I don't like bitter coffee.",
+      "explanation": "“Bitter” là đắng; “coffee” không đếm được."
+    },
+    {
+      "id": "a1-20-02-06",
+      "vi": "Tôi thích trà hơn.",
+      "en": "I prefer tea.",
+      "explanation": "“Prefer” nói chọn trà thay cho cà phê đã nhắc."
+    },
+    {
+      "id": "a1-20-02-07",
+      "vi": "Em gái tôi không thích cá.",
+      "en": "My younger sister doesn't like fish.",
+      "explanation": "“Doesn't” đi với chủ ngữ số ít; động từ chính là “like”."
+    },
+    {
+      "id": "a1-20-02-08",
+      "vi": "Em ấy không thích mùi cá.",
+      "en": "She doesn't like the smell of fish.",
+      "explanation": "“The smell of” là mùi của; “doesn't like” là không thích."
+    },
+    {
+      "id": "a1-20-02-09",
+      "vi": "Bố tôi không thích bánh quá ngọt.",
+      "en": "My father doesn't like very sweet cake.",
+      "explanation": "“Very sweet” nghĩa là rất ngọt; “doesn't” đi với “father”."
+    },
+    {
+      "id": "a1-20-02-10",
+      "vi": "Bố chỉ ăn một miếng nhỏ.",
+      "en": "He only eats a small piece.",
+      "explanation": "“Only” giới hạn lượng ăn; “a small piece” là một miếng nhỏ."
+    },
+    {
+      "id": "a1-20-02-11",
+      "vi": "Tôi không thích rau sống.",
+      "en": "I don't like raw vegetables.",
+      "explanation": "“Raw” là sống, chưa nấu; “vegetables” số nhiều."
+    },
+    {
+      "id": "a1-20-02-12",
+      "vi": "Tôi thích rau đã nấu chín.",
+      "en": "I prefer cooked vegetables.",
+      "explanation": "“Prefer” nêu lựa chọn thích hơn; “cooked” là đã nấu."
+    },
+    {
+      "id": "a1-20-02-13",
+      "vi": "Bạn có không thích món cay không?",
+      "en": "Do you dislike spicy food?",
+      "explanation": "“Dislike” là không thích; “spicy food” là đồ ăn cay."
+    },
+    {
+      "id": "a1-20-02-14",
+      "vi": "Có, tôi không ăn ớt.",
+      "en": "Yes, I don't eat chili peppers.",
+      "explanation": "“Don't eat” nói thói quen không ăn; “chili peppers” là ớt."
+    },
+    {
+      "id": "a1-20-02-15",
+      "vi": "Tôi không thích món ăn lạnh vào mùa đông.",
+      "en": "I don't like cold food in winter.",
+      "explanation": "“In winter” chỉ mùa; “cold food” là đồ ăn lạnh."
+    },
+    {
+      "id": "a1-20-02-16",
+      "vi": "Tôi không thích sữa quá nóng.",
+      "en": "I don't like milk that's too hot.",
+      "explanation": "“That's too hot” bổ nghĩa cho loại sữa không thích."
+    },
+    {
+      "id": "a1-20-02-17",
+      "vi": "Bạn tôi không thích chuối chưa chín.",
+      "en": "My friend doesn't like unripe bananas.",
+      "explanation": "“Unripe” nghĩa là chưa chín; “doesn't” đi với “friend”."
+    },
+    {
+      "id": "a1-20-02-18",
+      "vi": "Chúng tôi không thích bỏ phí thức ăn.",
+      "en": "We don't like wasting food.",
+      "explanation": "“Wasting food” là lãng phí thức ăn; “don't like” là không thích."
+    },
+    {
+      "id": "a1-20-02-19",
+      "vi": "Tôi có thể từ chối món ăn một cách lịch sự.",
+      "en": "I can politely refuse a dish.",
+      "explanation": "“Politely” chỉ cách từ chối; sau “can” dùng “refuse”."
+    },
+    {
+      "id": "a1-20-02-20",
+      "vi": "Tôi nói: “Cảm ơn, nhưng tôi không thích món này.”",
+      "en": "I say, “Thank you, but I don't like this dish.”",
+      "explanation": "“But” nối lời cảm ơn với lý do từ chối."
+    }
+  ]
+}

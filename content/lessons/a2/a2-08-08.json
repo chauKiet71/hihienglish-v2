@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-08",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 8,
+  "title": "Đổi ngày lưu trú",
+  "sentences": [
+    {
+      "id": "a2-08-08-01",
+      "vi": "Tôi cần đổi ngày lưu trú của mình.",
+      "en": "I need to change the dates of my stay.",
+      "explanation": "“Dates of my stay” là ngày lưu trú; “need to” là cần."
+    },
+    {
+      "id": "a2-08-08-02",
+      "vi": "Tôi đã đặt phòng từ thứ Sáu đến Chủ nhật.",
+      "en": "I booked a room from Friday to Sunday.",
+      "explanation": "“From ... to” nêu khoảng ngày đã đặt."
+    },
+    {
+      "id": "a2-08-08-03",
+      "vi": "Bây giờ tôi muốn đến sớm hơn một ngày.",
+      "en": "Now I'd like to arrive one day earlier.",
+      "explanation": "“One day earlier” là sớm hơn một ngày."
+    },
+    {
+      "id": "a2-08-08-04",
+      "vi": "Tôi có thể nhận phòng vào thứ Năm không?",
+      "en": "Could I check in on Thursday?",
+      "explanation": "“Could I” hỏi lịch sự; “check in” là nhận phòng."
+    },
+    {
+      "id": "a2-08-08-05",
+      "vi": "Để tôi kiểm tra phòng trống tối thứ Năm.",
+      "en": "Let me check availability for Thursday night.",
+      "explanation": "“Availability” là tình trạng còn phòng; “for” chỉ đêm."
+    },
+    {
+      "id": "a2-08-08-06",
+      "vi": "Vẫn còn một phòng cùng loại.",
+      "en": "There is still a room of the same type available.",
+      "explanation": "“Same type” là cùng loại; “available” là còn trống."
+    },
+    {
+      "id": "a2-08-08-07",
+      "vi": "Vậy tôi muốn thêm tối thứ Năm vào đặt phòng.",
+      "en": "Then I'd like to add Thursday night to my booking.",
+      "explanation": "“Add ... to” là thêm vào; “booking” là đặt phòng."
+    },
+    {
+      "id": "a2-08-08-08",
+      "vi": "Bạn sẽ ở tổng cộng ba đêm.",
+      "en": "You'll stay for three nights in total.",
+      "explanation": "“In total” là tổng cộng; từ thứ Năm đến Chủ nhật là ba đêm."
+    },
+    {
+      "id": "a2-08-08-09",
+      "vi": "Ngày trả phòng vẫn là Chủ nhật, đúng không?",
+      "en": "Your check-out date is still Sunday, right?",
+      "explanation": "“Still” hỏi ngày trả phòng có giữ nguyên; “right?” xác nhận."
+    },
+    {
+      "id": "a2-08-08-10",
+      "vi": "Đúng, tôi không đổi ngày về.",
+      "en": "Yes, I'm not changing my departure date.",
+      "explanation": "“Departure date” là ngày rời đi; “not changing” là không đổi."
+    },
+    {
+      "id": "a2-08-08-11",
+      "vi": "Tôi cũng muốn hỏi về việc dời cả chuyến đi.",
+      "en": "I'd also like to ask about moving the whole trip.",
+      "explanation": "“Moving the whole trip” là dời toàn bộ chuyến."
+    },
+    {
+      "id": "a2-08-08-12",
+      "vi": "Nếu tuần này bận, tôi có thể chuyển sang tuần sau không?",
+      "en": "If I'm busy this week, can I move it to next week?",
+      "explanation": "“If” nêu điều kiện; “move it to” là chuyển sang."
+    },
+    {
+      "id": "a2-08-08-13",
+      "vi": "Tuần sau có phòng vào các ngày tương tự.",
+      "en": "We have rooms on similar dates next week.",
+      "explanation": "“Similar dates” là các ngày tương tự."
+    },
+    {
+      "id": "a2-08-08-14",
+      "vi": "Tôi cần quyết định trước tối mai.",
+      "en": "I need to decide by tomorrow evening.",
+      "explanation": "“By tomorrow evening” là hạn chót quyết định."
+    },
+    {
+      "id": "a2-08-08-15",
+      "vi": "Xin hãy giữ thay đổi thêm tối thứ Năm trước.",
+      "en": "Please keep the change for Thursday night for now.",
+      "explanation": "“For now” nghĩa là tạm thời; “keep the change” là giữ thay đổi."
+    },
+    {
+      "id": "a2-08-08-16",
+      "vi": "Tôi sẽ gọi lại nếu cần dời sang tuần sau.",
+      "en": "I'll call again if I need to move it to next week.",
+      "explanation": "“If” nêu tình huống; “call again” là gọi lại."
+    },
+    {
+      "id": "a2-08-08-17",
+      "vi": "Bạn có thể gửi thông tin mới qua email không?",
+      "en": "Could you email me the updated details?",
+      "explanation": "“Updated details” là thông tin đã sửa; “could you” nhờ lịch sự."
+    },
+    {
+      "id": "a2-08-08-18",
+      "vi": "Tôi sẽ kiểm tra lại ngày nhận và trả phòng.",
+      "en": "I'll check the check-in and check-out dates again.",
+      "explanation": "“Check-in” và “check-out” phân biệt nhận, trả phòng."
+    },
+    {
+      "id": "a2-08-08-19",
+      "vi": "Giá mới có cao hơn vì thêm một đêm không?",
+      "en": "Is the new price higher because of the extra night?",
+      "explanation": "“Because of” nêu nguyên nhân; “extra night” là đêm thêm."
+    },
+    {
+      "id": "a2-08-08-20",
+      "vi": "Có, tổng giá tăng đúng bằng giá một đêm.",
+      "en": "Yes, the total goes up by the cost of one night.",
+      "explanation": "“Goes up by” là tăng thêm một mức; “cost” là chi phí."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-03",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 3,
+  "title": "Nói món mình thích",
+  "sentences": [
+    {
+      "id": "a1-10-03-01",
+      "vi": "Tôi thích ăn cơm.",
+      "en": "I like eating rice.",
+      "explanation": "“Like eating” diễn tả sở thích; “rice” không đếm được."
+    },
+    {
+      "id": "a1-10-03-02",
+      "vi": "Tôi rất thích món súp này.",
+      "en": "I really like this soup.",
+      "explanation": "“Really” nhấn mạnh mức độ thích; “this” chỉ món súp cụ thể."
+    },
+    {
+      "id": "a1-10-03-03",
+      "vi": "Món ăn yêu thích của tôi là mì.",
+      "en": "My favorite food is noodles.",
+      "explanation": "“Favorite food” là món ăn yêu thích; “noodles” là mì sợi."
+    },
+    {
+      "id": "a1-10-03-04",
+      "vi": "Tôi thích mì với rau.",
+      "en": "I like noodles with vegetables.",
+      "explanation": "“With” chỉ thành phần ăn cùng mì."
+    },
+    {
+      "id": "a1-10-03-05",
+      "vi": "Tôi thích ăn trứng vào buổi sáng.",
+      "en": "I like eating eggs in the morning.",
+      "explanation": "“In the morning” chỉ thời gian; “eggs” nói chung về trứng."
+    },
+    {
+      "id": "a1-10-03-06",
+      "vi": "Tôi không thích hành tây.",
+      "en": "I don't like onions.",
+      "explanation": "“Don't like” diễn tả không thích; “onions” số nhiều khi nói chung."
+    },
+    {
+      "id": "a1-10-03-07",
+      "vi": "Tôi thích cà rốt vì chúng ngọt.",
+      "en": "I like carrots because they're sweet.",
+      "explanation": "“Because” nêu lý do; “they're” thay cho cà rốt."
+    },
+    {
+      "id": "a1-10-03-08",
+      "vi": "Tôi thích cá hơn thịt gà.",
+      "en": "I prefer fish to chicken.",
+      "explanation": "“Prefer A to B” nghĩa là thích A hơn B."
+    },
+    {
+      "id": "a1-10-03-09",
+      "vi": "Món cá này rất ngon.",
+      "en": "This fish is delicious.",
+      "explanation": "“Delicious” là ngon; “this” chỉ món cá cụ thể."
+    },
+    {
+      "id": "a1-10-03-10",
+      "vi": "Tôi thích ăn bánh mì nóng.",
+      "en": "I like eating warm bread.",
+      "explanation": "“Warm” là còn ấm; “bread” không đếm được."
+    },
+    {
+      "id": "a1-10-03-11",
+      "vi": "Tôi thích một ít bơ trên bánh mì.",
+      "en": "I like a little butter on my bread.",
+      "explanation": "“A little” dùng với “butter” không đếm được."
+    },
+    {
+      "id": "a1-10-03-12",
+      "vi": "Tôi thích táo đỏ.",
+      "en": "I like red apples.",
+      "explanation": "“Red” đứng trước “apples”; số nhiều nói chung về táo đỏ."
+    },
+    {
+      "id": "a1-10-03-13",
+      "vi": "Tôi thích chuối chín.",
+      "en": "I like ripe bananas.",
+      "explanation": "“Ripe” nghĩa là chín và đứng trước danh từ."
+    },
+    {
+      "id": "a1-10-03-14",
+      "vi": "Tôi thích ăn trái cây sau bữa trưa.",
+      "en": "I like eating fruit after lunch.",
+      "explanation": "“After lunch” chỉ thời điểm; “fruit” nói chung về trái cây."
+    },
+    {
+      "id": "a1-10-03-15",
+      "vi": "Tôi thích nước cam lạnh.",
+      "en": "I like cold orange juice.",
+      "explanation": "“Cold” tả nhiệt độ; “orange juice” không đếm được."
+    },
+    {
+      "id": "a1-10-03-16",
+      "vi": "Tôi không thích cà phê đắng.",
+      "en": "I don't like bitter coffee.",
+      "explanation": "“Bitter” là đắng; “don't like” diễn tả sở thích phủ định."
+    },
+    {
+      "id": "a1-10-03-17",
+      "vi": "Tôi thích uống trà với sữa.",
+      "en": "I like drinking tea with milk.",
+      "explanation": "“Like drinking” nói sở thích uống; “with” chỉ thành phần thêm vào."
+    },
+    {
+      "id": "a1-10-03-18",
+      "vi": "Tôi thích bánh ngọt, nhưng không ăn nhiều.",
+      "en": "I like cake, but I don't eat much of it.",
+      "explanation": "“But” nối hai ý đối lập; “much of it” chỉ lượng bánh."
+    },
+    {
+      "id": "a1-10-03-19",
+      "vi": "Tôi thích món ăn mẹ nấu.",
+      "en": "I like the food my mother makes.",
+      "explanation": "“My mother makes” bổ nghĩa cho “the food”."
+    },
+    {
+      "id": "a1-10-03-20",
+      "vi": "Tôi thích thử món ăn mới.",
+      "en": "I like trying new foods.",
+      "explanation": "“Like trying” diễn tả sở thích; “new foods” là các món ăn mới."
+    }
+  ]
+}

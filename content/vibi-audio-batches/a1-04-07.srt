@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:01,320
+This is my grandfather.
+
+2
+00:00:01,729 --> 00:00:03,640
+My grandfather's name is Binh.
+
+3
+00:00:04,006 --> 00:00:06,200
+My grandfather is seventy years old.
+
+4
+00:00:06,509 --> 00:00:08,360
+My grandfather lives in Hue.
+
+5
+00:00:08,748 --> 00:00:11,080
+My grandfather likes reading newspapers.
+
+6
+00:00:11,519 --> 00:00:12,920
+This is my grandmother.
+
+7
+00:00:13,412 --> 00:00:15,320
+My grandmother's name is Lan.
+
+8
+00:00:15,827 --> 00:00:18,120
+My grandmother is sixty-eight years old.
+
+9
+00:00:18,553 --> 00:00:20,680
+My grandmother lives with my grandfather.
+
+10
+00:00:20,986 --> 00:00:22,520
+My grandmother likes cooking.
+
+11
+00:00:22,961 --> 00:00:24,360
+These are my grandparents.
+
+12
+00:00:24,732 --> 00:00:26,680
+My grandparents are very kind.
+
+13
+00:00:26,868 --> 00:00:28,520
+My grandparents have a garden.
+
+14
+00:00:28,701 --> 00:00:30,600
+I visit my grandparents on Sunday.
+
+15
+00:00:31,068 --> 00:00:33,080
+My grandfather tells me stories.
+
+16
+00:00:33,528 --> 00:00:35,400
+My grandmother makes cakes for us.
+
+17
+00:00:35,754 --> 00:00:37,640
+I call my grandparents every week.
+
+18
+00:00:37,988 --> 00:00:39,960
+My grandparents ask me about school.
+
+19
+00:00:40,212 --> 00:00:41,640
+I love my grandparents.
+
+20
+00:00:41,926 --> 00:00:43,560
+I want to see my grandparents soon.
+

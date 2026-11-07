@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:01,880
+We need to work out the cost of the trip.
+
+2
+00:00:02,192 --> 00:00:03,640
+How much is the bus ticket?
+
+3
+00:00:04,039 --> 00:00:06,680
+A one-way ticket costs ten thousand dong.
+
+4
+00:00:06,956 --> 00:00:09,720
+So a return ticket costs twenty thousand dong.
+
+5
+00:00:10,159 --> 00:00:12,680
+The museum ticket costs thirty thousand dong.
+
+6
+00:00:13,155 --> 00:00:14,520
+Is there a student discount?
+
+7
+00:00:14,877 --> 00:00:17,720
+Yes, students only pay twenty thousand dong.
+
+8
+00:00:18,070 --> 00:00:19,640
+Remember to bring your student card.
+
+9
+00:00:20,006 --> 00:00:21,720
+We also need money for lunch.
+
+10
+00:00:22,013 --> 00:00:24,040
+A meal there is about forty thousand dong.
+
+11
+00:00:24,191 --> 00:00:25,720
+I can bring a sandwich from home.
+
+12
+00:00:25,962 --> 00:00:28,120
+That way, you'll save money on lunch.
+
+13
+00:00:28,360 --> 00:00:30,200
+I want to buy a bottle of water too.
+
+14
+00:00:30,559 --> 00:00:32,759
+Water costs about ten thousand dong.
+
+15
+00:00:33,064 --> 00:00:34,680
+What will my total cost be?
+
+16
+00:00:35,118 --> 00:00:38,280
+If you bring food, you'll need about fifty thousand dong.
+
+17
+00:00:38,783 --> 00:00:40,920
+I'll bring a little extra money just in case.
+
+18
+00:00:41,305 --> 00:00:42,760
+We don't need to buy souvenirs.
+
+19
+00:00:43,116 --> 00:00:44,920
+I'll write the costs down on my phone.
+
+20
+00:00:45,438 --> 00:00:47,720
+Making a budget makes the trip less stressful.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:01,480
+I go to school on weekdays.
+
+2
+00:00:01,784 --> 00:00:03,000
+I leave home at seven.
+
+3
+00:00:03,326 --> 00:00:04,440
+How do you get to school?
+
+4
+00:00:04,740 --> 00:00:05,880
+I walk to school.
+
+5
+00:00:06,205 --> 00:00:08,039
+My younger sister rides a bicycle.
+
+6
+00:00:08,301 --> 00:00:10,440
+My father takes her to school when it rains.
+
+7
+00:00:10,746 --> 00:00:12,440
+My mother goes to work by bus.
+
+8
+00:00:12,648 --> 00:00:13,880
+She works at a hospital.
+
+9
+00:00:14,334 --> 00:00:15,720
+My father drives to work.
+
+10
+00:00:15,956 --> 00:00:17,080
+He starts work at eight.
+
+11
+00:00:17,586 --> 00:00:18,920
+My school is near my home.
+
+12
+00:00:19,229 --> 00:00:20,760
+So I don't need to take the bus.
+
+13
+00:00:21,026 --> 00:00:22,280
+Do you get to school on time?
+
+14
+00:00:22,641 --> 00:00:24,680
+Yes, I usually arrive early.
+
+15
+00:00:24,883 --> 00:00:26,600
+I meet my friends at the school gate.
+
+16
+00:00:26,863 --> 00:00:28,840
+After school, I walk home.
+
+17
+00:00:29,154 --> 00:00:30,600
+My mother gets home at six.
+
+18
+00:00:30,879 --> 00:00:32,600
+My father goes to work late today.
+
+19
+00:00:32,832 --> 00:00:34,840
+I'll ride my bicycle to school tomorrow.
+
+20
+00:00:35,146 --> 00:00:37,320
+We always watch the road on our way to school.
+

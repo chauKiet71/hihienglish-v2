@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:01,320
+Where does your mother work?
+
+2
+00:00:01,513 --> 00:00:03,000
+My mother works at a hospital.
+
+3
+00:00:03,210 --> 00:00:04,520
+Is your mother a doctor?
+
+4
+00:00:04,689 --> 00:00:06,280
+No, she's a nurse.
+
+5
+00:00:06,482 --> 00:00:08,119
+Which school does your father work at?
+
+6
+00:00:08,450 --> 00:00:10,120
+He works at Hoa Sen School.
+
+7
+00:00:10,353 --> 00:00:11,640
+Where does the chef work?
+
+8
+00:00:11,896 --> 00:00:13,640
+The chef works in a restaurant.
+
+9
+00:00:13,823 --> 00:00:15,480
+Does your friend work at a bakery?
+
+10
+00:00:15,792 --> 00:00:17,800
+Yes, my friend is a baker.
+
+11
+00:00:18,141 --> 00:00:19,880
+Where do police officers work?
+
+12
+00:00:20,153 --> 00:00:22,600
+They work at a police station and on the streets.
+
+13
+00:00:22,716 --> 00:00:24,120
+Does your uncle work on a bus?
+
+14
+00:00:24,358 --> 00:00:26,360
+Yes, my uncle drives a bus.
+
+15
+00:00:26,505 --> 00:00:28,200
+Does your grandmother work on a farm?
+
+16
+00:00:28,379 --> 00:00:29,960
+No, she's retired.
+
+17
+00:00:30,160 --> 00:00:31,720
+Where would you like to work one day?
+
+18
+00:00:31,900 --> 00:00:33,240
+I'd like to work at a school.
+
+19
+00:00:33,411 --> 00:00:35,640
+My younger sibling wants to work with animals.
+
+20
+00:00:35,850 --> 00:00:38,120
+A veterinary clinic would suit my younger sibling.
+

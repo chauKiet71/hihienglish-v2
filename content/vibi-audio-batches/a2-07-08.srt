@@ -1,0 +1,60 @@
+1
+00:00:00,083 --> 00:00:05,320
+The display says, “Delayed by ten minutes.” That means the train isn't leaving on time.
+
+2
+00:00:05,649 --> 00:00:07,560
+The original departure time was nine.
+
+3
+00:00:07,720 --> 00:00:09,960
+The new expected time is nine ten.
+
+4
+00:00:10,186 --> 00:00:12,840
+The announcement says the bus is delayed because of rain.
+
+5
+00:00:13,018 --> 00:00:16,760
+I heard the phrase “late departure.” We should check the service number again.
+
+6
+00:00:16,899 --> 00:00:19,160
+This notice is for service number seventeen.
+
+7
+00:00:19,349 --> 00:00:21,400
+My ticket is for service number nineteen.
+
+8
+00:00:21,561 --> 00:00:23,960
+So there is no delay notice for my service.
+
+9
+00:00:24,223 --> 00:00:27,800
+If the screen says “On time,” the bus is running as scheduled.
+
+10
+00:00:28,032 --> 00:00:32,759
+The screen just changed to “Delayed by twenty minutes.” I'll tell the person waiting for me.
+
+11
+00:00:32,998 --> 00:00:37,960
+I text, “My bus will arrive late.” The staff say there may be another update.
+
+12
+00:00:38,321 --> 00:00:40,520
+I'll check the display again in ten minutes.
+
+13
+00:00:40,877 --> 00:00:46,360
+“Platform change” is different from “delay.” If the platform changes, I have to go to the new one.
+
+14
+00:00:46,787 --> 00:00:49,320
+I ask the staff to make sure I understand.
+
+15
+00:00:49,730 --> 00:00:52,840
+Understanding announcements helps me avoid missing my ride.
+

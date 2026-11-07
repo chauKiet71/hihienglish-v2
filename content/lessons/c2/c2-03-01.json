@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-01",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 1,
+  "title": "Phân biệt biết và tin",
+  "sentences": [
+    {
+      "id": "c2-03-01-01",
+      "vi": "Tôi tin cây cầu còn mở vì hôm qua nó vẫn mở, nhưng điều đó chưa đủ để nói tôi biết nó mở hôm nay.",
+      "en": "I believe the bridge is open because it was open yesterday, but that is not enough to say I know it is open today.",
+      "explanation": "‘But ... not enough’ tách niềm tin có lý do yếu khỏi tri thức hiện tại."
+    },
+    {
+      "id": "c2-03-01-02",
+      "vi": "Một thông báo mới về việc sửa cầu có thể khiến niềm tin ấy sai.",
+      "en": "A new repair notice could make that belief false.",
+      "explanation": "‘Could’ nêu khả năng phản chứng cho niềm tin dựa vào hôm qua."
+    },
+    {
+      "id": "c2-03-01-03",
+      "vi": "Biết một điều thường đòi cả sự đúng lẫn lý do đáng tin để tin nó.",
+      "en": "Knowing something usually requires both truth and a reliable basis for believing it.",
+      "explanation": "‘Both ... and’ nêu hai điều kiện của tri thức theo cách thận trọng."
+    },
+    {
+      "id": "c2-03-01-04",
+      "vi": "Dẫu vậy, có lý do tốt vẫn không bảo đảm ta không gặp may khi đoán đúng.",
+      "en": "Even so, a good reason does not rule out being right by luck.",
+      "explanation": "‘Even so’ chỉ vấn đề may mắn sau khi đã có lý do."
+    },
+    {
+      "id": "c2-03-01-05",
+      "vi": "Nếu tôi nhìn đồng hồ hỏng đúng lúc nó chỉ giờ thật, tôi tin đúng mà không biết giờ.",
+      "en": "If I look at a stopped clock at the one moment it shows the right time, my belief is true without being knowledge.",
+      "explanation": "Ví dụ đồng hồ hỏng tách đúng ngẫu nhiên khỏi biết."
+    },
+    {
+      "id": "c2-03-01-06",
+      "vi": "Nguồn của niềm tin quan trọng, không chỉ kết quả của nó.",
+      "en": "The source of a belief matters, not just its outcome.",
+      "explanation": "‘Not just’ nhấn chất lượng quá trình hình thành niềm tin."
+    },
+    {
+      "id": "c2-03-01-07",
+      "vi": "Một nhân chứng có thể tin thành thật rằng họ thấy người quen trong đám đông.",
+      "en": "A witness may sincerely believe they saw an acquaintance in the crowd.",
+      "explanation": "‘May sincerely believe’ công nhận sự thành thật chưa đồng nghĩa chính xác."
+    },
+    {
+      "id": "c2-03-01-08",
+      "vi": "Nếu ánh sáng yếu và họ chỉ thấy bóng lưng, ta có lý do kiểm tra thêm.",
+      "en": "If the light was poor and they saw only a back, we have reason to investigate further.",
+      "explanation": "Câu điều kiện chỉ dữ kiện làm giảm độ tin cậy."
+    },
+    {
+      "id": "c2-03-01-09",
+      "vi": "Nói 'tôi tin' đôi khi là cách thành thật báo rằng chứng cứ còn thiếu.",
+      "en": "Saying 'I believe' can be an honest way to signal that the evidence is incomplete.",
+      "explanation": "‘Signal that’ giải thích chức năng báo mức chắc chắn."
+    },
+    {
+      "id": "c2-03-01-10",
+      "vi": "Nói 'tôi biết' thường đặt lên người nói trách nhiệm mạnh hơn đối với điều họ khẳng định.",
+      "en": "Saying 'I know' usually places a stronger burden on the speaker to support the claim.",
+      "explanation": "‘Places a stronger burden on’ nêu trách nhiệm ngôn ngữ của lời khẳng định."
+    },
+    {
+      "id": "c2-03-01-11",
+      "vi": "Ta vẫn có thể biết điều gì đó mà không thể trình bày mọi bước chứng minh ngay lập tức.",
+      "en": "We may know something without being able to set out every step of the proof immediately.",
+      "explanation": "‘Without being able to’ nêu giới hạn của khả năng diễn đạt chứng cứ."
+    },
+    {
+      "id": "c2-03-01-12",
+      "vi": "Một bác sĩ giàu kinh nghiệm có thể nhận ra dấu hiệu bệnh trước khi giải thích được linh cảm ban đầu.",
+      "en": "An experienced doctor may recognise a symptom before being able to explain the initial intuition.",
+      "explanation": "‘Before being able to’ tách nhận ra và giải thích."
+    },
+    {
+      "id": "c2-03-01-13",
+      "vi": "Tuy nhiên, trực giác của chuyên gia cần được kiểm tra khi quyết định có hậu quả lớn.",
+      "en": "Expert intuition still needs scrutiny when the decision has serious consequences.",
+      "explanation": "‘Still needs’ giữ yêu cầu kiểm tra dù chuyên gia có kinh nghiệm."
+    },
+    {
+      "id": "c2-03-01-14",
+      "vi": "Tri thức không phải lúc nào cũng là sự chắc chắn tuyệt đối.",
+      "en": "Knowledge is not always absolute certainty.",
+      "explanation": "‘Not always’ tránh đồng nhất biết với không thể sai."
+    },
+    {
+      "id": "c2-03-01-15",
+      "vi": "Ta biết nước sẽ sôi trong điều kiện nhất định dù dụng cụ đo có sai số.",
+      "en": "We know water will boil under specified conditions even though measurements have margins of error.",
+      "explanation": "‘Even though’ cho thấy sai số không xóa mọi tri thức."
+    },
+    {
+      "id": "c2-03-01-16",
+      "vi": "Điều kiện được nêu rõ giúp giới hạn phạm vi của điều ta biết.",
+      "en": "Stating the conditions limits the scope of what we know.",
+      "explanation": "Danh động từ ‘Stating’ làm chủ ngữ, nêu cách viết chính xác."
+    },
+    {
+      "id": "c2-03-01-17",
+      "vi": "Khi chứng cứ thay đổi, người có trách nhiệm sẵn sàng sửa niềm tin.",
+      "en": "When evidence changes, a responsible thinker is prepared to revise a belief.",
+      "explanation": "‘When’ nối việc sửa niềm tin với chứng cứ mới."
+    },
+    {
+      "id": "c2-03-01-18",
+      "vi": "Việc sửa ấy không chứng minh mọi niềm tin trước đó đều vô lý.",
+      "en": "That revision does not show that every earlier belief was irrational.",
+      "explanation": "‘Does not show’ ngăn kết luận quá mức từ việc đổi ý."
+    },
+    {
+      "id": "c2-03-01-19",
+      "vi": "Phân biệt biết và tin giúp ta nói rõ mức cam kết của mình trước người nghe.",
+      "en": "Distinguishing knowledge from belief helps us state how strongly we stand behind a claim.",
+      "explanation": "‘Helps us state’ nêu giá trị giao tiếp của phân biệt khái niệm."
+    },
+    {
+      "id": "c2-03-01-20",
+      "vi": "Người cẩn trọng không ngại nói 'tôi chưa biết' khi lý do hiện có chưa đủ.",
+      "en": "A careful person is willing to say 'I do not yet know' when the available reasons fall short.",
+      "explanation": "‘When ... fall short’ xác định lúc nên thừa nhận thiếu tri thức."
+    }
+  ]
+}

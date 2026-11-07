@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,400
+I want to buy a notebook.
+
+2
+00:00:01,732 --> 00:00:02,840
+I need a blue pen.
+
+3
+00:00:03,046 --> 00:00:04,760
+I'm looking for a new schoolbag.
+
+4
+00:00:04,995 --> 00:00:06,440
+What would you like to buy today?
+
+5
+00:00:06,684 --> 00:00:08,119
+I'd like to buy two apples.
+
+6
+00:00:08,351 --> 00:00:10,120
+I'd also like a bottle of water.
+
+7
+00:00:10,510 --> 00:00:12,840
+My mother wants to buy vegetables at the market.
+
+8
+00:00:13,203 --> 00:00:15,160
+My father wants to buy a newspaper.
+
+9
+00:00:15,511 --> 00:00:17,480
+My younger brother wants to buy a ball.
+
+10
+00:00:17,734 --> 00:00:19,160
+I want to buy a gift for him.
+
+11
+00:00:19,537 --> 00:00:20,760
+I'm going to buy a book.
+
+12
+00:00:20,967 --> 00:00:22,280
+That book is on the shelf.
+
+13
+00:00:22,478 --> 00:00:24,200
+I want to buy this white shirt.
+
+14
+00:00:24,433 --> 00:00:25,400
+Can I try it on?
+
+15
+00:00:25,639 --> 00:00:27,720
+I don't want to buy a shirt that's too tight.
+
+16
+00:00:27,973 --> 00:00:30,600
+My older sister wants to buy flowers for our mother.
+
+17
+00:00:30,922 --> 00:00:32,520
+We want to buy a birthday cake.
+
+18
+00:00:32,774 --> 00:00:34,600
+I only need to buy one more thing.
+
+19
+00:00:34,912 --> 00:00:36,440
+I'm not buying toys today.
+
+20
+00:00:36,863 --> 00:00:38,680
+I've found everything I need to buy.
+

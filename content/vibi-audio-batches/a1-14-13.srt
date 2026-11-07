@@ -1,0 +1,80 @@
+1
+00:00:00,065 --> 00:00:01,240
+What do you do after school?
+
+2
+00:00:01,707 --> 00:00:03,000
+I get home at three.
+
+3
+00:00:03,235 --> 00:00:04,200
+Do you take a break?
+
+4
+00:00:04,639 --> 00:00:07,080
+Yes, I rest for about ten minutes.
+
+5
+00:00:07,512 --> 00:00:08,760
+What do you do next?
+
+6
+00:00:09,001 --> 00:00:10,120
+I do my homework.
+
+7
+00:00:10,426 --> 00:00:12,520
+I play ball after I finish my homework.
+
+8
+00:00:12,842 --> 00:00:14,200
+What time do you have dinner?
+
+9
+00:00:14,634 --> 00:00:15,960
+I have dinner at six.
+
+10
+00:00:16,220 --> 00:00:17,560
+What do you do after dinner?
+
+11
+00:00:17,875 --> 00:00:19,720
+I wash the dishes with my father.
+
+12
+00:00:19,939 --> 00:00:21,560
+And what do you do in the afternoon?
+
+13
+00:00:21,924 --> 00:00:23,160
+I read at the library.
+
+14
+00:00:23,443 --> 00:00:24,840
+I get home before five.
+
+15
+00:00:24,961 --> 00:00:26,600
+Do you watch television in the evening?
+
+16
+00:00:26,834 --> 00:00:29,080
+Sometimes I watch a movie with my family.
+
+17
+00:00:29,341 --> 00:00:30,680
+What do you prepare for tomorrow?
+
+18
+00:00:30,962 --> 00:00:32,680
+I prepare my books and uniform.
+
+19
+00:00:32,921 --> 00:00:34,280
+What time do you go to bed?
+
+20
+00:00:34,490 --> 00:00:36,040
+I go to bed at nine thirty.
+

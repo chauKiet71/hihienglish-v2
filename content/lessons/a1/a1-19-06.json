@@ -1,0 +1,130 @@
+{
+  "id": "a1-19-06",
+  "level": "A1",
+  "topicNumber": 19,
+  "topic": "Hỏi và nói về vị trí",
+  "lessonNumber": 6,
+  "title": "Nói người đang ở đâu",
+  "sentences": [
+    {
+      "id": "a1-19-06-01",
+      "vi": "Mẹ tôi đang ở trong bếp.",
+      "en": "My mother is in the kitchen.",
+      "explanation": "“In the kitchen” chỉ vị trí bên trong bếp."
+    },
+    {
+      "id": "a1-19-06-02",
+      "vi": "Bố tôi đang ở phòng khách.",
+      "en": "My father is in the living room.",
+      "explanation": "“Is” đi với chủ ngữ số ít; “in” chỉ trong phòng."
+    },
+    {
+      "id": "a1-19-06-03",
+      "vi": "Em trai tôi đang ở ngoài sân.",
+      "en": "My younger brother is outside in the yard.",
+      "explanation": "“Outside” là ngoài nhà; “in the yard” chỉ sân."
+    },
+    {
+      "id": "a1-19-06-04",
+      "vi": "Chị tôi đang ở thư viện.",
+      "en": "My sister is at the library.",
+      "explanation": "“At the library” chỉ địa điểm của chị."
+    },
+    {
+      "id": "a1-19-06-05",
+      "vi": "Bạn thân tôi đang ở đâu?",
+      "en": "Where is my best friend?",
+      "explanation": "“Where” hỏi vị trí của người được nhắc."
+    },
+    {
+      "id": "a1-19-06-06",
+      "vi": "Bạn ấy đang ở trường.",
+      "en": "My friend is at school.",
+      "explanation": "“At school” nghĩa là ở trường."
+    },
+    {
+      "id": "a1-19-06-07",
+      "vi": "Ông tôi ngồi trong vườn.",
+      "en": "My grandfather is sitting in the garden.",
+      "explanation": "“Is sitting” chỉ tư thế lúc này; “in the garden” chỉ nơi."
+    },
+    {
+      "id": "a1-19-06-08",
+      "vi": "Bà tôi ở gần ông.",
+      "en": "My grandmother is near him.",
+      "explanation": "“Near him” nghĩa là ở gần ông; “him” thay cho ông."
+    },
+    {
+      "id": "a1-19-06-09",
+      "vi": "Lan đang đứng trước cửa.",
+      "en": "Lan is standing in front of the door.",
+      "explanation": "“Is standing” chỉ hành động hiện tại; “in front of” là trước."
+    },
+    {
+      "id": "a1-19-06-10",
+      "vi": "Bình đang đứng sau Lan.",
+      "en": "Binh is standing behind Lan.",
+      "explanation": "“Behind Lan” nghĩa là phía sau Lan."
+    },
+    {
+      "id": "a1-19-06-11",
+      "vi": "Tôi đang ngồi bên trái cô giáo.",
+      "en": "I'm sitting to the teacher's left.",
+      "explanation": "“To ... left” chỉ vị trí bên trái; “teacher's” là sở hữu."
+    },
+    {
+      "id": "a1-19-06-12",
+      "vi": "Minh ngồi bên phải tôi.",
+      "en": "Minh is sitting to my right.",
+      "explanation": "“To my right” chỉ vị trí bên phải tôi."
+    },
+    {
+      "id": "a1-19-06-13",
+      "vi": "Các bạn đang ở trong lớp.",
+      "en": "My friends are in the classroom.",
+      "explanation": "“Friends” số nhiều nên dùng “are”; “in” là bên trong."
+    },
+    {
+      "id": "a1-19-06-14",
+      "vi": "Giáo viên đang ở trước bảng.",
+      "en": "The teacher is in front of the board.",
+      "explanation": "“In front of” chỉ phía trước bảng."
+    },
+    {
+      "id": "a1-19-06-15",
+      "vi": "Nhân viên bán hàng ở trong cửa hàng.",
+      "en": "The shop assistant is inside the store.",
+      "explanation": "“Inside” nhấn mạnh bên trong cửa hàng."
+    },
+    {
+      "id": "a1-19-06-16",
+      "vi": "Khách hàng ở gần quầy thu ngân.",
+      "en": "The customer is near the checkout counter.",
+      "explanation": "“Near” nghĩa là gần; “checkout counter” là quầy thu ngân."
+    },
+    {
+      "id": "a1-19-06-17",
+      "vi": "Mẹ đang chờ tôi ở cổng trường.",
+      "en": "My mother is waiting for me at the school gate.",
+      "explanation": "“Is waiting for” là đang chờ; “at” chỉ nơi."
+    },
+    {
+      "id": "a1-19-06-18",
+      "vi": "Tôi đang đi đến chỗ mẹ.",
+      "en": "I'm walking toward her.",
+      "explanation": "“Toward her” chỉ hướng đi về phía mẹ."
+    },
+    {
+      "id": "a1-19-06-19",
+      "vi": "Cả gia đình đang ở nhà tối nay.",
+      "en": "The whole family is at home tonight.",
+      "explanation": "“The whole family” dùng như số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-19-06-20",
+      "vi": "Không có ai ở ngoài đường lúc này.",
+      "en": "No one is outside on the street now.",
+      "explanation": "“No one” là không ai và đi với “is”."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-15",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Cảm ơn người bán và Đóng vai mua hàng",
+  "sentences": [
+    {
+      "id": "a1-18-15-01",
+      "vi": "Xin chào, tôi đang tìm một chiếc mũ.",
+      "en": "Hello, I'm looking for a hat.",
+      "explanation": "“Looking for” nghĩa là đang tìm món muốn mua."
+    },
+    {
+      "id": "a1-18-15-02",
+      "vi": "Bạn thích mũ màu gì?",
+      "en": "What color hat would you like?",
+      "explanation": "“What color” hỏi màu; “would you like” lịch sự."
+    },
+    {
+      "id": "a1-18-15-03",
+      "vi": "Tôi muốn một chiếc mũ màu xanh lá.",
+      "en": "I'd like a green hat.",
+      "explanation": "“I'd like” nói mong muốn lịch sự; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-18-15-04",
+      "vi": "Đây là chiếc mũ màu xanh lá.",
+      "en": "Here's a green hat.",
+      "explanation": "“Here's” dùng khi đưa hoặc chỉ món hàng."
+    },
+    {
+      "id": "a1-18-15-05",
+      "vi": "Tôi có thể thử nó không?",
+      "en": "Can I try it on?",
+      "explanation": "“Try it on” là đội thử; “it” nằm giữa “try” và “on”."
+    },
+    {
+      "id": "a1-18-15-06",
+      "vi": "Chiếc mũ vừa với tôi.",
+      "en": "The hat fits me.",
+      "explanation": "“Fits” đi với chủ ngữ số ít và nghĩa là vừa."
+    },
+    {
+      "id": "a1-18-15-07",
+      "vi": "Nó giá bao nhiêu?",
+      "en": "How much is it?",
+      "explanation": "“How much” hỏi giá; “it” thay cho chiếc mũ."
+    },
+    {
+      "id": "a1-18-15-08",
+      "vi": "Nó giá tám đô la.",
+      "en": "It's eight dollars.",
+      "explanation": "“It's” thay cho mũ; giá tiền đứng sau “is”."
+    },
+    {
+      "id": "a1-18-15-09",
+      "vi": "Bạn có chiếc mũ rẻ hơn không?",
+      "en": "Do you have a cheaper hat?",
+      "explanation": "“Cheaper” là rẻ hơn; “do you have” hỏi hàng sẵn có."
+    },
+    {
+      "id": "a1-18-15-10",
+      "vi": "Có, chiếc mũ kia giá sáu đô la.",
+      "en": "Yes, that hat is six dollars.",
+      "explanation": "“That” chỉ chiếc mũ khác ở xa; “is” nối với giá."
+    },
+    {
+      "id": "a1-18-15-11",
+      "vi": "Tôi sẽ lấy chiếc mũ đầu tiên.",
+      "en": "I'll take the first hat.",
+      "explanation": "“I'll take” dùng khi quyết định mua; “first” là đầu tiên."
+    },
+    {
+      "id": "a1-18-15-12",
+      "vi": "Bạn cần thêm món gì không?",
+      "en": "Do you need anything else?",
+      "explanation": "“Anything else” là món gì khác trong câu hỏi."
+    },
+    {
+      "id": "a1-18-15-13",
+      "vi": "Có, tôi cần một chai nước.",
+      "en": "Yes, I need a bottle of water.",
+      "explanation": "“A bottle of” chỉ một chai nước."
+    },
+    {
+      "id": "a1-18-15-14",
+      "vi": "Tổng cộng là mười đô la.",
+      "en": "The total is ten dollars.",
+      "explanation": "“The total” là tổng tiền phải trả."
+    },
+    {
+      "id": "a1-18-15-15",
+      "vi": "Tôi sẽ trả bằng tiền mặt.",
+      "en": "I'll pay in cash.",
+      "explanation": "“Pay in cash” nghĩa là trả bằng tiền mặt."
+    },
+    {
+      "id": "a1-18-15-16",
+      "vi": "Đây là hóa đơn của bạn.",
+      "en": "Here's your receipt.",
+      "explanation": "“Here's” dùng khi đưa hóa đơn; “receipt” là hóa đơn."
+    },
+    {
+      "id": "a1-18-15-17",
+      "vi": "Cảm ơn bạn đã giúp tôi chọn mũ.",
+      "en": "Thank you for helping me choose a hat.",
+      "explanation": "Sau “for” dùng dạng “-ing”: “helping”."
+    },
+    {
+      "id": "a1-18-15-18",
+      "vi": "Rất vui được giúp bạn.",
+      "en": "I'm happy to help.",
+      "explanation": "“Happy to help” là cách người bán đáp lại lời cảm ơn."
+    },
+    {
+      "id": "a1-18-15-19",
+      "vi": "Chiếc mũ này rất đẹp.",
+      "en": "This hat looks great.",
+      "explanation": "“Looks great” diễn tả vẻ ngoài của mũ."
+    },
+    {
+      "id": "a1-18-15-20",
+      "vi": "Cảm ơn, hẹn gặp lại.",
+      "en": "Thanks. See you again.",
+      "explanation": "“See you again” là lời chào khi rời cửa hàng."
+    }
+  ]
+}

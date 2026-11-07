@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-09",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 9,
+  "title": "Viết nhật ký ngắn",
+  "sentences": [
+    {
+      "id": "a2-01-09-01",
+      "vi": "Hôm nay là một ngày rất vui.",
+      "en": "Today was a very enjoyable day.",
+      "explanation": "“Was” kể về ngày đã qua; “enjoyable” nghĩa là thú vị, vui."
+    },
+    {
+      "id": "a2-01-09-02",
+      "vi": "Tôi thức dậy sớm vì có chuyến đi dã ngoại.",
+      "en": "I woke up early because we had a picnic.",
+      "explanation": "“Because” nêu lý do thức dậy sớm; “woke” là quá khứ."
+    },
+    {
+      "id": "a2-01-09-03",
+      "vi": "Trước khi ra khỏi nhà, tôi chuẩn bị ít trái cây.",
+      "en": "Before leaving home, I packed some fruit.",
+      "explanation": "“Before leaving” chỉ thứ tự; “packed” là đã chuẩn bị để mang đi."
+    },
+    {
+      "id": "a2-01-09-04",
+      "vi": "Tôi gặp các bạn ở cổng trường.",
+      "en": "I met my friends at the school gate.",
+      "explanation": "“Met” là quá khứ của “meet”; “at” chỉ địa điểm gặp."
+    },
+    {
+      "id": "a2-01-09-05",
+      "vi": "Chúng tôi lên xe buýt lúc tám giờ.",
+      "en": "We got on the bus at eight.",
+      "explanation": "“Got on” nghĩa là lên xe; “at eight” chỉ giờ."
+    },
+    {
+      "id": "a2-01-09-06",
+      "vi": "Đường đến công viên mất khoảng nửa tiếng.",
+      "en": "The trip to the park took about half an hour.",
+      "explanation": "“Took” diễn tả khoảng thời gian chuyến đi cần."
+    },
+    {
+      "id": "a2-01-09-07",
+      "vi": "Khi đến nơi, trời có nắng nhẹ.",
+      "en": "When we arrived, it was sunny.",
+      "explanation": "“When” nối thời điểm đến và tình trạng thời tiết."
+    },
+    {
+      "id": "a2-01-09-08",
+      "vi": "Chúng tôi tìm một chỗ ngồi dưới cây.",
+      "en": "We found a place to sit under a tree.",
+      "explanation": "“Found” là đã tìm thấy; “to sit” nêu mục đích của chỗ ngồi."
+    },
+    {
+      "id": "a2-01-09-09",
+      "vi": "Lan trải tấm khăn lên cỏ.",
+      "en": "Lan spread a blanket on the grass.",
+      "explanation": "“Spread” ở quá khứ không đổi dạng; “on the grass” là trên cỏ."
+    },
+    {
+      "id": "a2-01-09-10",
+      "vi": "Tôi chia táo cho mọi người.",
+      "en": "I shared the apples with everyone.",
+      "explanation": "“Shared ... with” nghĩa là chia sẻ với ai."
+    },
+    {
+      "id": "a2-01-09-11",
+      "vi": "Sau đó chúng tôi chơi cầu lông.",
+      "en": "After that, we played badminton.",
+      "explanation": "“After that” chỉ việc tiếp theo; “played” là quá khứ."
+    },
+    {
+      "id": "a2-01-09-12",
+      "vi": "Tôi chưa chơi giỏi nhưng đã rất cố gắng.",
+      "en": "I didn't play well, but I tried hard.",
+      "explanation": "“Didn't” phủ định quá khứ; “but” nối hai ý tương phản."
+    },
+    {
+      "id": "a2-01-09-13",
+      "vi": "Đến trưa, chúng tôi ăn bánh mì và uống nước.",
+      "en": "At noon, we ate sandwiches and drank water.",
+      "explanation": "“Ate” và “drank” là dạng quá khứ của “eat” và “drink”."
+    },
+    {
+      "id": "a2-01-09-14",
+      "vi": "Tôi chụp vài bức ảnh bên hồ.",
+      "en": "I took a few photos by the lake.",
+      "explanation": "“Took photos” nghĩa là đã chụp ảnh; “by” là bên cạnh."
+    },
+    {
+      "id": "a2-01-09-15",
+      "vi": "Một con vịt bơi rất gần chúng tôi.",
+      "en": "A duck swam very close to us.",
+      "explanation": "“Swam” là quá khứ của “swim”; “close to” là gần."
+    },
+    {
+      "id": "a2-01-09-16",
+      "vi": "Buổi chiều, chúng tôi dọn rác trước khi rời đi.",
+      "en": "In the afternoon, we picked up litter before we left.",
+      "explanation": "“Picked up litter” là nhặt rác; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-09-17",
+      "vi": "Tôi về nhà lúc năm giờ với đôi chân mỏi.",
+      "en": "I got home at five with tired legs.",
+      "explanation": "“Got home” là về đến nhà; “with tired legs” diễn tả trạng thái."
+    },
+    {
+      "id": "a2-01-09-18",
+      "vi": "Tôi kể cho mẹ nghe về chuyến đi.",
+      "en": "I told my mother about the trip.",
+      "explanation": "“Told ... about” là kể cho ai nghe về việc gì."
+    },
+    {
+      "id": "a2-01-09-19",
+      "vi": "Tôi viết những dòng này trước khi đi ngủ.",
+      "en": "I am writing these lines before bed.",
+      "explanation": "“Am writing” nói hành động đang diễn ra lúc viết nhật ký."
+    },
+    {
+      "id": "a2-01-09-20",
+      "vi": "Tôi muốn nhớ ngày hôm nay thật lâu.",
+      "en": "I want to remember this day for a long time.",
+      "explanation": "“Want to remember” là muốn ghi nhớ; “for a long time” là lâu dài."
+    }
+  ]
+}

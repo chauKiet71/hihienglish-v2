@@ -1,0 +1,80 @@
+1
+00:00:00,119 --> 00:00:02,760
+Yesterday was one of the busiest days this week.
+
+2
+00:00:03,023 --> 00:00:05,160
+I got up early to study for a test.
+
+3
+00:00:05,416 --> 00:00:07,320
+I read my notes for twenty minutes.
+
+4
+00:00:07,532 --> 00:00:10,360
+After breakfast, I hurried to school on foot.
+
+5
+00:00:10,630 --> 00:00:12,280
+I took my first test at eight.
+
+6
+00:00:12,530 --> 00:00:14,520
+The test was harder than I expected.
+
+7
+00:00:14,754 --> 00:00:17,240
+I checked my answers before handing in the test.
+
+8
+00:00:17,539 --> 00:00:18,920
+Then I joined a group meeting.
+
+9
+00:00:19,205 --> 00:00:21,320
+We divided the work for our presentation.
+
+10
+00:00:21,689 --> 00:00:23,400
+I agreed to find pictures for it.
+
+11
+00:00:23,595 --> 00:00:25,560
+Lunch break lasted only half an hour.
+
+12
+00:00:25,963 --> 00:00:28,280
+I ate quickly and went to the library.
+
+13
+00:00:28,603 --> 00:00:31,320
+There, I found three suitable pictures.
+
+14
+00:00:31,696 --> 00:00:34,520
+In the afternoon, I had two more classes.
+
+15
+00:00:34,956 --> 00:00:37,960
+I was a little tired, but I still paid attention.
+
+16
+00:00:38,521 --> 00:00:41,560
+After school, I stopped at a shop to buy milk.
+
+17
+00:00:42,078 --> 00:00:44,520
+At home, I helped my mother cook dinner.
+
+18
+00:00:44,892 --> 00:00:46,600
+I finished my homework at nine.
+
+19
+00:00:46,912 --> 00:00:49,400
+At last, I had a little time to rest.
+
+20
+00:00:49,584 --> 00:00:52,440
+Although I was busy, I felt good about everything I did.
+

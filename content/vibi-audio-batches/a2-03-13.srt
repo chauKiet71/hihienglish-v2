@@ -1,0 +1,80 @@
+1
+00:00:00,098 --> 00:00:01,880
+How much money do we have for the trip?
+
+2
+00:00:02,073 --> 00:00:04,600
+Each of us has about one hundred thousand dong.
+
+3
+00:00:04,954 --> 00:00:07,000
+How much is a ticket to the flower garden?
+
+4
+00:00:07,321 --> 00:00:09,480
+One ticket costs thirty thousand dong.
+
+5
+00:00:09,806 --> 00:00:11,480
+Are we taking the bus both ways?
+
+6
+00:00:11,825 --> 00:00:15,160
+Yes, the bus will cost twenty thousand dong in total.
+
+7
+00:00:15,415 --> 00:00:17,800
+That leaves fifty thousand dong per person.
+
+8
+00:00:18,108 --> 00:00:19,240
+Should we buy food there?
+
+9
+00:00:19,424 --> 00:00:21,240
+I think bringing food will be cheaper.
+
+10
+00:00:21,421 --> 00:00:22,840
+I can make rice balls at home.
+
+11
+00:00:23,026 --> 00:00:24,360
+I'll bring a box of fruit.
+
+12
+00:00:24,568 --> 00:00:26,040
+How much water do we need?
+
+13
+00:00:26,259 --> 00:00:28,280
+Each person should bring a large bottle.
+
+14
+00:00:28,503 --> 00:00:29,960
+I'll bring my own water bottle.
+
+15
+00:00:30,129 --> 00:00:32,280
+Remember to bring a hat because it will be sunny.
+
+16
+00:00:32,480 --> 00:00:33,960
+I'll bring sunscreen too.
+
+17
+00:00:34,098 --> 00:00:35,080
+Do we need a camera?
+
+18
+00:00:35,367 --> 00:00:37,160
+My phone takes pretty good pictures.
+
+19
+00:00:37,317 --> 00:00:38,920
+Then we don't need to bring a camera.
+
+20
+00:00:39,046 --> 00:00:41,000
+I'll check my bag and money before we leave.
+

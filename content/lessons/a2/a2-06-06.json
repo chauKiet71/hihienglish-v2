@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-06",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 6,
+  "title": "Chỉ đường trên bản đồ",
+  "sentences": [
+    {
+      "id": "a2-06-06-01",
+      "vi": "Đây là bản đồ của khu phố chúng ta.",
+      "en": "This is a map of our neighborhood.",
+      "explanation": "“A map of” là bản đồ của; “neighborhood” là khu phố."
+    },
+    {
+      "id": "a2-06-06-02",
+      "vi": "Chúng ta đang đứng ở chấm màu xanh.",
+      "en": "We are standing at the blue dot.",
+      "explanation": "“At the blue dot” chỉ vị trí hiện tại trên bản đồ."
+    },
+    {
+      "id": "a2-06-06-03",
+      "vi": "Thư viện được đánh dấu bằng hình quyển sách.",
+      "en": "The library is marked with a book symbol.",
+      "explanation": "“Is marked with” nghĩa là được đánh dấu bằng."
+    },
+    {
+      "id": "a2-06-06-04",
+      "vi": "Đường ngắn nhất đến đó đi qua công viên.",
+      "en": "The shortest route there goes through the park.",
+      "explanation": "“Shortest” là ngắn nhất; “through” là xuyên qua."
+    },
+    {
+      "id": "a2-06-06-05",
+      "vi": "Hãy nhìn đường màu đỏ trên bản đồ.",
+      "en": "Look at the red line on the map.",
+      "explanation": "“Look at” là nhìn vào; “red line” là đường màu đỏ."
+    },
+    {
+      "id": "a2-06-06-06",
+      "vi": "Đi theo đường đó đến cây cầu.",
+      "en": "Follow that line to the bridge.",
+      "explanation": "“Follow” là đi theo; “to the bridge” là đến cây cầu."
+    },
+    {
+      "id": "a2-06-06-07",
+      "vi": "Sau cây cầu, rẽ phải ở ngã ba.",
+      "en": "After the bridge, turn right at the junction.",
+      "explanation": "“After” chỉ sau mốc; “junction” là ngã ba, ngã rẽ."
+    },
+    {
+      "id": "a2-06-06-08",
+      "vi": "Bạn sẽ thấy thư viện ở bên trái.",
+      "en": "You'll see the library on your left.",
+      "explanation": "“On your left” là bên trái của người đi."
+    },
+    {
+      "id": "a2-06-06-09",
+      "vi": "Bệnh viện là ô vuông màu trắng.",
+      "en": "The hospital is the white square.",
+      "explanation": "“White square” là ô vuông trắng trên bản đồ."
+    },
+    {
+      "id": "a2-06-06-10",
+      "vi": "Nó nằm phía bắc của công viên.",
+      "en": "It is north of the park.",
+      "explanation": "“North of” nghĩa là ở phía bắc của."
+    },
+    {
+      "id": "a2-06-06-11",
+      "vi": "Từ đây đến bệnh viện có hai con đường.",
+      "en": "There are two routes from here to the hospital.",
+      "explanation": "“There are” dùng với hai tuyến; “from ... to” chỉ lộ trình."
+    },
+    {
+      "id": "a2-06-06-12",
+      "vi": "Đường phía đông rộng hơn.",
+      "en": "The eastern route is wider.",
+      "explanation": "“Wider” so sánh độ rộng; “eastern” là ở phía đông."
+    },
+    {
+      "id": "a2-06-06-13",
+      "vi": "Nếu đi xe đạp, hãy chọn đường đó.",
+      "en": "If you're cycling, take that route.",
+      "explanation": "“If” nêu điều kiện; “take that route” là chọn đường đó."
+    },
+    {
+      "id": "a2-06-06-14",
+      "vi": "Còn nếu đi bộ, lối qua công viên ngắn hơn.",
+      "en": "If you're walking, the path through the park is shorter.",
+      "explanation": "“Shorter” là ngắn hơn; “through” chỉ đi qua."
+    },
+    {
+      "id": "a2-06-06-15",
+      "vi": "Nhà ga nằm ở góc dưới bên phải bản đồ.",
+      "en": "The station is in the bottom right corner of the map.",
+      "explanation": "“Bottom right corner” là góc dưới bên phải."
+    },
+    {
+      "id": "a2-06-06-16",
+      "vi": "Đường xanh dương dẫn đến nhà ga.",
+      "en": "The blue line leads to the station.",
+      "explanation": "“Leads to” nghĩa là dẫn tới điểm đến."
+    },
+    {
+      "id": "a2-06-06-17",
+      "vi": "Biểu tượng xe buýt chỉ một trạm dừng.",
+      "en": "The bus symbol marks a stop.",
+      "explanation": "“Marks” là đánh dấu; “bus symbol” là biểu tượng xe buýt."
+    },
+    {
+      "id": "a2-06-06-18",
+      "vi": "Trạm gần nhất ở đối diện hiệu thuốc.",
+      "en": "The nearest stop is opposite the pharmacy.",
+      "explanation": "“Nearest” là gần nhất; “opposite” là đối diện."
+    },
+    {
+      "id": "a2-06-06-19",
+      "vi": "Bạn có thể dùng bản đồ này mà không cần mạng.",
+      "en": "You can use this map without internet access.",
+      "explanation": "“Without” nghĩa là không cần; “internet access” là kết nối mạng."
+    },
+    {
+      "id": "a2-06-06-20",
+      "vi": "Hãy khoanh tròn điểm đến trước khi đi.",
+      "en": "Circle your destination before you leave.",
+      "explanation": "“Circle” là khoanh tròn; “before” chỉ thứ tự."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,060 --> 00:00:04,840
+On Friday afternoon, I spend fifteen minutes reviewing my work schedule for the week.
+
+2
+00:00:05,066 --> 00:00:08,760
+I compare the tasks I planned with the tasks I actually completed.
+
+3
+00:00:09,079 --> 00:00:12,760
+This week, I completed four out of five important tasks.
+
+4
+00:00:13,213 --> 00:00:16,360
+The remaining task requires more information from a colleague.
+
+5
+00:00:16,740 --> 00:00:20,280
+I write down that reason instead of simply marking the task as late.
+
+6
+00:00:20,409 --> 00:00:23,800
+I also look at which tasks usually take longer than expected.
+
+7
+00:00:24,095 --> 00:00:28,360
+The weekly report took two hours, although I had allowed only one hour for it.
+
+8
+00:00:28,743 --> 00:00:32,119
+Next time, I will allow extra time to check the figures.
+
+9
+00:00:32,554 --> 00:00:35,000
+I have noticed that I write faster in the morning.
+
+10
+00:00:35,322 --> 00:00:39,640
+For that reason, I plan to move difficult writing tasks to the start of the day.
+
+11
+00:00:40,019 --> 00:00:43,240
+Unexpected calls took up almost an hour on Wednesday.
+
+12
+00:00:43,420 --> 00:00:47,560
+I cannot avoid every call, but I can leave some open time in my schedule.
+
+13
+00:00:47,966 --> 00:00:50,920
+I check whether the breaks helped me work at a steadier pace.
+
+14
+00:00:51,457 --> 00:00:56,040
+On days when I skip lunch breaks, I often spend longer correcting mistakes.
+
+15
+00:00:56,169 --> 00:00:59,480
+That shows that a full schedule is not always an effective one.
+
+16
+00:00:59,913 --> 00:01:03,400
+I ask my colleagues whether the deadlines I set work for the team.
+
+17
+00:01:03,723 --> 00:01:07,480
+Their feedback helps me see where my personal schedule affects other people.
+
+18
+00:01:07,659 --> 00:01:10,840
+I keep the time slots that helped me finish tasks on time.
+
+19
+00:01:11,076 --> 00:01:15,480
+I will change only two things in next week's schedule so I can track the results easily.
+
+20
+00:01:15,797 --> 00:01:21,080
+For me, an effective schedule should help me finish important work while still leaving time to rest.
+

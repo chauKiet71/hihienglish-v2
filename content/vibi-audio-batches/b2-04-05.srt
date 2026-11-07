@@ -1,0 +1,84 @@
+1
+00:00:00,062 --> 00:00:04,600
+Before changing careers, I want to understand actual hiring demand.
+
+2
+00:00:04,976 --> 00:00:09,320
+One appealing job advert is not enough to represent an entire industry.
+
+3
+00:00:09,705 --> 00:00:12,680
+I will read postings from companies of different sizes.
+
+4
+00:00:13,010 --> 00:00:17,480
+I record the location, experience level and posting date for each role.
+
+5
+00:00:17,729 --> 00:00:20,440
+An old posting may not reflect current demand.
+
+6
+00:00:20,761 --> 00:00:24,040
+I distinguish required skills from those that are merely preferred.
+
+7
+00:00:24,210 --> 00:00:28,280
+If a skill appears repeatedly, I will consider how well I need to learn it.
+
+8
+00:00:28,557 --> 00:00:32,759
+I also look at entry-level roles to understand a realistic starting point.
+
+9
+00:00:33,014 --> 00:00:36,600
+The same job title can cover very different duties across companies.
+
+10
+00:00:36,771 --> 00:00:40,840
+Therefore, I read job descriptions rather than relying on titles alone.
+
+11
+00:00:41,232 --> 00:00:45,000
+I check whether the role requires office attendance or allows remote work.
+
+12
+00:00:45,176 --> 00:00:48,920
+Working conditions matter because I also need to arrange family care.
+
+13
+00:00:49,215 --> 00:00:53,400
+I want to ask people in the field which skills they actually use each day.
+
+14
+00:00:53,658 --> 00:00:57,240
+Their answers will help me test my interpretation of the job postings.
+
+15
+00:00:57,320 --> 00:01:01,400
+I do not treat an advertised salary as a promise to every applicant.
+
+16
+00:01:01,710 --> 00:01:07,240
+When comparing pay, I consider location, experience and the scope of responsibility.
+
+17
+00:01:07,630 --> 00:01:11,640
+If two sources conflict, I will find out when their data was collected.
+
+18
+00:01:11,987 --> 00:01:15,560
+I note what remains unknown instead of filling the gaps with guesses.
+
+19
+00:01:15,881 --> 00:01:21,080
+After a few weeks, I will review recurring patterns rather than focus on a single posting.
+
+20
+00:01:21,348 --> 00:01:24,040
+Market information helps me ask better questions;
+
+21
+00:01:24,303 --> 00:01:26,440
+it does not make the career decision for me.
+

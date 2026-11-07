@@ -1,0 +1,80 @@
+1
+00:00:00,063 --> 00:00:03,880
+I would like to propose a flexible schedule for a three-month trial in our team.
+
+2
+00:00:04,208 --> 00:00:08,360
+At present, everyone must start at eight, although their responsibilities differ.
+
+3
+00:00:08,731 --> 00:00:12,120
+Some colleagues need to take their children to school before starting work.
+
+4
+00:00:12,643 --> 00:00:15,320
+Others do their most focused work early in the morning.
+
+5
+00:00:15,818 --> 00:00:18,680
+I suggest allowing staff to start between seven and nine.
+
+6
+00:00:18,906 --> 00:00:22,520
+Everyone would still complete the working hours agreed in their contract.
+
+7
+00:00:23,040 --> 00:00:27,960
+Core hours from ten to three would be reserved for meetings and direct collaboration.
+
+8
+00:00:28,469 --> 00:00:33,160
+This would allow individual flexibility while preserving time for the team to work together.
+
+9
+00:00:33,675 --> 00:00:37,400
+Staff would record their start and finish times in the shared calendar.
+
+10
+00:00:37,761 --> 00:00:40,520
+That would help colleagues know when to expect a reply.
+
+11
+00:00:40,704 --> 00:00:45,320
+If customer coverage is needed, the manager would arrange shifts a week in advance.
+
+12
+00:00:45,593 --> 00:00:48,680
+No one should change a shift without arranging someone to cover it.
+
+13
+00:00:48,931 --> 00:00:53,320
+I recognise that the new schedule may make meetings harder to arrange at first.
+
+14
+00:00:53,438 --> 00:00:57,880
+For that reason, we would check the shared calendar before sending meeting invitations.
+
+15
+00:00:58,142 --> 00:01:02,440
+The team needs a clear procedure for urgent work arriving outside someone's hours.
+
+16
+00:01:02,643 --> 00:01:07,160
+A rotating duty person would handle such requests instead of messaging the whole team.
+
+17
+00:01:07,418 --> 00:01:11,640
+After each month, we would review overtime hours and customer response times.
+
+18
+00:01:11,803 --> 00:01:16,200
+We would also ask staff whether the new schedule gives them more control over their time.
+
+19
+00:01:16,474 --> 00:01:20,920
+If service suffers, we would adjust the core hours before extending the trial.
+
+20
+00:01:21,222 --> 00:01:26,119
+This proposal aims to offer more choice while maintaining our responsibility to customers.
+

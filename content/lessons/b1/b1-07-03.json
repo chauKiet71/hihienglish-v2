@@ -1,0 +1,30 @@
+{
+  "id": "b1-07-03",
+  "level": "B1",
+  "topicNumber": 7,
+  "topic": "Thói quen sống lành mạnh",
+  "lessonNumber": 3,
+  "title": "Chọn hình thức vận động",
+  "sentences": [
+    {"id":"b1-07-03-01","vi":"Tôi muốn chọn một cách vận động phù hợp với lịch làm việc của mình.","en":"I want to choose a way to exercise that fits my work schedule.","explanation":"‘That fits’ bổ nghĩa cho cách vận động; ‘work schedule’ là lịch làm việc."},
+    {"id":"b1-07-03-02","vi":"Tôi thường tan làm lúc sáu giờ, nhưng có hai tối phải ở lại muộn.","en":"I usually finish work at six, but I have to stay late two evenings a week.","explanation":"‘Usually’ nêu thói quen; ‘but’ đối chiếu giờ về bình thường với hai tối muộn."},
+    {"id":"b1-07-03-03","vi":"Vì thế, một lớp học cố định vào mọi buổi tối có lẽ không phù hợp.","en":"For that reason, a class at a fixed time every evening may not suit me.","explanation":"‘For that reason’ dẫn kết luận; ‘may not suit me’ nêu sự không phù hợp một cách thận trọng."},
+    {"id":"b1-07-03-04","vi":"Tôi viết ra ba lựa chọn: đi bộ, bơi và đạp xe.","en":"I write down three options: walking, swimming and cycling.","explanation":"Dấu hai chấm mở danh sách ba lựa chọn; các động từ thêm ‘-ing’ gọi tên hoạt động."},
+    {"id":"b1-07-03-05","vi":"Đi bộ không tốn phí đăng ký và tôi có thể bắt đầu ngay gần nhà.","en":"Walking has no membership fee, and I can start close to home.","explanation":"‘Walking’ làm chủ ngữ; ‘membership fee’ là phí đăng ký tham gia."},
+    {"id":"b1-07-03-06","vi":"Tuy nhiên, con đường tôi thích đi không có đèn ở một số đoạn.","en":"However, parts of my favourite walking route are not well lit.","explanation":"‘However’ nêu hạn chế; ‘parts of ... route’ là một số đoạn đường."},
+    {"id":"b1-07-03-07","vi":"Nếu đi bộ sau giờ làm, tôi sẽ chọn tuyến đường sáng hơn.","en":"If I walk after work, I will choose a better-lit route.","explanation":"‘If ... will’ nêu lựa chọn khi điều kiện xảy ra; ‘better-lit’ so sánh độ sáng của đường."},
+    {"id":"b1-07-03-08","vi":"Hồ bơi gần nhà mở cửa đến tám giờ tối.","en":"The swimming pool near my home stays open until eight in the evening.","explanation":"‘Stays open until’ diễn tả giờ đóng cửa; ‘near my home’ xác định hồ bơi."},
+    {"id":"b1-07-03-09","vi":"Tôi thích bơi, nhưng phải tính cả tiền vé và thời gian đi lại.","en":"I enjoy swimming, but I need to consider both the entry fee and the travel time.","explanation":"‘Both ... and ...’ nối hai khoản cần tính; ‘entry fee’ là tiền vé vào cửa."},
+    {"id":"b1-07-03-10","vi":"Đạp xe đến công viên nghe có vẻ thú vị vào sáng cuối tuần.","en":"Cycling to the park sounds enjoyable on weekend mornings.","explanation":"‘Cycling’ làm chủ ngữ; ‘sounds enjoyable’ nêu cảm nhận về lựa chọn này."},
+    {"id":"b1-07-03-11","vi":"Trước tiên, tôi cần kiểm tra xe đạp và chọn đường ít xe.","en":"First, I need to check my bicycle and choose a route with less traffic.","explanation":"‘First’ báo bước chuẩn bị; ‘with less traffic’ mô tả tuyến đường muốn chọn."},
+    {"id":"b1-07-03-12","vi":"Bạn tôi thích chạy bộ, nhưng tôi không nhất thiết phải chọn giống bạn ấy.","en":"My friend likes running, but I do not have to choose the same activity.","explanation":"‘Do not have to’ nghĩa là không bắt buộc; ‘but’ đối chiếu sở thích của hai người."},
+    {"id":"b1-07-03-13","vi":"Tôi muốn một hoạt động mình có thể duy trì ngay cả trong tuần bận rộn.","en":"I want an activity I can keep doing even during a busy week.","explanation":"‘I can keep doing’ bổ nghĩa cho hoạt động; ‘even during’ nhấn mạnh tuần bận."},
+    {"id":"b1-07-03-14","vi":"Tuần này, tôi sẽ thử đi bộ sau bữa tối vào hai ngày tan làm sớm.","en":"This week, I will try walking after dinner on two days when I finish work early.","explanation":"Sau ‘try’ dùng động từ thêm ‘-ing’ để nói việc thử; ‘when’ xác định hai ngày."},
+    {"id":"b1-07-03-15","vi":"Thứ bảy, tôi sẽ đi bơi một lần để xem có thích không.","en":"On Saturday, I will go swimming once to see whether I enjoy it.","explanation":"‘Go swimming’ là đi bơi; ‘whether’ dẫn câu hỏi mình có thích hay không."},
+    {"id":"b1-07-03-16","vi":"Sau mỗi lần, tôi ghi hoạt động đó mất bao lâu và tôi cảm thấy thế nào.","en":"After each session, I note how long it takes and how I feel.","explanation":"‘How long it takes’ và ‘how I feel’ là hai câu hỏi gián tiếp cần ghi lại."},
+    {"id":"b1-07-03-17","vi":"Tôi cũng hỏi bản thân có muốn lặp lại hoạt động ấy vào tuần sau không.","en":"I also ask myself whether I would want to do the activity again next week.","explanation":"‘Ask myself whether’ diễn đạt việc tự cân nhắc có hay không; ‘again’ là lặp lại."},
+    {"id":"b1-07-03-18","vi":"Nếu trời mưa, tôi có thể đổi buổi đi bộ sang ngày khác.","en":"If it rains, I can move my walk to another day.","explanation":"‘If’ nêu tình huống thời tiết; ‘move my walk’ là đổi lịch buổi đi bộ."},
+    {"id":"b1-07-03-19","vi":"Tôi không cần quyết định ngay một hoạt động duy nhất cho cả năm.","en":"I do not need to choose one activity for the whole year right away.","explanation":"‘Do not need to’ nói không cần thiết; ‘right away’ là quyết định ngay lập tức."},
+    {"id":"b1-07-03-20","vi":"Sau vài tuần thử, tôi sẽ chọn cách vận động hợp với lịch sinh hoạt và sở thích của mình.","en":"After a few weeks of trying them out, I will choose an activity that fits my schedule and interests.","explanation":"‘After a few weeks of’ đi với động từ thêm ‘-ing’; ‘that fits’ giải thích tiêu chí lựa chọn."}
+  ]
+}

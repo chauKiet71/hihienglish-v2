@@ -1,0 +1,84 @@
+1
+00:00:00,078 --> 00:00:04,120
+I am writing a cover letter for a design assistant position at a local company.
+
+2
+00:00:04,364 --> 00:00:08,039
+Before I begin, I look for the hiring manager's name in the listing.
+
+3
+00:00:08,398 --> 00:00:12,520
+If I cannot find a name, I use a polite greeting for the hiring team.
+
+4
+00:00:12,895 --> 00:00:15,480
+I put the job title in the email subject line.
+
+5
+00:00:15,781 --> 00:00:19,880
+The first sentence states the position I am applying for and where I found the listing.
+
+6
+00:00:20,222 --> 00:00:20,760
+I write:
+
+7
+00:00:20,939 --> 00:00:26,440
+'I would like to apply for the design assistant position advertised on your website.' In the next paragraph,
+
+8
+00:00:26,666 --> 00:00:28,920
+I explain why this job interests me.
+
+9
+00:00:29,430 --> 00:00:33,000
+I mention the visual projects the company has created for the community.
+
+10
+00:00:33,433 --> 00:00:36,680
+I connect that interest with my experience designing posters.
+
+11
+00:00:37,186 --> 00:00:40,840
+I give a specific example instead of simply saying that I work hard.
+
+12
+00:00:40,970 --> 00:00:45,800
+In a school project, I revised a poster based on feedback from three people.
+
+13
+00:00:46,132 --> 00:00:49,400
+I finished the final version two days before the deadline.
+
+14
+00:00:49,714 --> 00:00:53,480
+That example shows that I can accept feedback and manage my time.
+
+15
+00:00:53,843 --> 00:00:57,160
+I keep the letter brief so the reader can grasp the main points.
+
+16
+00:00:57,355 --> 00:01:02,520
+I do not copy my entire résumé because the letter needs to explain why I am a good fit.
+
+17
+00:01:02,880 --> 00:01:07,480
+At the end of the letter, I thank the reader for taking the time to review my application.
+
+18
+00:01:07,932 --> 00:01:11,240
+I say that I would be happy to discuss my experience in an interview.
+
+19
+00:01:11,703 --> 00:01:14,760
+I sign with my full name and add my phone number below it.
+
+20
+00:01:15,127 --> 00:01:19,400
+Before sending it, I check the company name and reread every sentence.
+
+21
+00:01:19,670 --> 00:01:24,200
+A clear, specific letter helps the employer understand why I am applying.
+

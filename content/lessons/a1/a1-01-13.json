@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-13",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Nói quê quán và Hỏi quốc tịch",
+  "sentences": [
+    {
+      "id": "a1-01-13-01",
+      "vi": "Bạn đến từ đâu?",
+      "en": "Where are you from?",
+      "explanation": "“Where” hỏi nơi chốn; “are” đứng trước “you” trong câu hỏi với “be”."
+    },
+    {
+      "id": "a1-01-13-02",
+      "vi": "Tôi đến từ Việt Nam.",
+      "en": "I'm from Vietnam.",
+      "explanation": "“From” chỉ nơi xuất thân; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-01-13-03",
+      "vi": "Bạn là người Việt Nam à?",
+      "en": "Are you Vietnamese?",
+      "explanation": "Tính từ quốc tịch “Vietnamese” đứng sau “are”; câu hỏi đảo “are” lên trước."
+    },
+    {
+      "id": "a1-01-13-04",
+      "vi": "Vâng, tôi là người Việt Nam.",
+      "en": "Yes, I am Vietnamese.",
+      "explanation": "Sau “I am” dùng tính từ quốc tịch, không cần mạo từ."
+    },
+    {
+      "id": "a1-01-13-05",
+      "vi": "Bạn đến từ thành phố nào?",
+      "en": "Which city are you from?",
+      "explanation": "“Which city” hỏi một thành phố cụ thể; “from” chỉ nơi xuất thân."
+    },
+    {
+      "id": "a1-01-13-06",
+      "vi": "Tôi đến từ Hội An.",
+      "en": "I'm from Hoi An.",
+      "explanation": "“Be from + địa điểm” nói quê quán; tên thành phố viết hoa."
+    },
+    {
+      "id": "a1-01-13-07",
+      "vi": "Quê bạn ở đâu?",
+      "en": "Where is your hometown?",
+      "explanation": "“Your hometown” là chủ ngữ số ít nên câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-01-13-08",
+      "vi": "Quê tôi ở Vinh.",
+      "en": "My hometown is Vinh.",
+      "explanation": "“My hometown” là chủ ngữ số ít; “is” nối với tên thành phố."
+    },
+    {
+      "id": "a1-01-13-09",
+      "vi": "Bạn có phải người Nhật Bản không?",
+      "en": "Are you Japanese?",
+      "explanation": "“Japanese” là tính từ quốc tịch viết hoa; không dùng “a” sau “are”."
+    },
+    {
+      "id": "a1-01-13-10",
+      "vi": "Không, tôi là người Hàn Quốc.",
+      "en": "No, I'm Korean.",
+      "explanation": "“No” trả lời phủ định câu trước; “Korean” là tính từ quốc tịch."
+    },
+    {
+      "id": "a1-01-13-11",
+      "vi": "Bạn sống ở Hà Nội à?",
+      "en": "Do you live in Hanoi?",
+      "explanation": "Với động từ thường “live”, câu hỏi hiện tại đơn dùng trợ động từ “do”."
+    },
+    {
+      "id": "a1-01-13-12",
+      "vi": "Không, tôi sống ở Huế.",
+      "en": "No, I live in Hue.",
+      "explanation": "Câu trả lời phủ định địa điểm đã hỏi; “live in” chỉ nơi đang cư trú."
+    },
+    {
+      "id": "a1-01-13-13",
+      "vi": "Bạn sinh ra ở đâu?",
+      "en": "Where were you born?",
+      "explanation": "“Were born” là cấu trúc hỏi nơi sinh với chủ ngữ “you”."
+    },
+    {
+      "id": "a1-01-13-14",
+      "vi": "Tôi sinh ra ở Đà Lạt.",
+      "en": "I was born in Da Lat.",
+      "explanation": "“Was born in” diễn tả nơi sinh; “I” đi với “was”."
+    },
+    {
+      "id": "a1-01-13-15",
+      "vi": "Gia đình bạn đến từ đâu?",
+      "en": "Where is your family from?",
+      "explanation": "“Your family” được xem như một nhóm thống nhất nên dùng “is” trong câu này."
+    },
+    {
+      "id": "a1-01-13-16",
+      "vi": "Gia đình tôi đến từ Cần Thơ.",
+      "en": "My family is from Can Tho.",
+      "explanation": "“From” chỉ nguồn gốc gia đình; “my family” đi với “is”."
+    },
+    {
+      "id": "a1-01-13-17",
+      "vi": "Bạn là người nước nào?",
+      "en": "What nationality are you?",
+      "explanation": "“What nationality” hỏi quốc tịch; động từ “are” đi với “you”."
+    },
+    {
+      "id": "a1-01-13-18",
+      "vi": "Tôi là người Thái Lan.",
+      "en": "I'm Thai.",
+      "explanation": "“Thai” là tính từ quốc tịch đứng sau “am”, không cần “a”."
+    },
+    {
+      "id": "a1-01-13-19",
+      "vi": "Bạn có thích quê mình không?",
+      "en": "Do you like your hometown?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”; “your hometown” là quê của người nghe."
+    },
+    {
+      "id": "a1-01-13-20",
+      "vi": "Có, tôi rất thích quê mình.",
+      "en": "Yes, I like my hometown very much.",
+      "explanation": "“Very much” đặt cuối câu để nhấn mạnh mức độ yêu thích."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-10",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 10,
+  "title": "Giới thiệu câu lạc bộ mình thích",
+  "sentences": [
+    {
+      "id": "a1-15-10-01",
+      "vi": "Trường tôi có câu lạc bộ đọc sách.",
+      "en": "My school has a reading club.",
+      "explanation": "“Reading club” là câu lạc bộ đọc sách; “has” đi với “school”."
+    },
+    {
+      "id": "a1-15-10-02",
+      "vi": "Tôi tham gia câu lạc bộ vào thứ Tư.",
+      "en": "I go to the club on Wednesdays.",
+      "explanation": "“On Wednesdays” chỉ thói quen vào các thứ Tư."
+    },
+    {
+      "id": "a1-15-10-03",
+      "vi": "Chúng tôi đọc truyện ngắn cùng nhau.",
+      "en": "We read short stories together.",
+      "explanation": "“Together” là cùng nhau; “short stories” là truyện ngắn."
+    },
+    {
+      "id": "a1-15-10-04",
+      "vi": "Mỗi người chọn một cuốn sách.",
+      "en": "Each person chooses a book.",
+      "explanation": "“Each person” là số ít nên động từ thêm “es”: “chooses”."
+    },
+    {
+      "id": "a1-15-10-05",
+      "vi": "Tôi kể cho các bạn nghe về sách của mình.",
+      "en": "I tell the group about my book.",
+      "explanation": "“Tell ... about” là kể cho ai nghe về việc gì."
+    },
+    {
+      "id": "a1-15-10-06",
+      "vi": "Tôi thích câu lạc bộ vì có nhiều sách.",
+      "en": "I like the club because it has many books.",
+      "explanation": "“Because” nêu lý do; “it” thay cho câu lạc bộ."
+    },
+    {
+      "id": "a1-15-10-07",
+      "vi": "Bạn tôi tham gia câu lạc bộ bóng đá.",
+      "en": "My friend is in the soccer club.",
+      "explanation": "“Is in” chỉ tham gia một câu lạc bộ."
+    },
+    {
+      "id": "a1-15-10-08",
+      "vi": "Các bạn ấy tập vào thứ Sáu.",
+      "en": "They practice on Fridays.",
+      "explanation": "“On Fridays” là vào các thứ Sáu; “practice” là tập luyện."
+    },
+    {
+      "id": "a1-15-10-09",
+      "vi": "Đội bóng gặp nhau ở sân trường.",
+      "en": "The team meets on the school field.",
+      "explanation": "“Meets” đi với “the team” số ít; “on the field” chỉ nơi."
+    },
+    {
+      "id": "a1-15-10-10",
+      "vi": "Chị tôi thích câu lạc bộ Mĩ thuật.",
+      "en": "My older sister likes the art club.",
+      "explanation": "“Art club” là câu lạc bộ Mĩ thuật; “likes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-15-10-11",
+      "vi": "Chị vẽ tranh cùng các bạn.",
+      "en": "She draws pictures with her friends.",
+      "explanation": "“With her friends” chỉ người làm cùng."
+    },
+    {
+      "id": "a1-15-10-12",
+      "vi": "Em gái tôi tham gia câu lạc bộ Âm nhạc.",
+      "en": "My younger sister is in the music club.",
+      "explanation": "“Is in” nghĩa là tham gia; “music club” là câu lạc bộ Âm nhạc."
+    },
+    {
+      "id": "a1-15-10-13",
+      "vi": "Em ấy tập hát vào buổi chiều.",
+      "en": "She practices singing in the afternoon.",
+      "explanation": "“Practices singing” là tập hát; “in the afternoon” chỉ thời gian."
+    },
+    {
+      "id": "a1-15-10-14",
+      "vi": "Bạn thích câu lạc bộ nào?",
+      "en": "Which club do you like?",
+      "explanation": "“Which club” hỏi chọn một câu lạc bộ."
+    },
+    {
+      "id": "a1-15-10-15",
+      "vi": "Tôi thích câu lạc bộ cầu lông.",
+      "en": "I like the badminton club.",
+      "explanation": "“Badminton club” là câu lạc bộ cầu lông."
+    },
+    {
+      "id": "a1-15-10-16",
+      "vi": "Chúng tôi chơi trong nhà thi đấu.",
+      "en": "We play in the sports hall.",
+      "explanation": "“In the sports hall” chỉ địa điểm trong nhà."
+    },
+    {
+      "id": "a1-15-10-17",
+      "vi": "Câu lạc bộ bắt đầu lúc bốn giờ.",
+      "en": "The club starts at four.",
+      "explanation": "“Starts” đi với “the club” số ít; “at four” chỉ giờ."
+    },
+    {
+      "id": "a1-15-10-18",
+      "vi": "Giáo viên hướng dẫn chúng tôi.",
+      "en": "A teacher guides us.",
+      "explanation": "“Guides us” là hướng dẫn chúng tôi."
+    },
+    {
+      "id": "a1-15-10-19",
+      "vi": "Tôi quen thêm bạn mới ở câu lạc bộ.",
+      "en": "I make new friends at the club.",
+      "explanation": "“Make new friends” nghĩa là kết bạn mới."
+    },
+    {
+      "id": "a1-15-10-20",
+      "vi": "Tôi mong đến buổi sinh hoạt tuần sau.",
+      "en": "I look forward to next week's meeting.",
+      "explanation": "“Look forward to” là mong chờ; “next week's” chỉ tuần sau."
+    }
+  ]
+}

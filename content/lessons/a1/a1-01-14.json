@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-14",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Nói tuổi và Hỏi nghề nghiệp",
+  "sentences": [
+    {
+      "id": "a1-01-14-01",
+      "vi": "Tôi tám tuổi.",
+      "en": "I'm eight years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” nói tuổi; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-01-14-02",
+      "vi": "Tôi mười sáu tuổi.",
+      "en": "I'm sixteen years old.",
+      "explanation": "Với số lớn hơn một, “year” dùng dạng số nhiều “years”."
+    },
+    {
+      "id": "a1-01-14-03",
+      "vi": "Bạn tôi mười hai tuổi.",
+      "en": "My friend is twelve years old.",
+      "explanation": "“My friend” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-14-04",
+      "vi": "Em trai tôi năm tuổi.",
+      "en": "My younger brother is five years old.",
+      "explanation": "“Younger brother” là em trai; chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-01-14-05",
+      "vi": "Em bé một tuổi.",
+      "en": "The baby is one year old.",
+      "explanation": "Sau số “one”, dùng “year” số ít."
+    },
+    {
+      "id": "a1-01-14-06",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "en": "How old are you?",
+      "explanation": "“How old” là cụm hỏi tuổi; “are” đặt trước “you”."
+    },
+    {
+      "id": "a1-01-14-07",
+      "vi": "Chị bạn bao nhiêu tuổi?",
+      "en": "How old is your sister?",
+      "explanation": "“Your sister” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-01-14-08",
+      "vi": "Tôi là học sinh.",
+      "en": "I'm a student.",
+      "explanation": "“Student” là danh từ nghề hoặc vai trò đếm được số ít, vì vậy cần “a”."
+    },
+    {
+      "id": "a1-01-14-09",
+      "vi": "Tôi là giáo viên.",
+      "en": "I'm a teacher.",
+      "explanation": "Sau “am” dùng mạo từ “a” trước danh từ nghề nghiệp số ít."
+    },
+    {
+      "id": "a1-01-14-10",
+      "vi": "Anh ấy là bác sĩ.",
+      "en": "He is a doctor.",
+      "explanation": "“He” đi với “is”; “a doctor” chỉ một bác sĩ."
+    },
+    {
+      "id": "a1-01-14-11",
+      "vi": "Mẹ tôi là kỹ sư.",
+      "en": "My mother is an engineer.",
+      "explanation": "Dùng “an” trước âm nguyên âm đầu của “engineer”."
+    },
+    {
+      "id": "a1-01-14-12",
+      "vi": "Bố tôi là đầu bếp.",
+      "en": "My father is a chef.",
+      "explanation": "“My father” đi với “is”; nghề “chef” số ít có mạo từ “a”."
+    },
+    {
+      "id": "a1-01-14-13",
+      "vi": "Bạn làm nghề gì?",
+      "en": "What do you do?",
+      "explanation": "“What do you do?” là cách hỏi nghề nghiệp tự nhiên; “do” đầu là trợ động từ."
+    },
+    {
+      "id": "a1-01-14-14",
+      "vi": "Anh ấy làm nghề gì?",
+      "en": "What does he do?",
+      "explanation": "Chủ ngữ “he” là ngôi thứ ba số ít nên câu hỏi dùng “does”."
+    },
+    {
+      "id": "a1-01-14-15",
+      "vi": "Bạn có phải là y tá không?",
+      "en": "Are you a nurse?",
+      "explanation": "Đảo “are” lên trước “you”; nghề số ít “nurse” có “a”."
+    },
+    {
+      "id": "a1-01-14-16",
+      "vi": "Vâng, tôi là y tá.",
+      "en": "Yes, I'm a nurse.",
+      "explanation": "“Yes” xác nhận; “I'm a nurse” dùng mạo từ trước nghề số ít."
+    },
+    {
+      "id": "a1-01-14-17",
+      "vi": "Không, tôi là giáo viên.",
+      "en": "No, I'm a teacher.",
+      "explanation": "“No” bác bỏ nghề đã hỏi; câu sau nêu nghề đúng."
+    },
+    {
+      "id": "a1-01-14-18",
+      "vi": "Anh ấy mười tám tuổi và là học sinh.",
+      "en": "He is eighteen and he is a student.",
+      "explanation": "Lặp “he is” để nối rõ tuổi và vai trò; “a” đứng trước “student”."
+    },
+    {
+      "id": "a1-01-14-19",
+      "vi": "Chị tôi hai mươi tuổi và là sinh viên.",
+      "en": "My sister is twenty and she is a university student.",
+      "explanation": "“University student” là sinh viên đại học; “a” dùng trước âm phụ âm /j/ của “university”."
+    },
+    {
+      "id": "a1-01-14-20",
+      "vi": "Tôi muốn trở thành bác sĩ.",
+      "en": "I want to be a doctor.",
+      "explanation": "“Want to be” diễn tả nghề mong muốn; “doctor” số ít cần “a”."
+    }
+  ]
+}

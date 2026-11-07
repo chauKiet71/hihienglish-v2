@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-11",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Giới thiệu bạn thân và Hỏi tên bạn mới",
+  "sentences": [
+    {
+      "id": "a1-05-11-01",
+      "vi": "Người nói đang giới thiệu ai?",
+      "en": "Who is the speaker introducing?",
+      "explanation": "“Who” hỏi người; hiện tại tiếp diễn “is ... introducing” nói hành động đang diễn ra."
+    },
+    {
+      "id": "a1-05-11-02",
+      "vi": "Người nói đang giới thiệu bạn mình.",
+      "en": "The speaker is introducing her friend.",
+      "explanation": "“Is introducing” là hiện tại tiếp diễn; “her friend” là người được giới thiệu."
+    },
+    {
+      "id": "a1-05-11-03",
+      "vi": "Bạn của cô ấy tên là gì?",
+      "en": "What is her friend's name?",
+      "explanation": "Dấu sở hữu “'s” sau “friend” chỉ tên của bạn."
+    },
+    {
+      "id": "a1-05-11-04",
+      "vi": "Bạn ấy tên là Linh.",
+      "en": "Her name is Linh.",
+      "explanation": "“Her name” số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-05-11-05",
+      "vi": "Người nói cho biết Linh rất thân thiện.",
+      "en": "The speaker says Linh is very friendly.",
+      "explanation": "“Says” đi với chủ ngữ số ít; mệnh đề sau nêu thông tin."
+    },
+    {
+      "id": "a1-05-11-06",
+      "vi": "Linh sống ở đâu?",
+      "en": "Where does Linh live?",
+      "explanation": "Tên riêng số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-05-11-07",
+      "vi": "Linh sống gần trường.",
+      "en": "Linh lives near the school.",
+      "explanation": "“Lives” đi với tên riêng số ít; “near” là gần."
+    },
+    {
+      "id": "a1-05-11-08",
+      "vi": "Linh có thích đọc sách không?",
+      "en": "Does Linh like reading books?",
+      "explanation": "Sau “does” dùng “like” nguyên mẫu; “reading” là hoạt động."
+    },
+    {
+      "id": "a1-05-11-09",
+      "vi": "Có, bạn ấy thích đọc sách.",
+      "en": "Yes, she likes reading books.",
+      "explanation": "“She” làm “like” thêm “s”; “yes” xác nhận."
+    },
+    {
+      "id": "a1-05-11-10",
+      "vi": "Họ gặp nhau ở đâu?",
+      "en": "Where did they meet?",
+      "explanation": "“Did” hỏi về sự kiện đã qua; sau “did” dùng “meet” nguyên mẫu."
+    },
+    {
+      "id": "a1-05-11-11",
+      "vi": "Họ gặp nhau ở lớp.",
+      "en": "They met in class.",
+      "explanation": "“Met” là quá khứ của “meet”; “in class” chỉ bối cảnh."
+    },
+    {
+      "id": "a1-05-11-12",
+      "vi": "Người bạn mới tên là gì?",
+      "en": "What is the new friend's name?",
+      "explanation": "“New friend's” là sở hữu cách; “name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-05-11-13",
+      "vi": "Bạn ấy tên là Ben.",
+      "en": "His name is Ben.",
+      "explanation": "“His” chỉ bạn nam; “his name” đi với “is”."
+    },
+    {
+      "id": "a1-05-11-14",
+      "vi": "Ben được đánh vần thế nào?",
+      "en": "How do you spell Ben?",
+      "explanation": "“How” hỏi cách đánh vần; câu hỏi với “you” dùng “do”."
+    },
+    {
+      "id": "a1-05-11-15",
+      "vi": "Ben được viết là B-E-N.",
+      "en": "Ben is spelled B-E-N.",
+      "explanation": "“Is spelled” diễn tả thứ tự các chữ cái trong tên."
+    },
+    {
+      "id": "a1-05-11-16",
+      "vi": "Người bạn mới có biệt danh không?",
+      "en": "Does the new friend have a nickname?",
+      "explanation": "“The new friend” số ít nên câu hỏi dùng “does”."
+    },
+    {
+      "id": "a1-05-11-17",
+      "vi": "Có, mọi người gọi bạn ấy là Benny.",
+      "en": "Yes, people call him Benny.",
+      "explanation": "“People” là chủ ngữ số nhiều nên dùng “call”; “him” là tân ngữ."
+    },
+    {
+      "id": "a1-05-11-18",
+      "vi": "Người nói đã nghe rõ tên chưa?",
+      "en": "Did the speaker hear the name clearly?",
+      "explanation": "“Did” tạo câu hỏi quá khứ; sau “did” dùng “hear”."
+    },
+    {
+      "id": "a1-05-11-19",
+      "vi": "Chưa, người nói đã hỏi lại.",
+      "en": "No, the speaker asked again.",
+      "explanation": "“Asked” là quá khứ của “ask”; “again” nghĩa là thêm một lần."
+    },
+    {
+      "id": "a1-05-11-20",
+      "vi": "Hãy chọn tên bạn vừa nghe.",
+      "en": "Choose the name you heard.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Choose”; “you heard” xác định tên cần chọn."
+    }
+  ]
+}

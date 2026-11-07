@@ -1,0 +1,80 @@
+1
+00:00:00,048 --> 00:00:00,920
+Where should we meet?
+
+2
+00:00:01,107 --> 00:00:03,000
+Let's meet at the south gate of the park.
+
+3
+00:00:03,229 --> 00:00:04,840
+I don't know where the south gate is.
+
+4
+00:00:05,072 --> 00:00:06,840
+It's near bus stop number two.
+
+5
+00:00:07,134 --> 00:00:09,000
+Then I'll find that bus stop first.
+
+6
+00:00:09,266 --> 00:00:11,000
+Or shall we meet at the bus stop itself?
+
+7
+00:00:11,266 --> 00:00:13,000
+Yes, that's easier to find.
+
+8
+00:00:13,308 --> 00:00:16,360
+The stop has a shelter, so we'll stay dry if it rains.
+
+9
+00:00:16,646 --> 00:00:18,200
+I'll stand by the bus stop sign.
+
+10
+00:00:18,417 --> 00:00:20,520
+What color will you wear so I can recognize you?
+
+11
+00:00:20,806 --> 00:00:21,880
+I'll wear a red jacket.
+
+12
+00:00:22,083 --> 00:00:23,560
+I'll text you when I arrive.
+
+13
+00:00:23,848 --> 00:00:26,040
+If we can't find each other, let's call.
+
+14
+00:00:26,424 --> 00:00:28,440
+Next time, let's meet at the bookshop.
+
+15
+00:00:28,849 --> 00:00:30,440
+The bookshop is opposite the café.
+
+16
+00:00:30,790 --> 00:00:32,600
+That shop has two entrances.
+
+17
+00:00:32,938 --> 00:00:34,760
+Let's choose the entrance on the main road.
+
+18
+00:00:35,137 --> 00:00:36,680
+I'll send you a photo of the shop.
+
+19
+00:00:36,957 --> 00:00:39,400
+That way, we'll both go to the same entrance.
+
+20
+00:00:39,650 --> 00:00:41,880
+I'll arrive five minutes early to wait for you.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-11",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Nói thích món ăn và Nói không thích món ăn",
+  "sentences": [
+    {
+      "id": "a1-20-11-01",
+      "vi": "Tôi nghe thấy câu: “Tôi thích táo.”",
+      "en": "I hear the sentence, “I like apples.”",
+      "explanation": "“The sentence” dẫn cả câu nghe được; “apples” nói chung."
+    },
+    {
+      "id": "a1-20-11-02",
+      "vi": "Người nói thích ăn táo.",
+      "en": "The speaker likes eating apples.",
+      "explanation": "“Likes eating” diễn tả sở thích của người nói."
+    },
+    {
+      "id": "a1-20-11-03",
+      "vi": "Tôi nghe thấy câu: “Tôi không thích táo.”",
+      "en": "I hear the sentence, “I don't like apples.”",
+      "explanation": "“Don't like” phủ định sở thích."
+    },
+    {
+      "id": "a1-20-11-04",
+      "vi": "Người nói không thích ăn táo.",
+      "en": "The speaker doesn't like eating apples.",
+      "explanation": "“Doesn't” đi với chủ ngữ số ít; “like” giữ nguyên dạng."
+    },
+    {
+      "id": "a1-20-11-05",
+      "vi": "Tôi nghe thấy từ “rice”.",
+      "en": "I hear the word “rice”.",
+      "explanation": "“Rice” là cơm hoặc gạo; “the word” giới thiệu từ nghe được."
+    },
+    {
+      "id": "a1-20-11-06",
+      "vi": "Bạn ấy thích cơm.",
+      "en": "The person likes rice.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “rice” không đếm được."
+    },
+    {
+      "id": "a1-20-11-07",
+      "vi": "Tôi nghe thấy từ “fish”.",
+      "en": "I hear the word “fish”.",
+      "explanation": "“Fish” là cá, thường không đổi hình thức khi nói chung về món ăn."
+    },
+    {
+      "id": "a1-20-11-08",
+      "vi": "Người nói không thích cá.",
+      "en": "The speaker doesn't like fish.",
+      "explanation": "“Doesn't like” là không thích; “fish” là món cá."
+    },
+    {
+      "id": "a1-20-11-09",
+      "vi": "Tôi nghe thấy cụm từ “chicken soup”.",
+      "en": "I hear the phrase “chicken soup”.",
+      "explanation": "“Chicken soup” là súp gà; “phrase” là cụm từ."
+    },
+    {
+      "id": "a1-20-11-10",
+      "vi": "Người nói thích súp gà.",
+      "en": "The speaker likes chicken soup.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “chicken soup” không cần mạo từ khi nói chung."
+    },
+    {
+      "id": "a1-20-11-11",
+      "vi": "Tôi nghe thấy từ “onions”.",
+      "en": "I hear the word “onions”.",
+      "explanation": "“Onions” là hành tây số nhiều."
+    },
+    {
+      "id": "a1-20-11-12",
+      "vi": "Người nói không thích hành tây.",
+      "en": "The speaker doesn't like onions.",
+      "explanation": "“Onions” số nhiều nói chung; “doesn't like” nêu sở thích phủ định."
+    },
+    {
+      "id": "a1-20-11-13",
+      "vi": "Tôi nghe thấy câu: “Em tôi thích chuối.”",
+      "en": "I hear the sentence, “My younger sibling likes bananas.”",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “bananas” nói chung."
+    },
+    {
+      "id": "a1-20-11-14",
+      "vi": "Em của người nói thích chuối.",
+      "en": "The speaker's younger sibling likes bananas.",
+      "explanation": "“Speaker's” chỉ sở hữu; “likes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-20-11-15",
+      "vi": "Tôi nghe thấy câu: “Bố tôi không thích cà phê.”",
+      "en": "I hear the sentence, “My father doesn't like coffee.”",
+      "explanation": "“Doesn't like” phủ định sở thích; “coffee” không đếm được."
+    },
+    {
+      "id": "a1-20-11-16",
+      "vi": "Bố của người nói không thích cà phê.",
+      "en": "The speaker's father doesn't like coffee.",
+      "explanation": "“Father” số ít đi với “doesn't”; “coffee” là cà phê."
+    },
+    {
+      "id": "a1-20-11-17",
+      "vi": "Hãy chọn hình món người nói thích.",
+      "en": "Choose the picture of the food the speaker likes.",
+      "explanation": "“The speaker likes” bổ nghĩa cho món ăn cần chọn."
+    },
+    {
+      "id": "a1-20-11-18",
+      "vi": "Hãy gạch món người nói không thích.",
+      "en": "Cross out the food the speaker doesn't like.",
+      "explanation": "“Cross out” là gạch bỏ; “doesn't like” là không thích."
+    },
+    {
+      "id": "a1-20-11-19",
+      "vi": "Tôi nghe thấy một câu khẳng định và một câu phủ định.",
+      "en": "I hear one positive sentence and one negative sentence.",
+      "explanation": "“Positive” và “negative” phân biệt câu khẳng định và phủ định."
+    },
+    {
+      "id": "a1-20-11-20",
+      "vi": "Hãy viết “thích” hoặc “không thích” cạnh tên món.",
+      "en": "Write “likes” or “doesn't like” next to the food name.",
+      "explanation": "“Next to” chỉ vị trí viết bên cạnh tên món."
+    }
+  ]
+}

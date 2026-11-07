@@ -1,0 +1,80 @@
+1
+00:00:00,089 --> 00:00:02,120
+I had dinner with my family last night.
+
+2
+00:00:02,469 --> 00:00:04,440
+We ate fish and vegetables.
+
+3
+00:00:04,753 --> 00:00:06,840
+My mother asked about my day at school.
+
+4
+00:00:07,282 --> 00:00:08,920
+I told her about the test.
+
+5
+00:00:09,173 --> 00:00:11,320
+My younger brother told a funny story.
+
+6
+00:00:11,703 --> 00:00:13,080
+Everyone laughed a lot.
+
+7
+00:00:13,413 --> 00:00:16,360
+After dinner, I helped my father wash the dishes.
+
+8
+00:00:16,685 --> 00:00:19,400
+I wiped the table while my father put the dishes away.
+
+9
+00:00:19,695 --> 00:00:21,080
+Then I called my grandmother.
+
+10
+00:00:21,418 --> 00:00:22,680
+She asked if I was well.
+
+11
+00:00:23,105 --> 00:00:24,600
+I told her that I was fine.
+
+12
+00:00:24,762 --> 00:00:26,280
+We talked for ten minutes.
+
+13
+00:00:26,585 --> 00:00:28,760
+I checked the weather forecast before bed.
+
+14
+00:00:29,008 --> 00:00:31,320
+The forecast said it would rain the next morning.
+
+15
+00:00:31,624 --> 00:00:33,240
+I put an umbrella by the door.
+
+16
+00:00:33,514 --> 00:00:35,560
+I prepared my clothes for the next day.
+
+17
+00:00:35,824 --> 00:00:37,480
+I read one chapter in bed.
+
+18
+00:00:37,728 --> 00:00:40,360
+The book was so good that I wanted to keep reading.
+
+19
+00:00:40,584 --> 00:00:42,280
+But I turned off the light at ten.
+
+20
+00:00:42,662 --> 00:00:45,480
+I slept well because I was tired after a busy day.
+

@@ -1,0 +1,80 @@
+1
+00:00:00,067 --> 00:00:01,160
+Which color would you like?
+
+2
+00:00:01,576 --> 00:00:02,520
+I'd like blue.
+
+3
+00:00:03,047 --> 00:00:04,440
+Do you have this shirt in red?
+
+4
+00:00:04,809 --> 00:00:06,600
+Yes, here's the red shirt.
+
+5
+00:00:06,818 --> 00:00:08,200
+Do you prefer red or white?
+
+6
+00:00:08,394 --> 00:00:09,400
+I prefer white.
+
+7
+00:00:09,755 --> 00:00:11,080
+What color is that hat?
+
+8
+00:00:11,429 --> 00:00:12,280
+It's yellow.
+
+9
+00:00:12,524 --> 00:00:13,800
+What size do you wear?
+
+10
+00:00:14,080 --> 00:00:15,160
+I wear a medium.
+
+11
+00:00:15,487 --> 00:00:16,840
+Do you have a smaller size?
+
+12
+00:00:17,233 --> 00:00:18,760
+Yes, here's a small.
+
+13
+00:00:18,945 --> 00:00:21,000
+Do you have these shoes in size thirty-eight?
+
+14
+00:00:21,194 --> 00:00:23,480
+Sorry, we only have size forty left.
+
+15
+00:00:23,670 --> 00:00:25,000
+Is this dress too loose?
+
+16
+00:00:25,230 --> 00:00:26,680
+No, it fits me.
+
+17
+00:00:26,860 --> 00:00:27,960
+Do you need another color?
+
+18
+00:00:28,334 --> 00:00:29,880
+I'd like to see it in green.
+
+19
+00:00:30,077 --> 00:00:31,240
+This color suits you.
+
+20
+00:00:31,503 --> 00:00:33,080
+I'll take the medium one in green.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-05",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 5,
+  "title": "Sự thật trong ký ức",
+  "sentences": [
+    {
+      "id": "c2-03-05-01",
+      "vi": "Tôi nhớ chiếc bàn màu xanh, nhưng bức ảnh cũ cho thấy nó màu trắng.",
+      "en": "I remember a blue table, but an old photograph shows it was white.",
+      "explanation": "‘But’ đối chiếu ký ức với chứng cứ hình ảnh."
+    },
+    {
+      "id": "c2-03-05-02",
+      "vi": "Có thể ánh đèn xanh đã làm màu bàn in sâu khác thực tế trong trí nhớ tôi.",
+      "en": "Perhaps blue lighting altered how the table's colour settled in my memory.",
+      "explanation": "‘Perhaps’ nêu giả thuyết giải thích sai lệch mà không khẳng định."
+    },
+    {
+      "id": "c2-03-05-03",
+      "vi": "Bức ảnh cũng cần được kiểm tra vì ảnh in cũ có thể đổi màu theo thời gian.",
+      "en": "The photograph also needs checking because an old print may have faded over time.",
+      "explanation": "‘Because’ nêu giới hạn của nguồn được dùng để sửa ký ức."
+    },
+    {
+      "id": "c2-03-05-04",
+      "vi": "Sự thật về chiếc bàn không phụ thuộc vào việc tôi nhớ nó rõ đến đâu.",
+      "en": "The truth about the table does not depend on how vividly I recall it.",
+      "explanation": "‘Does not depend on’ tách sự thật khỏi độ sống động của ký ức."
+    },
+    {
+      "id": "c2-03-05-05",
+      "vi": "Tuy nhiên, ký ức có thể cho biết tôi đã trải nghiệm căn phòng ấy ra sao.",
+      "en": "Memory can nevertheless tell us how I experienced the room.",
+      "explanation": "‘Nevertheless’ giữ giá trị trải nghiệm dù chi tiết vật lý sai."
+    },
+    {
+      "id": "c2-03-05-06",
+      "vi": "Nếu tôi thấy căn phòng lạnh lẽo, cảm giác đó không bị bức ảnh phủ định.",
+      "en": "If I experienced the room as cold, the photograph does not disprove that feeling.",
+      "explanation": "Câu điều kiện tách cảm nhận chủ quan khỏi dữ kiện màu sắc."
+    },
+    {
+      "id": "c2-03-05-07",
+      "vi": "Khi kể một sự kiện gia đình, hai anh em có thể nhớ khác nhau vì mỗi người chịu hậu quả khác.",
+      "en": "When siblings recount a family event, they may remember it differently because it affected them differently.",
+      "explanation": "‘Because’ giải thích khác biệt ký ức bằng vị trí trải nghiệm."
+    },
+    {
+      "id": "c2-03-05-08",
+      "vi": "Khác biệt ấy không buộc ta nói rằng không có sự kiện chung nào xảy ra.",
+      "en": "That difference does not force us to deny that a shared event occurred.",
+      "explanation": "‘Does not force us to’ tránh trượt sang tương đối hóa toàn bộ."
+    },
+    {
+      "id": "c2-03-05-09",
+      "vi": "Ta có thể xác nhận cuộc họp đã diễn ra mà vẫn bất đồng về giọng nói của từng người.",
+      "en": "We may verify that a meeting took place while disagreeing about each person's tone.",
+      "explanation": "‘While’ giữ đồng thời sự kiện xác nhận và diễn giải còn tranh cãi."
+    },
+    {
+      "id": "c2-03-05-10",
+      "vi": "Một ký ức được kể đi kể lại có thể trở nên trơn tru hơn nhưng cũng ít giữ được sự bối rối ban đầu.",
+      "en": "A memory retold often may become smoother while preserving less of the original confusion.",
+      "explanation": "‘While’ nêu đánh đổi khi câu chuyện được chỉnh nhiều lần."
+    },
+    {
+      "id": "c2-03-05-11",
+      "vi": "Bởi vậy, lời kể mạch lạc không tự động đáng tin hơn lời kể đứt đoạn.",
+      "en": "A coherent account is therefore not automatically more reliable than a fragmented one.",
+      "explanation": "‘Therefore’ rút hệ quả về tiêu chuẩn đánh giá lời kể."
+    },
+    {
+      "id": "c2-03-05-12",
+      "vi": "Mặt khác, câu chuyện đứt đoạn cũng không tự nó chứng minh người kể bị tổn thương.",
+      "en": "Nor does a fragmented story by itself prove that its teller was harmed.",
+      "explanation": "‘Nor does’ bác suy luận quá mức theo chiều ngược."
+    },
+    {
+      "id": "c2-03-05-13",
+      "vi": "Khi cần tìm sự thật công, nên giữ cả lời kể đầu tiên lẫn bản kể về sau.",
+      "en": "When establishing a public record, we should preserve both the first account and later versions.",
+      "explanation": "‘Both ... and’ đề xuất giữ nhiều thời điểm của lời chứng."
+    },
+    {
+      "id": "c2-03-05-14",
+      "vi": "Sự thay đổi giữa các bản có thể chỉ nơi người kể học thêm hoặc bị ảnh hưởng.",
+      "en": "Changes between versions may show where a narrator learned more or came under influence.",
+      "explanation": "‘May show’ nêu hai nguồn biến đổi cần kiểm tra."
+    },
+    {
+      "id": "c2-03-05-15",
+      "vi": "Không nên coi mọi chi tiết đổi là bằng chứng nói dối.",
+      "en": "We should not treat every changed detail as evidence of lying.",
+      "explanation": "‘Not ... every’ tránh quy lỗi đạo đức từ sai lệch ký ức."
+    },
+    {
+      "id": "c2-03-05-16",
+      "vi": "Nhưng cũng không nên miễn kiểm chứng cho ký ức chỉ vì nó gắn với nỗi đau.",
+      "en": "Nor should memory escape scrutiny merely because it is tied to pain.",
+      "explanation": "‘Nor should’ giữ tiêu chuẩn kiểm chứng bên cạnh sự tôn trọng."
+    },
+    {
+      "id": "c2-03-05-17",
+      "vi": "Một cách hỏi cẩn trọng cho người kể cơ hội nói rõ điều họ nhớ và điều họ suy ra.",
+      "en": "A careful question lets narrators distinguish what they recall from what they infer.",
+      "explanation": "‘Distinguish ... from’ tách ký ức trực tiếp khỏi suy luận."
+    },
+    {
+      "id": "c2-03-05-18",
+      "vi": "Câu 'theo tôi nhớ' có thể là dấu hiệu trung thực về giới hạn, không phải điểm yếu.",
+      "en": "'As I remember it' can signal honesty about a limit rather than weakness.",
+      "explanation": "‘Rather than’ diễn giải lại dấu hiệu dè dặt."
+    },
+    {
+      "id": "c2-03-05-19",
+      "vi": "Sự thật trong ký ức nằm ở cuộc đối thoại giữa trải nghiệm, dấu vết và lời kể của người khác.",
+      "en": "Truth in memory emerges through dialogue among experience, traces and other people's accounts.",
+      "explanation": "‘Among’ kết hợp ba nguồn kiểm tra sự thật."
+    },
+    {
+      "id": "c2-03-05-20",
+      "vi": "Tôn trọng ký ức nghĩa là lắng nghe nghiêm túc và chấp nhận kiểm tra điều có thể kiểm tra.",
+      "en": "Respecting memory means listening seriously and checking what can be checked.",
+      "explanation": "‘Means’ định nghĩa thái độ vừa lắng nghe vừa xác minh."
+    }
+  ]
+}

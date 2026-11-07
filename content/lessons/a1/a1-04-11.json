@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-11",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên thành viên gia đình và Giới thiệu bố mẹ",
+  "sentences": [
+    {
+      "id": "a1-04-11-01",
+      "vi": "Tôi nghe thấy từ “mother”.",
+      "en": "I hear the word “mother”.",
+      "explanation": "“Hear” dùng với điều nghe được; “mother” nghĩa là mẹ."
+    },
+    {
+      "id": "a1-04-11-02",
+      "vi": "Từ “mother” chỉ người mẹ.",
+      "en": "The word “mother” means a female parent.",
+      "explanation": "“Means” đi với chủ ngữ số ít “the word”; “a female parent” giải thích nghĩa của “mother”."
+    },
+    {
+      "id": "a1-04-11-03",
+      "vi": "Tôi nghe thấy từ “father”.",
+      "en": "I hear the word “father”.",
+      "explanation": "“The word father” xác định từ vừa được nghe."
+    },
+    {
+      "id": "a1-04-11-04",
+      "vi": "Từ “father” chỉ người bố.",
+      "en": "The word “father” means a male parent.",
+      "explanation": "“Means” là động từ ngôi thứ ba số ít; “a male parent” giải thích nghĩa của “father”."
+    },
+    {
+      "id": "a1-04-11-05",
+      "vi": "Người nói vừa nhắc đến bố mẹ.",
+      "en": "The speaker mentioned the parents.",
+      "explanation": "“Mentioned” là quá khứ của “mention”, nói điều người nói vừa nhắc."
+    },
+    {
+      "id": "a1-04-11-06",
+      "vi": "Tôi nghe thấy từ “brother”.",
+      "en": "I hear the word “brother”.",
+      "explanation": "“Brother” nghĩa là anh hoặc em trai; “hear” nhấn mạnh âm thanh."
+    },
+    {
+      "id": "a1-04-11-07",
+      "vi": "Tôi nghe thấy từ “sister”.",
+      "en": "I hear the word “sister”.",
+      "explanation": "“Sister” nghĩa là chị hoặc em gái; tên từ được đặt trong dấu ngoặc kép."
+    },
+    {
+      "id": "a1-04-11-08",
+      "vi": "Họ có một con trai và một con gái.",
+      "en": "They have a son and a daughter.",
+      "explanation": "“A son” là một con trai, “a daughter” là một con gái; “they” dùng “have”."
+    },
+    {
+      "id": "a1-04-11-09",
+      "vi": "Người phụ nữ này là bà.",
+      "en": "This woman is the grandmother.",
+      "explanation": "“This woman” số ít đi với “is”; “the grandmother” chỉ bà trong ngữ cảnh đang nói."
+    },
+    {
+      "id": "a1-04-11-10",
+      "vi": "Người đàn ông này là ông.",
+      "en": "This man is the grandfather.",
+      "explanation": "“This man” số ít đi với “is”; “grandfather” là ông."
+    },
+    {
+      "id": "a1-04-11-11",
+      "vi": "Tôi nghe thấy hai cái tên.",
+      "en": "I hear two names.",
+      "explanation": "“Names” là số nhiều sau “two”; “hear” nói điều được nghe."
+    },
+    {
+      "id": "a1-04-11-12",
+      "vi": "Tên thứ nhất là Mai.",
+      "en": "The first name is Mai.",
+      "explanation": "“First” là số thứ tự; “the first name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-11-13",
+      "vi": "Tên thứ hai là Nam.",
+      "en": "The second name is Nam.",
+      "explanation": "“Second” nêu vị trí thứ hai; “name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-11-14",
+      "vi": "Mai có phải là mẹ không?",
+      "en": "Is Mai the mother?",
+      "explanation": "Câu hỏi với “be” đảo “is” lên trước chủ ngữ “Mai”."
+    },
+    {
+      "id": "a1-04-11-15",
+      "vi": "Vâng, Mai là mẹ.",
+      "en": "Yes, Mai is the mother.",
+      "explanation": "“Yes” xác nhận; “the mother” chỉ vai trò đã được hỏi."
+    },
+    {
+      "id": "a1-04-11-16",
+      "vi": "Nam có phải là bố không?",
+      "en": "Is Nam the father?",
+      "explanation": "“Is” đứng đầu câu hỏi với chủ ngữ số ít “Nam”."
+    },
+    {
+      "id": "a1-04-11-17",
+      "vi": "Vâng, Nam là bố.",
+      "en": "Yes, Nam is the father.",
+      "explanation": "“The father” chỉ người bố trong câu chuyện đang nghe."
+    },
+    {
+      "id": "a1-04-11-18",
+      "vi": "Gia đình này có bao nhiêu người?",
+      "en": "How many people are in this family?",
+      "explanation": "“How many” hỏi số lượng; “people” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-04-11-19",
+      "vi": "Gia đình này có bốn người.",
+      "en": "There are four people in this family.",
+      "explanation": "“There are” dùng với số lượng “four people”."
+    },
+    {
+      "id": "a1-04-11-20",
+      "vi": "Hãy chọn bức ảnh đúng.",
+      "en": "Choose the correct picture.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Choose”; “correct” đứng trước danh từ “picture”."
+    }
+  ]
+}

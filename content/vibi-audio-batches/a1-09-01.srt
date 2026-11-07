@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,160
+This is a T-shirt.
+
+2
+00:00:01,375 --> 00:00:02,680
+I wear a shirt to school.
+
+3
+00:00:02,899 --> 00:00:03,880
+This is a jacket.
+
+4
+00:00:04,135 --> 00:00:05,080
+I have a sweater.
+
+5
+00:00:05,289 --> 00:00:06,280
+I wear trousers.
+
+6
+00:00:06,458 --> 00:00:07,480
+She wears jeans.
+
+7
+00:00:07,671 --> 00:00:08,920
+I have a pair of shorts.
+
+8
+00:00:09,083 --> 00:00:10,120
+She wears a dress.
+
+9
+00:00:10,281 --> 00:00:11,320
+This is a skirt.
+
+10
+00:00:11,516 --> 00:00:12,520
+I wear trainers.
+
+11
+00:00:12,706 --> 00:00:14,440
+He wears a pair of leather shoes.
+
+12
+00:00:14,561 --> 00:00:15,560
+I wear socks.
+
+13
+00:00:15,664 --> 00:00:17,320
+I wear a hat when I go out.
+
+14
+00:00:17,403 --> 00:00:18,440
+She wears a scarf.
+
+15
+00:00:18,685 --> 00:00:19,640
+I wear gloves.
+
+16
+00:00:19,733 --> 00:00:21,000
+This is my raincoat.
+
+17
+00:00:21,097 --> 00:00:21,880
+I have a belt.
+
+18
+00:00:22,035 --> 00:00:23,000
+He wears a tie.
+
+19
+00:00:23,228 --> 00:00:24,520
+I wear pajamas at night.
+
+20
+00:00:24,638 --> 00:00:26,200
+Put your clothes in the wardrobe.
+

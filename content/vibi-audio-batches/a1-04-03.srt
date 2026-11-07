@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:01,320
+I have an older brother.
+
+2
+00:00:01,648 --> 00:00:02,920
+I have a younger brother.
+
+3
+00:00:03,269 --> 00:00:04,600
+I have an older sister.
+
+4
+00:00:04,986 --> 00:00:06,360
+I have a younger sister.
+
+5
+00:00:06,736 --> 00:00:08,360
+I have two older brothers.
+
+6
+00:00:08,639 --> 00:00:09,880
+I have three sisters.
+
+7
+00:00:10,098 --> 00:00:11,240
+I'm an only child.
+
+8
+00:00:11,537 --> 00:00:13,400
+Do you have any brothers or sisters?
+
+9
+00:00:13,771 --> 00:00:15,720
+Yes, I have a younger sister.
+
+10
+00:00:16,107 --> 00:00:18,600
+No, I don't have any brothers or sisters.
+
+11
+00:00:18,851 --> 00:00:20,520
+My older brother's name is Huy.
+
+12
+00:00:20,827 --> 00:00:22,600
+My younger sister's name is Mi.
+
+13
+00:00:22,696 --> 00:00:24,040
+My older brother likes football.
+
+14
+00:00:24,102 --> 00:00:25,720
+My younger brother likes drawing.
+
+15
+00:00:26,005 --> 00:00:28,680
+My older sister goes to the same school as me.
+
+16
+00:00:28,927 --> 00:00:31,560
+My younger sister is still in primary school.
+
+17
+00:00:31,876 --> 00:00:33,640
+We play together every evening.
+
+18
+00:00:33,908 --> 00:00:35,720
+My older brother helps me study.
+
+19
+00:00:35,988 --> 00:00:37,960
+My younger brother and I are close.
+
+20
+00:00:38,273 --> 00:00:39,960
+I love my brothers and sisters.
+

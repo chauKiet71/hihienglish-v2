@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-06",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 6,
+  "title": "Thiết kế kiến trúc lựa chọn",
+  "sentences": [
+    {
+      "id": "c2-04-06-01",
+      "vi": "Biểu mẫu tự chọn gia hạn thuê bao đã đánh dấu sẵn ô 'đồng ý'.",
+      "en": "The renewal form has the 'agree' box ticked in advance.",
+      "explanation": "‘Ticked in advance’ nêu thiết kế mặc định trước khi người dùng quyết."
+    },
+    {
+      "id": "c2-04-06-02",
+      "vi": "Thiết kế ấy khiến việc tiếp tục dễ hơn việc dừng, dù cả hai nút đều tồn tại.",
+      "en": "That design makes continuation easier than cancellation, even though both buttons exist.",
+      "explanation": "‘Easier than’ chỉ bất cân xứng thao tác; ‘even though’ nhấn vẻ đủ lựa chọn."
+    },
+    {
+      "id": "c2-04-06-03",
+      "vi": "Một lựa chọn mặc định có thể hữu ích khi người dùng quên thực hiện việc có lợi cho mình.",
+      "en": "A default can be helpful when people forget to take a beneficial step.",
+      "explanation": "‘When’ nêu trường hợp mặc định có ích."
+    },
+    {
+      "id": "c2-04-06-04",
+      "vi": "Nhưng tính hữu ích không miễn cho người thiết kế nghĩa vụ giải thích tác động của nó.",
+      "en": "Its usefulness, however, does not exempt designers from explaining its effects.",
+      "explanation": "‘Does not exempt ... from’ giữ trách nhiệm minh bạch."
+    },
+    {
+      "id": "c2-04-06-05",
+      "vi": "Trong bệnh viện, việc đặt nước ở nơi dễ thấy có thể khuyến khích uống nước hơn.",
+      "en": "At a hospital, placing water where it is visible may encourage people to drink more.",
+      "explanation": "‘Placing ... where’ nêu thay đổi môi trường lựa chọn."
+    },
+    {
+      "id": "c2-04-06-06",
+      "vi": "Nếu chỉ cất đồ uống khác đi mà không thông báo, người dùng có thể hiểu sai phạm vi lựa chọn.",
+      "en": "If other drinks are simply hidden, visitors may misunderstand what is available.",
+      "explanation": "Câu điều kiện nêu rủi ro che giấu phương án."
+    },
+    {
+      "id": "c2-04-06-07",
+      "vi": "Kiến trúc lựa chọn nên giúp người ta thực hiện mục tiêu của họ, không âm thầm thay mục tiêu ấy.",
+      "en": "Choice architecture should help people pursue their aims, not silently replace those aims.",
+      "explanation": "‘Not ... replace’ đặt giới hạn đạo đức cho thiết kế."
+    },
+    {
+      "id": "c2-04-06-08",
+      "vi": "Muốn biết mục tiêu thật, người thiết kế cần hỏi người dùng thay vì chỉ đo số lần nhấp.",
+      "en": "To learn those aims, designers should ask users rather than count clicks alone.",
+      "explanation": "‘Rather than’ đối chiếu tham vấn với chỉ số hành vi."
+    },
+    {
+      "id": "c2-04-06-09",
+      "vi": "Một nút lớn màu sáng có thể thu hút sự chú ý hơn nút hủy màu nhạt.",
+      "en": "A large, bright button may attract more attention than a faint cancellation link.",
+      "explanation": "‘More ... than’ phân tích tác động của độ nổi bật giao diện."
+    },
+    {
+      "id": "c2-04-06-10",
+      "vi": "Sự khác biệt thị giác trở thành vấn đề khi nó cố tình cản người dùng rời dịch vụ.",
+      "en": "That visual contrast becomes problematic when it is used to obstruct leaving a service.",
+      "explanation": "‘When’ nêu điều kiện biến thiết kế thành cản trở."
+    },
+    {
+      "id": "c2-04-06-11",
+      "vi": "Lựa chọn hủy cần dễ tìm và có số bước tương xứng với lựa chọn đăng ký.",
+      "en": "Cancellation should be easy to find and require a comparable number of steps to sign-up.",
+      "explanation": "‘Comparable’ nêu chuẩn cân bằng thao tác."
+    },
+    {
+      "id": "c2-04-06-12",
+      "vi": "Dù vậy, quy trình xác nhận thêm một bước có thể hợp lý trước quyết định không thể đảo ngược.",
+      "en": "Still, an extra confirmation step may be reasonable before an irreversible decision.",
+      "explanation": "‘Still’ nêu ngoại lệ để tránh quy tắc cứng."
+    },
+    {
+      "id": "c2-04-06-13",
+      "vi": "Điều quan trọng là bước đó ngăn nhầm lẫn hay chỉ khiến người dùng bỏ cuộc.",
+      "en": "What matters is whether the step prevents error or merely wears users down.",
+      "explanation": "‘Whether ... or’ nêu phép kiểm tra động cơ và tác dụng."
+    },
+    {
+      "id": "c2-04-06-14",
+      "vi": "Một lựa chọn mặc định tốt cần dễ thay đổi khi sở thích của người dùng khác dự kiến.",
+      "en": "A good default must be easy to change when a user's preferences differ from the assumption.",
+      "explanation": "‘When’ xác định hoàn cảnh cần quyền đổi mặc định."
+    },
+    {
+      "id": "c2-04-06-15",
+      "vi": "Thông báo rõ 'bạn có thể đổi bất cứ lúc nào' giúp người dùng biết quyền ấy.",
+      "en": "A clear 'you can change this at any time' notice makes that right visible.",
+      "explanation": "‘Makes ... visible’ nêu tác dụng của thông báo."
+    },
+    {
+      "id": "c2-04-06-16",
+      "vi": "Thiết kế có trách nhiệm cũng kiểm tra xem nhóm ít kinh nghiệm có gặp khó khăn hơn không.",
+      "en": "Responsible design also tests whether less experienced users face greater difficulty.",
+      "explanation": "‘Whether’ nêu tiêu chí kiểm tra tính công bằng."
+    },
+    {
+      "id": "c2-04-06-17",
+      "vi": "Nếu chỉ người quen công nghệ mới tìm thấy nút thay đổi, quyền lựa chọn vẫn không đều.",
+      "en": "If only experienced users can find the change button, choice remains uneven.",
+      "explanation": "Câu điều kiện tách quyền trên giấy khỏi khả năng dùng thật."
+    },
+    {
+      "id": "c2-04-06-18",
+      "vi": "Người thiết kế nên công bố mục tiêu của cách sắp xếp và đo tác động ngoài dự kiến.",
+      "en": "Designers should disclose the arrangement's aim and measure unintended effects.",
+      "explanation": "Hai động từ ‘disclose’ và ‘measure’ nêu trách nhiệm minh bạch và đánh giá."
+    },
+    {
+      "id": "c2-04-06-19",
+      "vi": "Không có giao diện nào hoàn toàn trung tính, vì thứ tự và độ nổi bật luôn hướng sự chú ý.",
+      "en": "No interface is entirely neutral, since order and prominence always direct attention.",
+      "explanation": "‘Since’ giải thích vì sao thiết kế không thể trung tính tuyệt đối."
+    },
+    {
+      "id": "c2-04-06-20",
+      "vi": "Vấn đề là sự hướng dẫn ấy có thể nhận thấy, phản đối và điều chỉnh hay không.",
+      "en": "The question is whether that guidance can be noticed, challenged and revised.",
+      "explanation": "Ba phân từ bị động nêu tiêu chí trách nhiệm của kiến trúc lựa chọn."
+    }
+  ]
+}

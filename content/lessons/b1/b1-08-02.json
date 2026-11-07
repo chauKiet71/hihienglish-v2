@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-02",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 2,
+  "title": "Phân biệt việc quan trọng và gấp",
+  "sentences": [
+    {"id":"b1-08-02-01","vi":"Tôi nhìn danh sách việc cần làm và hỏi việc nào quan trọng, việc nào gấp.","en":"I look at my to-do list and ask which tasks are important and which are urgent.","explanation":"Hai mệnh đề ‘which’ là câu hỏi gián tiếp; ‘urgent’ nghĩa là cần xử lý sớm."},
+    {"id":"b1-08-02-02","vi":"Một việc quan trọng giúp tôi đạt mục tiêu hoặc giữ lời hứa với người khác.","en":"An important task helps me reach a goal or keep a promise to someone else.","explanation":"‘Helps me reach’ nêu tác dụng; ‘keep a promise’ là giữ lời hứa."},
+    {"id":"b1-08-02-03","vi":"Một việc gấp cần được xử lý sớm, dù tác động của nó có thể nhỏ.","en":"An urgent task needs attention soon, even if its effect may be small.","explanation":"‘Needs attention soon’ là cần xử lý sớm; ‘even if’ nêu khả năng trái kỳ vọng."},
+    {"id":"b1-08-02-04","vi":"Bài thuyết trình của nhóm phải nộp sáng mai và ảnh hưởng đến điểm học phần.","en":"Our group presentation is due tomorrow morning and counts towards our course grade.","explanation":"‘Is due’ chỉ hạn nộp; ‘counts towards’ nghĩa là được tính vào điểm."},
+    {"id":"b1-08-02-05","vi":"Vì thế, hoàn thành phần của mình vừa quan trọng vừa gấp.","en":"Therefore, finishing my part is both important and urgent.","explanation":"‘Therefore’ dẫn kết luận; ‘both ... and ...’ nêu hai tính chất cùng lúc."},
+    {"id":"b1-08-02-06","vi":"Tôi dành khung giờ đầu buổi chiều để kiểm tra lại các trang chiếu.","en":"I set aside the first part of the afternoon to review the slides.","explanation":"‘Set aside’ là dành riêng thời gian; ‘to review’ nêu mục đích."},
+    {"id":"b1-08-02-07","vi":"Kỳ thi tiếng Anh tháng sau cũng quan trọng với kế hoạch học của tôi.","en":"Next month's English exam is also important to my study plans.","explanation":"‘Also’ thêm một việc quan trọng; ‘next month’ cho thấy hạn còn xa."},
+    {"id":"b1-08-02-08","vi":"Nhưng việc ôn thi chưa gấp bằng bài thuyết trình ngày mai.","en":"But exam revision is not as urgent as tomorrow's presentation.","explanation":"‘Not as ... as’ so sánh mức độ gấp của hai việc; ‘revision’ là ôn tập."},
+    {"id":"b1-08-02-09","vi":"Tôi vẫn đặt hai buổi ôn tập trong tuần để việc đó không bị quên.","en":"I still schedule two study sessions this week so I do not forget the exam.","explanation":"‘Still’ nhấn mạnh không bỏ việc quan trọng; ‘so’ nêu mục đích xếp lịch."},
+    {"id":"b1-08-02-10","vi":"Một người bạn cần tôi trả lời lời mời ăn tối trước sáu giờ.","en":"A friend needs my answer to a dinner invitation before six o'clock.","explanation":"‘Needs my answer’ nêu yêu cầu trả lời; ‘before six o'clock’ là hạn gần."},
+    {"id":"b1-08-02-11","vi":"Việc trả lời khá gấp, nhưng chỉ mất một phút và không ảnh hưởng đến bài học.","en":"Replying is fairly urgent, but it takes only a minute and does not affect my coursework.","explanation":"‘Replying’ làm chủ ngữ; ‘but’ đối chiếu mức gấp với tác động nhỏ."},
+    {"id":"b1-08-02-12","vi":"Tôi trả lời ngắn gọn rồi quay lại bài thuyết trình.","en":"I send a brief reply and then return to the presentation.","explanation":"‘Then’ sắp xếp hai việc; ‘brief reply’ là câu trả lời ngắn."},
+    {"id":"b1-08-02-13","vi":"Một thông báo về chương trình giảm giá cũng sắp hết hạn trong hôm nay.","en":"A sale notification also says the offer ends today.","explanation":"‘Says’ dẫn nội dung thông báo; ‘ends today’ nêu hạn của chương trình."},
+    {"id":"b1-08-02-14","vi":"Hạn đó không biến việc mua hàng thành điều quan trọng với tôi.","en":"That deadline does not make the purchase important to me.","explanation":"‘Does not make ... important’ phân biệt sức ép thời gian với giá trị thật."},
+    {"id":"b1-08-02-15","vi":"Tôi để thông báo sang một bên vì mình không định mua món gì.","en":"I put the notification aside because I do not plan to buy anything.","explanation":"‘Put ... aside’ là tạm gác; ‘because’ nêu lý do không xem tiếp."},
+    {"id":"b1-08-02-16","vi":"Tôi cũng có thể sắp xếp lại bàn học vào cuối tuần.","en":"I could also tidy my desk at the weekend.","explanation":"‘Could’ nêu việc có thể làm; ‘at the weekend’ cho thấy việc chưa cần ngay."},
+    {"id":"b1-08-02-17","vi":"Việc đó hữu ích, nhưng không cần làm trước các việc sắp đến hạn.","en":"That would be useful, but it does not need to come before tasks that are due soon.","explanation":"‘Would be useful’ công nhận giá trị; ‘but’ nêu thứ tự ưu tiên."},
+    {"id":"b1-08-02-18","vi":"Mức độ quan trọng có thể khác nhau tùy mục tiêu và trách nhiệm của từng người.","en":"Importance can vary with each person's goals and responsibilities.","explanation":"‘Can vary with’ nghĩa là có thể thay đổi theo; ‘each person's’ chỉ từng người."},
+    {"id":"b1-08-02-19","vi":"Trước khi đổi thứ tự công việc, tôi kiểm tra cả hạn lẫn hậu quả nếu để muộn.","en":"Before changing the order of my tasks, I check both the deadline and what happens if I delay a task.","explanation":"‘Both ... and ...’ nêu hai điều cần xem; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-02-20","vi":"Phân biệt quan trọng và gấp giúp tôi ưu tiên thời gian cho những việc đáng làm nhất.","en":"Separating importance from urgency helps me spend time first on the tasks that matter most.","explanation":"‘Separating ... from ...’ nêu việc phân biệt; ‘that matter most’ là đáng ưu tiên nhất."}
+  ]
+}

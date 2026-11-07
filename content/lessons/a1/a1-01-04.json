@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-04",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 4,
+  "title": "Hỏi tên người khác",
+  "sentences": [
+    {
+      "id": "a1-01-04-01",
+      "vi": "Bạn tên là gì?",
+      "en": "What is your name?",
+      "explanation": "“What” hỏi thông tin; trong câu hỏi với “to be”, “is” đứng trước chủ ngữ “your name”."
+    },
+    {
+      "id": "a1-01-04-02",
+      "vi": "Tên của bạn là gì?",
+      "en": "What's your name?",
+      "explanation": "“What's” là dạng rút gọn của “What is”, thường dùng trong hội thoại."
+    },
+    {
+      "id": "a1-01-04-03",
+      "vi": "Tôi có thể biết tên bạn không?",
+      "en": "May I have your name?",
+      "explanation": "“May I” là cách hỏi lịch sự để xin phép; “have your name” là cách xin thông tin tên tự nhiên trong tình huống này."
+    },
+    {
+      "id": "a1-01-04-04",
+      "vi": "Tôi nên gọi bạn là gì?",
+      "en": "What should I call you?",
+      "explanation": "Sau “should” dùng động từ nguyên mẫu “call”; “what” hỏi tên muốn được gọi."
+    },
+    {
+      "id": "a1-01-04-05",
+      "vi": "Tôi có thể gọi bạn là An không?",
+      "en": "Can I call you An?",
+      "explanation": "“Can I” hỏi xin phép; “call you An” nghĩa là gọi bạn bằng tên An."
+    },
+    {
+      "id": "a1-01-04-06",
+      "vi": "Bạn có biệt danh không?",
+      "en": "Do you have a nickname?",
+      "explanation": "Câu hỏi hiện tại đơn với động từ “have” dùng trợ động từ “do” trước “you”."
+    },
+    {
+      "id": "a1-01-04-07",
+      "vi": "Biệt danh của bạn là gì?",
+      "en": "What is your nickname?",
+      "explanation": "“Your nickname” là chủ ngữ số ít nên dùng “is” trong câu hỏi."
+    },
+    {
+      "id": "a1-01-04-08",
+      "vi": "Tên đầy đủ của bạn là gì?",
+      "en": "What is your full name?",
+      "explanation": "“Full name” hỏi họ và tên đầy đủ; “your” chỉ tên của người nghe."
+    },
+    {
+      "id": "a1-01-04-09",
+      "vi": "Họ của bạn là gì?",
+      "en": "What is your last name?",
+      "explanation": "“Last name” là cách hỏi họ trong biểu mẫu tiếng Anh."
+    },
+    {
+      "id": "a1-01-04-10",
+      "vi": "Tên riêng của bạn là gì?",
+      "en": "What is your first name?",
+      "explanation": "“First name” là tên riêng trong cách ghi biểu mẫu tiếng Anh."
+    },
+    {
+      "id": "a1-01-04-11",
+      "vi": "Bạn đánh vần tên mình được không?",
+      "en": "Can you spell your name?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “spell”; câu này hỏi cách viết từng chữ cái."
+    },
+    {
+      "id": "a1-01-04-12",
+      "vi": "Tên bạn bắt đầu bằng chữ gì?",
+      "en": "What letter does your name start with?",
+      "explanation": "Chủ ngữ “your name” số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-01-04-13",
+      "vi": "Tôi nghe chưa rõ tên bạn.",
+      "en": "I didn't catch your name.",
+      "explanation": "“Didn't catch” là cách nói tự nhiên khi không nghe rõ; sau “didn't” dùng “catch”."
+    },
+    {
+      "id": "a1-01-04-14",
+      "vi": "Bạn có thể nhắc lại tên không?",
+      "en": "Could you say your name again?",
+      "explanation": "“Could you” là lời nhờ lịch sự; “again” nghĩa là một lần nữa."
+    },
+    {
+      "id": "a1-01-04-15",
+      "vi": "Xin lỗi, bạn tên là gì nhỉ?",
+      "en": "Sorry, what was your name again?",
+      "explanation": "“What was your name again?” là cách hỏi lại tên sau khi quên hoặc nghe chưa rõ."
+    },
+    {
+      "id": "a1-01-04-16",
+      "vi": "Tên bạn được viết thế nào?",
+      "en": "How do you spell your name?",
+      "explanation": "“How” hỏi cách làm; câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-01-04-17",
+      "vi": "Bạn có dùng tên tiếng Anh không?",
+      "en": "Do you use an English name?",
+      "explanation": "“Do you use” hỏi về thói quen; “an” đứng trước âm nguyên âm đầu của “English”."
+    },
+    {
+      "id": "a1-01-04-18",
+      "vi": "Ở nhà mọi người gọi bạn là gì?",
+      "en": "What do people call you at home?",
+      "explanation": "“People” là chủ ngữ số nhiều; “at home” chỉ bối cảnh ở nhà."
+    },
+    {
+      "id": "a1-01-04-19",
+      "vi": "Tôi phát âm tên bạn đúng không?",
+      "en": "Am I saying your name correctly?",
+      "explanation": "Câu hỏi hiện tại tiếp diễn đảo “am” lên trước “I”; “correctly” bổ nghĩa cho “saying”."
+    },
+    {
+      "id": "a1-01-04-20",
+      "vi": "Tôi có thể hỏi tên bạn một lần nữa không?",
+      "en": "Can I ask your name one more time?",
+      "explanation": "“One more time” nghĩa là thêm một lần; “can I” dùng để xin phép hỏi."
+    }
+  ]
+}

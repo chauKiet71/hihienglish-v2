@@ -1,0 +1,72 @@
+[
+  {
+    "viewport": "1440x1000",
+    "alignment": [
+      {
+        "word": "She",
+        "placeholder": "",
+        "dy": -0.0078125,
+        "dx": -0.0078125
+      },
+      {
+        "word": "walks",
+        "placeholder": "",
+        "dy": -0.0078125,
+        "dx": 0
+      },
+      {
+        "word": "to",
+        "placeholder": "",
+        "dy": -0.0078125,
+        "dx": 0
+      },
+      {
+        "word": "school.",
+        "placeholder": "",
+        "dy": -0.0078125,
+        "dx": -0.0078125
+      }
+    ],
+    "typing": {
+      "value": "wa",
+      "paddingTop": "0px",
+      "paddingBottom": "0px"
+    },
+    "pageErrors": []
+  },
+  {
+    "viewport": "390x844",
+    "alignment": [
+      {
+        "word": "She",
+        "placeholder": "",
+        "dy": 0,
+        "dx": 0
+      },
+      {
+        "word": "walks",
+        "placeholder": "",
+        "dy": 0,
+        "dx": 0
+      },
+      {
+        "word": "to",
+        "placeholder": "",
+        "dy": 0,
+        "dx": 0
+      },
+      {
+        "word": "school.",
+        "placeholder": "",
+        "dy": 0,
+        "dx": 0
+      }
+    ],
+    "typing": {
+      "value": "wa",
+      "paddingTop": "0px",
+      "paddingBottom": "0px"
+    },
+    "pageErrors": []
+  }
+]

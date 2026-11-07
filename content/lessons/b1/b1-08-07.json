@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-07",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 7,
+  "title": "Sắp xếp thời gian nghỉ",
+  "sentences": [
+    {"id":"b1-08-07-01","vi":"Trước đây, tôi thường làm liên tục cho đến khi quá mệt.","en":"I used to work without a break until I was exhausted.","explanation":"‘Used to’ diễn tả thói quen cũ; ‘until’ đánh dấu lúc sự mệt mỏi xuất hiện."},
+    {"id":"b1-08-07-02","vi":"Đến cuối buổi, tôi đọc một trang nhiều lần mà vẫn không hiểu.","en":"By the end of the session, I could read the same page several times without understanding it.","explanation":"‘By the end of’ chỉ thời điểm cuối buổi; ‘without understanding’ nêu kết quả không mong muốn."},
+    {"id":"b1-08-07-03","vi":"Bây giờ tôi dành một khoảng nghỉ ngắn giữa các phần việc khó.","en":"Now I leave a short break between difficult tasks.","explanation":"‘Leave a short break between’ là chừa khoảng nghỉ giữa hai việc; ‘now’ đối chiếu với thói quen cũ."},
+    {"id":"b1-08-07-04","vi":"Tôi ghi giờ nghỉ vào lịch cùng với giờ bắt đầu làm việc.","en":"I put my breaks on the calendar along with the times I start work.","explanation":"‘Put ... on the calendar’ là ghi vào lịch; ‘along with’ nối giờ nghỉ với giờ bắt đầu."},
+    {"id":"b1-08-07-05","vi":"Sau khoảng bốn mươi lăm phút tập trung, tôi đứng dậy đi lại.","en":"After about forty-five minutes of focused work, I stand up and walk around.","explanation":"‘After ... minutes of’ xác định mốc nghỉ; ‘stand up and walk around’ là đứng dậy đi lại."},
+    {"id":"b1-08-07-06","vi":"Tôi thường nghỉ năm phút thay vì kiểm tra hết các tin nhắn.","en":"I usually take a five-minute break instead of checking every message.","explanation":"‘Take a five-minute break’ chỉ độ dài nghỉ; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-07-07","vi":"Nếu chỉ nhìn điện thoại, đầu óc tôi vẫn bị cuốn vào thông tin mới.","en":"If I only look at my phone, my mind stays busy with new information.","explanation":"‘If’ nêu điều kiện; ‘stays busy with’ cho thấy đầu óc chưa thật sự được nghỉ."},
+    {"id":"b1-08-07-08","vi":"Một cốc nước và vài bước đi giúp tôi trở lại bàn dễ hơn.","en":"A glass of water and a short walk make it easier for me to return to my desk.","explanation":"‘Make it easier for me to’ diễn tả tác dụng; ‘a short walk’ là đi bộ một lúc ngắn."},
+    {"id":"b1-08-07-09","vi":"Tôi đặt hẹn giờ để khoảng nghỉ không kéo dài ngoài ý muốn.","en":"I set a timer so the break does not last longer than I intend.","explanation":"‘Set a timer’ là đặt hẹn giờ; ‘so’ nêu mục đích kiểm soát độ dài khoảng nghỉ."},
+    {"id":"b1-08-07-10","vi":"Khi chuông báo, tôi quay lại nhiệm vụ đã ghi trong sổ.","en":"When the timer goes off, I return to the task I wrote in my notebook.","explanation":"‘Goes off’ chỉ chuông hẹn giờ reo; ‘I wrote in my notebook’ xác định nhiệm vụ cần quay lại."},
+    {"id":"b1-08-07-11","vi":"Vào giờ trưa, tôi dành đủ thời gian để ăn mà không vừa ăn vừa làm.","en":"At lunchtime, I allow enough time to eat without working at the same time.","explanation":"‘Allow enough time to’ là dành đủ thời gian; ‘without working’ diễn tả việc tránh làm trong lúc ăn."},
+    {"id":"b1-08-07-12","vi":"Nếu có cuộc họp kéo dài, tôi dời giờ nghỉ chứ không bỏ hẳn.","en":"If a meeting runs late, I move my break rather than skip it entirely.","explanation":"‘Runs late’ là kéo dài hơn dự kiến; ‘rather than’ đối chiếu dời giờ nghỉ với bỏ nghỉ."},
+    {"id":"b1-08-07-13","vi":"Tôi nói với đồng nghiệp rằng mình sẽ trở lại sau mười phút.","en":"I tell my colleagues that I will be back in ten minutes.","explanation":"‘Tell ... that’ dẫn lời thông báo; ‘in ten minutes’ nghĩa là sau mười phút nữa."},
+    {"id":"b1-08-07-14","vi":"Nhờ vậy, họ biết lúc nào có thể trao đổi tiếp với tôi.","en":"That way, they know when they can continue the discussion with me.","explanation":"‘That way’ nêu kết quả của việc báo trước; ‘when they can’ chỉ thời điểm phù hợp để trao đổi."},
+    {"id":"b1-08-07-15","vi":"Một số ngày quá bận, tôi chỉ có thể nghỉ vài phút ở hành lang.","en":"On especially busy days, I can only take a short break in the hallway.","explanation":"‘On ... days’ chỉ những ngày cụ thể; ‘take a short break’ là nghỉ một lúc ngắn."},
+    {"id":"b1-08-07-16","vi":"Khoảng nghỉ ngắn đó vẫn giúp tôi nhận ra mình đang căng thẳng.","en":"Even that short break helps me notice when I am feeling stressed.","explanation":"‘Even’ nhấn mạnh nghỉ ngắn vẫn có ích; ‘helps me notice’ là giúp nhận ra trạng thái của mình."},
+    {"id":"b1-08-07-17","vi":"Tôi không xem thời gian nghỉ là phần thưởng chỉ có khi mọi việc xong xuôi.","en":"I do not treat rest as a reward I can have only after everything is done.","explanation":"‘Treat ... as’ là xem như; ‘only after’ nêu điều kiện mà người nói không áp dụng."},
+    {"id":"b1-08-07-18","vi":"Nghỉ đúng lúc giúp tôi giữ sự chú ý cho công việc buổi chiều.","en":"Taking a break at the right time helps me stay focused on my afternoon work.","explanation":"‘Taking a break’ làm chủ ngữ; ‘helps me stay focused on’ diễn tả tác dụng của nghỉ đúng lúc."},
+    {"id":"b1-08-07-19","vi":"Cuối ngày, tôi xem lại lịch để biết các khoảng nghỉ đã hợp lý chưa.","en":"At the end of the day, I review my schedule to see whether my breaks were well timed.","explanation":"‘To see whether’ nêu mục đích xem lịch; ‘well timed’ nghĩa là được sắp vào lúc phù hợp."},
+    {"id":"b1-08-07-20","vi":"Ngày mai, tôi sẽ điều chỉnh thời gian nghỉ nếu thấy mình mất tập trung quá sớm.","en":"Tomorrow, I will adjust my breaks if I find that I lose focus too early.","explanation":"‘Will adjust’ nêu kế hoạch; ‘if’ đặt điều kiện dựa trên điều nhận ra hôm nay."}
+  ]
+}

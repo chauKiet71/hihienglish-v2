@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-06",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 6,
+  "title": "Làm theo chỉ dẫn vận động",
+  "sentences": [
+    {
+      "id": "a1-08-06-01",
+      "vi": "Hãy đứng lên.",
+      "en": "Stand up.",
+      "explanation": "“Stand up” là mệnh lệnh ngắn yêu cầu đứng dậy."
+    },
+    {
+      "id": "a1-08-06-02",
+      "vi": "Hãy ngồi xuống.",
+      "en": "Sit down.",
+      "explanation": "“Sit down” là mệnh lệnh yêu cầu ngồi xuống."
+    },
+    {
+      "id": "a1-08-06-03",
+      "vi": "Hãy giơ tay phải.",
+      "en": "Raise your right hand.",
+      "explanation": "“Raise” ở đầu là động từ mệnh lệnh; “right” đứng trước “hand”."
+    },
+    {
+      "id": "a1-08-06-04",
+      "vi": "Hãy hạ tay xuống.",
+      "en": "Put your hand down.",
+      "explanation": "“Put ... down” nghĩa là hạ hoặc đặt xuống."
+    },
+    {
+      "id": "a1-08-06-05",
+      "vi": "Hãy chạm vào đầu.",
+      "en": "Touch your head.",
+      "explanation": "“Touch” là động từ mệnh lệnh; “your head” là bộ phận của người nghe."
+    },
+    {
+      "id": "a1-08-06-06",
+      "vi": "Hãy chỉ vào mũi.",
+      "en": "Point to your nose.",
+      "explanation": "“Point to” nghĩa là chỉ vào; “your” chỉ mũi của người nghe."
+    },
+    {
+      "id": "a1-08-06-07",
+      "vi": "Hãy nhắm mắt lại.",
+      "en": "Close your eyes.",
+      "explanation": "“Eyes” số nhiều vì nói về hai mắt; “close” là mệnh lệnh."
+    },
+    {
+      "id": "a1-08-06-08",
+      "vi": "Hãy mở mắt ra.",
+      "en": "Open your eyes.",
+      "explanation": "“Open” ở đầu câu là mệnh lệnh; “your eyes” là đôi mắt."
+    },
+    {
+      "id": "a1-08-06-09",
+      "vi": "Hãy quay đầu sang trái.",
+      "en": "Turn your head to the left.",
+      "explanation": "“To the left” chỉ hướng quay sang trái."
+    },
+    {
+      "id": "a1-08-06-10",
+      "vi": "Hãy quay đầu sang phải.",
+      "en": "Turn your head to the right.",
+      "explanation": "“To the right” chỉ hướng quay sang phải."
+    },
+    {
+      "id": "a1-08-06-11",
+      "vi": "Hãy đưa hai tay lên.",
+      "en": "Lift both arms.",
+      "explanation": "“Both arms” chỉ cả hai cánh tay; “lift” nghĩa là nâng lên."
+    },
+    {
+      "id": "a1-08-06-12",
+      "vi": "Hãy duỗi cánh tay trái.",
+      "en": "Stretch your left arm.",
+      "explanation": "“Stretch” là duỗi; “left” đứng trước “arm”."
+    },
+    {
+      "id": "a1-08-06-13",
+      "vi": "Hãy gập đầu gối.",
+      "en": "Bend your knees.",
+      "explanation": "“Knees” số nhiều khi nói cả hai đầu gối; “bend” là gập."
+    },
+    {
+      "id": "a1-08-06-14",
+      "vi": "Hãy bước một bước về phía trước.",
+      "en": "Take one step forward.",
+      "explanation": "“Take one step” nghĩa là bước một bước; “forward” chỉ hướng trước."
+    },
+    {
+      "id": "a1-08-06-15",
+      "vi": "Hãy bước một bước về phía sau.",
+      "en": "Take one step back.",
+      "explanation": "“Back” ở đây là hướng về phía sau."
+    },
+    {
+      "id": "a1-08-06-16",
+      "vi": "Hãy đi bộ chậm thôi.",
+      "en": "Walk slowly.",
+      "explanation": "“Slowly” là trạng từ bổ nghĩa cho cách đi bộ."
+    },
+    {
+      "id": "a1-08-06-17",
+      "vi": "Hãy chạy tại chỗ.",
+      "en": "Run in place.",
+      "explanation": "“In place” nghĩa là tại chỗ; “run” là mệnh lệnh."
+    },
+    {
+      "id": "a1-08-06-18",
+      "vi": "Hãy dừng lại.",
+      "en": "Stop.",
+      "explanation": "Một động từ nguyên mẫu có thể tạo thành câu mệnh lệnh hoàn chỉnh."
+    },
+    {
+      "id": "a1-08-06-19",
+      "vi": "Hãy hít thở chậm.",
+      "en": "Breathe slowly.",
+      "explanation": "“Slowly” bổ nghĩa cho động từ “breathe”."
+    },
+    {
+      "id": "a1-08-06-20",
+      "vi": "Hãy nghỉ một chút.",
+      "en": "Take a short break.",
+      "explanation": "“Take a break” là cụm nghĩa là nghỉ; “short” mô tả thời lượng."
+    }
+  ]
+}

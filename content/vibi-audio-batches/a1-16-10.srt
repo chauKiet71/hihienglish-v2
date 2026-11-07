@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,560
+I live in a small town.
+
+2
+00:00:01,915 --> 00:00:03,960
+The weather here changes with the seasons.
+
+3
+00:00:04,234 --> 00:00:05,800
+Spring is usually warm.
+
+4
+00:00:06,024 --> 00:00:07,800
+Spring mornings can be cool.
+
+5
+00:00:08,007 --> 00:00:09,240
+Summer is hot here.
+
+6
+00:00:09,443 --> 00:00:11,720
+It often rains on summer afternoons.
+
+7
+00:00:11,902 --> 00:00:13,480
+We take umbrellas when we go out.
+
+8
+00:00:13,728 --> 00:00:15,960
+After the rain, the air is cooler.
+
+9
+00:00:16,178 --> 00:00:17,880
+Autumn is usually less rainy.
+
+10
+00:00:18,054 --> 00:00:20,040
+I like walking on autumn afternoons.
+
+11
+00:00:20,291 --> 00:00:21,880
+Winter is quite cold here.
+
+12
+00:00:22,097 --> 00:00:23,400
+I wear a coat in winter.
+
+13
+00:00:23,606 --> 00:00:25,160
+It doesn't snow where I live.
+
+14
+00:00:25,349 --> 00:00:27,240
+My friend lives in a colder place.
+
+15
+00:00:27,382 --> 00:00:28,760
+It snows there in winter.
+
+16
+00:00:29,110 --> 00:00:30,840
+It's cloudy in my town today.
+
+17
+00:00:31,053 --> 00:00:32,520
+It may be sunny tomorrow.
+
+18
+00:00:32,714 --> 00:00:34,840
+I check the weather forecast every morning.
+
+19
+00:00:35,130 --> 00:00:36,680
+I choose my clothes for the weather.
+
+20
+00:00:36,880 --> 00:00:38,840
+I like the cool weather where I live.
+

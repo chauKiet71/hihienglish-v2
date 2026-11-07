@@ -1,0 +1,130 @@
+{
+  "id": "a2-04-06",
+  "level": "A2",
+  "topicNumber": 4,
+  "topic": "Mời và sắp xếp cuộc hẹn",
+  "lessonNumber": 6,
+  "title": "Xác nhận cuộc hẹn",
+  "sentences": [
+    {
+      "id": "a2-04-06-01",
+      "vi": "Tôi muốn xác nhận cuộc hẹn chiều mai.",
+      "en": "I'd like to confirm our meeting tomorrow afternoon.",
+      "explanation": "“I'd like to” nói mong muốn lịch sự; “confirm” là xác nhận."
+    },
+    {
+      "id": "a2-04-06-02",
+      "vi": "Chúng ta vẫn gặp nhau lúc bốn giờ phải không?",
+      "en": "We're still meeting at four, right?",
+      "explanation": "“Still” hỏi kế hoạch còn giữ nguyên; “right?” xin xác nhận."
+    },
+    {
+      "id": "a2-04-06-03",
+      "vi": "Đúng, bốn giờ chiều thứ Năm.",
+      "en": "Yes, four o'clock on Thursday afternoon.",
+      "explanation": "“On” đi với thứ; “four o'clock” là giờ hẹn."
+    },
+    {
+      "id": "a2-04-06-04",
+      "vi": "Địa điểm vẫn là cổng thư viện chứ?",
+      "en": "Is the meeting place still the library entrance?",
+      "explanation": "“Still” hỏi địa điểm có giữ nguyên không."
+    },
+    {
+      "id": "a2-04-06-05",
+      "vi": "Đúng, tôi sẽ đợi bên ngoài cổng chính.",
+      "en": "Yes, I'll wait outside the main entrance.",
+      "explanation": "“Outside” chỉ phía ngoài; “I'll wait” là sẽ đợi."
+    },
+    {
+      "id": "a2-04-06-06",
+      "vi": "Bạn có thể gửi lại địa chỉ cho tôi không?",
+      "en": "Could you send me the address again?",
+      "explanation": "“Could you” nhờ lịch sự; “again” là gửi lại."
+    },
+    {
+      "id": "a2-04-06-07",
+      "vi": "Tôi vừa gửi vị trí qua tin nhắn.",
+      "en": "I just sent you the location in a message.",
+      "explanation": "“Just sent” là vừa gửi; “location” là vị trí."
+    },
+    {
+      "id": "a2-04-06-08",
+      "vi": "Cảm ơn, tôi đã nhận được rồi.",
+      "en": "Thanks, I got it.",
+      "explanation": "“Got it” trong ngữ cảnh này là đã nhận được."
+    },
+    {
+      "id": "a2-04-06-09",
+      "vi": "Chúng ta cần mang theo gì?",
+      "en": "What do we need to bring?",
+      "explanation": "“Need to bring” hỏi những đồ cần mang."
+    },
+    {
+      "id": "a2-04-06-10",
+      "vi": "Hãy mang thẻ thư viện và một quyển sổ.",
+      "en": "Please bring your library card and a notebook.",
+      "explanation": "“Please bring” là lời nhắc lịch sự; “library card” là thẻ thư viện."
+    },
+    {
+      "id": "a2-04-06-11",
+      "vi": "Buổi học sẽ kéo dài bao lâu?",
+      "en": "How long will the study session last?",
+      "explanation": "“How long” hỏi thời lượng; “last” là kéo dài."
+    },
+    {
+      "id": "a2-04-06-12",
+      "vi": "Chúng ta sẽ học khoảng một tiếng rưỡi.",
+      "en": "We'll study for about an hour and a half.",
+      "explanation": "“For” chỉ thời lượng; “about” nghĩa là khoảng."
+    },
+    {
+      "id": "a2-04-06-13",
+      "vi": "Sau đó chúng ta có thể nghỉ và uống nước.",
+      "en": "After that, we can take a break and have a drink.",
+      "explanation": "“After that” nối bước tiếp theo; “take a break” là nghỉ."
+    },
+    {
+      "id": "a2-04-06-14",
+      "vi": "Tôi sẽ có mặt trước giờ hẹn năm phút.",
+      "en": "I'll be there five minutes early.",
+      "explanation": "“Five minutes early” nghĩa là sớm năm phút."
+    },
+    {
+      "id": "a2-04-06-15",
+      "vi": "Nếu bạn đến trước, hãy nhắn cho tôi.",
+      "en": "If you arrive first, please text me.",
+      "explanation": "“If” nêu tình huống; “text me” là nhắn cho tôi."
+    },
+    {
+      "id": "a2-04-06-16",
+      "vi": "Tôi sẽ kiểm tra điện thoại trên đường đi.",
+      "en": "I'll check my phone on the way.",
+      "explanation": "“On the way” là trên đường; “I'll check” là sẽ kiểm tra."
+    },
+    {
+      "id": "a2-04-06-17",
+      "vi": "Vậy là giờ và nơi gặp đã rõ.",
+      "en": "So the time and place are clear.",
+      "explanation": "“So” tóm lại kết quả; “clear” là rõ ràng."
+    },
+    {
+      "id": "a2-04-06-18",
+      "vi": "Tôi sẽ ghi cuộc hẹn vào lịch.",
+      "en": "I'll put the meeting in my calendar.",
+      "explanation": "“Put ... in my calendar” là ghi lịch hẹn."
+    },
+    {
+      "id": "a2-04-06-19",
+      "vi": "Cảm ơn bạn đã xác nhận lại.",
+      "en": "Thanks for confirming.",
+      "explanation": "Sau “thanks for” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-04-06-20",
+      "vi": "Hẹn gặp bạn chiều mai.",
+      "en": "See you tomorrow afternoon.",
+      "explanation": "“See you” dùng để kết thúc cuộc trao đổi hẹn gặp."
+    }
+  ]
+}

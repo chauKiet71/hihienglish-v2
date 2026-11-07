@@ -1,0 +1,84 @@
+1
+00:00:00,104 --> 00:00:02,840
+I track my lunchtime walking habit for two weeks.
+
+2
+00:00:03,378 --> 00:00:07,080
+My goal is to walk for fifteen minutes on three days each week.
+
+3
+00:00:07,587 --> 00:00:11,480
+I draw a small table with columns for the date, duration and notes.
+
+4
+00:00:11,932 --> 00:00:16,280
+After each walk, I record the actual minutes, not the minutes I planned.
+
+5
+00:00:16,820 --> 00:00:20,760
+On the first Monday, I walked around my workplace for fifteen minutes.
+
+6
+00:00:21,214 --> 00:00:25,480
+It rained heavily on Wednesday, so I did not go outside at lunchtime.
+
+7
+00:00:25,605 --> 00:00:29,480
+I write down why I missed the walk instead of leaving that day's box empty.
+
+8
+00:00:29,730 --> 00:00:34,200
+On Thursday, I made up for it with a ten-minute walk because I had less time.
+
+9
+00:00:34,488 --> 00:00:37,960
+On Friday, I walked for the full fifteen minutes as planned.
+
+10
+00:00:38,193 --> 00:00:42,360
+At the end of the first week, I counted three walks, but one was shorter.
+
+11
+00:00:42,648 --> 00:00:46,680
+In the second week, I checked the weather forecast before choosing my walking days.
+
+12
+00:00:46,890 --> 00:00:51,320
+I moved Wednesday's walk to Tuesday because rain was expected on Wednesday.
+
+13
+00:00:51,628 --> 00:00:56,360
+This time, I completed all three walks, each lasting fifteen minutes.
+
+14
+00:00:56,783 --> 00:00:59,880
+I also note whether I want to keep walking after each session.
+
+15
+00:00:59,993 --> 00:01:01,720
+On some days I feel relaxed;
+
+16
+00:01:01,895 --> 00:01:04,200
+on others, I just want to get back to work.
+
+17
+00:01:04,463 --> 00:01:07,640
+My record shows that I walked for more minutes in the second week.
+
+18
+00:01:07,897 --> 00:01:11,560
+I do not conclude that one better week will change my health immediately.
+
+19
+00:01:11,739 --> 00:01:15,080
+I only know that changing the day helped me follow my plan this time.
+
+20
+00:01:15,294 --> 00:01:19,080
+Next week, I will keep recording both completed and missed walks.
+
+21
+00:01:19,298 --> 00:01:23,160
+Tracking changes helps me adjust my plan based on what I have recorded.
+

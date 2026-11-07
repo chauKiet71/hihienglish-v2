@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-06",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 6,
+  "title": "Đánh vần địa chỉ email",
+  "sentences": [
+    {
+      "id": "a1-02-06-01",
+      "vi": "Địa chỉ email của bạn là gì?",
+      "en": "What is your email address?",
+      "explanation": "“Email address” là danh từ số ít nên câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-02-06-02",
+      "vi": "Email của tôi là an@example.com.",
+      "en": "My email address is an@example.com.",
+      "explanation": "“My email address” là chủ ngữ số ít nên đi với “is”; địa chỉ email không có khoảng trắng."
+    },
+    {
+      "id": "a1-02-06-03",
+      "vi": "Bạn có thể đánh vần email của mình không?",
+      "en": "Can you spell your email address?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “spell”."
+    },
+    {
+      "id": "a1-02-06-04",
+      "vi": "Tên người dùng của tôi là “mai”.",
+      "en": "My username is “mai”.",
+      "explanation": "“Username” là phần đứng trước dấu @ trong địa chỉ email."
+    },
+    {
+      "id": "a1-02-06-05",
+      "vi": "Tên miền là example.com.",
+      "en": "The domain is example.com.",
+      "explanation": "“Domain” là phần sau dấu @; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-02-06-06",
+      "vi": "Dấu @ đọc là “at”.",
+      "en": "The @ sign is read as “at”.",
+      "explanation": "“Is read as” diễn tả cách đọc một ký hiệu; “at” là tên đọc của @."
+    },
+    {
+      "id": "a1-02-06-07",
+      "vi": "Dấu chấm đọc là “dot”.",
+      "en": "A period is read as “dot”.",
+      "explanation": "“A period” là dấu chấm; “is read as” nêu cách đọc trong địa chỉ email."
+    },
+    {
+      "id": "a1-02-06-08",
+      "vi": "Email của tôi có một dấu chấm.",
+      "en": "My email address has one dot.",
+      "explanation": "“My email address” số ít nên động từ “have” đổi thành “has”."
+    },
+    {
+      "id": "a1-02-06-09",
+      "vi": "Tôi có dấu gạch dưới trong email.",
+      "en": "I have an underscore in my email address.",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “underscore”; “in” chỉ ký tự nằm trong địa chỉ."
+    },
+    {
+      "id": "a1-02-06-10",
+      "vi": "Dấu gạch ngang nằm giữa hai từ.",
+      "en": "The hyphen is between two words.",
+      "explanation": "“Between” dùng khi một thứ nằm giữa hai đối tượng."
+    },
+    {
+      "id": "a1-02-06-11",
+      "vi": "Xin hãy nói phần trước dấu @.",
+      "en": "Please say the part before the @ sign.",
+      "explanation": "“Before” chỉ vị trí đứng trước; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-02-06-12",
+      "vi": "Xin hãy nói phần sau dấu @.",
+      "en": "Please say the part after the @ sign.",
+      "explanation": "“After” chỉ vị trí đứng sau dấu @."
+    },
+    {
+      "id": "a1-02-06-13",
+      "vi": "Email của tôi bắt đầu bằng chữ M.",
+      "en": "My email address starts with M.",
+      "explanation": "Chủ ngữ số ít làm động từ “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-06-14",
+      "vi": "Email của tôi kết thúc bằng “.com”.",
+      "en": "My email address ends in “.com”.",
+      "explanation": "“Ends in” dùng để nói phần kết thúc của một chuỗi ký tự."
+    },
+    {
+      "id": "a1-02-06-15",
+      "vi": "Hãy đọc từng chữ cái một.",
+      "en": "Say each letter one by one.",
+      "explanation": "“One by one” nghĩa là lần lượt; câu mệnh lệnh bắt đầu bằng “Say”."
+    },
+    {
+      "id": "a1-02-06-16",
+      "vi": "Bạn nói chữ B hay chữ P?",
+      "en": "Did you say B or P?",
+      "explanation": "“Did” tạo câu hỏi về điều vừa nói; “or” đưa ra hai lựa chọn."
+    },
+    {
+      "id": "a1-02-06-17",
+      "vi": "Tôi nói chữ B.",
+      "en": "I said B.",
+      "explanation": "“Said” là quá khứ của “say”, dùng để nhắc lại điều vừa nói."
+    },
+    {
+      "id": "a1-02-06-18",
+      "vi": "Xin hãy nói chậm hơn.",
+      "en": "Please say it more slowly.",
+      "explanation": "“More slowly” là dạng so sánh hơn của trạng từ “slowly”."
+    },
+    {
+      "id": "a1-02-06-19",
+      "vi": "Tôi sẽ đọc lại email của bạn.",
+      "en": "I'll read your email address back.",
+      "explanation": "“I'll” là “I will”; “read back” nghĩa là đọc lại để kiểm tra."
+    },
+    {
+      "id": "a1-02-06-20",
+      "vi": "Vâng, địa chỉ đó đúng rồi.",
+      "en": "Yes, that address is correct.",
+      "explanation": "“That address” chỉ địa chỉ vừa được đọc; “is correct” xác nhận nó đúng."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-12",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói chiều cao đơn giản và Mô tả tóc và mắt",
+  "sentences": [
+    {
+      "id": "a1-08-12-01",
+      "vi": "Trong ảnh có hai bạn.",
+      "en": "There are two friends in the photo.",
+      "explanation": "“There are” dùng với hai người; “in the photo” nêu bối cảnh."
+    },
+    {
+      "id": "a1-08-12-02",
+      "vi": "Bạn bên trái là Nam.",
+      "en": "The person on the left is Nam.",
+      "explanation": "“On the left” xác định vị trí; “the person” số ít dùng “is”."
+    },
+    {
+      "id": "a1-08-12-03",
+      "vi": "Nam cao một mét sáu mươi.",
+      "en": "Nam is 1.60 meters tall.",
+      "explanation": "Mẫu “be + số đo + meters tall” diễn tả chiều cao."
+    },
+    {
+      "id": "a1-08-12-04",
+      "vi": "Nam có tóc ngắn.",
+      "en": "Nam has short hair.",
+      "explanation": "Tên riêng số ít dùng “has”; “short” đứng trước “hair”."
+    },
+    {
+      "id": "a1-08-12-05",
+      "vi": "Tóc Nam màu đen.",
+      "en": "Nam's hair is black.",
+      "explanation": "Dấu “'s” chỉ tóc của Nam; “hair” không đếm được nên dùng “is”."
+    },
+    {
+      "id": "a1-08-12-06",
+      "vi": "Mắt Nam màu nâu.",
+      "en": "Nam's eyes are brown.",
+      "explanation": "“Eyes” số nhiều nên dùng “are”; “Nam's” là sở hữu cách."
+    },
+    {
+      "id": "a1-08-12-07",
+      "vi": "Bạn bên phải là Linh.",
+      "en": "The person on the right is Linh.",
+      "explanation": "“On the right” xác định người bên phải."
+    },
+    {
+      "id": "a1-08-12-08",
+      "vi": "Linh cao một mét năm mươi lăm.",
+      "en": "Linh is 1.55 meters tall.",
+      "explanation": "“Meters tall” đứng sau số đo chiều cao; Linh đi với “is”."
+    },
+    {
+      "id": "a1-08-12-09",
+      "vi": "Linh thấp hơn Nam.",
+      "en": "Linh is shorter than Nam.",
+      "explanation": "“Shorter than” là so sánh hơn về chiều cao."
+    },
+    {
+      "id": "a1-08-12-10",
+      "vi": "Linh có tóc dài.",
+      "en": "Linh has long hair.",
+      "explanation": "“Has” đi với chủ ngữ số ít; “long” mô tả tóc."
+    },
+    {
+      "id": "a1-08-12-11",
+      "vi": "Tóc Linh màu nâu.",
+      "en": "Linh's hair is brown.",
+      "explanation": "“Linh's” là sở hữu cách; “hair” đi với “is”."
+    },
+    {
+      "id": "a1-08-12-12",
+      "vi": "Mắt Linh màu xanh.",
+      "en": "Linh's eyes are blue.",
+      "explanation": "“Eyes” số nhiều đi với “are”; “blue” là xanh dương."
+    },
+    {
+      "id": "a1-08-12-13",
+      "vi": "Ai cao hơn?",
+      "en": "Who is taller?",
+      "explanation": "“Who” hỏi người; “taller” là dạng so sánh hơn."
+    },
+    {
+      "id": "a1-08-12-14",
+      "vi": "Nam cao hơn.",
+      "en": "Nam is taller.",
+      "explanation": "“Taller” đủ nghĩa khi hai người so sánh đã được nêu."
+    },
+    {
+      "id": "a1-08-12-15",
+      "vi": "Ai có tóc dài?",
+      "en": "Who has long hair?",
+      "explanation": "“Who has” hỏi người có đặc điểm; “long hair” là tóc dài."
+    },
+    {
+      "id": "a1-08-12-16",
+      "vi": "Linh là người có mái tóc dài.",
+      "en": "Linh is the one with long hair.",
+      "explanation": "“The one with” xác định người qua đặc điểm; “long hair” là tóc dài."
+    },
+    {
+      "id": "a1-08-12-17",
+      "vi": "Ai có mắt nâu?",
+      "en": "Who has brown eyes?",
+      "explanation": "“Brown” đứng trước “eyes”; “who” hỏi người."
+    },
+    {
+      "id": "a1-08-12-18",
+      "vi": "Nam có mắt nâu.",
+      "en": "Nam has brown eyes.",
+      "explanation": "“Has” đi với tên riêng số ít; “eyes” số nhiều."
+    },
+    {
+      "id": "a1-08-12-19",
+      "vi": "Hai bạn có cùng màu tóc không?",
+      "en": "Do they have the same hair color?",
+      "explanation": "“Do” dùng với “they”; “the same” nghĩa là giống nhau."
+    },
+    {
+      "id": "a1-08-12-20",
+      "vi": "Không, tóc hai bạn khác màu.",
+      "en": "No, they have different hair colors.",
+      "explanation": "“They” chỉ hai bạn; “different hair colors” nói màu tóc khác nhau."
+    }
+  ]
+}

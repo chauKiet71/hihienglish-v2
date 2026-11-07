@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-10",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 10,
+  "title": "Giới thiệu khu phố của mình",
+  "sentences": [
+    {
+      "id": "a1-17-10-01",
+      "vi": "Tôi sống trong một khu phố yên tĩnh.",
+      "en": "I live in a quiet neighborhood.",
+      "explanation": "“Live in” chỉ nơi ở; “quiet” nghĩa là yên tĩnh."
+    },
+    {
+      "id": "a1-17-10-02",
+      "vi": "Nhà tôi ở trên một con phố nhỏ.",
+      "en": "My house is on a small street.",
+      "explanation": "“On a street” chỉ địa chỉ theo con phố."
+    },
+    {
+      "id": "a1-17-10-03",
+      "vi": "Đối diện nhà là một công viên.",
+      "en": "There is a park opposite my house.",
+      "explanation": "“Opposite” nghĩa là đối diện; “there is” giới thiệu nơi."
+    },
+    {
+      "id": "a1-17-10-04",
+      "vi": "Tôi đi bộ trong công viên mỗi sáng.",
+      "en": "I walk in the park every morning.",
+      "explanation": "“Every morning” chỉ thói quen hằng ngày."
+    },
+    {
+      "id": "a1-17-10-05",
+      "vi": "Thư viện ở cạnh công viên.",
+      "en": "The library is next to the park.",
+      "explanation": "“Next to” nghĩa là ở cạnh."
+    },
+    {
+      "id": "a1-17-10-06",
+      "vi": "Tôi mượn truyện ở thư viện.",
+      "en": "I borrow stories from the library.",
+      "explanation": "“Borrow ... from” là mượn từ một nơi."
+    },
+    {
+      "id": "a1-17-10-07",
+      "vi": "Một tiệm bánh nằm cuối phố.",
+      "en": "A bakery is at the end of the street.",
+      "explanation": "“At the end of” chỉ cuối phố."
+    },
+    {
+      "id": "a1-17-10-08",
+      "vi": "Tiệm bánh mở cửa từ sáng sớm.",
+      "en": "The bakery opens early in the morning.",
+      "explanation": "“Opens” đi với chủ ngữ số ít; “early” là sớm."
+    },
+    {
+      "id": "a1-17-10-09",
+      "vi": "Trạm xe buýt ở gần tiệm bánh.",
+      "en": "The bus stop is near the bakery.",
+      "explanation": "“Near” chỉ vị trí gần."
+    },
+    {
+      "id": "a1-17-10-10",
+      "vi": "Mẹ tôi đi xe buýt từ đó.",
+      "en": "My mother takes the bus from there.",
+      "explanation": "“From there” nghĩa là từ nơi vừa nhắc."
+    },
+    {
+      "id": "a1-17-10-11",
+      "vi": "Siêu thị cách nhà tôi một con phố.",
+      "en": "The supermarket is one block from my house.",
+      "explanation": "“One block from” chỉ khoảng cách một dãy phố."
+    },
+    {
+      "id": "a1-17-10-12",
+      "vi": "Chúng tôi mua đồ ăn ở siêu thị.",
+      "en": "We buy food at the supermarket.",
+      "explanation": "“At” chỉ nơi mua; “buy food” là mua đồ ăn."
+    },
+    {
+      "id": "a1-17-10-13",
+      "vi": "Hiệu thuốc ở cạnh siêu thị.",
+      "en": "The pharmacy is beside the supermarket.",
+      "explanation": "“Beside” nghĩa là ở cạnh."
+    },
+    {
+      "id": "a1-17-10-14",
+      "vi": "Trường học ở phía sau khu phố.",
+      "en": "The school is at the back of the neighborhood.",
+      "explanation": "“At the back of” nghĩa là phía sau khu vực."
+    },
+    {
+      "id": "a1-17-10-15",
+      "vi": "Tôi đi bộ đến trường trong mười phút.",
+      "en": "I walk to school in ten minutes.",
+      "explanation": "“In ten minutes” chỉ thời gian đi hết quãng đường."
+    },
+    {
+      "id": "a1-17-10-16",
+      "vi": "Đường trong khu phố có nhiều cây.",
+      "en": "The streets in my neighborhood have many trees.",
+      "explanation": "“Streets” số nhiều đi với “have”; “in my neighborhood” chỉ khu phố."
+    },
+    {
+      "id": "a1-17-10-17",
+      "vi": "Buổi chiều, trẻ em chơi ở sân.",
+      "en": "In the afternoon, children play in the yard.",
+      "explanation": "“In the afternoon” chỉ thời gian; “children” là số nhiều."
+    },
+    {
+      "id": "a1-17-10-18",
+      "vi": "Hàng xóm của tôi rất thân thiện.",
+      "en": "My neighbors are very friendly.",
+      "explanation": "“Neighbors” số nhiều đi với “are”; “friendly” là thân thiện."
+    },
+    {
+      "id": "a1-17-10-19",
+      "vi": "Tôi biết đường đến mọi nơi gần nhà.",
+      "en": "I know the way to all the places near my home.",
+      "explanation": "“The way to” là đường đến; “near my home” chỉ gần nhà."
+    },
+    {
+      "id": "a1-17-10-20",
+      "vi": "Tôi thích khu phố của mình.",
+      "en": "I like my neighborhood.",
+      "explanation": "“My” chỉ sở hữu; “like” diễn tả sự yêu thích."
+    }
+  ]
+}

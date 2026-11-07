@@ -1,0 +1,80 @@
+1
+00:00:00,063 --> 00:00:01,880
+Would you like to have dinner with my family?
+
+2
+00:00:02,226 --> 00:00:04,680
+We're having dinner at seven on Friday evening.
+
+3
+00:00:05,064 --> 00:00:06,440
+I'd be happy if you could come.
+
+4
+00:00:06,916 --> 00:00:09,000
+Would you like to come over tomorrow afternoon?
+
+5
+00:00:09,414 --> 00:00:10,680
+We could bake together.
+
+6
+00:00:11,132 --> 00:00:13,240
+Would you like to join the book club this week?
+
+7
+00:00:13,734 --> 00:00:15,240
+The meeting starts at six.
+
+8
+00:00:15,608 --> 00:00:18,280
+Would you like to go to the cinema with me on Saturday evening?
+
+9
+00:00:18,706 --> 00:00:20,280
+We can choose the movie together.
+
+10
+00:00:20,474 --> 00:00:23,000
+If you're free, please come to my performance.
+
+11
+00:00:23,258 --> 00:00:24,840
+The performance is in the school hall.
+
+12
+00:00:25,037 --> 00:00:27,240
+I'd like to invite you to visit the museum with me.
+
+13
+00:00:27,518 --> 00:00:28,680
+We could go this Sunday.
+
+14
+00:00:28,970 --> 00:00:30,680
+Would you like to get coffee after class?
+
+15
+00:00:30,868 --> 00:00:32,759
+I know a small café near school.
+
+16
+00:00:32,985 --> 00:00:34,360
+Would you like to take a walk with me?
+
+17
+00:00:34,704 --> 00:00:36,040
+We could meet at the park gate.
+
+18
+00:00:36,388 --> 00:00:38,840
+I understand if you already have plans this weekend.
+
+19
+00:00:39,171 --> 00:00:42,360
+If you'd like to come, please let me know by Thursday evening.
+
+20
+00:00:42,642 --> 00:00:44,120
+I hope to see you if you can make it.
+

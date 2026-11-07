@@ -1,0 +1,84 @@
+1
+00:00:00,077 --> 00:00:04,600
+I was asked to prepare a summary spreadsheet of customer feedback by Friday afternoon.
+
+2
+00:00:05,170 --> 00:00:09,480
+I had entered the data, but one spreadsheet formula produced the wrong result.
+
+3
+00:00:09,841 --> 00:00:12,680
+First, I checked the cells used in the formula.
+
+4
+00:00:13,184 --> 00:00:17,160
+I also read the team's guide, but I still could not find the error.
+
+5
+00:00:17,639 --> 00:00:21,160
+I decided to ask a coworker with spreadsheet experience for help.
+
+6
+00:00:21,288 --> 00:00:24,440
+I first asked whether she had ten minutes free that morning.
+
+7
+00:00:24,763 --> 00:00:27,080
+She said she could help me after her ten o'clock meeting.
+
+8
+00:00:27,333 --> 00:00:30,200
+I thanked her and sent the spreadsheet link in advance.
+
+9
+00:00:30,389 --> 00:00:34,840
+In my message, I identified the faulty formula and the result I expected.
+
+10
+00:00:35,108 --> 00:00:38,520
+I explained that I had checked the cells and read the team's guide.
+
+11
+00:00:38,785 --> 00:00:41,640
+That way, she knew exactly where I needed help.
+
+12
+00:00:41,807 --> 00:00:45,880
+When we met, she pointed out that I had left one data row out of the formula.
+
+13
+00:00:46,148 --> 00:00:50,280
+I asked how to extend the formula's range without changing the original data.
+
+14
+00:00:50,461 --> 00:00:54,200
+She showed me how to select the cells again and check the total once more.
+
+15
+00:00:54,343 --> 00:00:58,120
+After the correction, the result matched the figures in the original report.
+
+16
+00:00:58,441 --> 00:01:02,520
+I wrote down the fix so I could handle the same problem myself next time.
+
+17
+00:01:02,884 --> 00:01:05,720
+I thanked her for taking the time to explain each step.
+
+18
+00:01:06,051 --> 00:01:09,720
+I told my manager that the summary spreadsheet would still be ready on time.
+
+19
+00:01:10,046 --> 00:01:12,840
+I did not ask my coworker to do the whole task for me;
+
+20
+00:01:13,057 --> 00:01:15,400
+I only asked for help with the part I was stuck on.
+
+21
+00:01:15,724 --> 00:01:19,400
+A clear, well-timed request for help saved both of us time.
+

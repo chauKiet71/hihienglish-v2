@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-01",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 1,
+  "title": "Hỏi giá một món hàng",
+  "sentences": [
+    {
+      "id": "a1-18-01-01",
+      "vi": "Chiếc bút này giá bao nhiêu?",
+      "en": "How much is this pen?",
+      "explanation": "“How much” hỏi giá; “this pen” chỉ bút ở gần."
+    },
+    {
+      "id": "a1-18-01-02",
+      "vi": "Nó giá hai đô la.",
+      "en": "It's two dollars.",
+      "explanation": "“It's” thay cho bút; số tiền theo sau “is”."
+    },
+    {
+      "id": "a1-18-01-03",
+      "vi": "Quyển vở kia giá bao nhiêu?",
+      "en": "How much is that notebook?",
+      "explanation": "“That” chỉ vở ở xa; “how much” hỏi giá."
+    },
+    {
+      "id": "a1-18-01-04",
+      "vi": "Nó giá ba đô la.",
+      "en": "It's three dollars.",
+      "explanation": "“It's” thay cho quyển vở đã nhắc."
+    },
+    {
+      "id": "a1-18-01-05",
+      "vi": "Hai quả táo này giá bao nhiêu?",
+      "en": "How much are these two apples?",
+      "explanation": "“Two apples” số nhiều nên câu hỏi dùng “are”."
+    },
+    {
+      "id": "a1-18-01-06",
+      "vi": "Chúng giá bốn đô la.",
+      "en": "They're four dollars.",
+      "explanation": "“They're” thay cho hai quả táo."
+    },
+    {
+      "id": "a1-18-01-07",
+      "vi": "Bạn có biết giá chiếc túi này không?",
+      "en": "Do you know the price of this bag?",
+      "explanation": "“The price of” là giá của món đồ."
+    },
+    {
+      "id": "a1-18-01-08",
+      "vi": "Nhãn giá ghi mười đô la.",
+      "en": "The price tag says ten dollars.",
+      "explanation": "“Says” diễn tả nội dung ghi trên nhãn giá."
+    },
+    {
+      "id": "a1-18-01-09",
+      "vi": "Chiếc áo khoác đó có đắt không?",
+      "en": "Is that coat expensive?",
+      "explanation": "Đảo “is” để hỏi; “expensive” là đắt."
+    },
+    {
+      "id": "a1-18-01-10",
+      "vi": "Có, nó giá năm mươi đô la.",
+      "en": "Yes, it's fifty dollars.",
+      "explanation": "“It's” thay cho áo khoác; giá là “fifty dollars”."
+    },
+    {
+      "id": "a1-18-01-11",
+      "vi": "Chiếc mũ này rẻ hơn không?",
+      "en": "Is this hat cheaper?",
+      "explanation": "“Cheaper” là dạng so sánh hơn của “cheap”."
+    },
+    {
+      "id": "a1-18-01-12",
+      "vi": "Có, nó chỉ giá tám đô la.",
+      "en": "Yes, it's only eight dollars.",
+      "explanation": "“Only” nhấn mạnh giá thấp."
+    },
+    {
+      "id": "a1-18-01-13",
+      "vi": "Một chai nước giá bao nhiêu?",
+      "en": "How much is a bottle of water?",
+      "explanation": "“A bottle of” xác định một chai nước."
+    },
+    {
+      "id": "a1-18-01-14",
+      "vi": "Một chai giá một đô la.",
+      "en": "One bottle is one dollar.",
+      "explanation": "“One dollar” là số ít nên “dollar” không thêm “s”."
+    },
+    {
+      "id": "a1-18-01-15",
+      "vi": "Giá chiếc bánh này là bao nhiêu?",
+      "en": "What's the price of this cake?",
+      "explanation": "“The price of” chỉ giá của chiếc bánh."
+    },
+    {
+      "id": "a1-18-01-16",
+      "vi": "Chiếc bánh giá sáu đô la.",
+      "en": "The cake costs six dollars.",
+      "explanation": "“Costs” đi với chủ ngữ số ít và có nghĩa là có giá."
+    },
+    {
+      "id": "a1-18-01-17",
+      "vi": "Tôi có thể hỏi giá cuốn sách không?",
+      "en": "May I ask how much this book is?",
+      "explanation": "“May I” là lời xin phép lịch sự; “how much” hỏi giá."
+    },
+    {
+      "id": "a1-18-01-18",
+      "vi": "Cuốn sách giá mười hai đô la.",
+      "en": "The book is twelve dollars.",
+      "explanation": "“Is + số tiền” là cách nói giá đơn giản."
+    },
+    {
+      "id": "a1-18-01-19",
+      "vi": "Cảm ơn, tôi sẽ suy nghĩ thêm.",
+      "en": "Thank you. I'll think about it.",
+      "explanation": "“Think about it” nghĩa là suy nghĩ thêm về món hàng."
+    },
+    {
+      "id": "a1-18-01-20",
+      "vi": "Giá này phù hợp với tôi.",
+      "en": "This price works for me.",
+      "explanation": "“Works for me” nghĩa là phù hợp với điều kiện của tôi."
+    }
+  ]
+}

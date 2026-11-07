@@ -1,0 +1,88 @@
+1
+00:00:00,087 --> 00:00:01,000
+I don't eat meat.
+
+2
+00:00:01,236 --> 00:00:02,760
+Do you have a vegetarian dish?
+
+3
+00:00:03,006 --> 00:00:05,320
+We have vegetable rice and mushroom noodles.
+
+4
+00:00:05,584 --> 00:00:07,720
+Does the vegetable rice contain fish sauce?
+
+5
+00:00:08,055 --> 00:00:09,880
+Let me ask the kitchen before I answer.
+
+6
+00:00:10,233 --> 00:00:11,960
+I need a dish with no fish at all.
+
+7
+00:00:12,230 --> 00:00:14,120
+The kitchen can make it without fish sauce.
+
+8
+00:00:14,343 --> 00:00:14,920
+Thank you.
+
+9
+00:00:15,215 --> 00:00:16,920
+Please note that request clearly.
+
+10
+00:00:17,137 --> 00:00:18,520
+I also can't eat peanuts.
+
+11
+00:00:18,742 --> 00:00:20,280
+Do the noodles contain peanuts?
+
+12
+00:00:20,479 --> 00:00:22,600
+I'll check the ingredients and how it's prepared.
+
+13
+00:00:22,810 --> 00:00:25,400
+Please don't add that dish to my order until you've checked.
+
+14
+00:00:25,655 --> 00:00:27,880
+I'd like to choose another dish if you're not sure.
+
+15
+00:00:28,077 --> 00:00:29,640
+I need a low-salt meal today.
+
+16
+00:00:29,896 --> 00:00:32,119
+Could you cook the vegetables without added salt?
+
+17
+00:00:32,513 --> 00:00:34,280
+I'll ask the chef if that's possible.
+
+18
+00:00:34,608 --> 00:00:35,960
+I'd like the sauce on the side.
+
+19
+00:00:36,158 --> 00:00:38,680
+That way, I can use a little if I want to.
+
+20
+00:00:39,086 --> 00:00:41,640
+I don't drink milk, so water, please.
+
+21
+00:00:41,901 --> 00:00:43,400
+Could you repeat my requests?
+
+22
+00:00:43,549 --> 00:00:45,560
+Thanks for checking before confirming the order.
+

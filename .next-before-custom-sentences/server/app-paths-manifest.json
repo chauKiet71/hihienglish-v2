@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/[...path]/route": "app/api/[...path]/route.js",
+  "/api/app/avatar/route": "app/api/app/avatar/route.js",
+  "/api/sepay/webhook/route": "app/api/sepay/webhook/route.js",
+  "/lessons/[level]/[topic]/page": "app/lessons/[level]/[topic]/page.js",
+  "/page": "app/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/upgrade/page": "app/upgrade/page.js"
+}

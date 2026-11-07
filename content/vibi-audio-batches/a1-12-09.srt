@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,480
+I sit down at my desk.
+
+2
+00:00:01,737 --> 00:00:03,000
+I open my textbook.
+
+3
+00:00:03,356 --> 00:00:05,160
+The class listens to the teacher.
+
+4
+00:00:05,506 --> 00:00:07,400
+The teacher writes a sentence on the board.
+
+5
+00:00:07,832 --> 00:00:09,960
+I copy the sentence into my notebook.
+
+6
+00:00:10,277 --> 00:00:11,960
+We read the new words aloud.
+
+7
+00:00:12,281 --> 00:00:14,760
+I raise my hand when I want to ask a question.
+
+8
+00:00:15,152 --> 00:00:16,520
+The teacher calls my name.
+
+9
+00:00:16,904 --> 00:00:18,200
+I stand up to answer.
+
+10
+00:00:18,613 --> 00:00:21,240
+The student next to me helps me read a difficult word.
+
+11
+00:00:21,596 --> 00:00:23,320
+We do the exercise in pairs.
+
+12
+00:00:23,652 --> 00:00:25,320
+I speak English with my partner.
+
+13
+00:00:25,511 --> 00:00:27,800
+In math class, I solve problems.
+
+14
+00:00:28,155 --> 00:00:29,960
+I use a pencil to draw shapes.
+
+15
+00:00:30,402 --> 00:00:32,600
+We look at a map in geography class.
+
+16
+00:00:32,914 --> 00:00:35,160
+I ask a question when I don't understand.
+
+17
+00:00:35,502 --> 00:00:37,160
+The teacher explains it to me again.
+
+18
+00:00:37,584 --> 00:00:38,680
+I correct my answer.
+
+19
+00:00:39,043 --> 00:00:41,640
+At the end of class, I put my book in my bag.
+
+20
+00:00:41,989 --> 00:00:44,120
+I say goodbye to the teacher before I leave.
+

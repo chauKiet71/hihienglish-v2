@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,720
+The chair is in front of the table.
+
+2
+00:00:01,909 --> 00:00:03,560
+The table is behind the chair.
+
+3
+00:00:03,826 --> 00:00:05,800
+The cat is standing in front of the door.
+
+4
+00:00:06,229 --> 00:00:07,800
+The dog is behind the door.
+
+5
+00:00:08,084 --> 00:00:09,640
+The park is in front of the school.
+
+6
+00:00:09,897 --> 00:00:11,560
+The garage is behind the house.
+
+7
+00:00:11,884 --> 00:00:13,320
+Who is standing in front of you?
+
+8
+00:00:13,704 --> 00:00:15,400
+Lan is standing in front of me.
+
+9
+00:00:15,786 --> 00:00:17,160
+Who is standing behind you?
+
+10
+00:00:17,435 --> 00:00:19,000
+Binh is standing behind me.
+
+11
+00:00:19,284 --> 00:00:21,400
+I stand in line behind my sister.
+
+12
+00:00:21,601 --> 00:00:23,400
+A little child stands in front of her.
+
+13
+00:00:23,588 --> 00:00:25,400
+The bicycle is in front of the house.
+
+14
+00:00:25,669 --> 00:00:27,320
+The car is behind the bicycle.
+
+15
+00:00:27,596 --> 00:00:29,560
+The store is behind the post office.
+
+16
+00:00:29,823 --> 00:00:32,040
+The bus stop is in front of the post office.
+
+17
+00:00:32,283 --> 00:00:33,800
+Put the box in front of the mirror.
+
+18
+00:00:34,059 --> 00:00:35,800
+Don't hide the book behind the mirror.
+
+19
+00:00:36,134 --> 00:00:37,640
+I sit at the front of the classroom.
+
+20
+00:00:37,873 --> 00:00:39,880
+My friend sits at the back of the classroom.
+

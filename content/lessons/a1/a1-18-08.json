@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-08",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 8,
+  "title": "Trả tiền tại quầy",
+  "sentences": [
+    {
+      "id": "a1-18-08-01",
+      "vi": "Tôi muốn trả tiền cho những món này.",
+      "en": "I'd like to pay for these items.",
+      "explanation": "“Pay for” là trả tiền cho; “these items” là những món này."
+    },
+    {
+      "id": "a1-18-08-02",
+      "vi": "Quầy thu ngân ở đâu?",
+      "en": "Where is the checkout counter?",
+      "explanation": "“Where” hỏi vị trí; “checkout counter” là quầy thu ngân."
+    },
+    {
+      "id": "a1-18-08-03",
+      "vi": "Quầy ở gần cửa ra.",
+      "en": "The counter is near the exit.",
+      "explanation": "“Near the exit” nghĩa là gần cửa ra."
+    },
+    {
+      "id": "a1-18-08-04",
+      "vi": "Xin chào, tôi mua một chiếc áo và một chiếc mũ.",
+      "en": "Hello, I'm buying a shirt and a hat.",
+      "explanation": "“Am buying” nói việc mua đang diễn ra; “and” nối hai món."
+    },
+    {
+      "id": "a1-18-08-05",
+      "vi": "Bạn có thẻ thành viên không?",
+      "en": "Do you have a membership card?",
+      "explanation": "“Membership card” là thẻ thành viên; “do you have” hỏi sở hữu."
+    },
+    {
+      "id": "a1-18-08-06",
+      "vi": "Không, tôi chưa có.",
+      "en": "No, I don't have one.",
+      "explanation": "“One” thay cho thẻ thành viên để tránh lặp."
+    },
+    {
+      "id": "a1-18-08-07",
+      "vi": "Tổng cộng là bao nhiêu?",
+      "en": "How much is the total?",
+      "explanation": "“The total” là tổng số tiền cần trả."
+    },
+    {
+      "id": "a1-18-08-08",
+      "vi": "Tổng cộng là mười tám đô la.",
+      "en": "The total is eighteen dollars.",
+      "explanation": "“Is + số tiền” nêu tổng giá."
+    },
+    {
+      "id": "a1-18-08-09",
+      "vi": "Tôi có thể trả bằng thẻ không?",
+      "en": "Can I pay by card?",
+      "explanation": "“Can I” hỏi có thể làm gì; “pay by card” là trả bằng thẻ."
+    },
+    {
+      "id": "a1-18-08-10",
+      "vi": "Được, vui lòng đưa thẻ vào máy.",
+      "en": "Yes, please insert your card.",
+      "explanation": "“Insert your card” là đưa thẻ vào máy; “please” làm lời hướng dẫn lịch sự."
+    },
+    {
+      "id": "a1-18-08-11",
+      "vi": "Tôi cần nhập mã PIN không?",
+      "en": "Do I need to enter my PIN?",
+      "explanation": "“Need to enter” là cần nhập; “PIN” là mã bảo mật thẻ."
+    },
+    {
+      "id": "a1-18-08-12",
+      "vi": "Có, hãy nhập mã của bạn.",
+      "en": "Yes, enter your PIN.",
+      "explanation": "“Enter” là nhập; câu mệnh lệnh đưa hướng dẫn."
+    },
+    {
+      "id": "a1-18-08-13",
+      "vi": "Giao dịch đã xong.",
+      "en": "The payment went through.",
+      "explanation": "“Went through” nghĩa là giao dịch đã được xử lý thành công."
+    },
+    {
+      "id": "a1-18-08-14",
+      "vi": "Bạn có muốn nhận hóa đơn không?",
+      "en": "Would you like a receipt?",
+      "explanation": "“Would you like” hỏi ý muốn lịch sự; “receipt” là hóa đơn."
+    },
+    {
+      "id": "a1-18-08-15",
+      "vi": "Có, cho tôi hóa đơn nhé.",
+      "en": "Yes, a receipt, please.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-18-08-16",
+      "vi": "Tôi sẽ trả bằng tiền mặt lần này.",
+      "en": "I'll pay in cash this time.",
+      "explanation": "“Pay in cash” là trả bằng tiền mặt; “this time” là lần này."
+    },
+    {
+      "id": "a1-18-08-17",
+      "vi": "Đây là hai mươi đô la.",
+      "en": "Here's twenty dollars.",
+      "explanation": "“Here's” thường dùng khi đưa một khoản tiền, dù có nhiều tờ."
+    },
+    {
+      "id": "a1-18-08-18",
+      "vi": "Tiền thối lại của bạn là hai đô la.",
+      "en": "Your change is two dollars.",
+      "explanation": "“Change” là tiền thối lại; “is” nối với số tiền."
+    },
+    {
+      "id": "a1-18-08-19",
+      "vi": "Cảm ơn, tôi đã nhận đủ.",
+      "en": "Thank you, that's the right change.",
+      "explanation": "“The right change” nghĩa là số tiền thối lại chính xác."
+    },
+    {
+      "id": "a1-18-08-20",
+      "vi": "Chúc bạn một ngày tốt lành.",
+      "en": "Have a nice day.",
+      "explanation": "Đây là lời chào lịch sự khi kết thúc giao dịch."
+    }
+  ]
+}

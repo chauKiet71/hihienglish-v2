@@ -1,0 +1,84 @@
+1
+00:00:00,108 --> 00:00:01,800
+Hello, I'd like to check out.
+
+2
+00:00:01,982 --> 00:00:03,000
+What room were you in?
+
+3
+00:00:03,263 --> 00:00:04,920
+I was in room two fourteen.
+
+4
+00:00:05,201 --> 00:00:06,760
+I can give you my room key card.
+
+5
+00:00:07,057 --> 00:00:07,560
+Thank you.
+
+6
+00:00:07,843 --> 00:00:08,680
+I'll check your bill.
+
+7
+00:00:08,825 --> 00:00:10,520
+You stayed for two nights, right?
+
+8
+00:00:10,772 --> 00:00:12,680
+Yes, I checked in on Monday.
+
+9
+00:00:12,945 --> 00:00:15,320
+The total room charge is one million dong.
+
+10
+00:00:15,555 --> 00:00:17,400
+Breakfast is included in this price.
+
+11
+00:00:17,629 --> 00:00:19,480
+I had a bottle of water from the minibar.
+
+12
+00:00:19,731 --> 00:00:21,640
+That bottle costs twenty thousand dong.
+
+13
+00:00:21,798 --> 00:00:25,160
+So the total is one million and twenty thousand dong.
+
+14
+00:00:25,437 --> 00:00:26,920
+Could I see an itemized bill?
+
+15
+00:00:27,079 --> 00:00:28,840
+Here is the bill with both charges.
+
+16
+00:00:29,030 --> 00:00:30,280
+I'd like to pay by card.
+
+17
+00:00:30,452 --> 00:00:32,680
+Please tap your card on the machine at the desk.
+
+18
+00:00:32,894 --> 00:00:33,800
+The payment went through.
+
+19
+00:00:34,009 --> 00:00:35,480
+Would you like the receipt by email?
+
+20
+00:00:35,646 --> 00:00:37,960
+Yes, please send it to my email address.
+
+21
+00:00:38,109 --> 00:00:39,720
+Thank you, I've checked out now.
+

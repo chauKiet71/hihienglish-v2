@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-12",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Hỏi thành phần món và Gọi món cho nhóm",
+  "sentences": [
+    {
+      "id": "a2-09-12-01",
+      "vi": "Hãy đọc cách nhóm bạn chọn món ở nhà hàng.",
+      "en": "Read how the group chooses food at the restaurant.",
+      "explanation": "“How” dẫn cách làm; “chooses food” là chọn món."
+    },
+    {
+      "id": "a2-09-12-02",
+      "vi": "Nhóm có ba người: Mai, Sơn và Hòa.",
+      "en": "There are three people in the group: Mai, Son, and Hoa.",
+      "explanation": "“There are” giới thiệu số người; dấu hai chấm dẫn danh sách."
+    },
+    {
+      "id": "a2-09-12-03",
+      "vi": "Mai muốn gọi một món súp.",
+      "en": "Mai wants to order a soup.",
+      "explanation": "“Wants to order” là muốn gọi món."
+    },
+    {
+      "id": "a2-09-12-04",
+      "vi": "Cô ấy hỏi súp cà chua có sữa không.",
+      "en": "She asks if the tomato soup contains milk.",
+      "explanation": "“Asks if” dẫn câu hỏi có hoặc không; “contains” là có chứa."
+    },
+    {
+      "id": "a2-09-12-05",
+      "vi": "Nhân viên nói súp có một ít kem sữa.",
+      "en": "The server says it has a little cream.",
+      "explanation": "“A little” chỉ lượng nhỏ; “cream” là kem sữa."
+    },
+    {
+      "id": "a2-09-12-06",
+      "vi": "Mai chọn súp rau để chia cùng cả nhóm.",
+      "en": "Mai chooses vegetable soup to share with the group.",
+      "explanation": "“To share” nêu mục đích; “vegetable soup” là súp rau."
+    },
+    {
+      "id": "a2-09-12-07",
+      "vi": "Sơn muốn cơm gà nhưng không ăn hành.",
+      "en": "Son wants chicken rice, but he doesn't eat onions.",
+      "explanation": "“But” nêu yêu cầu khác; “doesn't eat” là không ăn."
+    },
+    {
+      "id": "a2-09-12-08",
+      "vi": "Nhân viên nói bếp có thể không cho hành.",
+      "en": "The server says the kitchen can leave out the onions.",
+      "explanation": "“Leave out” nghĩa là bỏ nguyên liệu khi nấu."
+    },
+    {
+      "id": "a2-09-12-09",
+      "vi": "Hòa hỏi món mì có đậu phộng không.",
+      "en": "Hoa asks if the noodles contain peanuts.",
+      "explanation": "“Contain peanuts” là có chứa đậu phộng."
+    },
+    {
+      "id": "a2-09-12-10",
+      "vi": "Nhân viên không chắc nên hỏi đầu bếp.",
+      "en": "The server isn't sure, so she asks the chef.",
+      "explanation": "“So” nêu kết quả; “isn't sure” là không chắc."
+    },
+    {
+      "id": "a2-09-12-11",
+      "vi": "Đầu bếp nói món mì không dùng đậu phộng.",
+      "en": "The chef says the noodles are made without peanuts.",
+      "explanation": "“Without” nghĩa là không dùng thành phần đó."
+    },
+    {
+      "id": "a2-09-12-12",
+      "vi": "Hòa gọi một phần mì xào rau.",
+      "en": "Hoa orders stir-fried vegetable noodles.",
+      "explanation": "“Orders” là gọi món; “stir-fried” là xào."
+    },
+    {
+      "id": "a2-09-12-13",
+      "vi": "Mai gọi thêm một phần cơm cá.",
+      "en": "Mai also orders fish with rice.",
+      "explanation": "“Also” nghĩa là thêm; “with rice” là kèm cơm."
+    },
+    {
+      "id": "a2-09-12-14",
+      "vi": "Vậy cả nhóm có ba món chính.",
+      "en": "So the group has three main dishes.",
+      "explanation": "“So” nêu kết quả; mỗi người một món chính."
+    },
+    {
+      "id": "a2-09-12-15",
+      "vi": "Cả nhóm sẽ chia nhau bát súp rau.",
+      "en": "The group will share the bowl of vegetable soup.",
+      "explanation": "“Will share” nói cả nhóm sẽ ăn chung; “bowl of” là một bát."
+    },
+    {
+      "id": "a2-09-12-16",
+      "vi": "Sơn muốn một ly trà nóng.",
+      "en": "Son would like a cup of hot tea.",
+      "explanation": "“Would like” là muốn một cách lịch sự."
+    },
+    {
+      "id": "a2-09-12-17",
+      "vi": "Mai và Hòa chọn nước lọc.",
+      "en": "Mai and Hoa choose water.",
+      "explanation": "“Choose” là chọn; chủ ngữ hai người dùng động từ nguyên dạng."
+    },
+    {
+      "id": "a2-09-12-18",
+      "vi": "Nhân viên đọc lại các món để kiểm tra.",
+      "en": "The server repeats the order to check it.",
+      "explanation": "“Repeats” là đọc lại; “to check” nêu mục đích."
+    },
+    {
+      "id": "a2-09-12-19",
+      "vi": "Sơn nhắc rằng cơm gà không được có hành.",
+      "en": "Son reminds her that the chicken rice needs no onions.",
+      "explanation": "“Reminds her that” là nhắc nhân viên về yêu cầu."
+    },
+    {
+      "id": "a2-09-12-20",
+      "vi": "Nhân viên ghi yêu cầu đó vào đơn.",
+      "en": "The server writes that request on the order.",
+      "explanation": "“Writes ... on” là ghi lên; “request” là yêu cầu."
+    }
+  ]
+}

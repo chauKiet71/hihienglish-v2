@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-08",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 8,
+  "title": "Theo dõi tiến bộ",
+  "sentences": [
+    {"id":"b1-04-08-01","vi":"Tôi muốn theo dõi sự tiến bộ của mình thay vì chỉ dựa vào cảm giác.","en":"I want to track my progress instead of relying only on how I feel.","explanation":"‘Track my progress’ là theo dõi tiến bộ; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-08-02","vi":"Đầu tháng, tôi ghi âm một phút giới thiệu bản thân.","en":"At the beginning of the month, I record a one-minute introduction of myself.","explanation":"‘At the beginning of’ chỉ mốc thời gian; ‘one-minute’ dùng số ít khi làm tính từ."},
+    {"id":"b1-04-08-03","vi":"Tôi giữ bản ghi âm đó để so với những lần sau.","en":"I keep that recording to compare it with later ones.","explanation":"‘To compare’ nêu mục đích lưu lại; ‘later ones’ thay cho những bản ghi sau."},
+    {"id":"b1-04-08-04","vi":"Mỗi tuần, tôi viết một đoạn ngắn về cùng một chủ đề.","en":"Each week, I write a short paragraph on the same topic.","explanation":"‘Each week’ đặt chu kỳ đều đặn; ‘on the same topic’ giúp các đoạn dễ so sánh."},
+    {"id":"b1-04-08-05","vi":"Tôi đếm số lỗi ngữ pháp mà giáo viên đã đánh dấu.","en":"I count the grammar mistakes that my teacher has marked.","explanation":"‘Count’ nêu cách đo; ‘that my teacher has marked’ xác định những lỗi được tính."},
+    {"id":"b1-04-08-06","vi":"Tôi cũng xem mình có diễn đạt ý rõ hơn trước không.","en":"I also check whether I can express my ideas more clearly than before.","explanation":"‘Whether’ dẫn câu hỏi gián tiếp; ‘more clearly than before’ so sánh sự tiến bộ."},
+    {"id":"b1-04-08-07","vi":"Với bài nghe, tôi ghi số câu trả lời đúng vào một bảng nhỏ.","en":"For listening exercises, I record the number of correct answers in a small table.","explanation":"‘For listening exercises’ giới hạn kỹ năng; ‘the number of’ dùng để đếm đáp án."},
+    {"id":"b1-04-08-08","vi":"Tôi dùng các bài có độ khó tương tự để so sánh công bằng.","en":"I use exercises of similar difficulty to make a fair comparison.","explanation":"‘Of similar difficulty’ mô tả mức khó; ‘to make’ nêu mục đích so sánh."},
+    {"id":"b1-04-08-09","vi":"Nếu bài tuần này dễ hơn, điểm cao hơn chưa chắc nghĩa là tôi đã tiến bộ.","en":"If this week's exercise is easier, a higher score does not necessarily mean I have improved.","explanation":"‘If’ nêu điều kiện ảnh hưởng kết luận; ‘does not necessarily mean’ là chưa chắc đồng nghĩa."},
+    {"id":"b1-04-08-10","vi":"Tôi đánh dấu những từ mới mình đã dùng được trong câu.","en":"I mark the new words that I have managed to use in sentences.","explanation":"‘Have managed to use’ nói việc đã làm được; ‘that’ xác định nhóm từ cần đánh dấu."},
+    {"id":"b1-04-08-11","vi":"Nhớ nghĩa thôi khác với dùng đúng từ trong cuộc trò chuyện.","en":"Remembering a meaning is different from using a word correctly in conversation.","explanation":"‘Is different from’ so sánh hai khả năng; sau ‘from’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-08-12","vi":"Cuối mỗi tuần, tôi dành mười phút xem lại sổ học tập.","en":"At the end of each week, I spend ten minutes reviewing my study notebook.","explanation":"‘Spend ten minutes reviewing’ nói thời lượng làm việc; ‘at the end of’ đặt mốc cuối tuần."},
+    {"id":"b1-04-08-13","vi":"Tôi ghi một việc đã làm tốt và một việc cần luyện thêm.","en":"I write down one thing I did well and one thing I need to practise more.","explanation":"Hai cụm ‘one thing’ tạo cấu trúc cân đối; ‘need to practise’ nêu việc cần làm."},
+    {"id":"b1-04-08-14","vi":"Sau một tháng, tôi nghe lại bản ghi âm đầu tiên.","en":"After a month, I listen to my first recording again.","explanation":"‘After a month’ là mốc đánh giá; ‘again’ diễn tả việc nghe lại."},
+    {"id":"b1-04-08-15","vi":"Lần này, tôi ngập ngừng ít hơn khi nói về công việc.","en":"This time, I hesitate less when talking about my job.","explanation":"‘Less’ so sánh mức độ ngập ngừng với trước; sau ‘when’ có thể dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-08-16","vi":"Bạn học cũng nhận thấy tôi nói liền mạch hơn.","en":"My classmate also notices that I speak more smoothly.","explanation":"‘Notices that’ dẫn nhận xét; ‘more smoothly’ so sánh độ trôi chảy khi nói."},
+    {"id":"b1-04-08-17","vi":"Nhưng tôi vẫn cần thêm thời gian để hiểu các giọng tiếng Anh khác nhau.","en":"But I still need more time to understand different accents.","explanation":"‘But’ chuyển sang điều còn khó; ‘different accents’ là các giọng tiếng Anh khác nhau."},
+    {"id":"b1-04-08-18","vi":"Tôi điều chỉnh mục tiêu tháng tới dựa trên những ghi chép này.","en":"I adjust next month's goal based on these notes.","explanation":"‘Based on’ chỉ căn cứ điều chỉnh; sở hữu cách ‘next month's’ nói mục tiêu của tháng tới."},
+    {"id":"b1-04-08-19","vi":"Một vài con số giúp tôi nhìn rõ xu hướng, nhưng chúng không kể hết mọi thứ.","en":"A few numbers help me see a trend, but they do not tell the whole story.","explanation":"‘A trend’ là xu hướng; ‘do not tell the whole story’ nghĩa là chưa phản ánh toàn bộ."},
+    {"id":"b1-04-08-20","vi":"Nhờ theo dõi đều đặn, tôi biết mình nên giữ những thói quen học nào.","en":"By tracking my progress regularly, I know which study habits to keep.","explanation":"‘By tracking’ nêu cách đạt kết quả; ‘which study habits to keep’ là những thói quen nên giữ."}
+  ]
+}

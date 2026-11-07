@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:01,240
+Do you have blue pens?
+
+2
+00:00:01,488 --> 00:00:03,720
+Yes, we have blue pens in stock.
+
+3
+00:00:03,976 --> 00:00:05,240
+Do you have lined notebooks?
+
+4
+00:00:05,464 --> 00:00:07,640
+Sorry, those notebooks are out of stock.
+
+5
+00:00:07,884 --> 00:00:09,160
+When will you have them again?
+
+6
+00:00:09,579 --> 00:00:10,760
+We'll have them on Monday.
+
+7
+00:00:11,109 --> 00:00:12,680
+Do you still have medium shirts?
+
+8
+00:00:12,993 --> 00:00:14,520
+We only have one left.
+
+9
+00:00:14,863 --> 00:00:16,200
+Is the white shirt in stock?
+
+10
+00:00:16,429 --> 00:00:18,360
+No, we only have it in black.
+
+11
+00:00:18,704 --> 00:00:19,960
+Do you have it in another color?
+
+12
+00:00:20,299 --> 00:00:21,960
+Yes, we have it in green.
+
+13
+00:00:22,148 --> 00:00:24,440
+Do you have these shoes in size thirty-eight?
+
+14
+00:00:24,615 --> 00:00:26,760
+Sorry, that size is sold out.
+
+15
+00:00:27,124 --> 00:00:28,280
+Can you check the stockroom?
+
+16
+00:00:28,638 --> 00:00:29,880
+Let me check right away.
+
+17
+00:00:30,208 --> 00:00:32,119
+There's one pair left in the stockroom.
+
+18
+00:00:32,437 --> 00:00:34,200
+Great, I'd like to try them on.
+
+19
+00:00:34,621 --> 00:00:36,360
+Can you hold it for me until this afternoon?
+
+20
+00:00:36,801 --> 00:00:38,440
+Yes, I'll set it aside.
+

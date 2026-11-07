@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:04,840
+The phone number on the paper is 555-0123.
+
+2
+00:00:05,078 --> 00:00:08,119
+The first three digits are 555.
+
+3
+00:00:08,448 --> 00:00:11,400
+The last four digits are 0123.
+
+4
+00:00:11,679 --> 00:00:13,480
+This number has seven digits.
+
+5
+00:00:13,746 --> 00:00:15,640
+An's number ends in 23.
+
+6
+00:00:15,977 --> 00:00:17,560
+I see a phone number on the card.
+
+7
+00:00:17,844 --> 00:00:20,120
+Mai's address has the house number 18.
+
+8
+00:00:20,441 --> 00:00:22,600
+The date on the card is 10 May.
+
+9
+00:00:22,867 --> 00:00:24,520
+The meeting is on 10 May.
+
+10
+00:00:24,811 --> 00:00:26,360
+Today is 9 May.
+
+11
+00:00:26,587 --> 00:00:28,280
+Tomorrow is 10 May.
+
+12
+00:00:28,544 --> 00:00:31,320
+The date of birth on the form is 12 August.
+
+13
+00:00:31,514 --> 00:00:33,000
+What is the name of this month?
+
+14
+00:00:33,306 --> 00:00:34,760
+This month is August.
+
+15
+00:00:35,173 --> 00:00:37,640
+The first school day is 1 September.
+
+16
+00:00:38,049 --> 00:00:40,840
+There is an appointment on the calendar for 3 November.
+
+17
+00:00:41,233 --> 00:00:43,080
+February comes before March.
+
+18
+00:00:43,376 --> 00:00:44,840
+The fifteenth is a Friday.
+
+19
+00:00:45,252 --> 00:00:47,720
+The phone number and the date are both on the card.
+
+20
+00:00:48,105 --> 00:00:49,880
+Please check the number and the date.
+

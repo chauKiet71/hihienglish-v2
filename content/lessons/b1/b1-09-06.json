@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-06",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 6,
+  "title": "Cân nhắc mua hàng lớn",
+  "sentences": [
+    {"id":"b1-09-06-01","vi":"Máy giặt cũ của tôi ngừng hoạt động, nên tôi đang cân nhắc mua máy mới.","en":"My old washing machine has stopped working, so I am considering buying a new one.","explanation":"‘Has stopped working’ nêu tình trạng hiện tại; sau ‘considering’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-06-02","vi":"Đây là khoản mua lớn đối với tôi nên tôi không muốn quyết định vội.","en":"This is a major purchase for me, so I do not want to decide in a hurry.","explanation":"‘A major purchase’ là khoản mua lớn; ‘so’ dẫn lý do cần chậm lại."},
+    {"id":"b1-09-06-03","vi":"Trước tiên, tôi hỏi thợ liệu máy cũ có thể sửa được không.","en":"First, I ask a repair technician whether the old machine can be fixed.","explanation":"‘Ask ... whether’ dẫn câu hỏi có hoặc không; ‘can be fixed’ là có thể sửa được."},
+    {"id":"b1-09-06-04","vi":"Tôi xin báo giá sửa chữa trước khi so sánh với giá máy mới.","en":"I request a repair quote before comparing it with the price of a new machine.","explanation":"‘Repair quote’ là báo giá sửa; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-06-05","vi":"Nếu việc sửa chỉ giải quyết vấn đề trong thời gian ngắn, tôi cần tính lại.","en":"If the repair would solve the problem only briefly, I need to reconsider.","explanation":"‘If’ nêu điều kiện; ‘only briefly’ là chỉ trong thời gian ngắn."},
+    {"id":"b1-09-06-06","vi":"Tôi cũng xem số tiền có thể dùng mà không động đến tiền thuê nhà hoặc thực phẩm.","en":"I also check how much I can spend without using the money set aside for rent or groceries.","explanation":"‘How much I can spend’ hỏi số tiền có thể dùng; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-06-07","vi":"Một chiếc máy mới cần vừa chỗ đặt và đáp ứng nhu cầu của mọi người sử dụng.","en":"A new machine needs to fit the available space and meet the needs of everyone using it.","explanation":"‘Needs to fit’ nói về kích thước; ‘meet the needs of’ là đáp ứng nhu cầu người dùng."},
+    {"id":"b1-09-06-08","vi":"Tôi đo chỗ đặt máy để tránh chọn một mẫu quá lớn.","en":"I measure the space for the machine to avoid choosing a model that is too large.","explanation":"‘To avoid’ nêu mục đích đo; ‘too large’ là quá lớn so với chỗ đặt."},
+    {"id":"b1-09-06-09","vi":"Tôi so sánh giá của vài mẫu có các chức năng mình thực sự cần.","en":"I compare the prices of several models with the features I actually need.","explanation":"‘Compare the prices of’ là đối chiếu giá; ‘actually need’ giới hạn chức năng cần thiết."},
+    {"id":"b1-09-06-10","vi":"Một mẫu đắt hơn có nhiều chức năng mà tôi có thể sẽ không dùng.","en":"A more expensive model has features I may never use.","explanation":"‘More expensive’ so sánh giá; ‘may never use’ cho biết chức năng có thể không cần."},
+    {"id":"b1-09-06-11","vi":"Tôi hỏi rõ giá niêm yết đã bao gồm giao hàng và lắp đặt chưa.","en":"I ask whether the listed price includes delivery and installation.","explanation":"‘Ask whether’ dẫn câu hỏi gián tiếp; ‘listed price’ là giá niêm yết."},
+    {"id":"b1-09-06-12","vi":"Tôi đọc điều kiện bảo hành để biết trường hợp nào được hỗ trợ.","en":"I read the warranty terms to learn which problems are covered.","explanation":"‘Warranty terms’ là điều kiện bảo hành; ‘which problems are covered’ hỏi phạm vi hỗ trợ."},
+    {"id":"b1-09-06-13","vi":"Tôi cũng tính xem có cần trả thêm tiền để mang máy cũ đi không.","en":"I also check whether removing the old machine will cost extra.","explanation":"‘Check whether’ nêu việc cần xác nhận; ‘cost extra’ là phát sinh thêm tiền."},
+    {"id":"b1-09-06-14","vi":"Tổng chi phí có thể cao hơn con số ghi trên nhãn giá.","en":"The total cost may be higher than the number on the price tag.","explanation":"‘May be higher than’ nêu khả năng so sánh; ‘price tag’ là nhãn giá."},
+    {"id":"b1-09-06-15","vi":"Trong lúc tìm hiểu, tôi có thể dùng tiệm giặt gần nhà thêm vài ngày.","en":"While I research my options, I can use the nearby laundrette for a few more days.","explanation":"‘While’ nêu việc tạm làm song song; ‘for a few more days’ giới hạn thời gian."},
+    {"id":"b1-09-06-16","vi":"Cách tạm thời đó cho tôi thời gian kiểm tra thông tin mà không phải mua ngay.","en":"That temporary option gives me time to check the details without buying immediately.","explanation":"‘Gives me time to’ nêu lợi ích; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-06-17","vi":"Tôi ghi giá sửa, giá mua và các khoản phí thêm vào cùng một bảng.","en":"I put the repair price, purchase price and extra fees in one table.","explanation":"‘Put ... in one table’ là ghi các số liệu chung chỗ để so sánh."},
+    {"id":"b1-09-06-18","vi":"Sau khi có đủ thông tin, tôi sẽ chọn phương án phù hợp với nhu cầu và ngân sách.","en":"Once I have enough information, I will choose the option that fits my needs and budget.","explanation":"‘Once’ nêu thời điểm quyết định; ‘fits my needs and budget’ là phù hợp cả nhu cầu lẫn tiền."},
+    {"id":"b1-09-06-19","vi":"Nếu chưa đủ tiền cho lựa chọn phù hợp, tôi sẽ xem có thể đợi thêm không.","en":"If I cannot afford the suitable option yet, I will consider whether I can wait longer.","explanation":"‘Cannot afford’ là chưa đủ khả năng chi trả; ‘whether I can wait’ là câu hỏi gián tiếp."},
+    {"id":"b1-09-06-20","vi":"Cân nhắc mua hàng lớn giúp tôi nhìn cả chi phí ban đầu lẫn các chi phí đi kèm.","en":"Thinking through a major purchase helps me consider both the initial price and the extra costs.","explanation":"‘Thinking through’ là cân nhắc kỹ; ‘both ... and ...’ nối hai loại chi phí."}
+  ]
+}

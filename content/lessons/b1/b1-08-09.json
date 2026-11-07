@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-09",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 9,
+  "title": "Đánh giá hiệu quả lịch làm việc",
+  "sentences": [
+    {"id":"b1-08-09-01","vi":"Chiều thứ Sáu, tôi dành mười lăm phút xem lại lịch làm việc trong tuần.","en":"On Friday afternoon, I spend fifteen minutes reviewing my work schedule for the week.","explanation":"‘On Friday afternoon’ chỉ thời điểm; sau ‘spend fifteen minutes’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-09-02","vi":"Tôi so sánh những việc đã lên kế hoạch với những việc thực sự hoàn thành.","en":"I compare the tasks I planned with the tasks I actually completed.","explanation":"‘Compare ... with ...’ là đối chiếu hai nhóm việc; ‘actually’ nhấn mạnh kết quả thực tế."},
+    {"id":"b1-08-09-03","vi":"Tuần này, tôi hoàn thành bốn trong năm việc quan trọng.","en":"This week, I completed four out of five important tasks.","explanation":"‘Four out of five’ nêu số việc đã xong trên tổng số năm; ‘completed’ chỉ việc hoàn thành."},
+    {"id":"b1-08-09-04","vi":"Việc còn lại cần thêm thông tin từ một đồng nghiệp.","en":"The remaining task requires more information from a colleague.","explanation":"‘The remaining task’ là việc chưa xong; ‘requires’ nêu điều kiện cần để tiếp tục."},
+    {"id":"b1-08-09-05","vi":"Tôi ghi nguyên nhân đó lại thay vì chỉ đánh dấu công việc là trễ.","en":"I write down that reason instead of simply marking the task as late.","explanation":"‘Write down’ là ghi lại; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-09-06","vi":"Tôi cũng xem các việc nào thường mất lâu hơn dự tính.","en":"I also look at which tasks usually take longer than expected.","explanation":"‘Which tasks’ mở câu hỏi gián tiếp; ‘longer than expected’ là lâu hơn dự tính."},
+    {"id":"b1-08-09-07","vi":"Báo cáo hằng tuần mất hai giờ, dù tôi chỉ dành một giờ trong lịch.","en":"The weekly report took two hours, although I had allowed only one hour for it.","explanation":"‘Although’ nêu sự chênh lệch; ‘had allowed’ chỉ thời gian đã dành trong kế hoạch trước khi làm."},
+    {"id":"b1-08-09-08","vi":"Lần tới, tôi sẽ dành thêm thời gian để kiểm tra số liệu.","en":"Next time, I will allow extra time to check the figures.","explanation":"‘Next time’ đặt kế hoạch cho lần sau; ‘allow extra time to’ là chừa thêm thời gian để làm việc."},
+    {"id":"b1-08-09-09","vi":"Tôi nhận thấy mình viết nhanh hơn vào buổi sáng.","en":"I have noticed that I write faster in the morning.","explanation":"‘Have noticed that’ nêu điều rút ra từ quan sát; ‘faster’ so sánh tốc độ viết."},
+    {"id":"b1-08-09-10","vi":"Vì thế, tôi dự định chuyển phần viết khó sang đầu ngày.","en":"For that reason, I plan to move difficult writing tasks to the start of the day.","explanation":"‘For that reason’ nối quan sát với quyết định; ‘plan to move’ diễn tả dự định điều chỉnh."},
+    {"id":"b1-08-09-11","vi":"Các cuộc gọi bất ngờ đã chiếm gần một giờ vào thứ Tư.","en":"Unexpected calls took up almost an hour on Wednesday.","explanation":"‘Took up’ nghĩa là chiếm thời gian; ‘almost an hour’ cho biết lượng thời gian bị dùng."},
+    {"id":"b1-08-09-12","vi":"Tôi không thể loại bỏ hết các cuộc gọi, nhưng có thể chừa chỗ trống trong lịch.","en":"I cannot avoid every call, but I can leave some open time in my schedule.","explanation":"‘Cannot avoid every call’ nêu giới hạn; ‘but’ dẫn cách điều chỉnh lịch khả thi."},
+    {"id":"b1-08-09-13","vi":"Tôi kiểm tra xem các khoảng nghỉ có giúp mình làm việc đều hơn không.","en":"I check whether the breaks helped me work at a steadier pace.","explanation":"‘Whether’ mở câu hỏi có hoặc không; ‘at a steadier pace’ là với nhịp độ ổn định hơn."},
+    {"id":"b1-08-09-14","vi":"Những ngày tôi bỏ nghỉ trưa, tôi thường sửa lỗi lâu hơn.","en":"On days when I skip lunch breaks, I often spend longer correcting mistakes.","explanation":"‘On days when’ chỉ những ngày có cùng tình huống; sau ‘spend longer’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-09-15","vi":"Điều đó cho thấy một lịch kín không phải lúc nào cũng hiệu quả.","en":"That shows that a full schedule is not always an effective one.","explanation":"‘That shows that’ rút kết luận từ quan sát; ‘not always’ giới hạn mức độ khẳng định."},
+    {"id":"b1-08-09-16","vi":"Tôi hỏi đồng nghiệp liệu thời hạn mình đặt ra có thuận tiện cho nhóm không.","en":"I ask my colleagues whether the deadlines I set work for the team.","explanation":"‘Ask ... whether’ dẫn câu hỏi gián tiếp; ‘work for the team’ nghĩa là phù hợp với nhóm."},
+    {"id":"b1-08-09-17","vi":"Phản hồi của họ giúp tôi thấy những chỗ lịch cá nhân ảnh hưởng đến người khác.","en":"Their feedback helps me see where my personal schedule affects other people.","explanation":"‘Helps me see where’ chỉ điều được nhận ra; ‘affects’ diễn tả tác động đến người khác."},
+    {"id":"b1-08-09-18","vi":"Tôi giữ lại những khung giờ đã giúp mình hoàn thành việc đúng hạn.","en":"I keep the time slots that helped me finish tasks on time.","explanation":"‘Time slots’ là các khung giờ; ‘that helped me’ xác định khung giờ có ích."},
+    {"id":"b1-08-09-19","vi":"Tôi sẽ chỉ thay đổi hai điểm trong lịch tuần tới để dễ theo dõi kết quả.","en":"I will change only two things in next week's schedule so I can track the results easily.","explanation":"‘Will change’ nêu việc sẽ làm tuần tới; ‘so I can’ nêu mục đích theo dõi kết quả."},
+    {"id":"b1-08-09-20","vi":"Với tôi, một lịch hiệu quả phải giúp hoàn thành việc quan trọng mà vẫn có thời gian nghỉ.","en":"For me, an effective schedule should help me finish important work while still leaving time to rest.","explanation":"‘Should help’ nêu tiêu chí cần có; ‘while still leaving time to rest’ bổ sung điều kiện giữ thời gian nghỉ."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-14",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 14,
+  "title": "Viết đoạn ngắn về: Xác nhận đặt phòng và Đổi ngày lưu trú",
+  "sentences": [
+    {
+      "id": "a2-08-14-01",
+      "vi": "Tôi đã đặt một phòng ở khách sạn ven hồ.",
+      "en": "I booked a room at a hotel by the lake.",
+      "explanation": "“Booked” là đã đặt; “by the lake” là ven hồ."
+    },
+    {
+      "id": "a2-08-14-02",
+      "vi": "Ban đầu tôi định ở từ thứ Hai đến thứ Tư.",
+      "en": "At first, I planned to stay from Monday to Wednesday.",
+      "explanation": "“From ... to” nêu khoảng ngày; “at first” là ban đầu."
+    },
+    {
+      "id": "a2-08-14-03",
+      "vi": "Tôi nhận được email xác nhận vào buổi tối.",
+      "en": "I received a confirmation email that evening.",
+      "explanation": "“Confirmation email” là thư xác nhận; “received” là đã nhận."
+    },
+    {
+      "id": "a2-08-14-04",
+      "vi": "Email ghi hai đêm ở phòng giường đôi.",
+      "en": "The email listed two nights in a double room.",
+      "explanation": "“Listed” nghĩa là ghi thông tin; “double room” là phòng giường đôi."
+    },
+    {
+      "id": "a2-08-14-05",
+      "vi": "Tôi kiểm tra tên và số điện thoại của mình.",
+      "en": "I checked my name and phone number.",
+      "explanation": "“Checked” là đã kiểm tra; hai thông tin cá nhân."
+    },
+    {
+      "id": "a2-08-14-06",
+      "vi": "Tất cả thông tin đều đúng.",
+      "en": "All the details were correct.",
+      "explanation": "“Details” là thông tin; “correct” là đúng."
+    },
+    {
+      "id": "a2-08-14-07",
+      "vi": "Hôm sau, lịch làm việc của tôi thay đổi.",
+      "en": "The next day, my work schedule changed.",
+      "explanation": "“The next day” chỉ ngày sau; “changed” là đã đổi."
+    },
+    {
+      "id": "a2-08-14-08",
+      "vi": "Tôi phải ở nhà cả ngày thứ Hai.",
+      "en": "I had to stay home all day Monday.",
+      "explanation": "“Had to” diễn tả việc bắt buộc; “all day Monday” là cả ngày thứ Hai."
+    },
+    {
+      "id": "a2-08-14-09",
+      "vi": "Vì thế tôi không thể nhận phòng hôm đó.",
+      "en": "So I couldn't check in that day.",
+      "explanation": "“So” nêu kết quả; “couldn't” là không thể."
+    },
+    {
+      "id": "a2-08-14-10",
+      "vi": "Tôi gọi cho khách sạn để đổi ngày.",
+      "en": "I called the hotel to change the dates.",
+      "explanation": "“To change” nêu mục đích gọi; “dates” là các ngày."
+    },
+    {
+      "id": "a2-08-14-11",
+      "vi": "Tôi đề nghị chuyển sang thứ Ba đến thứ Năm.",
+      "en": "I asked to move my stay from Tuesday to Thursday.",
+      "explanation": "“From ... to” nêu khoảng ngày lưu trú mới."
+    },
+    {
+      "id": "a2-08-14-12",
+      "vi": "Nhân viên kiểm tra phòng trống cho hai đêm mới.",
+      "en": "The clerk checked availability for the two new nights.",
+      "explanation": "“Availability” là tình trạng còn phòng; “two new nights” là hai đêm mới."
+    },
+    {
+      "id": "a2-08-14-13",
+      "vi": "May mắn là phòng vẫn còn trống.",
+      "en": "Luckily, the room was still available.",
+      "explanation": "“Luckily” là may mắn; “still available” là vẫn còn."
+    },
+    {
+      "id": "a2-08-14-14",
+      "vi": "Tôi giữ nguyên loại phòng và số khách.",
+      "en": "I kept the same room type and number of guests.",
+      "explanation": "“Kept the same” nghĩa là giữ nguyên."
+    },
+    {
+      "id": "a2-08-14-15",
+      "vi": "Nhân viên gửi email xác nhận mới cho tôi.",
+      "en": "The clerk sent me a new confirmation email.",
+      "explanation": "“Sent me” là gửi cho tôi; “new” là mới."
+    },
+    {
+      "id": "a2-08-14-16",
+      "vi": "Tôi đọc lại ngày nhận phòng là thứ Ba.",
+      "en": "I checked that the new check-in day was Tuesday.",
+      "explanation": "“Checked that” là kiểm tra lại thông tin."
+    },
+    {
+      "id": "a2-08-14-17",
+      "vi": "Ngày trả phòng là thứ Năm.",
+      "en": "The check-out day was Thursday.",
+      "explanation": "“Check-out day” là ngày trả phòng."
+    },
+    {
+      "id": "a2-08-14-18",
+      "vi": "Tôi lưu email mới vào điện thoại.",
+      "en": "I saved the new email on my phone.",
+      "explanation": "“Saved” là đã lưu; “on my phone” là trong điện thoại."
+    },
+    {
+      "id": "a2-08-14-19",
+      "vi": "Tôi cũng sửa ngày trong lịch cá nhân.",
+      "en": "I also changed the dates in my calendar.",
+      "explanation": "“Also” là cũng; “changed” là đã sửa."
+    },
+    {
+      "id": "a2-08-14-20",
+      "vi": "Nhờ xác nhận lại, tôi không đến nhầm ngày.",
+      "en": "Checking again helped me avoid arriving on the wrong day.",
+      "explanation": "“Helped me avoid” nghĩa là giúp tránh; “wrong day” là nhầm ngày."
+    }
+  ]
+}

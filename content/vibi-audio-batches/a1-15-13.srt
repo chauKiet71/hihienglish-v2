@@ -1,0 +1,80 @@
+1
+00:00:00,072 --> 00:00:01,160
+What sport do you play?
+
+2
+00:00:01,450 --> 00:00:02,440
+I play soccer.
+
+3
+00:00:02,909 --> 00:00:03,800
+Where do you play?
+
+4
+00:00:04,141 --> 00:00:05,480
+I play on the school field.
+
+5
+00:00:05,758 --> 00:00:07,000
+Who do you play soccer with?
+
+6
+00:00:07,273 --> 00:00:08,680
+I play with my classmates.
+
+7
+00:00:08,963 --> 00:00:10,120
+And what sport do you play?
+
+8
+00:00:10,387 --> 00:00:11,480
+I play badminton.
+
+9
+00:00:11,801 --> 00:00:13,080
+Where do you play badminton?
+
+10
+00:00:13,356 --> 00:00:14,520
+I play in the sports hall.
+
+11
+00:00:14,834 --> 00:00:16,280
+Do you play any other sports?
+
+12
+00:00:16,592 --> 00:00:18,280
+Yes, I also swim.
+
+13
+00:00:18,504 --> 00:00:19,800
+Which pool do you swim at?
+
+14
+00:00:20,056 --> 00:00:21,640
+I swim at the pool near the park.
+
+15
+00:00:21,852 --> 00:00:23,000
+Can we go running together?
+
+16
+00:00:23,191 --> 00:00:25,240
+Sure, there's a path around the lake.
+
+17
+00:00:25,425 --> 00:00:26,440
+When do you go running?
+
+18
+00:00:26,728 --> 00:00:28,280
+I run on Sunday mornings.
+
+19
+00:00:28,513 --> 00:00:29,800
+I'll meet you at the park gate.
+
+20
+00:00:30,005 --> 00:00:31,560
+I'll bring water for both of us.
+

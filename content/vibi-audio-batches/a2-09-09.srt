@@ -1,0 +1,88 @@
+1
+00:00:00,112 --> 00:00:02,680
+Excuse me, could we have the bill, please?
+
+2
+00:00:02,941 --> 00:00:03,560
+Of course.
+
+3
+00:00:03,829 --> 00:00:04,840
+I'll bring it right away.
+
+4
+00:00:05,080 --> 00:00:08,200
+We ordered two noodle dishes and two orange juices.
+
+5
+00:00:08,482 --> 00:00:10,840
+Each noodle dish costs sixty thousand dong.
+
+6
+00:00:11,114 --> 00:00:13,640
+Each orange juice is twenty-five thousand dong.
+
+7
+00:00:13,835 --> 00:00:15,400
+We also ordered one dessert.
+
+8
+00:00:15,714 --> 00:00:17,720
+The dessert costs thirty thousand dong.
+
+9
+00:00:17,923 --> 00:00:20,120
+The total is two hundred thousand dong.
+
+10
+00:00:20,312 --> 00:00:21,880
+Could you show me an itemized bill?
+
+11
+00:00:22,063 --> 00:00:24,120
+Here is the bill with each item listed.
+
+12
+00:00:24,352 --> 00:00:26,600
+I see three orange juices on the bill.
+
+13
+00:00:26,731 --> 00:00:28,040
+But we only ordered two.
+
+14
+00:00:28,271 --> 00:00:29,000
+I'm sorry.
+
+15
+00:00:29,212 --> 00:00:30,200
+I'll correct the bill.
+
+16
+00:00:30,640 --> 00:00:32,920
+The new bill lists two orange juices.
+
+17
+00:00:33,123 --> 00:00:34,600
+Now the total is correct.
+
+18
+00:00:34,866 --> 00:00:36,600
+We'd like to split the bill equally.
+
+19
+00:00:36,978 --> 00:00:39,400
+Each of us will pay one hundred thousand dong.
+
+20
+00:00:39,759 --> 00:00:40,840
+Can we pay by card?
+
+21
+00:00:41,053 --> 00:00:43,160
+Yes, I'll bring the card machine over.
+
+22
+00:00:43,482 --> 00:00:44,760
+Thank you for fixing the bill.
+

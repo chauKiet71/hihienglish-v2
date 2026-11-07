@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,400
+I have lunch at twelve.
+
+2
+00:00:01,614 --> 00:00:03,480
+Today I have rice and chicken.
+
+3
+00:00:03,778 --> 00:00:05,640
+My mother cooks vegetables for lunch.
+
+4
+00:00:05,833 --> 00:00:07,480
+I drink water after lunch.
+
+5
+00:00:07,748 --> 00:00:08,760
+Where do you have lunch?
+
+6
+00:00:08,929 --> 00:00:10,040
+I have lunch at school.
+
+7
+00:00:10,343 --> 00:00:11,560
+We have dinner at six.
+
+8
+00:00:11,825 --> 00:00:13,400
+We're having fish for dinner tonight.
+
+9
+00:00:13,605 --> 00:00:15,000
+My father makes hot soup.
+
+10
+00:00:15,208 --> 00:00:16,520
+I eat soup with bread.
+
+11
+00:00:16,805 --> 00:00:18,680
+My younger sibling wants more rice.
+
+12
+00:00:18,951 --> 00:00:20,360
+We have dinner with our family.
+
+13
+00:00:20,581 --> 00:00:21,800
+What do you like to eat for dinner?
+
+14
+00:00:22,008 --> 00:00:23,240
+I like noodles for dinner.
+
+15
+00:00:23,618 --> 00:00:25,880
+Last night, I had rice with eggs.
+
+16
+00:00:26,164 --> 00:00:27,960
+What did you have for lunch yesterday?
+
+17
+00:00:28,250 --> 00:00:29,400
+I had a sandwich.
+
+18
+00:00:29,618 --> 00:00:31,400
+After dinner, I eat an apple.
+
+19
+00:00:31,673 --> 00:00:33,240
+I clear the table after dinner.
+
+20
+00:00:33,582 --> 00:00:34,840
+Our dinner ends at seven.
+

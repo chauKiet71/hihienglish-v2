@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:02,600
+I'd like to confirm our meeting tomorrow afternoon.
+
+2
+00:00:02,794 --> 00:00:04,840
+We're still meeting at four, right?
+
+3
+00:00:05,193 --> 00:00:07,800
+Yes, four o'clock on Thursday afternoon.
+
+4
+00:00:08,044 --> 00:00:10,440
+Is the meeting place still the library entrance?
+
+5
+00:00:10,792 --> 00:00:13,320
+Yes, I'll wait outside the main entrance.
+
+6
+00:00:13,525 --> 00:00:15,000
+Could you send me the address again?
+
+7
+00:00:15,263 --> 00:00:17,320
+I just sent you the location in a message.
+
+8
+00:00:17,537 --> 00:00:18,840
+Thanks, I got it.
+
+9
+00:00:19,018 --> 00:00:20,120
+What do we need to bring?
+
+10
+00:00:20,361 --> 00:00:22,440
+Please bring your library card and a notebook.
+
+11
+00:00:22,648 --> 00:00:24,680
+How long will the study session last?
+
+12
+00:00:24,866 --> 00:00:26,920
+We'll study for about an hour and a half.
+
+13
+00:00:27,061 --> 00:00:29,640
+After that, we can take a break and have a drink.
+
+14
+00:00:29,941 --> 00:00:31,640
+I'll be there five minutes early.
+
+15
+00:00:31,946 --> 00:00:34,200
+If you arrive first, please text me.
+
+16
+00:00:34,464 --> 00:00:35,720
+I'll check my phone on the way.
+
+17
+00:00:36,054 --> 00:00:37,640
+So the time and place are clear.
+
+18
+00:00:37,978 --> 00:00:39,320
+I'll put the meeting in my calendar.
+
+19
+00:00:39,604 --> 00:00:40,680
+Thanks for confirming.
+
+20
+00:00:40,952 --> 00:00:42,120
+See you tomorrow afternoon.
+

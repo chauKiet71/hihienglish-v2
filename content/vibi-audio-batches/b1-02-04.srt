@@ -1,0 +1,80 @@
+1
+00:00:00,068 --> 00:00:03,480
+I estimate that I will need about six months to complete the course.
+
+2
+00:00:03,655 --> 00:00:06,280
+The first lesson may take longer than I expect.
+
+3
+00:00:06,635 --> 00:00:09,720
+I check my schedule before promising a specific deadline.
+
+4
+00:00:10,055 --> 00:00:12,520
+I can spend about four hours a week studying.
+
+5
+00:00:12,782 --> 00:00:17,160
+If I study regularly, I will have roughly sixteen study hours each month.
+
+6
+00:00:17,413 --> 00:00:19,800
+I do not count all my free time as study time.
+
+7
+00:00:20,168 --> 00:00:22,600
+I leave some extra time for unexpected events.
+
+8
+00:00:22,740 --> 00:00:26,040
+Finishing a draft often takes less time than revising it.
+
+9
+00:00:26,242 --> 00:00:29,960
+For that reason, I set aside two days to review my writing.
+
+10
+00:00:30,215 --> 00:00:33,720
+I divide a large task into parts I can finish in one session.
+
+11
+00:00:34,141 --> 00:00:37,720
+I time one sample section before estimating the whole task.
+
+12
+00:00:37,857 --> 00:00:43,160
+If one section takes thirty minutes, five similar sections may take about two and a half hours.
+
+13
+00:00:43,483 --> 00:00:46,360
+I also allow time for breaks between study sessions.
+
+14
+00:00:46,511 --> 00:00:49,320
+A plan without breaks is often hard to maintain.
+
+15
+00:00:49,981 --> 00:00:54,680
+I can finish the easy part in a week, but the difficult part will take longer.
+
+16
+00:00:55,305 --> 00:00:58,600
+I ask someone who has taken this course how long it took them.
+
+17
+00:00:58,841 --> 00:01:01,880
+Their answer helps me check whether my estimate is realistic.
+
+18
+00:01:02,381 --> 00:01:06,920
+After the first month, I compare my estimate with the time I actually spent.
+
+19
+00:01:07,480 --> 00:01:11,400
+If the difference is large, I adjust the deadlines for the next steps.
+
+20
+00:01:11,972 --> 00:01:16,120
+A good time estimate helps me plan without putting too much pressure on myself.
+

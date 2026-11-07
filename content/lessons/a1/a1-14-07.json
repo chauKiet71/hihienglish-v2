@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-07",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 7,
+  "title": "Hỏi người khác làm gì",
+  "sentences": [
+    {
+      "id": "a1-14-07-01",
+      "vi": "Bạn làm gì sau giờ học?",
+      "en": "What do you do after school?",
+      "explanation": "“What do you do” hỏi thói quen; “after school” chỉ thời gian."
+    },
+    {
+      "id": "a1-14-07-02",
+      "vi": "Tôi chơi bóng với bạn.",
+      "en": "I play ball with my friends.",
+      "explanation": "“With my friends” chỉ người cùng chơi."
+    },
+    {
+      "id": "a1-14-07-03",
+      "vi": "Em trai bạn làm gì vào buổi sáng?",
+      "en": "What does your younger brother do in the morning?",
+      "explanation": "“Does” đi với chủ ngữ số ít; động từ chính giữ “do”."
+    },
+    {
+      "id": "a1-14-07-04",
+      "vi": "Em ấy đọc sách trước khi đi học.",
+      "en": "He reads before school.",
+      "explanation": "“Reads” đi với “he”; “before school” chỉ thời gian."
+    },
+    {
+      "id": "a1-14-07-05",
+      "vi": "Mẹ bạn làm gì khi về nhà?",
+      "en": "What does your mother do when she gets home?",
+      "explanation": "“When” chỉ lúc mẹ về nhà; sau “does” dùng “do”."
+    },
+    {
+      "id": "a1-14-07-06",
+      "vi": "Mẹ tôi chuẩn bị bữa tối.",
+      "en": "She prepares dinner.",
+      "explanation": "“Prepares” đi với chủ ngữ số ít; “dinner” là bữa tối."
+    },
+    {
+      "id": "a1-14-07-07",
+      "vi": "Bố bạn có nấu ăn không?",
+      "en": "Does your father cook?",
+      "explanation": "“Does” dùng với “your father” số ít; “cook” giữ nguyên dạng."
+    },
+    {
+      "id": "a1-14-07-08",
+      "vi": "Có, bố nấu súp vào thứ Bảy.",
+      "en": "Yes, he makes soup on Saturdays.",
+      "explanation": "“On Saturdays” nói thói quen vào các ngày thứ Bảy."
+    },
+    {
+      "id": "a1-14-07-09",
+      "vi": "Bạn của bạn đi học bằng cách nào?",
+      "en": "How does your friend get to school?",
+      "explanation": "“How” hỏi cách đi; sau “does” dùng “get”."
+    },
+    {
+      "id": "a1-14-07-10",
+      "vi": "Bạn ấy đi xe đạp đến trường.",
+      "en": "My friend rides a bicycle to school.",
+      "explanation": "“Rides” đi với chủ ngữ số ít; “to school” chỉ đích đến."
+    },
+    {
+      "id": "a1-14-07-11",
+      "vi": "Ông bạn làm gì vào buổi chiều?",
+      "en": "What does your grandfather do in the afternoon?",
+      "explanation": "“In the afternoon” chỉ buổi chiều; “does ... do” hỏi hoạt động."
+    },
+    {
+      "id": "a1-14-07-12",
+      "vi": "Ông tôi chăm sóc cây.",
+      "en": "He takes care of his plants.",
+      "explanation": "“Takes care of” là chăm sóc."
+    },
+    {
+      "id": "a1-14-07-13",
+      "vi": "Bà bạn có xem ti vi buổi tối không?",
+      "en": "Does your grandmother watch television in the evening?",
+      "explanation": "Sau “does” dùng “watch” nguyên dạng."
+    },
+    {
+      "id": "a1-14-07-14",
+      "vi": "Không, bà tôi thích nghe nhạc.",
+      "en": "No, she prefers listening to music.",
+      "explanation": "“Prefers” là thích hơn; “listening to music” là nghe nhạc."
+    },
+    {
+      "id": "a1-14-07-15",
+      "vi": "Chị bạn làm gì trước khi ngủ?",
+      "en": "What does your sister do before bed?",
+      "explanation": "“Before bed” là trước giờ ngủ; “does ... do” hỏi hoạt động."
+    },
+    {
+      "id": "a1-14-07-16",
+      "vi": "Chị ấy viết nhật ký.",
+      "en": "She writes in her diary.",
+      "explanation": "“Writes in her diary” là viết vào nhật ký."
+    },
+    {
+      "id": "a1-14-07-17",
+      "vi": "Cả nhà bạn làm gì vào Chủ nhật?",
+      "en": "What does your family do on Sundays?",
+      "explanation": "“Your family” dùng như chủ ngữ số ít nên đi với “does”."
+    },
+    {
+      "id": "a1-14-07-18",
+      "vi": "Chúng tôi đi thăm ông bà.",
+      "en": "We visit our grandparents.",
+      "explanation": "“Visit” là đến thăm; “our grandparents” là ông bà của chúng tôi."
+    },
+    {
+      "id": "a1-14-07-19",
+      "vi": "Bạn có giúp bố mẹ dọn nhà không?",
+      "en": "Do you help your parents clean the house?",
+      "explanation": "Sau “help” có thể dùng động từ nguyên mẫu “clean”."
+    },
+    {
+      "id": "a1-14-07-20",
+      "vi": "Có, tôi lau bàn và quét sàn.",
+      "en": "Yes, I wipe the table and sweep the floor.",
+      "explanation": "“And” nối hai việc nhà; “sweep” là quét."
+    }
+  ]
+}

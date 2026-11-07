@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-05",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 5,
+  "title": "Mô tả hình dạng đồ vật",
+  "sentences": [
+    {
+      "id": "a1-07-05-01",
+      "vi": "Chiếc bàn này hình tròn.",
+      "en": "This table is round.",
+      "explanation": "“Round” là tính từ chỉ hình tròn đứng sau “is”."
+    },
+    {
+      "id": "a1-07-05-02",
+      "vi": "Chiếc bàn kia hình vuông.",
+      "en": "That table is square.",
+      "explanation": "“That” chỉ bàn ở xa hơn; “square” mô tả hình dạng."
+    },
+    {
+      "id": "a1-07-05-03",
+      "vi": "Cánh cửa này hình chữ nhật.",
+      "en": "This door is rectangular.",
+      "explanation": "“Rectangular” là tính từ chỉ hình chữ nhật."
+    },
+    {
+      "id": "a1-07-05-04",
+      "vi": "Quả bóng có hình cầu.",
+      "en": "The ball is spherical.",
+      "explanation": "“Spherical” chỉ hình cầu ba chiều, khác với hình tròn phẳng."
+    },
+    {
+      "id": "a1-07-05-05",
+      "vi": "Tấm biển này hình tam giác.",
+      "en": "This sign is triangular.",
+      "explanation": "“Triangular” là tính từ chỉ hình tam giác."
+    },
+    {
+      "id": "a1-07-05-06",
+      "vi": "Đồng hồ trên tường hình tròn.",
+      "en": "The clock on the wall is round.",
+      "explanation": "“On the wall” xác định đồng hồ; “round” mô tả hình dạng."
+    },
+    {
+      "id": "a1-07-05-07",
+      "vi": "Tôi có một chiếc hộp hình vuông.",
+      "en": "I have a square box.",
+      "explanation": "Tính từ “square” đứng trước danh từ “box”."
+    },
+    {
+      "id": "a1-07-05-08",
+      "vi": "Bạn ấy mang một chiếc túi hình chữ nhật.",
+      "en": "She carries a rectangular bag.",
+      "explanation": "“Rectangular” đứng trước “bag”; “she” làm “carry” đổi thành “carries”."
+    },
+    {
+      "id": "a1-07-05-09",
+      "vi": "Cái đĩa có hình bầu dục.",
+      "en": "The plate is oval.",
+      "explanation": "“Oval” là tính từ chỉ hình bầu dục sau “is”."
+    },
+    {
+      "id": "a1-07-05-10",
+      "vi": "Quả trứng có hình bầu dục.",
+      "en": "The egg is oval.",
+      "explanation": "“The egg” số ít đi với “is”; “oval” mô tả hình dạng."
+    },
+    {
+      "id": "a1-07-05-11",
+      "vi": "Hình dạng của cửa sổ là gì?",
+      "en": "What shape is the window?",
+      "explanation": "“What shape” hỏi hình dạng; “window” số ít dùng “is”."
+    },
+    {
+      "id": "a1-07-05-12",
+      "vi": "Cửa sổ hình vuông.",
+      "en": "The window is square.",
+      "explanation": "“Square” là tính từ mô tả cửa sổ."
+    },
+    {
+      "id": "a1-07-05-13",
+      "vi": "Vật nào có hình tròn?",
+      "en": "Which object is round?",
+      "explanation": "“Which object” hỏi chọn một vật; “round” là tính từ."
+    },
+    {
+      "id": "a1-07-05-14",
+      "vi": "Cái nắp có hình tròn.",
+      "en": "The lid is round.",
+      "explanation": "“Lid” là cái nắp; “round” mô tả hình dạng."
+    },
+    {
+      "id": "a1-07-05-15",
+      "vi": "Vật nào có bốn góc?",
+      "en": "Which object has four corners?",
+      "explanation": "“Which object” số ít nên dùng “has”; “corners” số nhiều."
+    },
+    {
+      "id": "a1-07-05-16",
+      "vi": "Quyển sách có bốn góc.",
+      "en": "The book has four corners.",
+      "explanation": "“The book” số ít đi với “has”; “four corners” là bốn góc."
+    },
+    {
+      "id": "a1-07-05-17",
+      "vi": "Hãy tìm một vật hình chữ nhật.",
+      "en": "Find a rectangular object.",
+      "explanation": "“Rectangular” đứng trước “object”; “find” là mệnh lệnh."
+    },
+    {
+      "id": "a1-07-05-18",
+      "vi": "Tôi tìm thấy một chiếc điện thoại.",
+      "en": "I found a phone.",
+      "explanation": "“Found” là quá khứ của “find”, nói vật vừa tìm thấy."
+    },
+    {
+      "id": "a1-07-05-19",
+      "vi": "Điện thoại thường có mặt trước hình chữ nhật.",
+      "en": "A phone usually has a rectangular front.",
+      "explanation": "“Usually” đứng trước “has”; “rectangular” mô tả mặt trước."
+    },
+    {
+      "id": "a1-07-05-20",
+      "vi": "Hãy vẽ hình dạng của chiếc hộp.",
+      "en": "Draw the shape of the box.",
+      "explanation": "“Draw” là mệnh lệnh; “of the box” nêu hình dạng thuộc về chiếc hộp."
+    }
+  ]
+}

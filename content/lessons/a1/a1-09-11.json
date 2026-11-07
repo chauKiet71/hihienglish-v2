@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-11",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên quần áo thường ngày và Nói màu trang phục",
+  "sentences": [
+    {
+      "id": "a1-09-11-01",
+      "vi": "Tôi nghe thấy từ “shirt”.",
+      "en": "I hear the word “shirt”.",
+      "explanation": "“The word” giới thiệu từ được nghe; “shirt” nghĩa là áo sơ mi."
+    },
+    {
+      "id": "a1-09-11-02",
+      "vi": "Người nói đang mặc áo sơ mi trắng.",
+      "en": "The speaker is wearing a white shirt.",
+      "explanation": "“Is wearing” chỉ trang phục hiện tại; “white” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-09-11-03",
+      "vi": "Tôi nghe thấy từ “pants”.",
+      "en": "I hear the word “pants”.",
+      "explanation": "“Pants” chỉ quần dài và thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-11-04",
+      "vi": "Chiếc quần được nhắc đến có màu đen.",
+      "en": "The pants mentioned are black.",
+      "explanation": "“Pants” số nhiều nên dùng “are”; “mentioned” nghĩa là được nhắc đến."
+    },
+    {
+      "id": "a1-09-11-05",
+      "vi": "Người nói nhắc đến một chiếc váy.",
+      "en": "The speaker mentions a dress.",
+      "explanation": "“Mentions” nghĩa là nhắc đến; “a dress” là một chiếc váy."
+    },
+    {
+      "id": "a1-09-11-06",
+      "vi": "Chiếc váy đó màu đỏ.",
+      "en": "That dress is red.",
+      "explanation": "“That” chỉ chiếc váy đã nói; “is red” nêu màu."
+    },
+    {
+      "id": "a1-09-11-07",
+      "vi": "Tôi nghe thấy từ “shoes”.",
+      "en": "I hear the word “shoes”.",
+      "explanation": "“Shoes” là giày, ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-11-08",
+      "vi": "Đôi giày màu nâu.",
+      "en": "The shoes are brown.",
+      "explanation": "“Shoes” số nhiều đi với “are”; “brown” là màu nâu."
+    },
+    {
+      "id": "a1-09-11-09",
+      "vi": "Người nói nhắc đến một chiếc mũ.",
+      "en": "The speaker mentions a hat.",
+      "explanation": "“A hat” là một chiếc mũ chưa được xác định trước đó."
+    },
+    {
+      "id": "a1-09-11-10",
+      "vi": "Chiếc mũ đó màu vàng.",
+      "en": "That hat is yellow.",
+      "explanation": "“That hat” chỉ chiếc mũ vừa nhắc; “yellow” là màu vàng."
+    },
+    {
+      "id": "a1-09-11-11",
+      "vi": "Tôi nghe thấy cụm từ “blue jeans”.",
+      "en": "I hear the phrase “blue jeans”.",
+      "explanation": "“Phrase” là cụm từ; “blue” đứng trước “jeans”."
+    },
+    {
+      "id": "a1-09-11-12",
+      "vi": "Người nói thích quần jean xanh.",
+      "en": "The speaker likes blue jeans.",
+      "explanation": "“Likes” đi với chủ ngữ số ít “the speaker”."
+    },
+    {
+      "id": "a1-09-11-13",
+      "vi": "Tôi nghe thấy từ “jacket”.",
+      "en": "I hear the word “jacket”.",
+      "explanation": "“Jacket” nghĩa là áo khoác."
+    },
+    {
+      "id": "a1-09-11-14",
+      "vi": "Áo khoác của người nói có màu xanh lá.",
+      "en": "The speaker's jacket is green.",
+      "explanation": "“Speaker's” chỉ sở hữu; “green” là màu xanh lá."
+    },
+    {
+      "id": "a1-09-11-15",
+      "vi": "Người nói nhắc đến tất trắng.",
+      "en": "The speaker mentions white socks.",
+      "explanation": "“Socks” là tất và ở dạng số nhiều; “white” nói màu."
+    },
+    {
+      "id": "a1-09-11-16",
+      "vi": "Tôi nghe thấy từ “sweater”.",
+      "en": "I hear the word “sweater”.",
+      "explanation": "“Sweater” là áo len."
+    },
+    {
+      "id": "a1-09-11-17",
+      "vi": "Áo len đó màu xám.",
+      "en": "That sweater is gray.",
+      "explanation": "“That” chỉ áo vừa nghe; “gray” là màu xám."
+    },
+    {
+      "id": "a1-09-11-18",
+      "vi": "Người nói đang tìm một chiếc khăn quàng cổ màu tím.",
+      "en": "The speaker is looking for a purple scarf.",
+      "explanation": "“Is looking for” nghĩa là đang tìm; “purple” chỉ màu tím."
+    },
+    {
+      "id": "a1-09-11-19",
+      "vi": "Tôi nghe thấy hai màu: xanh và trắng.",
+      "en": "I hear two colors: blue and white.",
+      "explanation": "Dấu hai chấm giới thiệu hai màu được liệt kê."
+    },
+    {
+      "id": "a1-09-11-20",
+      "vi": "Hãy chọn chiếc áo màu xanh.",
+      "en": "Choose the blue shirt.",
+      "explanation": "“Choose” là chọn; “the blue shirt” chỉ chiếc áo theo màu đã nghe."
+    }
+  ]
+}

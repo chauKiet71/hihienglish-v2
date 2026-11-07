@@ -1,0 +1,80 @@
+1
+00:00:00,048 --> 00:00:01,400
+Where should we go this weekend?
+
+2
+00:00:01,721 --> 00:00:03,640
+I'd like to visit the botanical garden.
+
+3
+00:00:03,974 --> 00:00:05,560
+How far is it from your house?
+
+4
+00:00:05,803 --> 00:00:08,039
+It's about four kilometers from my house.
+
+5
+00:00:08,300 --> 00:00:09,640
+We can get there by bus.
+
+6
+00:00:09,959 --> 00:00:11,640
+I prefer the park near my house.
+
+7
+00:00:11,934 --> 00:00:13,320
+Why do you prefer the park?
+
+8
+00:00:13,662 --> 00:00:15,800
+It doesn't cost anything to enter the park.
+
+9
+00:00:16,089 --> 00:00:19,000
+But the botanical garden has many unusual plants.
+
+10
+00:00:19,356 --> 00:00:21,560
+Do we want to take a walk or learn about plants?
+
+11
+00:00:21,701 --> 00:00:23,240
+I'd like to learn about plants.
+
+12
+00:00:23,495 --> 00:00:26,040
+Then the botanical garden is a better choice.
+
+13
+00:00:26,362 --> 00:00:27,960
+Is there a place to have lunch there?
+
+14
+00:00:28,311 --> 00:00:30,520
+There's a small café near the entrance.
+
+15
+00:00:30,701 --> 00:00:32,439
+We could bring our own food too.
+
+16
+00:00:32,800 --> 00:00:35,160
+What time does the botanical garden open?
+
+17
+00:00:35,509 --> 00:00:37,320
+It opens at eight in the morning.
+
+18
+00:00:37,621 --> 00:00:39,160
+We should meet at the main gate.
+
+19
+00:00:39,518 --> 00:00:41,640
+Okay, I'll check the bus route first.
+
+20
+00:00:41,924 --> 00:00:43,720
+I'm really looking forward to going there.
+

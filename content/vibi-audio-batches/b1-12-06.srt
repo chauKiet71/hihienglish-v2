@@ -1,0 +1,76 @@
+1
+00:00:00,080 --> 00:00:03,080
+I needed to open a shared folder to finish our team report.
+
+2
+00:00:03,266 --> 00:00:07,160
+When I clicked the link, I got a message saying I did not have access.
+
+3
+00:00:07,432 --> 00:00:10,120
+I checked whether I was signed in to the correct work account.
+
+4
+00:00:10,457 --> 00:00:14,200
+The account was correct, and two coworkers could still open the folder.
+
+5
+00:00:14,522 --> 00:00:19,000
+I did not ask the whole team because only one person managed access permissions.
+
+6
+00:00:19,122 --> 00:00:23,160
+I checked the team guide and learned that Mai managed permissions for this folder.
+
+7
+00:00:23,568 --> 00:00:27,160
+I asked my manager whether the report needed the folder's data by noon.
+
+8
+00:00:27,598 --> 00:00:31,400
+My manager confirmed that the data was needed for a draft due by noon.
+
+9
+00:00:31,706 --> 00:00:35,080
+I sent Mai a short message with the link that was not working for me.
+
+10
+00:00:35,527 --> 00:00:42,520
+I wrote, 'I cannot open this folder with my work account.' I added that two teammates could open it and that I needed the data by noon.
+
+11
+00:00:42,781 --> 00:00:46,360
+Mai asked for my work email address to check the access list.
+
+12
+00:00:46,552 --> 00:00:49,960
+She saw that my account had not been added after I changed teams.
+
+13
+00:00:50,226 --> 00:00:53,480
+Mai gave me viewing access and asked me to try the link again.
+
+14
+00:00:53,689 --> 00:00:57,800
+This time, I opened the folder and downloaded the data sheet I needed.
+
+15
+00:00:58,129 --> 00:01:01,719
+I thanked Mai and told my manager that the problem had been resolved.
+
+16
+00:01:01,963 --> 00:01:06,760
+If a link still fails after access is granted next time, I will contact the IT team.
+
+17
+00:01:06,971 --> 00:01:11,240
+That team handles technical faults, while Mai manages who can view the folder.
+
+18
+00:01:11,419 --> 00:01:15,480
+I noted who was responsible so I would contact the right person next time.
+
+19
+00:01:15,703 --> 00:01:19,640
+Asking the right person with specific details helped me get support more quickly.
+

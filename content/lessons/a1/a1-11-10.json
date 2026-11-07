@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-10",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 10,
+  "title": "Vẽ và mô tả sơ đồ nhà",
+  "sentences": [
+    {
+      "id": "a1-11-10-01",
+      "vi": "Hãy vẽ sơ đồ nhà của bạn.",
+      "en": "Draw a plan of your house.",
+      "explanation": "“Draw” là vẽ; “a plan” là sơ đồ mặt bằng."
+    },
+    {
+      "id": "a1-11-10-02",
+      "vi": "Đầu tiên, hãy vẽ cửa trước.",
+      "en": "First, draw the front door.",
+      "explanation": "“First” chỉ bước đầu tiên; “front door” là cửa trước."
+    },
+    {
+      "id": "a1-11-10-03",
+      "vi": "Phòng khách ở ngay sau cửa.",
+      "en": "The living room is just behind the door.",
+      "explanation": "“Just behind” nghĩa là ngay phía sau."
+    },
+    {
+      "id": "a1-11-10-04",
+      "vi": "Hãy vẽ phòng khách ở đây.",
+      "en": "Draw the living room here.",
+      "explanation": "“Here” chỉ vị trí được chỉ trên sơ đồ."
+    },
+    {
+      "id": "a1-11-10-05",
+      "vi": "Nhà bếp ở bên phải phòng khách.",
+      "en": "The kitchen is to the right of the living room.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-11-10-06",
+      "vi": "Hãy đặt nhà bếp cạnh phòng khách.",
+      "en": "Put the kitchen next to the living room.",
+      "explanation": "“Next to” chỉ hai phòng kề nhau trên sơ đồ."
+    },
+    {
+      "id": "a1-11-10-07",
+      "vi": "Phòng ăn ở giữa bếp và phòng khách.",
+      "en": "The dining room is between the kitchen and the living room.",
+      "explanation": "“Between” chỉ ở giữa hai phòng."
+    },
+    {
+      "id": "a1-11-10-08",
+      "vi": "Hãy vẽ một cửa nối hai phòng.",
+      "en": "Draw a door between the two rooms.",
+      "explanation": "“Between the two rooms” chỉ cửa nằm giữa hai phòng."
+    },
+    {
+      "id": "a1-11-10-09",
+      "vi": "Phòng tắm ở cuối hành lang.",
+      "en": "The bathroom is at the end of the hallway.",
+      "explanation": "“At the end of” chỉ vị trí cuối hành lang."
+    },
+    {
+      "id": "a1-11-10-10",
+      "vi": "Hành lang dẫn đến phòng ngủ.",
+      "en": "The hallway leads to the bedroom.",
+      "explanation": "“Leads to” nghĩa là dẫn tới."
+    },
+    {
+      "id": "a1-11-10-11",
+      "vi": "Phòng ngủ của tôi ở bên trái hành lang.",
+      "en": "My bedroom is to the left of the hallway.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-11-10-12",
+      "vi": "Phòng ngủ của bố mẹ ở đối diện.",
+      "en": "My parents' bedroom is opposite mine.",
+      "explanation": "“Opposite mine” nghĩa là đối diện phòng ngủ của tôi."
+    },
+    {
+      "id": "a1-11-10-13",
+      "vi": "Hãy vẽ một cửa sổ trong phòng tôi.",
+      "en": "Draw a window in my room.",
+      "explanation": "“A window” chỉ một cửa sổ; “in my room” nêu phòng."
+    },
+    {
+      "id": "a1-11-10-14",
+      "vi": "Cửa sổ hướng ra khu vườn.",
+      "en": "The window faces the garden.",
+      "explanation": "“Faces” diễn tả hướng nhìn ra."
+    },
+    {
+      "id": "a1-11-10-15",
+      "vi": "Nhà để xe ở sau nhà.",
+      "en": "The garage is behind the house.",
+      "explanation": "“Behind” chỉ vị trí phía sau nhà."
+    },
+    {
+      "id": "a1-11-10-16",
+      "vi": "Hãy vẽ nhà để xe ở góc dưới.",
+      "en": "Draw the garage in the bottom corner.",
+      "explanation": "“In the bottom corner” chỉ góc dưới trên sơ đồ."
+    },
+    {
+      "id": "a1-11-10-17",
+      "vi": "Khu vườn ở trước nhà.",
+      "en": "The garden is in front of the house.",
+      "explanation": "“In front of” nghĩa là phía trước."
+    },
+    {
+      "id": "a1-11-10-18",
+      "vi": "Hãy viết tên từng phòng.",
+      "en": "Write the name of each room.",
+      "explanation": "“Each room” là từng phòng; “write the name” là ghi tên."
+    },
+    {
+      "id": "a1-11-10-19",
+      "vi": "Sơ đồ này có sáu phòng.",
+      "en": "This plan shows six rooms.",
+      "explanation": "“Shows” nghĩa là thể hiện; “six rooms” là sáu phòng."
+    },
+    {
+      "id": "a1-11-10-20",
+      "vi": "Bây giờ hãy mô tả sơ đồ của bạn.",
+      "en": "Now describe your plan.",
+      "explanation": "“Describe” là mô tả; “now” chỉ bước tiếp theo."
+    }
+  ]
+}

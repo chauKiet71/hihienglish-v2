@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:03,640
+I read an article about needs and a spending record kept by Mai.
+
+2
+00:00:04,094 --> 00:00:07,720
+The article says that a need depends on a person's circumstances.
+
+3
+00:00:08,168 --> 00:00:11,560
+An item may be necessary for work but optional for a hobby.
+
+4
+00:00:11,925 --> 00:00:16,680
+The article asks readers to consider why they want to buy something before labeling the expense.
+
+5
+00:00:17,097 --> 00:00:20,760
+Mai's record lists the purchase date, amount and a short note.
+
+6
+00:00:20,969 --> 00:00:24,440
+On Monday, Mai records the bus fare for her trip to work.
+
+7
+00:00:24,691 --> 00:00:29,000
+Her note says work is too far to walk to, and the bus fits her schedule.
+
+8
+00:00:29,337 --> 00:00:33,800
+Therefore, I classify that fare as necessary in Mai's situation.
+
+9
+00:00:34,194 --> 00:00:37,560
+On Tuesday, Mai lists a book for her evening class.
+
+10
+00:00:37,934 --> 00:00:41,240
+The article helps me understand why that book may be a study need.
+
+11
+00:00:41,562 --> 00:00:45,560
+On Wednesday, the record includes a novel Mai bought to read at the weekend.
+
+12
+00:00:45,755 --> 00:00:49,080
+Both items are books, but Mai bought them for different reasons.
+
+13
+00:00:49,372 --> 00:00:53,240
+On Thursday, Mai records a coffee she bought while meeting a friend.
+
+14
+00:00:53,731 --> 00:00:57,720
+I cannot conclude that the meeting was wasteful from the name of the purchase alone.
+
+15
+00:00:57,928 --> 00:01:03,800
+The record shows how much Mai spent, while the article suggests how to think about her reasons for spending.
+
+16
+00:01:04,111 --> 00:01:08,120
+Without the notes, it would be hard to tell the study book from the leisure book.
+
+17
+00:01:08,479 --> 00:01:12,200
+I mark the entries that give enough context before classifying them.
+
+18
+00:01:12,532 --> 00:01:17,560
+For an unclear entry, I write a question mark instead of guessing the purpose of the purchase.
+
+19
+00:01:17,764 --> 00:01:23,320
+By comparing the two sources, I see that the figures and the context need to be read together.
+
+20
+00:01:23,666 --> 00:01:29,320
+Together, the two documents help me understand an expense and the reason behind it more clearly.
+

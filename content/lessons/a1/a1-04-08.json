@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-08",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 8,
+  "title": "Nói nghề của người thân",
+  "sentences": [
+    {
+      "id": "a1-04-08-01",
+      "vi": "Mẹ bạn làm nghề gì?",
+      "en": "What does your mother do?",
+      "explanation": "“Your mother” là ngôi thứ ba số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-04-08-02",
+      "vi": "Mẹ tôi là bác sĩ.",
+      "en": "My mother is a doctor.",
+      "explanation": "Nghề nghiệp số ít “doctor” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-08-03",
+      "vi": "Mẹ tôi làm việc ở bệnh viện.",
+      "en": "My mother works at a hospital.",
+      "explanation": "“Works” đi với chủ ngữ số ít; “at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-04-08-04",
+      "vi": "Bố bạn làm nghề gì?",
+      "en": "What does your father do?",
+      "explanation": "“Does” dùng với chủ ngữ số ít “your father”; sau “does” dùng “do”."
+    },
+    {
+      "id": "a1-04-08-05",
+      "vi": "Bố tôi là đầu bếp.",
+      "en": "My father is a chef.",
+      "explanation": "“A chef” là danh từ nghề nghiệp số ít."
+    },
+    {
+      "id": "a1-04-08-06",
+      "vi": "Bố tôi làm việc ở nhà hàng.",
+      "en": "My father works at a restaurant.",
+      "explanation": "Chủ ngữ số ít làm “work” thêm “s”; “at” nêu nơi làm việc."
+    },
+    {
+      "id": "a1-04-08-07",
+      "vi": "Chị bạn có đi làm không?",
+      "en": "Does your older sister work?",
+      "explanation": "Câu hỏi hiện tại đơn với “your older sister” dùng “does”."
+    },
+    {
+      "id": "a1-04-08-08",
+      "vi": "Có, chị tôi là giáo viên.",
+      "en": "Yes, my older sister is a teacher.",
+      "explanation": "“Teacher” là nghề số ít cần “a”; “yes” trả lời khẳng định."
+    },
+    {
+      "id": "a1-04-08-09",
+      "vi": "Chị tôi dạy ở trường tiểu học.",
+      "en": "My older sister teaches at a primary school.",
+      "explanation": "Động từ “teach” đổi thành “teaches” với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-04-08-10",
+      "vi": "Anh trai bạn làm nghề gì?",
+      "en": "What does your older brother do?",
+      "explanation": "“Does” tạo câu hỏi hiện tại đơn với chủ ngữ ngôi thứ ba số ít."
+    },
+    {
+      "id": "a1-04-08-11",
+      "vi": "Anh tôi là kỹ sư.",
+      "en": "My older brother is an engineer.",
+      "explanation": "Dùng “an” trước âm nguyên âm đầu của “engineer”."
+    },
+    {
+      "id": "a1-04-08-12",
+      "vi": "Anh tôi làm việc trong một văn phòng.",
+      "en": "My older brother works in an office.",
+      "explanation": "“In an office” chỉ môi trường làm việc; “an” đứng trước “office”."
+    },
+    {
+      "id": "a1-04-08-13",
+      "vi": "Ông tôi từng là tài xế.",
+      "en": "My grandfather was a driver.",
+      "explanation": "“Was” là quá khứ của “is”, phù hợp với “từng là”."
+    },
+    {
+      "id": "a1-04-08-14",
+      "vi": "Bà tôi là thợ may.",
+      "en": "My grandmother is a tailor.",
+      "explanation": "“A tailor” là nghề thợ may; danh từ số ít cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-08-15",
+      "vi": "Cô tôi là y tá.",
+      "en": "My aunt is a nurse.",
+      "explanation": "“Aunt” có thể chỉ cô hoặc dì; “a nurse” là nghề số ít."
+    },
+    {
+      "id": "a1-04-08-16",
+      "vi": "Chú tôi là nông dân.",
+      "en": "My uncle is a farmer.",
+      "explanation": "“Uncle” chỉ chú, bác hoặc cậu; “a farmer” cần mạo từ."
+    },
+    {
+      "id": "a1-04-08-17",
+      "vi": "Em trai tôi vẫn là học sinh.",
+      "en": "My younger brother is still a student.",
+      "explanation": "“Still” diễn tả tình trạng tiếp tục; “a student” là danh từ số ít."
+    },
+    {
+      "id": "a1-04-08-18",
+      "vi": "Tôi muốn làm nghề giống mẹ.",
+      "en": "I want to do the same job as my mother.",
+      "explanation": "“The same ... as” diễn tả giống nhau; “want to” nêu mong muốn."
+    },
+    {
+      "id": "a1-04-08-19",
+      "vi": "Gia đình tôi làm nhiều nghề khác nhau.",
+      "en": "My family members have different jobs.",
+      "explanation": "“Family members” số nhiều nên dùng “have”; “different” đứng trước “jobs”."
+    },
+    {
+      "id": "a1-04-08-20",
+      "vi": "Tôi tự hào về công việc của họ.",
+      "en": "I'm proud of their work.",
+      "explanation": "“Proud of” là cấu trúc diễn tả niềm tự hào; “their” chỉ người thân."
+    }
+  ]
+}

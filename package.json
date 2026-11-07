@@ -1,0 +1,37 @@
+{
+  "name": "hihi-english",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "content:build": "node scripts/generate-lesson-imports.mjs",
+    "audio:generate": "node --env-file=.env scripts/generate-lesson-audio.mjs",
+    "audio:generate:vibi": "node scripts/generate-vibi-audio.mjs",
+    "audio:batch:vibi": "node scripts/generate-vibi-batches.mjs",
+    "audio:complete:vibi": "node scripts/complete-vibi-audio.mjs",
+    "prebuild": "npm run content:build",
+    "dev": "next dev --hostname 0.0.0.0 --port 5173",
+    "start": "npm run db:migrate && next start --hostname 0.0.0.0 --port 3001",
+    "db:migrate": "node --env-file-if-exists=.env server/migrate.mjs",
+    "db:create-admin": "node --env-file-if-exists=.env server/create-admin.mjs",
+    "build": "next build",
+    "test": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "google-auth-library": "^11.3.2",
+    "lucide-react": "^1.66.0",
+    "next": "^16.4.4",
+    "nodemailer": "^10.3.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

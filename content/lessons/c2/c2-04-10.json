@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-10",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 10,
+  "title": "Viết bài phân tích nghịch lý",
+  "sentences": [
+    {
+      "id": "c2-04-10-01",
+      "vi": "Nghịch lý tôi phân tích là một cửa hàng mở rộng thực đơn để làm khách hài lòng, nhưng khách lại chọn chậm hơn.",
+      "en": "The paradox examined here is that a café expands its menu to please customers, yet they take longer to choose.",
+      "explanation": "‘Yet’ đặt mục tiêu của cửa hàng cạnh hệ quả trái kỳ vọng."
+    },
+    {
+      "id": "c2-04-10-02",
+      "vi": "Mỗi món mới hứa hẹn phù hợp hơn với sở thích của một số người.",
+      "en": "Each new item promises a closer fit to some customers' tastes.",
+      "explanation": "‘Promises’ nêu lợi ích dự kiến của việc mở rộng."
+    },
+    {
+      "id": "c2-04-10-03",
+      "vi": "Nhưng mỗi món cũng thêm một cặp so sánh và một khả năng hối tiếc.",
+      "en": "But each item adds another comparison and another possible regret.",
+      "explanation": "‘But’ nêu chi phí nhận thức của phương án mới."
+    },
+    {
+      "id": "c2-04-10-04",
+      "vi": "Nghịch lý không nằm ở việc khách kém quyết đoán, mà ở cấu trúc quyết định đã đổi.",
+      "en": "The paradox is not that customers have become indecisive; the decision itself has changed.",
+      "explanation": "‘Not that’ bác quy lỗi cá nhân và hướng tới cấu trúc lựa chọn."
+    },
+    {
+      "id": "c2-04-10-05",
+      "vi": "Một thực đơn mười món đòi ít công lọc hơn thực đơn một trăm món gần giống nhau.",
+      "en": "A ten-item menu demands less filtering than one with a hundred near-duplicates.",
+      "explanation": "‘Less ... than’ so gánh nặng thông tin của hai thực đơn."
+    },
+    {
+      "id": "c2-04-10-06",
+      "vi": "Dẫu vậy, giảm thực đơn về hai món có thể làm khách ăn kiêng không còn gì phù hợp.",
+      "en": "Yet reducing it to two items may leave a customer with dietary restrictions without a suitable meal.",
+      "explanation": "‘Yet’ đặt giới hạn cho giải pháp cắt số lượng."
+    },
+    {
+      "id": "c2-04-10-07",
+      "vi": "Giải pháp tốt cần phân nhóm rõ và cho phép tìm nhanh món theo nhu cầu.",
+      "en": "A better design groups items clearly and lets customers search by need.",
+      "explanation": "Hai động từ chỉ cách tổ chức thay vì chỉ giảm số."
+    },
+    {
+      "id": "c2-04-10-08",
+      "vi": "Nó cũng nên cho biết giá cuối cùng trước khi khách chọn.",
+      "en": "It should also show the final price before a choice is made.",
+      "explanation": "‘Before’ nêu thông tin cần có tại thời điểm quyết định."
+    },
+    {
+      "id": "c2-04-10-09",
+      "vi": "Nếu giá chỉ xuất hiện sau cùng, so sánh ban đầu trở nên thiếu căn cứ.",
+      "en": "If prices appear only at the end, the initial comparison lacks a key fact.",
+      "explanation": "Câu điều kiện chỉ tác hại của thông tin đến muộn."
+    },
+    {
+      "id": "c2-04-10-10",
+      "vi": "Một người có thể chọn nhanh nhờ biết món mình thường thích.",
+      "en": "A regular customer may choose quickly because they already know what they enjoy.",
+      "explanation": "‘Because’ cho thấy kinh nghiệm giảm gánh nặng."
+    },
+    {
+      "id": "c2-04-10-11",
+      "vi": "Người đến lần đầu có thể cần mô tả ngắn thay vì một danh sách tính từ quảng cáo.",
+      "en": "A first-time visitor may need short descriptions rather than a list of promotional adjectives.",
+      "explanation": "‘Rather than’ so thông tin hữu ích với lời quảng cáo."
+    },
+    {
+      "id": "c2-04-10-12",
+      "vi": "Vì thế, cùng một số lựa chọn có thể dễ với người này nhưng quá nhiều với người khác.",
+      "en": "The same number of options can therefore feel manageable to one person and excessive to another.",
+      "explanation": "‘Therefore’ nối trải nghiệm người dùng với tính tương đối của quá tải."
+    },
+    {
+      "id": "c2-04-10-13",
+      "vi": "Phân tích cũng phải tính mục đích: chọn cà phê khác với chọn phương pháp điều trị.",
+      "en": "The analysis must also consider the stakes: choosing coffee differs from choosing a treatment.",
+      "explanation": "Dấu hai chấm đưa cặp ví dụ để so mức hệ quả."
+    },
+    {
+      "id": "c2-04-10-14",
+      "vi": "Với lựa chọn sức khỏe, việc đọc thêm có thể đáng thời gian dù gây mệt.",
+      "en": "For a health decision, further reading may be worth the effort despite being tiring.",
+      "explanation": "‘Despite’ giữ sự mệt mỏi và giá trị tìm hiểu cùng lúc."
+    },
+    {
+      "id": "c2-04-10-15",
+      "vi": "Với món uống, quyết định nhanh có thể tạo trải nghiệm tốt hơn.",
+      "en": "For a drink, a quick decision may improve the experience.",
+      "explanation": "‘May’ nêu lợi ích theo quyết định rủi ro thấp."
+    },
+    {
+      "id": "c2-04-10-16",
+      "vi": "Không nên gọi mọi sự chậm trễ là thất bại của thiết kế.",
+      "en": "Not every delay should be called a design failure.",
+      "explanation": "‘Not every’ tránh đánh giá tốc độ như tiêu chí duy nhất."
+    },
+    {
+      "id": "c2-04-10-17",
+      "vi": "Đôi khi người dùng cần thời gian để nhận ra điều họ thật sự muốn.",
+      "en": "Sometimes people need time to discover what they actually want.",
+      "explanation": "‘To discover’ nêu lý do chính đáng cho việc cân nhắc."
+    },
+    {
+      "id": "c2-04-10-18",
+      "vi": "Nghịch lý xuất hiện khi việc thêm phương án làm tăng khả năng phù hợp nhưng cũng tăng chi phí tìm kiếm.",
+      "en": "The paradox arises when more options improve potential fit while increasing the cost of finding it.",
+      "explanation": "‘While’ giữ hai tác động đồng thời của tăng lựa chọn."
+    },
+    {
+      "id": "c2-04-10-19",
+      "vi": "Giải quyết nó đòi hỏi thiết kế thông tin theo nhu cầu và hệ quả của quyết định.",
+      "en": "Addressing it requires arranging information around people's needs and the decision's consequences.",
+      "explanation": "‘Requires arranging’ nêu hướng xử lý cụ thể."
+    },
+    {
+      "id": "c2-04-10-20",
+      "vi": "Một lựa chọn tốt không chỉ phải tồn tại; người cần nó còn phải có thể nhận ra nó.",
+      "en": "A good option must not merely exist; the person who needs it must be able to identify it.",
+      "explanation": "‘Not merely ...’ kết luận về khả năng tìm thấy phương án phù hợp."
+    }
+  ]
+}

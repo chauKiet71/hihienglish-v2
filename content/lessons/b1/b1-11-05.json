@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-05",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 5,
+  "title": "Đề xuất thay đổi",
+  "sentences": [
+    {"id":"b1-11-05-01","vi":"Nhóm tôi lưu các tài liệu dự án trong một thư mục dùng chung.","en":"My team keeps project documents in a shared folder.","explanation":"‘Shared folder’ là thư mục chung; thì hiện tại đơn nêu cách làm thường xuyên."},
+    {"id":"b1-11-05-02","vi":"Gần đây, chúng tôi mất nhiều thời gian tìm bản mới nhất của một tệp.","en":"Recently, we have spent a lot of time finding the latest version of a file.","explanation":"‘Recently’ nêu thời gian gần đây; ‘have spent’ cho thấy vấn đề kéo dài đến hiện tại."},
+    {"id":"b1-11-05-03","vi":"Vài tệp có tên gần giống nhau nhưng nội dung lại khác.","en":"Several files have similar names but different content.","explanation":"‘Similar names’ là tên gần giống; ‘but’ đối chiếu với nội dung khác nhau."},
+    {"id":"b1-11-05-04","vi":"Tôi muốn đề xuất một cách đặt tên tệp thống nhất.","en":"I want to suggest a consistent way to name our files.","explanation":"‘Want to suggest’ là muốn đề xuất; ‘consistent way’ nghĩa là cách làm thống nhất."},
+    {"id":"b1-11-05-05","vi":"Trước cuộc họp, tôi ghi lại hai lần nhóm đã mở nhầm bản cũ.","en":"Before the meeting, I noted two occasions when the team had opened an old version by mistake.","explanation":"‘Two occasions when’ dẫn hai lần xảy ra; ‘by mistake’ nghĩa là do nhầm lẫn."},
+    {"id":"b1-11-05-06","vi":"Tôi bắt đầu bằng vấn đề chung thay vì trách người đã đặt tên tệp.","en":"I started with the shared problem instead of blaming the people who named the files.","explanation":"‘Instead of blaming’ là tránh đổ lỗi; ‘shared problem’ nhấn mạnh vấn đề của cả nhóm."},
+    {"id":"b1-11-05-07","vi":"Tôi nói: 'Chúng ta thường khó tìm đúng bản khi nhiều tệp có tên giống nhau.'","en":"I said, 'We often have trouble finding the right version when several files have similar names.'","explanation":"‘Have trouble finding’ là gặp khó khi tìm; ‘right version’ là bản cần dùng."},
+    {"id":"b1-11-05-08","vi":"Tôi đề xuất thêm ngày và số phiên bản vào tên mỗi tệp.","en":"I suggested adding the date and version number to each filename.","explanation":"‘Suggested adding’ là đề xuất thêm; ‘version number’ là số phiên bản."},
+    {"id":"b1-11-05-09","vi":"Ví dụ, tên tệp có thể bắt đầu bằng ngày theo thứ tự năm, tháng, ngày.","en":"For example, a filename could begin with the date in year-month-day order.","explanation":"‘For example’ đưa minh họa; ‘could begin with’ nêu cách đặt tên có thể áp dụng."},
+    {"id":"b1-11-05-10","vi":"Sau ngày, chúng tôi sẽ ghi tên dự án và số bản sửa.","en":"After the date, we would add the project name and revision number.","explanation":"‘After the date’ nêu vị trí; ‘revision number’ là số lần hoặc mã bản sửa."},
+    {"id":"b1-11-05-11","vi":"Tôi giải thích rằng cách này giúp mọi người xếp tệp theo thời gian dễ hơn.","en":"I explained that this method would make it easier to sort files by date.","explanation":"‘Make it easier to’ nêu lợi ích; ‘sort files by date’ là xếp tệp theo ngày."},
+    {"id":"b1-11-05-12","vi":"Một đồng nghiệp lo tên tệp sẽ trở nên quá dài.","en":"A coworker worried that the filenames would become too long.","explanation":"‘Worried that’ nêu lo ngại; ‘too long’ nói mức độ dài gây bất tiện."},
+    {"id":"b1-11-05-13","vi":"Tôi đồng ý đó là điều cần cân nhắc và đề nghị dùng tên dự án viết tắt.","en":"I agreed that this was worth considering and suggested using a short project code.","explanation":"‘Worth considering’ là đáng cân nhắc; ‘project code’ là mã ngắn của dự án."},
+    {"id":"b1-11-05-14","vi":"Quản lý hỏi ai sẽ đổi tên các tệp đang có.","en":"The manager asked who would rename the existing files.","explanation":"‘Asked who’ dẫn câu hỏi gián tiếp; ‘existing files’ là các tệp đang có."},
+    {"id":"b1-11-05-15","vi":"Tôi đề nghị chỉ áp dụng cách mới cho tệp tạo từ tuần sau.","en":"I suggested using the new system only for files created from the following week onward.","explanation":"‘Only for’ giới hạn phạm vi; ‘onward’ nghĩa là từ mốc đó trở đi."},
+    {"id":"b1-11-05-16","vi":"Như vậy, nhóm không phải sửa hàng trăm tệp cũ.","en":"That way, the team would not have to rename hundreds of old files.","explanation":"‘That way’ nêu kết quả của đề xuất; ‘would not have to’ nghĩa là sẽ không phải."},
+    {"id":"b1-11-05-17","vi":"Chúng tôi thống nhất thử cách đặt tên này trong hai tuần.","en":"We agreed to try this naming system for two weeks.","explanation":"‘Agreed to try’ là thống nhất thử; ‘for two weeks’ nêu thời gian thử nghiệm."},
+    {"id":"b1-11-05-18","vi":"Tôi nhận viết một hướng dẫn ngắn và đặt trong thư mục chung.","en":"I offered to write a short guide and put it in the shared folder.","explanation":"‘Offered to write’ là chủ động nhận việc; ‘put it in’ nêu nơi lưu hướng dẫn."},
+    {"id":"b1-11-05-19","vi":"Sau hai tuần, chúng tôi sẽ hỏi cả nhóm xem họ có tìm tệp nhanh hơn không.","en":"After two weeks, we will ask the team whether they can find files more quickly.","explanation":"‘After two weeks’ nêu mốc đánh giá; ‘whether’ dẫn điều cần kiểm tra."},
+    {"id":"b1-11-05-20","vi":"Đề xuất dễ được xem xét hơn vì nó nêu rõ vấn đề, cách làm và thời gian thử.","en":"The proposal was easier to consider because it clearly described the problem, the method, and the trial period.","explanation":"‘Easier to consider because’ nêu lý do; ba cụm danh từ tóm tắt nội dung đề xuất."}
+  ]
+}

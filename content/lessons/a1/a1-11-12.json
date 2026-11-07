@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-12",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Gọi tên đồ đạc cơ bản và Nói vị trí đồ đạc",
+  "sentences": [
+    {
+      "id": "a1-11-12-01",
+      "vi": "Hãy đọc đoạn văn về phòng khách.",
+      "en": "Read the passage about the living room.",
+      "explanation": "“Passage” là đoạn văn; “about” nêu chủ đề."
+    },
+    {
+      "id": "a1-11-12-02",
+      "vi": "Đoạn văn ghi: “Ghế sofa ở cạnh cửa sổ.”",
+      "en": "The passage says, “The sofa is next to the window.”",
+      "explanation": "“Says” dẫn thông tin trong văn bản; “next to” là cạnh."
+    },
+    {
+      "id": "a1-11-12-03",
+      "vi": "Ghế sofa ở đâu?",
+      "en": "Where is the sofa?",
+      "explanation": "“Where” hỏi vị trí của ghế sofa."
+    },
+    {
+      "id": "a1-11-12-04",
+      "vi": "Ghế sofa ở cạnh cửa sổ.",
+      "en": "The sofa is next to the window.",
+      "explanation": "“Next to” chỉ vị trí bên cạnh."
+    },
+    {
+      "id": "a1-11-12-05",
+      "vi": "Hãy tìm chiếc đèn trong đoạn văn.",
+      "en": "Find the lamp in the passage.",
+      "explanation": "“Find” là tìm; “in the passage” chỉ nơi đọc thông tin."
+    },
+    {
+      "id": "a1-11-12-06",
+      "vi": "Chiếc đèn ở trên bàn.",
+      "en": "The lamp is on the table.",
+      "explanation": "“On” chỉ đèn nằm trên mặt bàn."
+    },
+    {
+      "id": "a1-11-12-07",
+      "vi": "Đồ vật nào ở trên bàn?",
+      "en": "Which object is on the table?",
+      "explanation": "“Which object” hỏi chọn đồ vật; “on” chỉ trên bàn."
+    },
+    {
+      "id": "a1-11-12-08",
+      "vi": "Đó là chiếc đèn.",
+      "en": "It's the lamp.",
+      "explanation": "“It's” là “it is”; “the lamp” chỉ vật đã xác định."
+    },
+    {
+      "id": "a1-11-12-09",
+      "vi": "Hãy đọc nhãn trên hình.",
+      "en": "Read the label on the picture.",
+      "explanation": "“Label” là nhãn; “on the picture” chỉ trên hình."
+    },
+    {
+      "id": "a1-11-12-10",
+      "vi": "Nhãn ghi: “Kệ sách ở sau ghế.”",
+      "en": "The label says, “The bookshelf is behind the chair.”",
+      "explanation": "“Behind” chỉ vị trí phía sau ghế."
+    },
+    {
+      "id": "a1-11-12-11",
+      "vi": "Kệ sách ở đâu?",
+      "en": "Where is the bookshelf?",
+      "explanation": "“Where” hỏi nơi đặt kệ sách."
+    },
+    {
+      "id": "a1-11-12-12",
+      "vi": "Kệ sách ở sau ghế.",
+      "en": "The bookshelf is behind the chair.",
+      "explanation": "“Behind” nghĩa là phía sau."
+    },
+    {
+      "id": "a1-11-12-13",
+      "vi": "Hãy chọn hình có chiếc giường.",
+      "en": "Choose the picture with the bed.",
+      "explanation": "“With the bed” chỉ hình có giường."
+    },
+    {
+      "id": "a1-11-12-14",
+      "vi": "Chiếc giường ở giữa phòng.",
+      "en": "The bed is in the middle of the room.",
+      "explanation": "“In the middle of” chỉ ở giữa phòng."
+    },
+    {
+      "id": "a1-11-12-15",
+      "vi": "Chiếc tủ ở bên trái giường.",
+      "en": "The wardrobe is to the left of the bed.",
+      "explanation": "“To the left of” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-11-12-16",
+      "vi": "Chiếc gương ở bên phải giường.",
+      "en": "The mirror is to the right of the bed.",
+      "explanation": "“To the right of” chỉ vị trí bên phải."
+    },
+    {
+      "id": "a1-11-12-17",
+      "vi": "Hãy đọc câu về nhà bếp.",
+      "en": "Read the sentence about the kitchen.",
+      "explanation": "“About the kitchen” nêu chủ đề của câu."
+    },
+    {
+      "id": "a1-11-12-18",
+      "vi": "Câu ghi: “Tủ lạnh ở cạnh cửa.”",
+      "en": "The sentence says, “The refrigerator is next to the door.”",
+      "explanation": "“The sentence says” dẫn nội dung câu được đọc."
+    },
+    {
+      "id": "a1-11-12-19",
+      "vi": "Tủ lạnh có ở cạnh cửa không?",
+      "en": "Is the refrigerator next to the door?",
+      "explanation": "Đảo “is” lên đầu để hỏi vị trí."
+    },
+    {
+      "id": "a1-11-12-20",
+      "vi": "Có, tủ lạnh ở cạnh cửa.",
+      "en": "Yes, the refrigerator is next to the door.",
+      "explanation": "“Yes” xác nhận; “next to” nêu lại vị trí."
+    }
+  ]
+}

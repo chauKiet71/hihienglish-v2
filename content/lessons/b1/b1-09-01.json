@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-01",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 1,
+  "title": "Phân loại khoản chi",
+  "sentences": [
+    {"id":"b1-09-01-01","vi":"Tôi xem lại các khoản đã chi trong tháng trước để hiểu tiền đi đâu.","en":"I review last month's expenses to see where my money went.","explanation":"‘Review ... expenses’ là xem lại các khoản chi; ‘to see where’ nêu mục đích kiểm tra."},
+    {"id":"b1-09-01-02","vi":"Trước tiên, tôi chia chúng thành chi phí cố định và chi phí thay đổi.","en":"First, I divide them into fixed and variable expenses.","explanation":"‘Divide ... into ...’ là chia thành nhóm; ‘fixed’ và ‘variable’ chỉ hai loại chi phí."},
+    {"id":"b1-09-01-03","vi":"Tiền thuê nhà là khoản cố định vì tôi trả cùng một số tiền mỗi tháng.","en":"Rent is a fixed expense because I pay the same amount each month.","explanation":"‘Because’ giải thích cách phân loại; ‘the same amount’ là cùng một số tiền."},
+    {"id":"b1-09-01-04","vi":"Tiền điện thay đổi theo mức sử dụng nên tôi xếp vào nhóm khác.","en":"My electricity bill changes with how much electricity I use, so I put it in the other group.","explanation":"‘Changes with’ diễn tả sự biến đổi theo mức dùng; ‘so’ dẫn quyết định phân loại."},
+    {"id":"b1-09-01-05","vi":"Tôi cũng tách những khoản cần thiết khỏi những khoản có thể lựa chọn.","en":"I also separate essential expenses from optional ones.","explanation":"‘Separate ... from ...’ là tách hai nhóm; ‘optional ones’ chỉ các khoản có thể chọn chi hay không."},
+    {"id":"b1-09-01-06","vi":"Thực phẩm cơ bản thuộc nhóm cần thiết trong bảng của tôi.","en":"Basic groceries belong in the essential category on my list.","explanation":"‘Belong in’ nghĩa là thuộc một nhóm; ‘essential category’ là nhóm chi cần thiết."},
+    {"id":"b1-09-01-07","vi":"Một bữa ăn ở nhà hàng là khoản tôi có thể cân nhắc lại.","en":"A restaurant meal is an expense I can reconsider.","explanation":"‘An expense I can reconsider’ là khoản có thể xem lại trước khi chi."},
+    {"id":"b1-09-01-08","vi":"Hai khoản đều liên quan đến ăn uống nhưng phục vụ nhu cầu khác nhau.","en":"Both expenses involve food, but they meet different needs.","explanation":"‘Both ... but ...’ đối chiếu hai khoản cùng chủ đề; ‘meet different needs’ nói mục đích khác nhau."},
+    {"id":"b1-09-01-09","vi":"Vé xe buýt đi làm là chi phí đi lại thường xuyên.","en":"My bus fare to work is a regular transport expense.","explanation":"‘Bus fare’ là tiền vé xe buýt; ‘regular transport expense’ là khoản đi lại lặp lại."},
+    {"id":"b1-09-01-10","vi":"Một chuyến taxi trong ngày mưa thuộc cùng nhóm đi lại nhưng không xảy ra hằng ngày.","en":"A taxi ride on a rainy day is also a transport expense, but it does not happen every day.","explanation":"‘Also’ xếp cùng nhóm; ‘but’ chỉ tần suất khác với vé xe buýt."},
+    {"id":"b1-09-01-11","vi":"Tôi tạo một nhóm riêng cho thuốc và các lần khám bệnh.","en":"I make a separate category for medicine and medical appointments.","explanation":"‘A separate category for’ là nhóm riêng dành cho; hai danh từ nêu loại chi sức khỏe."},
+    {"id":"b1-09-01-12","vi":"Những khoản chi này không xuất hiện đều mỗi tháng, nhưng tôi vẫn cần ghi lại.","en":"These costs do not occur every month, but I still need to record them.","explanation":"‘Do not occur every month’ nói tần suất không đều; ‘still’ nhấn mạnh vẫn phải ghi."},
+    {"id":"b1-09-01-13","vi":"Quà sinh nhật cho bạn bè được ghi dưới mục quà tặng.","en":"Birthday gifts for friends go under the gifts category.","explanation":"‘Go under’ nghĩa là được xếp vào một mục; ‘gifts category’ là nhóm quà tặng."},
+    {"id":"b1-09-01-14","vi":"Tôi không gộp quà tặng với đồ dùng hằng ngày vì muốn thấy rõ từng nhóm.","en":"I do not combine gifts with everyday items because I want to see each category clearly.","explanation":"‘Combine ... with ...’ là gộp hai nhóm; ‘because’ nêu lý do tách riêng."},
+    {"id":"b1-09-01-15","vi":"Một khoản chuyển vào tài khoản tiết kiệm được ghi riêng, không nằm trong bảng mua sắm.","en":"I record a transfer to my savings account separately from purchases.","explanation":"‘Record ... separately from’ diễn tả ghi riêng; ‘purchases’ là các khoản mua hàng."},
+    {"id":"b1-09-01-16","vi":"Nhờ vậy, tôi không nhầm tiền để dành với tiền đã dùng để mua đồ.","en":"That way, I do not confuse money set aside with money spent on things.","explanation":"‘That way’ nêu lợi ích cách ghi; ‘confuse ... with ...’ là nhầm hai loại tiền."},
+    {"id":"b1-09-01-17","vi":"Nếu một khoản khó phân loại, tôi viết thêm lời giải thích ngắn bên cạnh.","en":"If an expense is hard to classify, I add a short note beside it.","explanation":"‘If’ nêu trường hợp; ‘hard to classify’ là khó xếp vào một nhóm."},
+    {"id":"b1-09-01-18","vi":"Ví dụ, một cuốn sách có thể là tài liệu học hoặc sách đọc giải trí.","en":"For example, a book could be a study resource or something I read for pleasure.","explanation":"‘For example’ dẫn minh họa; ‘could be ... or ...’ nêu hai cách phân loại tùy mục đích."},
+    {"id":"b1-09-01-19","vi":"Cuối tháng, tôi cộng các khoản trong từng nhóm để thấy mình chi nhiều nhất vào nhóm nào.","en":"At the end of the month, I add up the expenses in each category to see which one I spend the most on.","explanation":"‘Add up’ là cộng các khoản; ‘which one I spend the most on’ xác định nhóm chi lớn nhất."},
+    {"id":"b1-09-01-20","vi":"Phân loại khoản chi giúp tôi nhìn rõ thói quen dùng tiền của mình.","en":"Categorizing expenses helps me see my spending habits more clearly.","explanation":"‘Categorizing’ làm chủ ngữ; ‘spending habits’ là thói quen dùng tiền."}
+  ]
+}

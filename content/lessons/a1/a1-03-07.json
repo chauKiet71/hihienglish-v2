@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-07",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 7,
+  "title": "Nói giờ tròn và giờ lẻ",
+  "sentences": [
+    {
+      "id": "a1-03-07-01",
+      "vi": "Bây giờ là một giờ.",
+      "en": "It's one o'clock.",
+      "explanation": "“It's” là “it is”; “o'clock” dùng khi giờ tròn."
+    },
+    {
+      "id": "a1-03-07-02",
+      "vi": "Bây giờ là hai giờ.",
+      "en": "It's two o'clock.",
+      "explanation": "Số giờ đứng trước “o'clock”; “it's” là chủ ngữ và động từ."
+    },
+    {
+      "id": "a1-03-07-03",
+      "vi": "Bây giờ là ba giờ rưỡi.",
+      "en": "It's half past three.",
+      "explanation": "“Half past three” nghĩa là ba giờ ba mươi phút."
+    },
+    {
+      "id": "a1-03-07-04",
+      "vi": "Bây giờ là bốn giờ mười lăm.",
+      "en": "It's a quarter past four.",
+      "explanation": "“A quarter past” nghĩa là mười lăm phút sau giờ được nêu."
+    },
+    {
+      "id": "a1-03-07-05",
+      "vi": "Bây giờ là năm giờ bốn mươi lăm.",
+      "en": "It's a quarter to six.",
+      "explanation": "“A quarter to six” nghĩa là còn mười lăm phút nữa đến sáu giờ."
+    },
+    {
+      "id": "a1-03-07-06",
+      "vi": "Bây giờ là sáu giờ mười phút.",
+      "en": "It's ten past six.",
+      "explanation": "“Ten past six” nghĩa là mười phút sau sáu giờ."
+    },
+    {
+      "id": "a1-03-07-07",
+      "vi": "Bây giờ là bảy giờ hai mươi phút.",
+      "en": "It's twenty past seven.",
+      "explanation": "“Twenty past seven” diễn tả bảy giờ hai mươi phút."
+    },
+    {
+      "id": "a1-03-07-08",
+      "vi": "Bây giờ là tám giờ bốn mươi phút.",
+      "en": "It's twenty to nine.",
+      "explanation": "“Twenty to nine” nghĩa là còn hai mươi phút đến chín giờ."
+    },
+    {
+      "id": "a1-03-07-09",
+      "vi": "Bây giờ là chín giờ năm phút.",
+      "en": "It's five past nine.",
+      "explanation": "“Five past nine” nghĩa là năm phút sau chín giờ."
+    },
+    {
+      "id": "a1-03-07-10",
+      "vi": "Bây giờ là mười giờ năm mươi lăm.",
+      "en": "It's five to eleven.",
+      "explanation": "“Five to eleven” nghĩa là còn năm phút đến mười một giờ."
+    },
+    {
+      "id": "a1-03-07-11",
+      "vi": "Lớp bắt đầu lúc tám giờ.",
+      "en": "The class starts at eight o'clock.",
+      "explanation": "Giới từ “at” dùng trước giờ cụ thể; “the class” số ít nên “start” thêm “s”."
+    },
+    {
+      "id": "a1-03-07-12",
+      "vi": "Tôi ăn sáng lúc bảy giờ rưỡi.",
+      "en": "I have breakfast at half past seven.",
+      "explanation": "“At” dùng với thời điểm; “half past seven” là bảy giờ ba mươi."
+    },
+    {
+      "id": "a1-03-07-13",
+      "vi": "Xe buýt đến lúc sáu giờ mười lăm.",
+      "en": "The bus arrives at a quarter past six.",
+      "explanation": "“Arrives” đi với chủ ngữ số ít “the bus”; “a quarter past” là mười lăm phút sau."
+    },
+    {
+      "id": "a1-03-07-14",
+      "vi": "Chúng ta gặp nhau lúc bốn giờ bốn mươi lăm.",
+      "en": "We meet at a quarter to five.",
+      "explanation": "“A quarter to five” nghĩa là bốn giờ bốn mươi lăm."
+    },
+    {
+      "id": "a1-03-07-15",
+      "vi": "Tôi đi ngủ lúc mười giờ tối.",
+      "en": "I go to bed at ten p.m.",
+      "explanation": "“P.m.” chỉ thời gian sau buổi trưa; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-03-07-16",
+      "vi": "Tôi thức dậy lúc sáu giờ sáng.",
+      "en": "I wake up at six a.m.",
+      "explanation": "“A.m.” chỉ thời gian trước buổi trưa; “wake up” là thức dậy."
+    },
+    {
+      "id": "a1-03-07-17",
+      "vi": "Bây giờ đúng mười hai giờ trưa.",
+      "en": "It's exactly noon.",
+      "explanation": "“Noon” là mười hai giờ trưa; “exactly” nhấn mạnh đúng thời điểm."
+    },
+    {
+      "id": "a1-03-07-18",
+      "vi": "Bây giờ là nửa đêm.",
+      "en": "It's midnight.",
+      "explanation": "“Midnight” là mười hai giờ đêm; không dùng “o'clock” sau từ này."
+    },
+    {
+      "id": "a1-03-07-19",
+      "vi": "Tôi đến lúc tám giờ năm phút.",
+      "en": "I arrive at five past eight.",
+      "explanation": "“Five past eight” là tám giờ năm phút; “at” nêu giờ đến."
+    },
+    {
+      "id": "a1-03-07-20",
+      "vi": "Tàu rời ga lúc chín giờ ba mươi.",
+      "en": "The train leaves at half past nine.",
+      "explanation": "“The train” số ít nên “leave” thêm “s”; “half past nine” là chín giờ rưỡi."
+    }
+  ]
+}

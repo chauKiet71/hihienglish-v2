@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-10",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 10,
+  "title": "Kể về gia đình mình",
+  "sentences": [
+    {
+      "id": "a1-04-10-01",
+      "vi": "Tôi sống cùng gia đình mình.",
+      "en": "I live with my family.",
+      "explanation": "“Live with” nghĩa là sống cùng; hiện tại đơn nói tình trạng hiện nay."
+    },
+    {
+      "id": "a1-04-10-02",
+      "vi": "Gia đình tôi có năm người.",
+      "en": "There are five people in my family.",
+      "explanation": "“There are” dùng để giới thiệu số lượng nhiều hơn một."
+    },
+    {
+      "id": "a1-04-10-03",
+      "vi": "Gia đình tôi gồm bố mẹ và hai anh chị em.",
+      "en": "My family includes my parents and two siblings.",
+      "explanation": "“My family” số ít nên “include” thêm “s”; “siblings” là anh chị em."
+    },
+    {
+      "id": "a1-04-10-04",
+      "vi": "Mẹ tôi tên là Hà.",
+      "en": "My mother's name is Ha.",
+      "explanation": "Dấu sở hữu “'s” chỉ tên của mẹ; “name” số ít đi với “is”."
+    },
+    {
+      "id": "a1-04-10-05",
+      "vi": "Bố tôi tên là Long.",
+      "en": "My father's name is Long.",
+      "explanation": "“Father's name” là cụm sở hữu; tên riêng “Long” viết hoa."
+    },
+    {
+      "id": "a1-04-10-06",
+      "vi": "Mẹ tôi là giáo viên.",
+      "en": "My mother is a teacher.",
+      "explanation": "Nghề nghiệp số ít “teacher” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-10-07",
+      "vi": "Bố tôi là tài xế.",
+      "en": "My father is a driver.",
+      "explanation": "“A driver” là một tài xế; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-10-08",
+      "vi": "Chị gái tôi tên là Linh.",
+      "en": "My older sister's name is Linh.",
+      "explanation": "“Older sister” là chị gái; dấu sở hữu “'s” nêu tên của chị."
+    },
+    {
+      "id": "a1-04-10-09",
+      "vi": "Chị ấy học đại học.",
+      "en": "She is at university.",
+      "explanation": "“At university” nói người đang học đại học trong cách dùng Anh-Anh."
+    },
+    {
+      "id": "a1-04-10-10",
+      "vi": "Em trai tôi tên là Sơn.",
+      "en": "My younger brother's name is Son.",
+      "explanation": "“Younger brother” là em trai; “name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-10-11",
+      "vi": "Em ấy vẫn học tiểu học.",
+      "en": "He is still in primary school.",
+      "explanation": "“Still” diễn tả tình trạng tiếp tục; “in primary school” là học tiểu học."
+    },
+    {
+      "id": "a1-04-10-12",
+      "vi": "Tôi là con thứ hai.",
+      "en": "I am the second child.",
+      "explanation": "“Second” là số thứ tự; “the” dùng trước vị trí xác định trong gia đình."
+    },
+    {
+      "id": "a1-04-10-13",
+      "vi": "Chúng tôi sống ở Đà Lạt.",
+      "en": "We live in Da Lat.",
+      "explanation": "“In” dùng trước tên thành phố; “we” là cả gia đình."
+    },
+    {
+      "id": "a1-04-10-14",
+      "vi": "Nhà chúng tôi có một khu vườn.",
+      "en": "Our house has a garden.",
+      "explanation": "“Our house” là chủ ngữ số ít nên dùng “has”."
+    },
+    {
+      "id": "a1-04-10-15",
+      "vi": "Chúng tôi ăn sáng cùng nhau.",
+      "en": "We have breakfast together.",
+      "explanation": "“Have breakfast” là cách nói tự nhiên cho việc ăn sáng; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-04-10-16",
+      "vi": "Mẹ tôi thường nấu bữa tối.",
+      "en": "My mother often cooks dinner.",
+      "explanation": "“Often” chỉ tần suất; chủ ngữ số ít làm “cook” thêm “s”."
+    },
+    {
+      "id": "a1-04-10-17",
+      "vi": "Bố tôi kể chuyện vào buổi tối.",
+      "en": "My father tells stories in the evening.",
+      "explanation": "“Tells” đi với “my father”; “in the evening” chỉ buổi tối."
+    },
+    {
+      "id": "a1-04-10-18",
+      "vi": "Tôi chơi cùng em trai sau giờ học.",
+      "en": "I play with my younger brother after school.",
+      "explanation": "“Play with” nghĩa là chơi cùng; “after school” là sau giờ học."
+    },
+    {
+      "id": "a1-04-10-19",
+      "vi": "Chúng tôi thăm ông bà vào Chủ nhật.",
+      "en": "We visit our grandparents on Sunday.",
+      "explanation": "“On” đứng trước ngày trong tuần; “our” chỉ ông bà của cả gia đình."
+    },
+    {
+      "id": "a1-04-10-20",
+      "vi": "Tôi rất yêu gia đình mình.",
+      "en": "I love my family very much.",
+      "explanation": "“Very much” đặt cuối câu để nhấn mạnh tình cảm."
+    }
+  ]
+}

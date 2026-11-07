@@ -1,0 +1,19 @@
+{
+  "reference": "https://i.pinimg.com/originals/35/76/f1/3576f1df24e20af5bc43777b9a5ddc98.gif",
+  "results": [
+    {
+      "mode": "full",
+      "particles": 88,
+      "intervalMs": 310.29999999701977,
+      "displacementPx": 116.71852761678242,
+      "cleanup": "passed"
+    },
+    {
+      "mode": "reduced",
+      "particles": 24,
+      "intervalMs": 305.19999999925494,
+      "displacementPx": 29.627229449222714,
+      "cleanup": "passed"
+    }
+  ]
+}

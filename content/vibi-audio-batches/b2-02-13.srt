@@ -1,0 +1,80 @@
+1
+00:00:00,060 --> 00:00:04,920
+During the debate, I suggest that the university provide an easy-to-find support page.
+
+2
+00:00:05,344 --> 00:00:09,480
+Lan argues that the university should first talk more about the role of sleep.
+
+3
+00:00:09,869 --> 00:00:13,960
+I agree that getting enough sleep is an important part of looking after ourselves.
+
+4
+00:00:14,295 --> 00:00:20,520
+However, a reminder to go to bed early may do little for someone working night shifts or caring for a relative.
+
+5
+00:00:20,732 --> 00:00:25,720
+Lan replies that sleep information can still help if it reflects different circumstances.
+
+6
+00:00:26,159 --> 00:00:30,040
+I argue that the university could do both rather than choose only one.
+
+7
+00:00:30,464 --> 00:00:35,080
+The page could explain support options and link to reliable information about sleep.
+
+8
+00:00:35,480 --> 00:00:38,760
+Nam asks who will check that the links do not become outdated.
+
+9
+00:00:39,191 --> 00:00:43,560
+I suggest assigning that task to a responsible team and reviewing it each term.
+
+10
+00:00:43,743 --> 00:00:48,280
+Lan worries that the page might lead readers to diagnose themselves from a few signs.
+
+11
+00:00:48,549 --> 00:00:52,360
+We agree to avoid symptom lists that imply a definite conclusion.
+
+12
+00:00:52,589 --> 00:00:57,880
+Instead, the page would encourage readers to seek appropriate support if difficulties persist.
+
+13
+00:00:58,084 --> 00:01:03,160
+Nam asks whether this information would reach students who rarely use the university website.
+
+14
+00:01:03,407 --> 00:01:08,200
+Lan suggests including the link in the start-of-term email and on residence-hall noticeboards.
+
+15
+00:01:08,442 --> 00:01:13,160
+I point out that visitors should not have to provide personal information just to view the page.
+
+16
+00:01:13,369 --> 00:01:17,640
+The group agrees to ask students to find a service and report where they struggle.
+
+17
+00:01:18,143 --> 00:01:23,080
+If they cannot find contact details, the page design needs revision before launch.
+
+18
+00:01:23,439 --> 00:01:28,280
+The debate shows that sleep and support services address different parts of the same issue.
+
+19
+00:01:28,663 --> 00:01:33,960
+A sound plan needs useful information, clear links and a way to evaluate it after launch.
+
+20
+00:01:34,293 --> 00:01:39,000
+We end by assigning someone to write the content and someone else to test its usability.
+

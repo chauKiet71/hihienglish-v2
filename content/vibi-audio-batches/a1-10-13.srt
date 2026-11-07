@@ -1,0 +1,80 @@
+1
+00:00:00,057 --> 00:00:01,640
+What time do you have breakfast?
+
+2
+00:00:01,952 --> 00:00:03,640
+I have breakfast at seven.
+
+3
+00:00:03,963 --> 00:00:05,320
+What do you eat for breakfast?
+
+4
+00:00:05,574 --> 00:00:07,080
+I eat bread and an egg.
+
+5
+00:00:07,339 --> 00:00:08,840
+What do you drink with breakfast?
+
+6
+00:00:09,153 --> 00:00:10,440
+I drink a glass of milk.
+
+7
+00:00:10,707 --> 00:00:11,880
+Where do you have lunch?
+
+8
+00:00:12,114 --> 00:00:13,240
+I have lunch at home.
+
+9
+00:00:13,561 --> 00:00:14,840
+What do you have for lunch?
+
+10
+00:00:15,116 --> 00:00:17,400
+I have rice with vegetables and fish.
+
+11
+00:00:17,616 --> 00:00:19,080
+Do you drink water with lunch?
+
+12
+00:00:19,389 --> 00:00:20,920
+Yes, I drink water.
+
+13
+00:00:21,208 --> 00:00:23,000
+What time does your family have dinner?
+
+14
+00:00:23,087 --> 00:00:24,680
+We have dinner at six thirty.
+
+15
+00:00:24,889 --> 00:00:26,040
+What's for dinner tonight?
+
+16
+00:00:26,273 --> 00:00:27,560
+We're having chicken soup.
+
+17
+00:00:27,876 --> 00:00:29,160
+Do you eat fruit after dinner?
+
+18
+00:00:29,501 --> 00:00:31,640
+Yes, I usually eat an apple.
+
+19
+00:00:31,979 --> 00:00:33,560
+Which meal do you like best?
+
+20
+00:00:33,893 --> 00:00:36,200
+I like dinner best because we eat together.
+

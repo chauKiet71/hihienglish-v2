@@ -1,0 +1,80 @@
+1
+00:00:00,066 --> 00:00:01,320
+What time can we check in?
+
+2
+00:00:01,619 --> 00:00:03,640
+You can check in from two in the afternoon.
+
+3
+00:00:03,969 --> 00:00:05,400
+What if I arrive at noon?
+
+4
+00:00:05,720 --> 00:00:07,720
+You can leave your luggage at the front desk.
+
+5
+00:00:07,907 --> 00:00:09,080
+Could I check in earlier?
+
+6
+00:00:09,300 --> 00:00:11,080
+That depends on room availability.
+
+7
+00:00:11,451 --> 00:00:13,000
+Please call the hotel that morning.
+
+8
+00:00:13,307 --> 00:00:14,680
+We'll check if the room is ready.
+
+9
+00:00:14,904 --> 00:00:17,000
+What document do I need to show at check-in?
+
+10
+00:00:17,172 --> 00:00:18,200
+Please bring your ID.
+
+11
+00:00:18,456 --> 00:00:19,880
+How long does check-in take?
+
+12
+00:00:20,035 --> 00:00:22,280
+Usually, it takes about five minutes.
+
+13
+00:00:22,546 --> 00:00:24,920
+Can I still check in if I arrive late at night?
+
+14
+00:00:25,129 --> 00:00:27,320
+Yes, the front desk is open all night.
+
+15
+00:00:27,603 --> 00:00:29,560
+I'll let you know if my flight is delayed.
+
+16
+00:00:29,785 --> 00:00:31,400
+Please tell me the check-out time too.
+
+17
+00:00:31,706 --> 00:00:33,400
+Check-out is at eleven in the morning.
+
+18
+00:00:33,553 --> 00:00:35,240
+Can I leave my luggage after check-out?
+
+19
+00:00:35,483 --> 00:00:37,640
+Yes, we have a place to store luggage.
+
+20
+00:00:37,821 --> 00:00:39,960
+Thanks, now I know how to plan my arrival.
+

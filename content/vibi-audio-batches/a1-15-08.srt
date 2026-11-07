@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,480
+When do you practice soccer?
+
+2
+00:00:01,809 --> 00:00:04,200
+I practice on Mondays and Thursdays.
+
+3
+00:00:04,530 --> 00:00:06,200
+What time does practice start?
+
+4
+00:00:06,512 --> 00:00:08,039
+Practice starts at four.
+
+5
+00:00:08,275 --> 00:00:10,840
+My younger sister swims on Saturday mornings.
+
+6
+00:00:11,095 --> 00:00:12,520
+She gets to the pool at eight.
+
+7
+00:00:12,912 --> 00:00:14,520
+My father runs every morning.
+
+8
+00:00:14,718 --> 00:00:16,120
+He runs before work.
+
+9
+00:00:16,295 --> 00:00:18,120
+We play badminton after school.
+
+10
+00:00:18,301 --> 00:00:19,720
+We practice for an hour.
+
+11
+00:00:19,976 --> 00:00:21,720
+How often do you play basketball?
+
+12
+00:00:21,948 --> 00:00:23,480
+I play three times a week.
+
+13
+00:00:23,562 --> 00:00:26,040
+My older sister practices dancing in the evening.
+
+14
+00:00:26,314 --> 00:00:27,880
+She doesn't practice on Sundays.
+
+15
+00:00:28,152 --> 00:00:29,400
+I cycle on weekends.
+
+16
+00:00:29,585 --> 00:00:31,800
+If it rains, I practice indoors.
+
+17
+00:00:31,966 --> 00:00:33,640
+We swim more often in summer.
+
+18
+00:00:33,781 --> 00:00:35,480
+Check the team's practice schedule.
+
+19
+00:00:35,683 --> 00:00:36,760
+The game is on Friday.
+
+20
+00:00:37,076 --> 00:00:38,520
+I'll arrive ten minutes early.
+

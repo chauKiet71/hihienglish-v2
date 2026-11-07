@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:02,280
+I'll explain the route from school to the museum.
+
+2
+00:00:02,560 --> 00:00:05,240
+First, walk to the stop in front of the school gate.
+
+3
+00:00:05,569 --> 00:00:07,000
+Get on bus number eight there.
+
+4
+00:00:07,210 --> 00:00:09,640
+The bus passes the post office and the park.
+
+5
+00:00:09,822 --> 00:00:11,320
+Don't get off at the park stop.
+
+6
+00:00:11,520 --> 00:00:13,320
+Stay on for two more stops.
+
+7
+00:00:13,528 --> 00:00:15,000
+Get off at Central Station.
+
+8
+00:00:15,218 --> 00:00:17,560
+From there, you need to change to the metro.
+
+9
+00:00:17,746 --> 00:00:19,880
+The metro entrance is next to the bus stop.
+
+10
+00:00:20,114 --> 00:00:21,720
+Take the blue line heading east.
+
+11
+00:00:21,906 --> 00:00:24,680
+The train passes three stations before the museum.
+
+12
+00:00:24,882 --> 00:00:26,440
+Get off at Museum Station.
+
+13
+00:00:26,728 --> 00:00:29,560
+Signs from the station will lead you to the museum entrance.
+
+14
+00:00:29,778 --> 00:00:32,280
+The final walk takes only about five minutes.
+
+15
+00:00:32,515 --> 00:00:34,680
+The whole trip takes almost forty minutes.
+
+16
+00:00:34,906 --> 00:00:36,200
+You should bring your travel card.
+
+17
+00:00:36,468 --> 00:00:38,600
+That card works on both the bus and the metro.
+
+18
+00:00:38,914 --> 00:00:41,240
+If you miss your stop, get off at the next one.
+
+19
+00:00:41,482 --> 00:00:43,560
+You can ask a staff member how to get back.
+
+20
+00:00:43,807 --> 00:00:45,400
+I sent the route map to your phone.
+

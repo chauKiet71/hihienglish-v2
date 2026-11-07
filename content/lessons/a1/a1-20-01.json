@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-01",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 1,
+  "title": "Nói thích món ăn",
+  "sentences": [
+    {
+      "id": "a1-20-01-01",
+      "vi": "Tôi thích cơm.",
+      "en": "I like rice.",
+      "explanation": "“Like” diễn tả sở thích; “rice” không đếm được."
+    },
+    {
+      "id": "a1-20-01-02",
+      "vi": "Tôi thích ăn cơm với cá.",
+      "en": "I like eating rice with fish.",
+      "explanation": "“Like eating” nói sở thích ăn; “with” chỉ món đi kèm."
+    },
+    {
+      "id": "a1-20-01-03",
+      "vi": "Tôi thích món súp này.",
+      "en": "I like this soup.",
+      "explanation": "“This soup” chỉ món súp cụ thể."
+    },
+    {
+      "id": "a1-20-01-04",
+      "vi": "Món súp có vị ngon.",
+      "en": "The soup tastes good.",
+      "explanation": "“Tastes good” diễn tả vị món ăn."
+    },
+    {
+      "id": "a1-20-01-05",
+      "vi": "Tôi thích trứng vào bữa sáng.",
+      "en": "I like eggs for breakfast.",
+      "explanation": "“For breakfast” chỉ bữa ăn; “eggs” nói chung về trứng."
+    },
+    {
+      "id": "a1-20-01-06",
+      "vi": "Tôi thích một quả trứng luộc.",
+      "en": "I like a boiled egg.",
+      "explanation": "“Boiled” nghĩa là luộc, đứng trước “egg”."
+    },
+    {
+      "id": "a1-20-01-07",
+      "vi": "Tôi thích bánh mì nóng.",
+      "en": "I like warm bread.",
+      "explanation": "“Warm” là còn ấm; “bread” không đếm được."
+    },
+    {
+      "id": "a1-20-01-08",
+      "vi": "Tôi thích ăn bánh mì với bơ.",
+      "en": "I like bread with butter.",
+      "explanation": "“With butter” chỉ bơ ăn cùng bánh mì."
+    },
+    {
+      "id": "a1-20-01-09",
+      "vi": "Tôi thích thịt gà.",
+      "en": "I like chicken.",
+      "explanation": "“Chicken” chỉ thịt gà khi nói món ăn."
+    },
+    {
+      "id": "a1-20-01-10",
+      "vi": "Tôi thích thịt gà nướng.",
+      "en": "I like grilled chicken.",
+      "explanation": "“Grilled” nghĩa là nướng; đứng trước “chicken”."
+    },
+    {
+      "id": "a1-20-01-11",
+      "vi": "Tôi thích cà rốt.",
+      "en": "I like carrots.",
+      "explanation": "“Carrots” số nhiều khi nói chung về loại rau."
+    },
+    {
+      "id": "a1-20-01-12",
+      "vi": "Tôi thích cà rốt trong món súp.",
+      "en": "I like carrots in soup.",
+      "explanation": "“In soup” chỉ cà rốt là thành phần món súp."
+    },
+    {
+      "id": "a1-20-01-13",
+      "vi": "Tôi thích táo đỏ.",
+      "en": "I like red apples.",
+      "explanation": "Màu “red” đứng trước “apples”; số nhiều nói chung."
+    },
+    {
+      "id": "a1-20-01-14",
+      "vi": "Tôi thích chuối chín.",
+      "en": "I like ripe bananas.",
+      "explanation": "“Ripe” là chín; đứng trước danh từ số nhiều."
+    },
+    {
+      "id": "a1-20-01-15",
+      "vi": "Tôi thích mì với rau.",
+      "en": "I like noodles with vegetables.",
+      "explanation": "“With vegetables” chỉ rau ăn cùng mì."
+    },
+    {
+      "id": "a1-20-01-16",
+      "vi": "Tôi thích ăn mì vào bữa trưa.",
+      "en": "I like having noodles for lunch.",
+      "explanation": "“For lunch” chỉ bữa trưa; “like having” nêu sở thích."
+    },
+    {
+      "id": "a1-20-01-17",
+      "vi": "Tôi thích món ăn mẹ nấu.",
+      "en": "I like my mother's cooking.",
+      "explanation": "“Mother's” chỉ của mẹ; “cooking” ở đây là món mẹ nấu."
+    },
+    {
+      "id": "a1-20-01-18",
+      "vi": "Món yêu thích của tôi là bánh kếp.",
+      "en": "My favorite food is pancakes.",
+      "explanation": "“Favorite food” là món thích nhất; “pancakes” số nhiều."
+    },
+    {
+      "id": "a1-20-01-19",
+      "vi": "Tôi thích thử món mới.",
+      "en": "I like trying new foods.",
+      "explanation": "“Like trying” là thích thử; “new foods” là các món mới."
+    },
+    {
+      "id": "a1-20-01-20",
+      "vi": "Tôi thích ăn cùng gia đình.",
+      "en": "I like eating with my family.",
+      "explanation": "“With my family” chỉ người ăn cùng."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-15",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Ghi lại tên được nghe và Sửa lỗi đánh vần",
+  "sentences": [
+    {
+      "id": "a1-02-15-01",
+      "vi": "Xin chào, tôi muốn ghi lại tên bạn.",
+      "en": "Hello, I'd like to write down your name.",
+      "explanation": "“I'd like to” là cách nói lịch sự; “write down” nghĩa là ghi lại."
+    },
+    {
+      "id": "a1-02-15-02",
+      "vi": "Tên tôi là Phúc.",
+      "en": "My name is Phuc.",
+      "explanation": "“My name” là chủ ngữ số ít nên dùng “is”; tên riêng viết hoa."
+    },
+    {
+      "id": "a1-02-15-03",
+      "vi": "Bạn có thể đánh vần tên mình không?",
+      "en": "Can you spell your name?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “spell”."
+    },
+    {
+      "id": "a1-02-15-04",
+      "vi": "Được, tên tôi là P-H-U-C.",
+      "en": "Sure, it's P-H-U-C.",
+      "explanation": "“It's” là “it is”, chỉ tên đang được đánh vần."
+    },
+    {
+      "id": "a1-02-15-05",
+      "vi": "Xin hãy nói lại chữ thứ hai.",
+      "en": "Please say the second letter again.",
+      "explanation": "“Second” là số thứ tự; “again” yêu cầu lặp lại."
+    },
+    {
+      "id": "a1-02-15-06",
+      "vi": "Chữ thứ hai là H.",
+      "en": "The second letter is H.",
+      "explanation": "“The second letter” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-15-07",
+      "vi": "Tôi đã viết P-U-C.",
+      "en": "I wrote P-U-C.",
+      "explanation": "“Wrote” là quá khứ của “write”, nói về điều vừa ghi."
+    },
+    {
+      "id": "a1-02-15-08",
+      "vi": "Bạn đã bỏ sót chữ H.",
+      "en": "You left out the H.",
+      "explanation": "“Left out” là quá khứ của “leave out”, nghĩa là bỏ sót."
+    },
+    {
+      "id": "a1-02-15-09",
+      "vi": "Xin lỗi, tôi sẽ thêm chữ H.",
+      "en": "Sorry, I'll add the H.",
+      "explanation": "“I'll” là “I will”; “add” nghĩa là thêm vào."
+    },
+    {
+      "id": "a1-02-15-10",
+      "vi": "Chữ H đứng sau chữ P phải không?",
+      "en": "Does H come after P?",
+      "explanation": "“Does” tạo câu hỏi hiện tại đơn với chủ ngữ số ít “H”; sau “does” dùng “come”."
+    },
+    {
+      "id": "a1-02-15-11",
+      "vi": "Đúng, H đứng sau P.",
+      "en": "Yes, H comes after P.",
+      "explanation": "“Comes after” diễn tả thứ tự; chữ H là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-02-15-12",
+      "vi": "Bây giờ tôi đã viết P-H-U-C.",
+      "en": "Now I've written P-H-U-C.",
+      "explanation": "“I've written” nói về việc đã ghi xong và kết quả còn hiện tại."
+    },
+    {
+      "id": "a1-02-15-13",
+      "vi": "Bạn có thể kiểm tra giúp tôi không?",
+      "en": "Can you check it for me?",
+      "explanation": "“Can you” là lời nhờ; sau “can” dùng động từ nguyên mẫu “check”."
+    },
+    {
+      "id": "a1-02-15-14",
+      "vi": "Chữ cuối phải là C.",
+      "en": "The last letter should be C.",
+      "explanation": "“Should be” nêu chữ đúng cần có ở vị trí cuối."
+    },
+    {
+      "id": "a1-02-15-15",
+      "vi": "Đúng rồi, chữ cuối là C.",
+      "en": "That's right, the last letter is C.",
+      "explanation": "“That's right” xác nhận; “the last letter” chỉ vị trí cuối."
+    },
+    {
+      "id": "a1-02-15-16",
+      "vi": "Tên bạn có bốn chữ cái.",
+      "en": "Your name has four letters.",
+      "explanation": "“Your name” số ít nên dùng “has”; sau “four” là “letters” số nhiều."
+    },
+    {
+      "id": "a1-02-15-17",
+      "vi": "Xin hãy viết hoa chữ P.",
+      "en": "Please capitalize the P.",
+      "explanation": "“Capitalize” nghĩa là viết hoa; “please” làm yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-02-15-18",
+      "vi": "Tôi đã sửa tên rồi.",
+      "en": "I've corrected the name.",
+      "explanation": "“I've corrected” nhấn mạnh kết quả sửa xong ở hiện tại."
+    },
+    {
+      "id": "a1-02-15-19",
+      "vi": "Bây giờ tên được viết đúng.",
+      "en": "The name is spelled correctly now.",
+      "explanation": "“Is spelled correctly” diễn tả tên được viết đúng; “now” là lúc này."
+    },
+    {
+      "id": "a1-02-15-20",
+      "vi": "Cảm ơn bạn đã kiểm tra.",
+      "en": "Thank you for checking.",
+      "explanation": "Sau giới từ “for”, động từ “check” dùng dạng “-ing”."
+    }
+  ]
+}

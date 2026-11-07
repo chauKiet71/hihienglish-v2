@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-02",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 2,
+  "title": "Đọc yêu cầu công việc",
+  "sentences": [
+    {"id":"b1-10-02-01","vi":"Tôi mở tin tuyển dụng cho vị trí thiết kế đồ họa mới vào nghề.","en":"I opened a job listing for a junior graphic designer.","explanation":"‘A job listing for’ là tin tuyển người cho vị trí; ‘junior’ chỉ cấp mới vào nghề."},
+    {"id":"b1-10-02-02","vi":"Trước khi đọc chi tiết, tôi xem chức danh và địa điểm làm việc.","en":"Before reading the details, I checked the job title and work location.","explanation":"‘Before reading’ nêu việc làm trước; ‘job title’ là chức danh trong tin."},
+    {"id":"b1-10-02-03","vi":"Tin ghi rằng công việc chủ yếu là thiết kế hình ảnh cho mạng xã hội.","en":"The listing said that the main task was creating images for social media.","explanation":"‘Said that’ dẫn nội dung tin; ‘main task’ là nhiệm vụ chính."},
+    {"id":"b1-10-02-04","vi":"Tôi đọc phần nhiệm vụ để hiểu mình sẽ làm gì mỗi ngày.","en":"I read the responsibilities section to understand what I would do each day.","explanation":"‘Responsibilities section’ là phần mô tả nhiệm vụ; ‘to understand’ nêu mục đích đọc."},
+    {"id":"b1-10-02-05","vi":"Một nhiệm vụ là chỉnh sửa hình ảnh theo góp ý của nhóm.","en":"One responsibility was editing images based on feedback from the team.","explanation":"‘One responsibility was’ giới thiệu một nhiệm vụ; ‘based on feedback’ là dựa theo góp ý."},
+    {"id":"b1-10-02-06","vi":"Tôi gạch chân yêu cầu biết sử dụng phần mềm thiết kế cơ bản.","en":"I underlined the requirement to use basic design software.","explanation":"‘Underlined’ là gạch chân; ‘requirement to use’ nêu kỹ năng được yêu cầu."},
+    {"id":"b1-10-02-07","vi":"Tin cũng yêu cầu ứng viên có thể làm việc theo thời hạn.","en":"The listing also required applicants to work to deadlines.","explanation":"‘Required applicants to’ nêu điều ứng viên cần làm; ‘work to deadlines’ là làm việc đúng hạn."},
+    {"id":"b1-10-02-08","vi":"Tôi phân biệt kỹ năng bắt buộc với kỹ năng chỉ được ưu tiên.","en":"I separated the essential skills from the preferred skills.","explanation":"‘Essential skills’ là kỹ năng bắt buộc; ‘preferred skills’ là kỹ năng được ưu tiên."},
+    {"id":"b1-10-02-09","vi":"Kinh nghiệm làm video ngắn được ưu tiên, nhưng không bắt buộc.","en":"Experience making short videos was preferred, but it was not required.","explanation":"‘Was preferred’ nghĩa là được ưu tiên; ‘not required’ làm rõ đó không phải điều kiện bắt buộc."},
+    {"id":"b1-10-02-10","vi":"Công ty muốn ứng viên có ít nhất sáu tháng kinh nghiệm làm dự án.","en":"The company wanted applicants to have at least six months of project experience.","explanation":"‘Wanted applicants to have’ nêu mong muốn của công ty; ‘at least’ là tối thiểu."},
+    {"id":"b1-10-02-11","vi":"Tôi kiểm tra xem các dự án trong khóa học của mình có liên quan không.","en":"I checked whether my course projects were relevant.","explanation":"‘Checked whether’ nêu điều cần xác định; ‘relevant’ nghĩa là có liên quan đến công việc."},
+    {"id":"b1-10-02-12","vi":"Tin không nói rõ dự án học tập có được tính là kinh nghiệm hay không.","en":"The listing did not say whether student projects counted as experience.","explanation":"‘Did not say whether’ chỉ thông tin chưa rõ; ‘counted as’ là được tính là."},
+    {"id":"b1-10-02-13","vi":"Tôi ghi câu hỏi đó vào sổ để hỏi nhà tuyển dụng sau.","en":"I wrote that question in my notebook to ask the employer later.","explanation":"‘Wrote ... in my notebook’ diễn tả ghi vào sổ; ‘to ask’ nêu mục đích."},
+    {"id":"b1-10-02-14","vi":"Tôi đọc tiếp phần giờ làm và thấy đây là công việc toàn thời gian.","en":"I then read the working hours and saw that it was a full-time job.","explanation":"‘Working hours’ là giờ làm; ‘full-time job’ là công việc toàn thời gian."},
+    {"id":"b1-10-02-15","vi":"Vị trí yêu cầu có mặt tại văn phòng ba ngày mỗi tuần.","en":"The role required employees to be in the office three days a week.","explanation":"‘Required employees to’ nêu yêu cầu với nhân viên; ‘three days a week’ chỉ tần suất."},
+    {"id":"b1-10-02-16","vi":"Vì tôi ở gần văn phòng, lịch đó phù hợp với mình.","en":"Because I lived near the office, that schedule worked for me.","explanation":"‘Because’ nêu lý do; ‘worked for me’ nghĩa là phù hợp với hoàn cảnh của tôi."},
+    {"id":"b1-10-02-17","vi":"Tôi xem kỹ hạn nộp hồ sơ để không bỏ lỡ cơ hội.","en":"I checked the application deadline carefully so I would not miss the opportunity.","explanation":"‘Application deadline’ là hạn nộp hồ sơ; ‘so I would not’ nêu mục đích tránh bỏ lỡ."},
+    {"id":"b1-10-02-18","vi":"Tin yêu cầu nộp hồ sơ và một tập hợp các mẫu thiết kế.","en":"The listing asked for a résumé and a portfolio of design work.","explanation":"‘Asked for’ nêu tài liệu phải nộp; ‘portfolio’ là tập hợp các sản phẩm mẫu."},
+    {"id":"b1-10-02-19","vi":"Tôi đánh dấu từng tài liệu để chuẩn bị đủ trước khi ứng tuyển.","en":"I made a checklist of the documents so I could prepare everything before applying.","explanation":"‘Made a checklist’ là lập danh sách kiểm tra; ‘before applying’ chỉ thời điểm chuẩn bị."},
+    {"id":"b1-10-02-20","vi":"Đọc kỹ yêu cầu giúp tôi biết mình đáp ứng được điều nào và cần hỏi thêm điều gì.","en":"Reading the requirements carefully helped me see which ones I met and what I still needed to ask.","explanation":"‘Reading ... helped me’ nêu lợi ích của việc đọc; ‘which ones I met’ chỉ những yêu cầu tôi đáp ứng."}
+  ]
+}

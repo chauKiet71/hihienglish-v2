@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-12",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 12,
+  "title": "Đọc và chọn thông tin: Nói về anh chị em và Hỏi số người trong gia đình",
+  "sentences": [
+    {
+      "id": "a1-04-12-01",
+      "vi": "Đây là gia đình của Mai.",
+      "en": "This is Mai's family.",
+      "explanation": "“Mai's” là sở hữu cách, nghĩa là gia đình của Mai."
+    },
+    {
+      "id": "a1-04-12-02",
+      "vi": "Gia đình Mai có bốn người.",
+      "en": "There are four people in Mai's family.",
+      "explanation": "“There are” giới thiệu số lượng; “people” là số nhiều."
+    },
+    {
+      "id": "a1-04-12-03",
+      "vi": "Mai có một anh trai.",
+      "en": "Mai has an older brother.",
+      "explanation": "“Mai” số ít nên dùng “has”; “an” đứng trước “older”."
+    },
+    {
+      "id": "a1-04-12-04",
+      "vi": "Anh trai Mai tên là Huy.",
+      "en": "Mai's older brother is called Huy.",
+      "explanation": "“Is called” giới thiệu tên của một người; “Mai's” chỉ quan hệ."
+    },
+    {
+      "id": "a1-04-12-05",
+      "vi": "Huy mười sáu tuổi.",
+      "en": "Huy is sixteen years old.",
+      "explanation": "Tuổi dùng mẫu “be + số tuổi + years old”."
+    },
+    {
+      "id": "a1-04-12-06",
+      "vi": "Mai mười hai tuổi.",
+      "en": "Mai is twelve years old.",
+      "explanation": "Tên riêng “Mai” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-04-12-07",
+      "vi": "Ai lớn tuổi hơn?",
+      "en": "Who is older?",
+      "explanation": "“Who” hỏi người; “older” là dạng so sánh hơn của “old”."
+    },
+    {
+      "id": "a1-04-12-08",
+      "vi": "Huy lớn tuổi hơn Mai.",
+      "en": "Huy is older than Mai.",
+      "explanation": "“Older than” diễn tả lớn tuổi hơn người khác."
+    },
+    {
+      "id": "a1-04-12-09",
+      "vi": "Mai có em gái không?",
+      "en": "Does Mai have a younger sister?",
+      "explanation": "“Mai” là chủ ngữ số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-04-12-10",
+      "vi": "Không, Mai không có em gái.",
+      "en": "No, Mai doesn't have a younger sister.",
+      "explanation": "“Doesn't have” phủ định hiện tại đơn với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-04-12-11",
+      "vi": "Bố Mai là bác sĩ.",
+      "en": "Mai's father is a doctor.",
+      "explanation": "Nghề nghiệp số ít “doctor” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-12-12",
+      "vi": "Mẹ Mai là giáo viên.",
+      "en": "Mai's mother is a teacher.",
+      "explanation": "“Mai's mother” số ít đi với “is”; “teacher” cần “a”."
+    },
+    {
+      "id": "a1-04-12-13",
+      "vi": "Huy là anh trai của ai?",
+      "en": "Whose older brother is Huy?",
+      "explanation": "“Whose” hỏi quan hệ sở hữu; “older brother” là anh trai."
+    },
+    {
+      "id": "a1-04-12-14",
+      "vi": "Huy là anh trai của Mai.",
+      "en": "Huy is Mai's older brother.",
+      "explanation": "Dấu “'s” sau “Mai” diễn tả quan hệ gia đình."
+    },
+    {
+      "id": "a1-04-12-15",
+      "vi": "Gia đình của An có ba người.",
+      "en": "There are three people in An's family.",
+      "explanation": "“There are” đi với “three people” số nhiều."
+    },
+    {
+      "id": "a1-04-12-16",
+      "vi": "An là con một.",
+      "en": "An is an only child.",
+      "explanation": "“An only child” là cụm chỉ người không có anh chị em."
+    },
+    {
+      "id": "a1-04-12-17",
+      "vi": "An có anh chị em không?",
+      "en": "Does An have any siblings?",
+      "explanation": "“Any” thường dùng trong câu hỏi; “siblings” chỉ anh chị em."
+    },
+    {
+      "id": "a1-04-12-18",
+      "vi": "Không, An không có anh chị em.",
+      "en": "No, An doesn't have any siblings.",
+      "explanation": "“Doesn't have any” diễn tả không có người nào trong nhóm đó."
+    },
+    {
+      "id": "a1-04-12-19",
+      "vi": "Gia đình nào đông người hơn?",
+      "en": "Which family is bigger?",
+      "explanation": "“Which” hỏi lựa chọn giữa các gia đình; “bigger” là so sánh hơn."
+    },
+    {
+      "id": "a1-04-12-20",
+      "vi": "Gia đình Mai đông người hơn.",
+      "en": "Mai's family is bigger.",
+      "explanation": "“Mai's family” số ít dùng “is”; “bigger” chỉ quy mô lớn hơn."
+    }
+  ]
+}

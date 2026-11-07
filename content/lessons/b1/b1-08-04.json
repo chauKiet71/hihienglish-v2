@@ -1,0 +1,30 @@
+{
+  "id": "b1-08-04",
+  "level": "B1",
+  "topicNumber": 8,
+  "topic": "Quản lý thời gian",
+  "lessonNumber": 4,
+  "title": "Ước lượng thời gian nhiệm vụ",
+  "sentences": [
+    {"id":"b1-08-04-01","vi":"Quản lý nhờ tôi viết lời giới thiệu cho bốn cuốn sách trên trang cửa hàng.","en":"My manager asks me to write descriptions for four books on the shop's website.","explanation":"‘Asks me to write’ nêu yêu cầu; ‘for four books’ xác định khối lượng việc."},
+    {"id":"b1-08-04-02","vi":"Trước khi nhận hạn hoàn thành, tôi muốn ước lượng việc này mất bao lâu.","en":"Before agreeing on a deadline, I want to estimate how long the task will take.","explanation":"Sau ‘before’ dùng động từ thêm ‘-ing’; ‘how long ... will take’ hỏi thời lượng gián tiếp."},
+    {"id":"b1-08-04-03","vi":"Tôi chia việc thành tìm thông tin, viết nội dung và kiểm tra lại.","en":"I divide the task into gathering information, writing and reviewing.","explanation":"‘Divide ... into ...’ là chia thành; ba động từ thêm ‘-ing’ gọi tên các bước."},
+    {"id":"b1-08-04-04","vi":"Lần trước, tôi mất khoảng mười lăm phút để viết một lời giới thiệu.","en":"Last time, it took me about fifteen minutes to write one description.","explanation":"‘It took me ... to’ nêu thời gian đã dùng; ‘about’ cho biết số gần đúng."},
+    {"id":"b1-08-04-05","vi":"Với bốn cuốn sách, phần viết có thể mất khoảng một giờ.","en":"For four books, the writing may take about an hour.","explanation":"‘May take’ nêu ước lượng chưa chắc chắn; ‘about an hour’ là khoảng một giờ."},
+    {"id":"b1-08-04-06","vi":"Tôi dành thêm ba mươi phút để kiểm tra tên sách, tác giả và giá.","en":"I allow another thirty minutes to check the titles, authors and prices.","explanation":"‘Allow another’ là dự trù thêm; ‘to check’ nêu mục đích dùng thời gian."},
+    {"id":"b1-08-04-07","vi":"Tôi dự trù hai mươi phút để đọc lại và sửa lỗi đánh máy.","en":"I allow twenty minutes to reread the text and correct typing errors.","explanation":"‘Allow twenty minutes’ nêu phần thời gian dự trù; ‘to reread’ chỉ mục đích."},
+    {"id":"b1-08-04-08","vi":"Tổng ba phần đó là một giờ năm mươi phút.","en":"Those three parts add up to one hour and fifty minutes.","explanation":"‘Add up to’ diễn đạt tổng; ‘three parts’ nhắc ba phần công việc."},
+    {"id":"b1-08-04-09","vi":"Tôi chừa thêm hai mươi phút phòng khi phải tìm lại thông tin.","en":"I add a twenty-minute buffer in case I need to check any information again.","explanation":"‘Buffer’ là thời gian dự phòng; ‘in case’ nêu tình huống có thể phát sinh."},
+    {"id":"b1-08-04-10","vi":"Như vậy, tôi đặt lịch hai giờ mười phút cho toàn bộ nhiệm vụ.","en":"Therefore, I schedule two hours and ten minutes for the whole task.","explanation":"‘Therefore’ dẫn kết quả tính toán; ‘schedule’ là xếp thời gian vào lịch."},
+    {"id":"b1-08-04-11","vi":"Tôi hỏi quản lý liệu ảnh bìa đã có sẵn hay tôi phải chụp thêm.","en":"I ask my manager whether the cover images are ready or I need to take new photos.","explanation":"‘Whether ... or ...’ đưa hai khả năng; câu hỏi giúp xác định phạm vi việc."},
+    {"id":"b1-08-04-12","vi":"Chị ấy nói ảnh đã có, nên tôi không cần tính thời gian chụp.","en":"She says the images are ready, so I do not need to allow time for photography.","explanation":"‘So’ nêu hệ quả; ‘allow time for’ là dự trù thời gian cho một việc."},
+    {"id":"b1-08-04-13","vi":"Chiều thứ tư, tôi bắt đầu làm và ghi giờ kết thúc từng phần.","en":"On Wednesday afternoon, I start work and note when I finish each part.","explanation":"‘On Wednesday afternoon’ đặt thời điểm; ‘when I finish’ là thông tin cần ghi."},
+    {"id":"b1-08-04-14","vi":"Lời giới thiệu đầu tiên mất hai mươi lăm phút vì tôi phải kiểm tra lại giá.","en":"The first description takes twenty-five minutes because I have to check the price again.","explanation":"‘Takes’ nói thời lượng thực tế; ‘because’ nêu lý do dài hơn dự tính."},
+    {"id":"b1-08-04-15","vi":"Ba lời giới thiệu còn lại đều mất khoảng mười lăm phút như dự đoán.","en":"The other three descriptions each take about fifteen minutes, as expected.","explanation":"‘Each take’ nêu thời lượng từng lời giới thiệu; ‘as expected’ là như dự đoán."},
+    {"id":"b1-08-04-16","vi":"Tôi vẫn dành đủ thời gian kiểm tra tên sách và đọc lại nội dung.","en":"I still spend the planned time checking book details and reviewing the text.","explanation":"‘Still’ nhấn mạnh không bỏ bước kiểm tra; sau ‘spend time’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-04-17","vi":"Cuối cùng, tôi hoàn thành trong hai giờ, lâu hơn ước lượng ban đầu mười phút.","en":"In the end, I finish in two hours, ten minutes longer than my original estimate.","explanation":"‘In the end’ dẫn kết quả; ‘longer than’ so sánh thời gian thực tế với ước lượng."},
+    {"id":"b1-08-04-18","vi":"Tôi vẫn xong trước khung lịch hai giờ mười phút nhờ phần thời gian dự phòng.","en":"I still finish within my two-hour-and-ten-minute slot because of the buffer.","explanation":"‘Within’ nghĩa là trong giới hạn; ‘because of’ dẫn lý do bằng danh từ."},
+    {"id":"b1-08-04-19","vi":"Lần sau, tôi sẽ hỏi về ảnh và thông tin sản phẩm trước khi báo thời gian cần làm.","en":"Next time, I will ask about images and product details before giving a time estimate.","explanation":"‘Next time’ nêu điều chỉnh cho lần sau; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-08-04-20","vi":"Ước lượng tốt giúp tôi trao đổi hạn làm việc rõ ràng hơn với quản lý.","en":"A useful estimate helps me discuss deadlines more clearly with my manager.","explanation":"‘Helps me discuss’ nêu ích lợi; ‘more clearly’ so sánh độ rõ ràng khi trao đổi."}
+  ]
+}

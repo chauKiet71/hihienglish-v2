@@ -1,0 +1,130 @@
+{
+  "id": "a1-07-14",
+  "level": "A1",
+  "topicNumber": 7,
+  "topic": "Màu sắc và hình dạng",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Chọn đồ vật theo mô tả và So sánh hai màu",
+  "sentences": [
+    {
+      "id": "a1-07-14-01",
+      "vi": "Quả táo này màu đỏ.",
+      "en": "This apple is red.",
+      "explanation": "“This apple” số ít đi với “is”; “red” là màu đỏ."
+    },
+    {
+      "id": "a1-07-14-02",
+      "vi": "Quả táo kia màu xanh.",
+      "en": "That apple is green.",
+      "explanation": "“That” chỉ quả ở xa hơn; “green” là xanh lá."
+    },
+    {
+      "id": "a1-07-14-03",
+      "vi": "Quả nào đỏ hơn?",
+      "en": "Which apple is redder?",
+      "explanation": "“Redder” là so sánh hơn của “red”, gấp đôi chữ d khi thêm “-er”."
+    },
+    {
+      "id": "a1-07-14-04",
+      "vi": "Quả táo này đỏ hơn.",
+      "en": "This apple is redder.",
+      "explanation": "“Redder” so sánh sắc đỏ của quả này với quả khác đã biết."
+    },
+    {
+      "id": "a1-07-14-05",
+      "vi": "Lá cây này màu xanh lá nhạt.",
+      "en": "This leaf is light green.",
+      "explanation": "“Light green” là xanh lá nhạt; “leaf” là danh từ số ít."
+    },
+    {
+      "id": "a1-07-14-06",
+      "vi": "Lá kia màu xanh lá đậm.",
+      "en": "That leaf is dark green.",
+      "explanation": "“Dark green” là xanh lá đậm; “that” chỉ lá ở xa hơn."
+    },
+    {
+      "id": "a1-07-14-07",
+      "vi": "Lá nào có màu đậm hơn?",
+      "en": "Which leaf is darker?",
+      "explanation": "“Darker” là dạng so sánh hơn của “dark”."
+    },
+    {
+      "id": "a1-07-14-08",
+      "vi": "Lá kia đậm màu hơn.",
+      "en": "That leaf is darker.",
+      "explanation": "“That leaf” số ít dùng “is”; “darker” là đậm hơn."
+    },
+    {
+      "id": "a1-07-14-09",
+      "vi": "Bầu trời hôm nay màu xanh nhạt.",
+      "en": "The sky is light blue today.",
+      "explanation": "“Light blue” nêu sắc độ; “today” chỉ hôm nay."
+    },
+    {
+      "id": "a1-07-14-10",
+      "vi": "Chiếc áo của tôi có màu xanh đậm.",
+      "en": "My shirt is dark blue.",
+      "explanation": "“Dark blue” là xanh dương đậm; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-07-14-11",
+      "vi": "Áo và trời có cùng màu không?",
+      "en": "Are the shirt and the sky the same color?",
+      "explanation": "Hai vật nối bằng “and” nên câu hỏi dùng “are”."
+    },
+    {
+      "id": "a1-07-14-12",
+      "vi": "Không, áo có màu đậm hơn.",
+      "en": "No, the shirt is darker.",
+      "explanation": "“No” bác bỏ ý cùng màu; “darker” là so sánh hơn."
+    },
+    {
+      "id": "a1-07-14-13",
+      "vi": "Tuyết trong tranh màu trắng.",
+      "en": "The snow in the picture is white.",
+      "explanation": "“Snow” không đếm được nên dùng “is”; “in the picture” nêu bối cảnh."
+    },
+    {
+      "id": "a1-07-14-14",
+      "vi": "Đám mây trong tranh màu xám.",
+      "en": "The cloud in the picture is grey.",
+      "explanation": "“The cloud” số ít đi với “is”; “grey” là xám."
+    },
+    {
+      "id": "a1-07-14-15",
+      "vi": "Vật nào sáng màu hơn?",
+      "en": "Which one is lighter?",
+      "explanation": "“One” thay cho vật đã biết; “lighter” là nhạt màu hơn."
+    },
+    {
+      "id": "a1-07-14-16",
+      "vi": "Tuyết sáng màu hơn.",
+      "en": "The snow is lighter.",
+      "explanation": "“Snow” số ít về ngữ pháp; “lighter” so sánh sắc độ."
+    },
+    {
+      "id": "a1-07-14-17",
+      "vi": "Chiếc cốc màu cam ở cạnh quả cam.",
+      "en": "The orange cup is next to the orange.",
+      "explanation": "“Orange” đầu là tính từ màu; “the orange” sau là danh từ quả cam."
+    },
+    {
+      "id": "a1-07-14-18",
+      "vi": "Hai vật đó có cùng màu cam.",
+      "en": "Both objects are orange.",
+      "explanation": "“Both” nói cả hai vật; “objects” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-07-14-19",
+      "vi": "Hãy viết màu của chiếc cốc.",
+      "en": "Write the color of the cup.",
+      "explanation": "“Write” là mệnh lệnh; “of the cup” xác định màu thuộc về vật nào."
+    },
+    {
+      "id": "a1-07-14-20",
+      "vi": "Chiếc cốc màu cam, nhưng cái đĩa màu vàng.",
+      "en": "The cup is orange, but the plate is yellow.",
+      "explanation": "“But” nối hai mệnh đề có màu khác nhau."
+    }
+  ]
+}

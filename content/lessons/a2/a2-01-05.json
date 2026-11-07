@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-05",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 5,
+  "title": "Kể việc đã làm buổi tối",
+  "sentences": [
+    {
+      "id": "a2-01-05-01",
+      "vi": "Tối qua tôi ăn cơm cùng gia đình.",
+      "en": "I had dinner with my family last night.",
+      "explanation": "“Had dinner” kể bữa tối đã qua; “last night” là tối qua."
+    },
+    {
+      "id": "a2-01-05-02",
+      "vi": "Chúng tôi ăn cá và rau.",
+      "en": "We ate fish and vegetables.",
+      "explanation": "“Ate” là quá khứ của “eat”."
+    },
+    {
+      "id": "a2-01-05-03",
+      "vi": "Mẹ hỏi tôi hôm nay ở trường thế nào.",
+      "en": "My mother asked about my day at school.",
+      "explanation": "“Asked about” nghĩa là hỏi về một việc."
+    },
+    {
+      "id": "a2-01-05-04",
+      "vi": "Tôi kể cho mẹ nghe về bài kiểm tra.",
+      "en": "I told her about the test.",
+      "explanation": "“Told her about” là kể cho mẹ về điều gì."
+    },
+    {
+      "id": "a2-01-05-05",
+      "vi": "Em trai tôi nói một câu chuyện vui.",
+      "en": "My younger brother told a funny story.",
+      "explanation": "“Told” là quá khứ của “tell”; “funny” là vui."
+    },
+    {
+      "id": "a2-01-05-06",
+      "vi": "Cả nhà đã cười rất nhiều.",
+      "en": "Everyone laughed a lot.",
+      "explanation": "“Laughed” nói hành động cười đã diễn ra."
+    },
+    {
+      "id": "a2-01-05-07",
+      "vi": "Sau bữa tối, tôi giúp bố rửa bát.",
+      "en": "After dinner, I helped my father wash the dishes.",
+      "explanation": "“Helped ... wash” là giúp ai làm việc gì."
+    },
+    {
+      "id": "a2-01-05-08",
+      "vi": "Tôi lau bàn trong khi bố cất bát.",
+      "en": "I wiped the table while my father put the dishes away.",
+      "explanation": "“While” nối hai việc cùng lúc; “put ... away” là cất đi."
+    },
+    {
+      "id": "a2-01-05-09",
+      "vi": "Sau đó tôi gọi điện cho bà.",
+      "en": "Then I called my grandmother.",
+      "explanation": "“Then” chỉ việc tiếp theo; “called” là đã gọi điện."
+    },
+    {
+      "id": "a2-01-05-10",
+      "vi": "Bà hỏi liệu tôi có khỏe không.",
+      "en": "She asked if I was well.",
+      "explanation": "“Asked if” kể lại câu hỏi có hoặc không."
+    },
+    {
+      "id": "a2-01-05-11",
+      "vi": "Tôi bảo bà rằng tôi vẫn khỏe.",
+      "en": "I told her that I was fine.",
+      "explanation": "“Told her that” dẫn điều tôi đã nói với bà."
+    },
+    {
+      "id": "a2-01-05-12",
+      "vi": "Chúng tôi trò chuyện trong mười phút.",
+      "en": "We talked for ten minutes.",
+      "explanation": "“For ten minutes” chỉ khoảng thời gian trò chuyện."
+    },
+    {
+      "id": "a2-01-05-13",
+      "vi": "Tôi xem dự báo thời tiết trước khi đi ngủ.",
+      "en": "I checked the weather forecast before bed.",
+      "explanation": "“Checked” nghĩa là đã xem; “before bed” là trước giờ ngủ."
+    },
+    {
+      "id": "a2-01-05-14",
+      "vi": "Dự báo nói sáng mai sẽ mưa.",
+      "en": "The forecast said it would rain the next morning.",
+      "explanation": "“Would rain” diễn tả tương lai nhìn từ tối hôm trước."
+    },
+    {
+      "id": "a2-01-05-15",
+      "vi": "Tôi đặt một chiếc ô cạnh cửa.",
+      "en": "I put an umbrella by the door.",
+      "explanation": "“Put” không đổi ở quá khứ; “by the door” là cạnh cửa."
+    },
+    {
+      "id": "a2-01-05-16",
+      "vi": "Tôi chuẩn bị quần áo cho ngày hôm sau.",
+      "en": "I prepared my clothes for the next day.",
+      "explanation": "“Prepared” là đã chuẩn bị; “for” nêu mục đích."
+    },
+    {
+      "id": "a2-01-05-17",
+      "vi": "Tôi đọc một chương sách trên giường.",
+      "en": "I read one chapter in bed.",
+      "explanation": "“Read” dạng quá khứ viết giống hiện tại; “chapter” là chương sách."
+    },
+    {
+      "id": "a2-01-05-18",
+      "vi": "Cuốn sách hay đến mức tôi muốn đọc tiếp.",
+      "en": "The book was so good that I wanted to keep reading.",
+      "explanation": "“So ... that” diễn tả mức độ và kết quả."
+    },
+    {
+      "id": "a2-01-05-19",
+      "vi": "Nhưng tôi tắt đèn lúc mười giờ.",
+      "en": "But I turned off the light at ten.",
+      "explanation": "“Turned off” là đã tắt; “at ten” chỉ thời điểm."
+    },
+    {
+      "id": "a2-01-05-20",
+      "vi": "Tôi ngủ ngon vì mệt sau một ngày bận rộn.",
+      "en": "I slept well because I was tired after a busy day.",
+      "explanation": "“Because” nêu lý do; “after a busy day” là sau một ngày bận rộn."
+    }
+  ]
+}

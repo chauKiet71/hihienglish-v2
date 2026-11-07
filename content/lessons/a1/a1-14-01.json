@@ -1,0 +1,130 @@
+{
+  "id": "a1-14-01",
+  "level": "A1",
+  "topicNumber": 14,
+  "topic": "Hoạt động hằng ngày",
+  "lessonNumber": 1,
+  "title": "Thức dậy và đi ngủ",
+  "sentences": [
+    {
+      "id": "a1-14-01-01",
+      "vi": "Tôi thức dậy lúc sáu giờ.",
+      "en": "I wake up at six.",
+      "explanation": "“Wake up” là thức dậy; “at” đứng trước giờ cụ thể."
+    },
+    {
+      "id": "a1-14-01-02",
+      "vi": "Đồng hồ báo thức reo lúc sáu giờ.",
+      "en": "My alarm clock rings at six.",
+      "explanation": "“Rings” đi với chủ ngữ số ít “alarm clock”."
+    },
+    {
+      "id": "a1-14-01-03",
+      "vi": "Tôi ra khỏi giường ngay.",
+      "en": "I get out of bed right away.",
+      "explanation": "“Get out of bed” là ra khỏi giường; “right away” là ngay lập tức."
+    },
+    {
+      "id": "a1-14-01-04",
+      "vi": "Em trai tôi thức dậy muộn hơn.",
+      "en": "My younger brother wakes up later.",
+      "explanation": "“Wakes up” thêm “s” với chủ ngữ số ít; “later” là muộn hơn."
+    },
+    {
+      "id": "a1-14-01-05",
+      "vi": "Bạn thức dậy lúc mấy giờ?",
+      "en": "What time do you wake up?",
+      "explanation": "“What time” hỏi giờ; sau “do” dùng “wake up” nguyên dạng."
+    },
+    {
+      "id": "a1-14-01-06",
+      "vi": "Tôi thường thức dậy lúc bảy giờ.",
+      "en": "I usually wake up at seven.",
+      "explanation": "“Usually” chỉ thói quen; “at seven” là lúc bảy giờ."
+    },
+    {
+      "id": "a1-14-01-07",
+      "vi": "Hôm nay tôi dậy sớm.",
+      "en": "I got up early today.",
+      "explanation": "“Got up” là quá khứ của “get up”; “early” là sớm."
+    },
+    {
+      "id": "a1-14-01-08",
+      "vi": "Tôi mở rèm sau khi thức dậy.",
+      "en": "I open the curtains after I wake up.",
+      "explanation": "“After” nối hai hành động theo thứ tự thời gian."
+    },
+    {
+      "id": "a1-14-01-09",
+      "vi": "Buổi tối tôi thấy buồn ngủ.",
+      "en": "I feel sleepy in the evening.",
+      "explanation": "“Feel sleepy” là thấy buồn ngủ; “in the evening” chỉ buổi tối."
+    },
+    {
+      "id": "a1-14-01-10",
+      "vi": "Tôi đi ngủ lúc chín giờ.",
+      "en": "I go to bed at nine.",
+      "explanation": "“Go to bed” là đi ngủ; “at nine” chỉ giờ."
+    },
+    {
+      "id": "a1-14-01-11",
+      "vi": "Bạn đi ngủ lúc mấy giờ?",
+      "en": "What time do you go to bed?",
+      "explanation": "“What time” hỏi giờ của thói quen đi ngủ."
+    },
+    {
+      "id": "a1-14-01-12",
+      "vi": "Tôi không đi ngủ muộn.",
+      "en": "I don't go to bed late.",
+      "explanation": "“Don't” phủ định thói quen với chủ ngữ “I”."
+    },
+    {
+      "id": "a1-14-01-13",
+      "vi": "Mẹ tôi đọc sách trước khi đi ngủ.",
+      "en": "My mother reads before bed.",
+      "explanation": "“Reads” đi với chủ ngữ số ít; “before bed” là trước giờ ngủ."
+    },
+    {
+      "id": "a1-14-01-14",
+      "vi": "Tôi tắt đèn trước khi ngủ.",
+      "en": "I turn off the light before I sleep.",
+      "explanation": "“Turn off” là tắt; “before” chỉ thứ tự."
+    },
+    {
+      "id": "a1-14-01-15",
+      "vi": "Em gái tôi ngủ lúc tám rưỡi.",
+      "en": "My younger sister goes to bed at eight thirty.",
+      "explanation": "“Goes to bed” diễn tả đi ngủ với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-14-01-16",
+      "vi": "Cuối tuần tôi thức dậy muộn hơn.",
+      "en": "I wake up later on weekends.",
+      "explanation": "“On weekends” chỉ cuối tuần; “later” là muộn hơn."
+    },
+    {
+      "id": "a1-14-01-17",
+      "vi": "Tối qua tôi đi ngủ sớm.",
+      "en": "I went to bed early last night.",
+      "explanation": "“Went” là quá khứ của “go”; “last night” là tối qua."
+    },
+    {
+      "id": "a1-14-01-18",
+      "vi": "Sáng nay tôi thức dậy lúc sáu rưỡi.",
+      "en": "I woke up at six thirty this morning.",
+      "explanation": "“Woke up” là quá khứ của “wake up”."
+    },
+    {
+      "id": "a1-14-01-19",
+      "vi": "Tôi ngủ đủ giấc.",
+      "en": "I get enough sleep.",
+      "explanation": "“Enough sleep” là đủ giấc ngủ; “sleep” ở đây là danh từ."
+    },
+    {
+      "id": "a1-14-01-20",
+      "vi": "Một giấc ngủ ngon giúp tôi khỏe hơn.",
+      "en": "A good night's sleep helps me feel better.",
+      "explanation": "“Helps me feel” là giúp tôi cảm thấy; “better” là tốt hơn."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:03,160
+This essay compares my neighbourhood with my aunt's village.
+
+2
+00:00:03,491 --> 00:00:07,240
+I will look at housing, transport, and daily activities.
+
+3
+00:00:07,491 --> 00:00:11,720
+My neighbourhood has many apartments and very few homes with private yards.
+
+4
+00:00:11,969 --> 00:00:15,480
+In my aunt's village, homes usually have more outdoor space.
+
+5
+00:00:15,719 --> 00:00:19,960
+I enjoy my apartment's small balcony, but my aunt can grow plants in her garden.
+
+6
+00:00:20,144 --> 00:00:23,880
+Rent differs between the two places, but the amount of space does too.
+
+7
+00:00:24,223 --> 00:00:28,520
+Therefore, comparing rent alone does not show the full value of a home.
+
+8
+00:00:28,773 --> 00:00:32,200
+For transport, I can choose between buses and trains.
+
+9
+00:00:32,594 --> 00:00:36,520
+If I miss a bus or train, I usually do not have to wait too long.
+
+10
+00:00:36,992 --> 00:00:40,520
+In the village, my aunt often cycles for errands close to home.
+
+11
+00:00:40,684 --> 00:00:44,600
+When she needs to go into town, she has to check the time of the only bus.
+
+12
+00:00:44,864 --> 00:00:49,720
+Thus, local trips in the village are easy, while longer journeys need more planning.
+
+13
+00:00:50,156 --> 00:00:54,440
+My area has a library, a cinema, and many evening classes.
+
+14
+00:00:54,846 --> 00:00:58,280
+I can decide where to go after work without planning far ahead.
+
+15
+00:00:58,407 --> 00:01:02,040
+In my aunt's village, fewer activities have fixed schedules.
+
+16
+00:01:02,314 --> 00:01:06,359
+However, my aunt often meets neighbours in the shared courtyard to chat.
+
+17
+00:01:06,562 --> 00:01:09,480
+Those meetings have no tickets or fixed starting times.
+
+18
+00:01:09,785 --> 00:01:13,400
+Both places offer chances to meet people, but in different ways.
+
+19
+00:01:13,668 --> 00:01:17,560
+With my current job, I choose city life because my commute is easier.
+
+20
+00:01:17,764 --> 00:01:22,200
+If my job changes, I may reconsider the village because I like its open space.
+

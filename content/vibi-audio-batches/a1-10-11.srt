@@ -1,0 +1,84 @@
+1
+00:00:00,088 --> 00:00:01,480
+I hear the word “rice”.
+
+2
+00:00:01,720 --> 00:00:03,400
+The speaker wants to eat rice.
+
+3
+00:00:03,628 --> 00:00:05,000
+I hear the word “bread”.
+
+4
+00:00:05,397 --> 00:00:07,320
+The speaker buys a loaf of bread.
+
+5
+00:00:07,659 --> 00:00:09,000
+I hear the word “egg”.
+
+6
+00:00:09,382 --> 00:00:10,840
+The speaker eats an egg.
+
+7
+00:00:11,179 --> 00:00:12,360
+I hear the word “soup”.
+
+8
+00:00:12,816 --> 00:00:14,840
+The soup mentioned is chicken soup.
+
+9
+00:00:15,136 --> 00:00:16,360
+I hear the word “water”.
+
+10
+00:00:16,826 --> 00:00:18,680
+The speaker wants a glass of water.
+
+11
+00:00:18,960 --> 00:00:20,200
+I hear the word “milk”.
+
+12
+00:00:20,531 --> 00:00:22,440
+The milk in this sentence is cold.
+
+13
+00:00:22,814 --> 00:00:24,600
+I hear the phrase “orange juice”.
+
+14
+00:00:24,803 --> 00:00:27,080
+The speaker drinks orange juice in the morning.
+
+15
+00:00:27,325 --> 00:00:28,760
+I hear the word “tea”.
+
+16
+00:00:29,086 --> 00:00:31,080
+The speaker's tea is still hot.
+
+17
+00:00:31,274 --> 00:00:32,600
+I hear the word “coffee”.
+
+18
+00:00:32,789 --> 00:00:34,280
+The speaker doesn't like coffee.
+
+19
+00:00:34,643 --> 00:00:35,720
+I hear two foods:
+
+20
+00:00:35,899 --> 00:00:37,240
+fish and vegetables.
+
+21
+00:00:37,470 --> 00:00:39,560
+Choose the picture with fish and vegetables.
+

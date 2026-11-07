@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-15",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Đọc sơ đồ gia đình và Kể về gia đình mình",
+  "sentences": [
+    {
+      "id": "a1-04-15-01",
+      "vi": "Đây là sơ đồ gia đình bạn à?",
+      "en": "Is this your family tree?",
+      "explanation": "Câu hỏi với “be” đảo “is” lên trước “this”; “family tree” là sơ đồ gia đình."
+    },
+    {
+      "id": "a1-04-15-02",
+      "vi": "Đúng, đây là gia đình tôi.",
+      "en": "Yes, this is my family.",
+      "explanation": "“This is” dùng để giới thiệu; “my” chỉ gia đình của người nói."
+    },
+    {
+      "id": "a1-04-15-03",
+      "vi": "Người ở giữa sơ đồ là ai?",
+      "en": "Who is in the middle of the tree?",
+      "explanation": "“Who” hỏi người; “in the middle of” chỉ vị trí ở giữa."
+    },
+    {
+      "id": "a1-04-15-04",
+      "vi": "Đó là tôi.",
+      "en": "That's me.",
+      "explanation": "“That's” là “that is”; “me” dùng khi xác định người trong ảnh hoặc sơ đồ."
+    },
+    {
+      "id": "a1-04-15-05",
+      "vi": "Người ở phía trên bạn là ai?",
+      "en": "Who is above you?",
+      "explanation": "“Above” chỉ vị trí cao hơn trên sơ đồ."
+    },
+    {
+      "id": "a1-04-15-06",
+      "vi": "Đó là bố mẹ tôi.",
+      "en": "They are my parents.",
+      "explanation": "“They” chỉ hai người nên dùng “are”; “parents” là bố mẹ."
+    },
+    {
+      "id": "a1-04-15-07",
+      "vi": "Mẹ bạn tên là gì?",
+      "en": "What is your mother's name?",
+      "explanation": "Dấu sở hữu “'s” chỉ tên của mẹ; “name” số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-15-08",
+      "vi": "Mẹ tôi tên là Lan.",
+      "en": "My mother's name is Lan.",
+      "explanation": "“Mother's name” là cụm sở hữu; tên riêng “Lan” viết hoa."
+    },
+    {
+      "id": "a1-04-15-09",
+      "vi": "Bố bạn làm nghề gì?",
+      "en": "What does your father do?",
+      "explanation": "Câu hỏi hiện tại đơn với “your father” số ít dùng “does”."
+    },
+    {
+      "id": "a1-04-15-10",
+      "vi": "Bố tôi là bác sĩ.",
+      "en": "My father is a doctor.",
+      "explanation": "Danh từ nghề nghiệp số ít “doctor” cần mạo từ “a”."
+    },
+    {
+      "id": "a1-04-15-11",
+      "vi": "Người bên trái bạn là ai?",
+      "en": "Who is to your left?",
+      "explanation": "“To your left” chỉ vị trí bên trái của người được hỏi."
+    },
+    {
+      "id": "a1-04-15-12",
+      "vi": "Đó là anh trai tôi.",
+      "en": "That's my older brother.",
+      "explanation": "“Older brother” là anh trai; “that” chỉ người trong sơ đồ."
+    },
+    {
+      "id": "a1-04-15-13",
+      "vi": "Bạn có em gái không?",
+      "en": "Do you have a younger sister?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-04-15-14",
+      "vi": "Có, em ấy ở bên phải tôi.",
+      "en": "Yes, she is to my right.",
+      "explanation": "“To my right” chỉ vị trí bên phải; “she” thay cho em gái."
+    },
+    {
+      "id": "a1-04-15-15",
+      "vi": "Ông bà bạn ở đâu trên sơ đồ?",
+      "en": "Where are your grandparents on the tree?",
+      "explanation": "“Grandparents” số nhiều nên câu hỏi với “be” dùng “are”."
+    },
+    {
+      "id": "a1-04-15-16",
+      "vi": "Họ ở hàng trên cùng.",
+      "en": "They are in the top row.",
+      "explanation": "“They” số nhiều đi với “are”; “top row” là hàng trên cùng."
+    },
+    {
+      "id": "a1-04-15-17",
+      "vi": "Gia đình bạn có bao nhiêu người?",
+      "en": "How many people are in your family?",
+      "explanation": "“How many” hỏi số lượng; “people” đi với “are”."
+    },
+    {
+      "id": "a1-04-15-18",
+      "vi": "Gia đình tôi có năm người.",
+      "en": "There are five people in my family.",
+      "explanation": "“There are” giới thiệu số lượng năm người."
+    },
+    {
+      "id": "a1-04-15-19",
+      "vi": "Gia đình bạn thật thân thiết.",
+      "en": "Your family is very close.",
+      "explanation": "“Close” là tính từ chỉ quan hệ thân thiết; “your family” đi với “is”."
+    },
+    {
+      "id": "a1-04-15-20",
+      "vi": "Cảm ơn, chúng tôi thường ở bên nhau.",
+      "en": "Thanks, we often spend time together.",
+      "explanation": "“Often” đứng trước động từ thường; “spend time together” là dành thời gian bên nhau."
+    }
+  ]
+}

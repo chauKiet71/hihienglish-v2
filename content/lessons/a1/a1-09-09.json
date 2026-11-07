@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-09",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 9,
+  "title": "Mua một món đồ mặc",
+  "sentences": [
+    {
+      "id": "a1-09-09-01",
+      "vi": "Tôi đang tìm một chiếc áo sơ mi.",
+      "en": "I'm looking for a shirt.",
+      "explanation": "“I'm looking for” dùng khi tìm món hàng muốn mua."
+    },
+    {
+      "id": "a1-09-09-02",
+      "vi": "Bạn muốn áo màu gì?",
+      "en": "What color would you like?",
+      "explanation": "“What color” hỏi màu; “would you like” là cách hỏi lịch sự."
+    },
+    {
+      "id": "a1-09-09-03",
+      "vi": "Tôi muốn một chiếc áo màu xanh.",
+      "en": "I'd like a blue shirt.",
+      "explanation": "“I'd like” diễn đạt mong muốn lịch sự; màu đứng trước danh từ."
+    },
+    {
+      "id": "a1-09-09-04",
+      "vi": "Mời bạn xem chiếc áo này.",
+      "en": "Please take a look at this shirt.",
+      "explanation": "“Take a look at” là xem thử; “this” chỉ áo ở gần."
+    },
+    {
+      "id": "a1-09-09-05",
+      "vi": "Tôi có thể thử nó không?",
+      "en": "Can I try it on?",
+      "explanation": "“Try it on” là mặc thử; đại từ “it” đứng giữa “try” và “on”."
+    },
+    {
+      "id": "a1-09-09-06",
+      "vi": "Phòng thử đồ ở phía kia.",
+      "en": "The fitting room is over there.",
+      "explanation": "“Fitting room” là phòng thử đồ; “over there” chỉ vị trí xa."
+    },
+    {
+      "id": "a1-09-09-07",
+      "vi": "Chiếc áo này hơi chật.",
+      "en": "This shirt is a little tight.",
+      "explanation": "“A little tight” diễn tả áo hơi chật, chưa vừa người."
+    },
+    {
+      "id": "a1-09-09-08",
+      "vi": "Bạn có cỡ lớn hơn không?",
+      "en": "Do you have a larger size?",
+      "explanation": "“Larger” là dạng so sánh hơn của “large”."
+    },
+    {
+      "id": "a1-09-09-09",
+      "vi": "Có, đây là cỡ lớn.",
+      "en": "Yes, here's a large.",
+      "explanation": "“Here's” dùng khi đưa món đồ; “a large” thay cho cỡ lớn."
+    },
+    {
+      "id": "a1-09-09-10",
+      "vi": "Cỡ này vừa với tôi.",
+      "en": "This size fits me.",
+      "explanation": "“Fits” thêm “s” vì chủ ngữ “this size” là số ít."
+    },
+    {
+      "id": "a1-09-09-11",
+      "vi": "Chiếc áo giá bao nhiêu?",
+      "en": "How much is the shirt?",
+      "explanation": "“How much” hỏi giá; “the shirt” chỉ chiếc áo đã chọn."
+    },
+    {
+      "id": "a1-09-09-12",
+      "vi": "Nó giá hai mươi đô la.",
+      "en": "It's twenty dollars.",
+      "explanation": "“It's” thay cho chiếc áo; giá tiền đứng sau “is”."
+    },
+    {
+      "id": "a1-09-09-13",
+      "vi": "Hôm nay có giảm giá không?",
+      "en": "Is it on sale today?",
+      "explanation": "“On sale” nghĩa là đang được giảm giá."
+    },
+    {
+      "id": "a1-09-09-14",
+      "vi": "Có, giá đã giảm còn mười lăm đô la.",
+      "en": "Yes, it's fifteen dollars now.",
+      "explanation": "“Now” cho biết giá hiện tại sau khi giảm."
+    },
+    {
+      "id": "a1-09-09-15",
+      "vi": "Được, tôi sẽ lấy chiếc áo này.",
+      "en": "Okay, I'll take this shirt.",
+      "explanation": "“I'll take” dùng khi quyết định mua món hàng."
+    },
+    {
+      "id": "a1-09-09-16",
+      "vi": "Bạn muốn trả bằng cách nào?",
+      "en": "How would you like to pay?",
+      "explanation": "“How” hỏi phương thức; “would you like” giữ giọng lịch sự."
+    },
+    {
+      "id": "a1-09-09-17",
+      "vi": "Tôi sẽ trả bằng thẻ.",
+      "en": "I'll pay by card.",
+      "explanation": "“Pay by card” là thanh toán bằng thẻ."
+    },
+    {
+      "id": "a1-09-09-18",
+      "vi": "Bạn có cần túi không?",
+      "en": "Do you need a bag?",
+      "explanation": "“Do you need” hỏi nhu cầu; “a bag” là túi đựng hàng."
+    },
+    {
+      "id": "a1-09-09-19",
+      "vi": "Có, cho tôi một chiếc túi nhé.",
+      "en": "Yes, a bag, please.",
+      "explanation": "“Please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-09-09-20",
+      "vi": "Cảm ơn bạn, chúc một ngày tốt lành.",
+      "en": "Thank you. Have a nice day.",
+      "explanation": "“Have a nice day” là lời chào lịch sự khi kết thúc giao dịch."
+    }
+  ]
+}

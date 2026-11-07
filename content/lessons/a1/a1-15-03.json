@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-03",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 3,
+  "title": "Hỏi sở thích của bạn",
+  "sentences": [
+    {
+      "id": "a1-15-03-01",
+      "vi": "Sở thích của bạn là gì?",
+      "en": "What is your hobby?",
+      "explanation": "“What” hỏi tên sở thích; “your hobby” là sở thích của bạn."
+    },
+    {
+      "id": "a1-15-03-02",
+      "vi": "Tôi thích đọc sách.",
+      "en": "I like reading.",
+      "explanation": "“Like reading” diễn tả sở thích đọc sách."
+    },
+    {
+      "id": "a1-15-03-03",
+      "vi": "Bạn thích đọc loại sách nào?",
+      "en": "What kind of books do you like?",
+      "explanation": "“What kind of” hỏi loại sách; “books” số nhiều nói chung."
+    },
+    {
+      "id": "a1-15-03-04",
+      "vi": "Tôi thích truyện về động vật.",
+      "en": "I like stories about animals.",
+      "explanation": "“About animals” nêu chủ đề của truyện."
+    },
+    {
+      "id": "a1-15-03-05",
+      "vi": "Bạn có thích vẽ tranh không?",
+      "en": "Do you like drawing?",
+      "explanation": "“Do you like” hỏi sở thích; “drawing” là vẽ."
+    },
+    {
+      "id": "a1-15-03-06",
+      "vi": "Có, tôi thường vẽ vào cuối tuần.",
+      "en": "Yes, I often draw on weekends.",
+      "explanation": "“Often” chỉ tần suất; “on weekends” chỉ cuối tuần."
+    },
+    {
+      "id": "a1-15-03-07",
+      "vi": "Bạn thích làm gì sau giờ học?",
+      "en": "What do you like doing after school?",
+      "explanation": "“Like doing” hỏi hoạt động yêu thích; “after school” chỉ thời gian."
+    },
+    {
+      "id": "a1-15-03-08",
+      "vi": "Tôi thích chơi với bạn bè.",
+      "en": "I like playing with my friends.",
+      "explanation": "“With my friends” chỉ người cùng chơi."
+    },
+    {
+      "id": "a1-15-03-09",
+      "vi": "Bạn có thích nghe nhạc không?",
+      "en": "Do you like listening to music?",
+      "explanation": "“Listen to music” là nghe nhạc; “do you like” hỏi sở thích."
+    },
+    {
+      "id": "a1-15-03-10",
+      "vi": "Có, tôi nghe nhạc mỗi ngày.",
+      "en": "Yes, I listen to music every day.",
+      "explanation": "“Every day” chỉ tần suất hằng ngày."
+    },
+    {
+      "id": "a1-15-03-11",
+      "vi": "Bạn thích môn thể thao nào?",
+      "en": "Which sport do you like?",
+      "explanation": "“Which sport” hỏi chọn một môn thể thao."
+    },
+    {
+      "id": "a1-15-03-12",
+      "vi": "Tôi thích bơi.",
+      "en": "I like swimming.",
+      "explanation": "“Swimming” là bơi; sau “like” có thể dùng dạng “-ing”."
+    },
+    {
+      "id": "a1-15-03-13",
+      "vi": "Em gái bạn thích làm gì?",
+      "en": "What does your younger sister like doing?",
+      "explanation": "Sau “does” dùng “like” nguyên dạng; “doing” là làm."
+    },
+    {
+      "id": "a1-15-03-14",
+      "vi": "Em ấy thích nhảy múa.",
+      "en": "She likes dancing.",
+      "explanation": "“Likes” đi với “she” số ít; “dancing” là nhảy múa."
+    },
+    {
+      "id": "a1-15-03-15",
+      "vi": "Bố bạn có sở thích gì?",
+      "en": "What does your father do for fun?",
+      "explanation": "“Do for fun” hỏi hoạt động làm để giải trí."
+    },
+    {
+      "id": "a1-15-03-16",
+      "vi": "Bố tôi thích làm vườn.",
+      "en": "My father likes gardening.",
+      "explanation": "“Gardening” là làm vườn; “likes” đi với “father”."
+    },
+    {
+      "id": "a1-15-03-17",
+      "vi": "Bạn thường dành bao lâu để đọc sách?",
+      "en": "How long do you usually read?",
+      "explanation": "“How long” hỏi thời lượng; “usually” hỏi thói quen."
+    },
+    {
+      "id": "a1-15-03-18",
+      "vi": "Tôi đọc khoảng ba mươi phút.",
+      "en": "I read for about thirty minutes.",
+      "explanation": "“For about thirty minutes” chỉ khoảng thời lượng."
+    },
+    {
+      "id": "a1-15-03-19",
+      "vi": "Bạn muốn thử sở thích mới không?",
+      "en": "Would you like to try a new hobby?",
+      "explanation": "“Would you like to” là lời hỏi lịch sự về mong muốn."
+    },
+    {
+      "id": "a1-15-03-20",
+      "vi": "Có, tôi muốn học chơi cờ.",
+      "en": "Yes, I'd like to learn to play chess.",
+      "explanation": "“Learn to play” nghĩa là học chơi; “chess” là cờ vua."
+    }
+  ]
+}

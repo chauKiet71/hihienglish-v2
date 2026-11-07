@@ -1,0 +1,130 @@
+{
+  "id": "a1-17-04",
+  "level": "A1",
+  "topicNumber": 17,
+  "topic": "Địa điểm trong thành phố",
+  "lessonNumber": 4,
+  "title": "Nói địa điểm gần nhà",
+  "sentences": [
+    {
+      "id": "a1-17-04-01",
+      "vi": "Gần nhà tôi có một công viên.",
+      "en": "There is a park near my home.",
+      "explanation": "“There is” giới thiệu một nơi; “near” nghĩa là gần."
+    },
+    {
+      "id": "a1-17-04-02",
+      "vi": "Tôi đi bộ ở công viên mỗi chiều.",
+      "en": "I walk in the park every afternoon.",
+      "explanation": "“Every afternoon” chỉ thói quen; “in the park” chỉ nơi."
+    },
+    {
+      "id": "a1-17-04-03",
+      "vi": "Hiệu sách ở cạnh công viên.",
+      "en": "The bookstore is next to the park.",
+      "explanation": "“Next to” nghĩa là ở cạnh."
+    },
+    {
+      "id": "a1-17-04-04",
+      "vi": "Tôi mua vở ở hiệu sách.",
+      "en": "I buy notebooks at the bookstore.",
+      "explanation": "“At the bookstore” là ở hiệu sách; “notebooks” là vở."
+    },
+    {
+      "id": "a1-17-04-05",
+      "vi": "Đối diện nhà tôi là một tiệm bánh.",
+      "en": "There is a bakery opposite my house.",
+      "explanation": "“Opposite” nghĩa là đối diện; “there is” giới thiệu một nơi."
+    },
+    {
+      "id": "a1-17-04-06",
+      "vi": "Buổi sáng tôi ngửi thấy mùi bánh mì.",
+      "en": "In the morning, I smell bread.",
+      "explanation": "“In the morning” chỉ thời gian; “smell” là ngửi thấy mùi."
+    },
+    {
+      "id": "a1-17-04-07",
+      "vi": "Trạm xe buýt ở cuối con phố.",
+      "en": "The bus stop is at the end of the street.",
+      "explanation": "“At the end of the street” là ở cuối con phố."
+    },
+    {
+      "id": "a1-17-04-08",
+      "vi": "Mẹ tôi đón xe buýt ở đó.",
+      "en": "My mother catches the bus there.",
+      "explanation": "“Catches the bus” là lên xe buýt; “there” chỉ trạm."
+    },
+    {
+      "id": "a1-17-04-09",
+      "vi": "Thư viện ở gần trường tôi.",
+      "en": "The library is near my school.",
+      "explanation": "“Near my school” chỉ vị trí gần trường."
+    },
+    {
+      "id": "a1-17-04-10",
+      "vi": "Tôi đến thư viện vào thứ Sáu.",
+      "en": "I go to the library on Fridays.",
+      "explanation": "“On Fridays” chỉ các ngày thứ Sáu."
+    },
+    {
+      "id": "a1-17-04-11",
+      "vi": "Siêu thị cách nhà tôi hai con phố.",
+      "en": "The supermarket is two blocks from my home.",
+      "explanation": "“Two blocks from” chỉ khoảng cách hai dãy phố."
+    },
+    {
+      "id": "a1-17-04-12",
+      "vi": "Bố mẹ tôi mua thức ăn ở siêu thị.",
+      "en": "My parents buy food at the supermarket.",
+      "explanation": "“Parents” số nhiều đi với “buy”; “at” chỉ nơi mua."
+    },
+    {
+      "id": "a1-17-04-13",
+      "vi": "Có một hiệu thuốc gần siêu thị.",
+      "en": "There is a pharmacy near the supermarket.",
+      "explanation": "“Pharmacy” là hiệu thuốc; “near” là gần."
+    },
+    {
+      "id": "a1-17-04-14",
+      "vi": "Bệnh viện ở xa nhà tôi hơn.",
+      "en": "The hospital is farther from my home.",
+      "explanation": "“Farther” là xa hơn khi nói khoảng cách."
+    },
+    {
+      "id": "a1-17-04-15",
+      "vi": "Nhà hàng ở phía sau chợ.",
+      "en": "The restaurant is behind the market.",
+      "explanation": "“Behind” nghĩa là ở phía sau."
+    },
+    {
+      "id": "a1-17-04-16",
+      "vi": "Chúng tôi ăn ở đó vào Chủ nhật.",
+      "en": "We eat there on Sundays.",
+      "explanation": "“There” thay cho nhà hàng; “on Sundays” chỉ thói quen."
+    },
+    {
+      "id": "a1-17-04-17",
+      "vi": "Bạn có sống gần nhà ga không?",
+      "en": "Do you live near the train station?",
+      "explanation": "“Do you live” hỏi nơi ở; “near” là gần."
+    },
+    {
+      "id": "a1-17-04-18",
+      "vi": "Không, nhà ga ở bên kia thành phố.",
+      "en": "No, the train station is across town.",
+      "explanation": "“Across town” nghĩa là ở phía bên kia thành phố."
+    },
+    {
+      "id": "a1-17-04-19",
+      "vi": "Khu tôi ở có nhiều nơi tiện lợi.",
+      "en": "My neighborhood has many useful places.",
+      "explanation": "“Neighborhood” là khu phố; “has” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-17-04-20",
+      "vi": "Tôi thích sống gần công viên.",
+      "en": "I like living near the park.",
+      "explanation": "“Like living” là thích sống; “near” chỉ vị trí gần."
+    }
+  ]
+}

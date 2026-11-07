@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:02,120
+Excuse me, I think I'm lost.
+
+2
+00:00:02,303 --> 00:00:04,200
+I'm trying to find the train station.
+
+3
+00:00:04,451 --> 00:00:06,040
+What place are you near now?
+
+4
+00:00:06,220 --> 00:00:08,200
+I'm in front of a shop with a blue sign.
+
+5
+00:00:08,388 --> 00:00:10,600
+Can you see the post office across the street?
+
+6
+00:00:10,878 --> 00:00:12,920
+Yes, I can see the yellow building.
+
+7
+00:00:13,330 --> 00:00:14,680
+Then you're on Hoa Street.
+
+8
+00:00:14,948 --> 00:00:16,920
+You've gone past the turn to the station.
+
+9
+00:00:17,273 --> 00:00:19,160
+How far do I need to go back?
+
+10
+00:00:19,485 --> 00:00:21,240
+Go back about one hundred meters.
+
+11
+00:00:21,496 --> 00:00:23,560
+You'll see an intersection with traffic lights.
+
+12
+00:00:23,736 --> 00:00:25,400
+Turn left there and go straight.
+
+13
+00:00:25,596 --> 00:00:27,640
+The station is behind the supermarket.
+
+14
+00:00:27,793 --> 00:00:29,480
+Which side will the supermarket be on?
+
+15
+00:00:29,735 --> 00:00:32,759
+After you turn, the supermarket will be on your right.
+
+16
+00:00:32,930 --> 00:00:34,360
+Can you send me your location?
+
+17
+00:00:34,673 --> 00:00:37,400
+Sure, I'll send you a location pin on my phone.
+
+18
+00:00:37,663 --> 00:00:39,800
+I'll check the map and follow your directions.
+
+19
+00:00:40,027 --> 00:00:42,680
+If I still can't find the station, I'll call again.
+
+20
+00:00:42,996 --> 00:00:44,920
+Thanks, now I know where I am.
+

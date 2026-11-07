@@ -1,0 +1,130 @@
+{
+  "id": "a1-04-05",
+  "level": "A1",
+  "topicNumber": 4,
+  "topic": "Gia đình",
+  "lessonNumber": 5,
+  "title": "Nói tuổi người thân",
+  "sentences": [
+    {
+      "id": "a1-04-05-01",
+      "vi": "Mẹ bạn bao nhiêu tuổi?",
+      "en": "How old is your mother?",
+      "explanation": "“How old” hỏi tuổi; “your mother” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-04-05-02",
+      "vi": "Mẹ tôi bốn mươi tuổi.",
+      "en": "My mother is forty years old.",
+      "explanation": "Mẫu “be + số tuổi + years old” dùng để nói tuổi."
+    },
+    {
+      "id": "a1-04-05-03",
+      "vi": "Bố bạn bao nhiêu tuổi?",
+      "en": "How old is your father?",
+      "explanation": "Trong câu hỏi với “be”, “is” đứng trước chủ ngữ “your father”."
+    },
+    {
+      "id": "a1-04-05-04",
+      "vi": "Bố tôi bốn mươi ba tuổi.",
+      "en": "My father is forty-three years old.",
+      "explanation": "Số ghép “forty-three” dùng dấu gạch nối; “years” số nhiều."
+    },
+    {
+      "id": "a1-04-05-05",
+      "vi": "Anh trai bạn bao nhiêu tuổi?",
+      "en": "How old is your older brother?",
+      "explanation": "“Older brother” là anh trai; chủ ngữ số ít dùng “is”."
+    },
+    {
+      "id": "a1-04-05-06",
+      "vi": "Anh trai tôi mười tám tuổi.",
+      "en": "My older brother is eighteen years old.",
+      "explanation": "“Eighteen” là mười tám; “brother” đi với “is”."
+    },
+    {
+      "id": "a1-04-05-07",
+      "vi": "Em gái bạn bao nhiêu tuổi?",
+      "en": "How old is your younger sister?",
+      "explanation": "“Younger sister” là em gái; câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-04-05-08",
+      "vi": "Em gái tôi chín tuổi.",
+      "en": "My younger sister is nine years old.",
+      "explanation": "Danh từ số ít “sister” đi với “is”; số tuổi đi với “years old”."
+    },
+    {
+      "id": "a1-04-05-09",
+      "vi": "Ông bạn bao nhiêu tuổi?",
+      "en": "How old is your grandfather?",
+      "explanation": "“Grandfather” là ông; “how old” hỏi tuổi."
+    },
+    {
+      "id": "a1-04-05-10",
+      "vi": "Ông tôi bảy mươi lăm tuổi.",
+      "en": "My grandfather is seventy-five years old.",
+      "explanation": "“Seventy-five” là số ghép dùng dấu gạch nối."
+    },
+    {
+      "id": "a1-04-05-11",
+      "vi": "Bà bạn bao nhiêu tuổi?",
+      "en": "How old is your grandmother?",
+      "explanation": "“Your grandmother” là chủ ngữ số ít nên câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-04-05-12",
+      "vi": "Bà tôi bảy mươi hai tuổi.",
+      "en": "My grandmother is seventy-two years old.",
+      "explanation": "“Seventy-two” dùng dấu gạch nối; “years” số nhiều."
+    },
+    {
+      "id": "a1-04-05-13",
+      "vi": "Em bé này bao nhiêu tuổi?",
+      "en": "How old is this baby?",
+      "explanation": "“This baby” số ít nên dùng “is” trong câu hỏi."
+    },
+    {
+      "id": "a1-04-05-14",
+      "vi": "Em bé này một tuổi.",
+      "en": "This baby is one year old.",
+      "explanation": "Sau số “one”, danh từ “year” dùng số ít."
+    },
+    {
+      "id": "a1-04-05-15",
+      "vi": "Hai anh em tôi bằng tuổi nhau.",
+      "en": "My brother and I are the same age.",
+      "explanation": "Hai người tạo chủ ngữ số nhiều nên dùng “are”; “the same age” là bằng tuổi."
+    },
+    {
+      "id": "a1-04-05-16",
+      "vi": "Chị tôi lớn hơn tôi ba tuổi.",
+      "en": "My older sister is three years older than me.",
+      "explanation": "“Older than” là so sánh hơn; “three years” chỉ chênh lệch tuổi."
+    },
+    {
+      "id": "a1-04-05-17",
+      "vi": "Em trai tôi nhỏ hơn tôi hai tuổi.",
+      "en": "My younger brother is two years younger than me.",
+      "explanation": "“Younger than” diễn tả ít tuổi hơn; “two years” số nhiều."
+    },
+    {
+      "id": "a1-04-05-18",
+      "vi": "Năm nay mẹ tôi tròn bốn mươi mốt tuổi.",
+      "en": "My mother turns forty-one this year.",
+      "explanation": "Chủ ngữ số ít làm “turn” thêm “s”; “forty-one” là số ghép."
+    },
+    {
+      "id": "a1-04-05-19",
+      "vi": "Năm tới bố tôi tròn năm mươi tuổi.",
+      "en": "My father turns fifty next year.",
+      "explanation": "Hiện tại đơn có thể dùng với sự kiện dự kiến; “next year” chỉ năm tới."
+    },
+    {
+      "id": "a1-04-05-20",
+      "vi": "Tôi muốn nhớ tuổi của mọi người trong nhà.",
+      "en": "I want to remember everyone's age.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “everyone's age” là sở hữu cách."
+    }
+  ]
+}

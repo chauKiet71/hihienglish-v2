@@ -1,0 +1,80 @@
+1
+00:00:00,096 --> 00:00:01,880
+Read the story about Nam's day.
+
+2
+00:00:02,188 --> 00:00:05,480
+Yesterday morning, Nam got up at half past six.
+
+3
+00:00:05,742 --> 00:00:07,800
+He had breakfast before going to school.
+
+4
+00:00:08,029 --> 00:00:09,400
+Nam took a new book with him.
+
+5
+00:00:09,539 --> 00:00:11,800
+On the bus, he read ten pages.
+
+6
+00:00:12,010 --> 00:00:13,960
+Nam met his teacher at the school gate.
+
+7
+00:00:14,151 --> 00:00:16,040
+His teacher asked if he liked the book.
+
+8
+00:00:16,315 --> 00:00:18,440
+Nam said the story was very interesting.
+
+9
+00:00:18,619 --> 00:00:20,200
+The first class began at eight.
+
+10
+00:00:20,430 --> 00:00:22,120
+Nam studied science in the morning.
+
+11
+00:00:22,331 --> 00:00:24,760
+At noon, he had lunch with his friends.
+
+12
+00:00:25,059 --> 00:00:28,680
+In the afternoon, Nam's class planted trees in the yard.
+
+13
+00:00:29,041 --> 00:00:31,080
+Nam dug a small hole for a tree.
+
+14
+00:00:31,391 --> 00:00:33,720
+His friend watered the tree after planting it.
+
+15
+00:00:34,029 --> 00:00:35,880
+It was sunny but not too hot.
+
+16
+00:00:36,213 --> 00:00:39,000
+Nam washed his hands before going back to class.
+
+17
+00:00:39,281 --> 00:00:41,640
+After school, he went to the library.
+
+18
+00:00:42,032 --> 00:00:44,200
+He borrowed another book about trees.
+
+19
+00:00:44,487 --> 00:00:45,960
+Nam got home at five.
+
+20
+00:00:46,312 --> 00:00:48,440
+He told his mother about the tree he planted.
+

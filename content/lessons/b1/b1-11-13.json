@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-13",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 13,
+  "title": "Thảo luận theo nhóm về: Đề xuất thay đổi và Phản hồi lịch sự",
+  "sentences": [
+    {"id":"b1-11-13-01","vi":"Nhóm chăm sóc khách hàng họp để bàn cách bàn giao việc giữa hai ca.","en":"The customer service team met to discuss how to hand over work between shifts.","explanation":"‘Met to discuss’ nêu mục đích họp; ‘hand over work’ là bàn giao công việc."},
+    {"id":"b1-11-13-02","vi":"Hiện nay, mỗi người ghi chú theo một cách khác nhau.","en":"At the moment, each person takes notes in a different way.","explanation":"‘At the moment’ chỉ tình hình hiện tại; ‘each person’ nhấn mạnh từng người."},
+    {"id":"b1-11-13-03","vi":"Đôi khi ca sau không biết khách nào đang chờ được gọi lại.","en":"Sometimes the next shift does not know which customers are waiting for a call back.","explanation":"‘Sometimes’ nêu tần suất; ‘waiting for a call back’ là đang chờ được gọi lại."},
+    {"id":"b1-11-13-04","vi":"Tôi đề xuất một mẫu ghi chú chung gồm tên nhiệm vụ, người phụ trách và bước tiếp theo.","en":"I suggested a shared note template with the task, its owner, and the next step.","explanation":"‘Suggested’ đưa đề xuất; ‘template’ là mẫu dùng chung, ‘owner’ là người phụ trách."},
+    {"id":"b1-11-13-05","vi":"Tôi nói: 'Có lẽ chúng ta nên thử mẫu này trong một tuần.'","en":"I said, 'Perhaps we could try this template for one week.'","explanation":"‘Perhaps we could’ là cách đề xuất nhẹ nhàng; ‘for one week’ giới hạn thời gian thử."},
+    {"id":"b1-11-13-06","vi":"Tôi đưa ví dụ về một yêu cầu của khách từng bị bỏ quên khi đổi ca.","en":"I gave an example of a customer request that had been missed during a shift change.","explanation":"‘Gave an example of’ nêu dẫn chứng; ‘had been missed’ là việc đã bị bỏ sót."},
+    {"id":"b1-11-13-07","vi":"Hà nói ý tưởng hữu ích vì ca sau sẽ thấy ngay việc còn dở.","en":"Ha said the idea was useful because the next shift could see unfinished tasks right away.","explanation":"‘Because’ nêu lý do đồng ý; ‘right away’ nghĩa là ngay lập tức."},
+    {"id":"b1-11-13-08","vi":"Tuy nhiên, Hà lo mọi người sẽ mất quá nhiều thời gian để điền mẫu.","en":"However, Ha worried that filling in the template might take too much time.","explanation":"‘However’ chuyển sang lo ngại; ‘might take’ nêu khả năng xảy ra."},
+    {"id":"b1-11-13-09","vi":"Tôi cảm ơn Hà đã nêu điểm bất tiện mà mình chưa nghĩ đến.","en":"I thanked Ha for pointing out a difficulty I had not considered.","explanation":"‘Thanked ... for pointing out’ là cảm ơn vì đã chỉ ra; ‘had not considered’ là chưa tính đến."},
+    {"id":"b1-11-13-10","vi":"Tôi hỏi cô ấy phần nào trong mẫu có thể bỏ bớt.","en":"I asked which part of the template we could remove.","explanation":"‘Asked which part’ là hỏi phần cụ thể; ‘could remove’ nêu khả năng lược bớt."},
+    {"id":"b1-11-13-11","vi":"Hà đề nghị không ghi lại những việc đã giải quyết xong.","en":"Ha suggested leaving out tasks that had already been completed.","explanation":"‘Suggested leaving out’ là đề nghị bỏ khỏi mẫu; ‘had ... been completed’ chỉ việc đã xong."},
+    {"id":"b1-11-13-12","vi":"Cả nhóm đồng ý rằng bản bàn giao chỉ cần những việc chưa hoàn tất.","en":"The team agreed that the handover note only needed unfinished tasks.","explanation":"‘Agreed that’ nêu quyết định chung; ‘unfinished tasks’ là việc còn dở."},
+    {"id":"b1-11-13-13","vi":"Minh nhắc rằng ghi tên khách trong tài liệu chung có thể không phù hợp.","en":"Minh pointed out that putting customer names in a shared document might not be appropriate.","explanation":"‘Pointed out that’ là nêu lưu ý; ‘might not be appropriate’ là có thể không phù hợp."},
+    {"id":"b1-11-13-14","vi":"Tôi đáp: 'Ý đó hợp lý. Ta có thể dùng mã yêu cầu thay cho tên khách.'","en":"I replied, 'That's a good point. We could use request numbers instead of customer names.'","explanation":"‘That's a good point’ tiếp nhận góp ý lịch sự; ‘instead of’ nêu cách thay thế."},
+    {"id":"b1-11-13-15","vi":"Quản lý đồng ý nhưng muốn kiểm tra trước cách lưu tài liệu.","en":"The manager agreed but wanted to check how the document would be stored first.","explanation":"‘Agreed but’ vừa tán thành vừa đặt điều kiện; ‘would be stored’ là sẽ được lưu."},
+    {"id":"b1-11-13-16","vi":"Tôi đề nghị quản lý xem bản mẫu trước khi nhóm bắt đầu thử.","en":"I suggested that the manager review the template before the team tested it.","explanation":"‘Suggested that ... review’ là đề nghị ai xem; ‘before’ nêu trình tự."},
+    {"id":"b1-11-13-17","vi":"Chúng tôi thống nhất đo thời gian điền mẫu trong tuần thử nghiệm.","en":"We agreed to measure how long it took to fill in the template during the trial week.","explanation":"‘Agreed to measure’ là thống nhất đo; ‘how long it took’ là mất bao nhiêu thời gian."},
+    {"id":"b1-11-13-18","vi":"Nếu việc điền mẫu quá chậm, chúng tôi sẽ rút ngắn thêm.","en":"If filling it in takes too long, we will shorten it further.","explanation":"‘If ... will’ nêu cách xử lý khi tình huống xảy ra; ‘further’ nghĩa là thêm nữa."},
+    {"id":"b1-11-13-19","vi":"Cuối buổi, tôi tóm tắt bản mẫu đã sửa và những điều cần kiểm tra.","en":"At the end, I summarized the revised template and the points that still needed checking.","explanation":"‘Summarized’ là tóm tắt; ‘still needed checking’ là còn cần kiểm tra."},
+    {"id":"b1-11-13-20","vi":"Cuộc thảo luận giúp đề xuất tốt hơn vì mọi người tập trung vào công việc thay vì chỉ trích nhau.","en":"The discussion improved the proposal because people focused on the work instead of criticizing one another.","explanation":"‘Because’ nêu lý do; ‘instead of criticizing’ đối chiếu góp ý công việc với chỉ trích cá nhân."}
+  ]
+}

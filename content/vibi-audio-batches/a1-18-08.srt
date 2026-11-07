@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:01,720
+I'd like to pay for these items.
+
+2
+00:00:01,941 --> 00:00:03,320
+Where is the checkout counter?
+
+3
+00:00:03,703 --> 00:00:05,400
+The counter is near the exit.
+
+4
+00:00:05,705 --> 00:00:07,960
+Hello, I'm buying a shirt and a hat.
+
+5
+00:00:08,315 --> 00:00:09,720
+Do you have a membership card?
+
+6
+00:00:09,976 --> 00:00:11,320
+No, I don't have one.
+
+7
+00:00:11,644 --> 00:00:12,760
+How much is the total?
+
+8
+00:00:13,063 --> 00:00:14,760
+The total is eighteen dollars.
+
+9
+00:00:15,019 --> 00:00:16,040
+Can I pay by card?
+
+10
+00:00:16,360 --> 00:00:18,360
+Yes, please insert your card.
+
+11
+00:00:18,564 --> 00:00:19,880
+Do I need to enter my PIN?
+
+12
+00:00:20,192 --> 00:00:21,720
+Yes, enter your PIN.
+
+13
+00:00:21,902 --> 00:00:22,920
+The payment went through.
+
+14
+00:00:23,203 --> 00:00:24,120
+Would you like a receipt?
+
+15
+00:00:24,264 --> 00:00:26,280
+Yes, a receipt, please.
+
+16
+00:00:26,548 --> 00:00:28,120
+I'll pay in cash this time.
+
+17
+00:00:28,375 --> 00:00:29,640
+Here's twenty dollars.
+
+18
+00:00:29,874 --> 00:00:31,560
+Your change is two dollars.
+
+19
+00:00:31,767 --> 00:00:33,800
+Thank you, that's the right change.
+
+20
+00:00:34,052 --> 00:00:34,840
+Have a nice day.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-03-10",
+  "level": "C2",
+  "topicNumber": 3,
+  "topic": "Sự thật, niềm tin và nhận thức",
+  "lessonNumber": 10,
+  "title": "Viết bài đối thoại triết học",
+  "sentences": [
+    {
+      "id": "c2-03-10-01",
+      "vi": "An hỏi: 'Nếu tôi tin đúng nhờ đoán may, tôi có thật sự biết không?'",
+      "en": "An asked, 'If my guess is right by luck, do I really know?'",
+      "explanation": "Câu điều kiện mở đối thoại về đúng ngẫu nhiên và tri thức."
+    },
+    {
+      "id": "c2-03-10-02",
+      "vi": "Vy đáp rằng sự đúng đắn thôi chưa đủ; cách hình thành niềm tin cũng quan trọng.",
+      "en": "Vy replied that being right was not enough; how the belief was formed mattered too.",
+      "explanation": "Dấu chấm phẩy nối điều kiện thiếu với yếu tố bổ sung."
+    },
+    {
+      "id": "c2-03-10-03",
+      "vi": "An nêu ví dụ chiếc đồng hồ hỏng tình cờ chỉ đúng giờ.",
+      "en": "An offered the example of a stopped clock that happened to show the right time.",
+      "explanation": "‘Happened to’ nhấn sự trùng hợp của kết quả."
+    },
+    {
+      "id": "c2-03-10-04",
+      "vi": "Vy nói người nhìn đồng hồ ấy có một niềm tin đúng nhưng thiếu nguồn đáng tin.",
+      "en": "Vy said that the observer had a true belief but lacked a reliable source.",
+      "explanation": "‘But’ tách đúng nội dung khỏi đáng tin của nguồn."
+    },
+    {
+      "id": "c2-03-10-05",
+      "vi": "An hỏi liệu mọi nguồn đều cần được kiểm tra đến tận cùng hay không.",
+      "en": "An asked whether every source had to be checked without end.",
+      "explanation": "‘Whether’ chuyển câu hỏi trực tiếp thành gián tiếp."
+    },
+    {
+      "id": "c2-03-10-06",
+      "vi": "Vy thừa nhận đòi hỏi ấy sẽ dẫn đến chuỗi kiểm tra vô tận.",
+      "en": "Vy conceded that such a demand would lead to endless checking.",
+      "explanation": "‘Conceded that’ công nhận vấn đề hồi quy của kiểm chứng."
+    },
+    {
+      "id": "c2-03-10-07",
+      "vi": "Cô đề nghị dừng khi nhiều cách kiểm tra độc lập cùng ủng hộ kết luận.",
+      "en": "She proposed stopping when several independent checks supported the conclusion.",
+      "explanation": "‘Proposed ... when’ nêu tiêu chí thực hành để dừng kiểm chứng."
+    },
+    {
+      "id": "c2-03-10-08",
+      "vi": "An phản đối rằng nhiều nguồn có thể cùng thừa hưởng một sai lầm.",
+      "en": "An objected that several sources might inherit the same error.",
+      "explanation": "‘Might inherit’ chỉ nguy cơ nguồn tưởng độc lập thật ra chung lỗi."
+    },
+    {
+      "id": "c2-03-10-09",
+      "vi": "Vy đồng ý và nói sự độc lập cần được kiểm tra, không chỉ được tuyên bố.",
+      "en": "Vy agreed and said that independence must be tested rather than merely asserted.",
+      "explanation": "‘Rather than’ tách chứng minh độc lập khỏi lời tự nhận."
+    },
+    {
+      "id": "c2-03-10-10",
+      "vi": "An chuyển sang hỏi liệu ký ức của chính mình có được xem là nguồn hay không.",
+      "en": "An then asked whether his own memory counted as a source.",
+      "explanation": "‘Counted as’ mở câu hỏi về tư cách chứng cứ của ký ức."
+    },
+    {
+      "id": "c2-03-10-11",
+      "vi": "Vy đáp rằng có, nhưng ký ức cũng có điều kiện làm nó mạnh hoặc yếu.",
+      "en": "Vy said yes, but memory too has conditions that make it stronger or weaker.",
+      "explanation": "‘But ... too’ giữ giá trị nguồn đồng thời nêu giới hạn."
+    },
+    {
+      "id": "c2-03-10-12",
+      "vi": "An kể anh nhớ cuộc họp rất rõ dù biên bản ghi ngày khác.",
+      "en": "An said he remembered the meeting vividly although the minutes gave a different date.",
+      "explanation": "‘Although’ đối chiếu cảm giác nhớ với tài liệu."
+    },
+    {
+      "id": "c2-03-10-13",
+      "vi": "Vy hỏi biên bản được viết ngay hôm đó hay nhiều tháng sau.",
+      "en": "Vy asked whether the minutes were written that day or months later.",
+      "explanation": "‘Whether ... or’ hỏi về thời điểm tạo nguồn."
+    },
+    {
+      "id": "c2-03-10-14",
+      "vi": "An nhận ra cả ký ức lẫn biên bản đều có thể sai theo những cách khác nhau.",
+      "en": "An realised that both memory and minutes could be wrong in different ways.",
+      "explanation": "‘Both ... and’ tránh xem một nguồn luôn thắng."
+    },
+    {
+      "id": "c2-03-10-15",
+      "vi": "Vy đề nghị kiểm tra vé tàu hoặc thư mời còn lưu để xác định ngày.",
+      "en": "Vy suggested checking an old train ticket or invitation to establish the date.",
+      "explanation": "‘Suggested checking’ đưa phương pháp đối chiếu cụ thể."
+    },
+    {
+      "id": "c2-03-10-16",
+      "vi": "An hỏi liệu tìm đúng ngày có giải quyết được ý nghĩa của cuộc họp với anh hay không.",
+      "en": "An asked whether finding the correct date would settle what the meeting meant to him.",
+      "explanation": "‘Whether’ tách dữ kiện thời gian khỏi diễn giải cá nhân."
+    },
+    {
+      "id": "c2-03-10-17",
+      "vi": "Vy nói không; cảm nhận của anh cần được lắng nghe nhưng không quyết định ngày trên lịch.",
+      "en": "Vy said no: his experience deserved to be heard but could not determine the calendar date.",
+      "explanation": "Dấu hai chấm giải thích câu trả lời; ‘but’ phân biệt hai loại sự thật."
+    },
+    {
+      "id": "c2-03-10-18",
+      "vi": "An kết luận rằng nghi ngờ một chi tiết không buộc anh nghi ngờ mọi điều mình nhớ.",
+      "en": "An concluded that doubting one detail did not oblige him to doubt everything he recalled.",
+      "explanation": "‘Did not oblige’ ngăn hoài nghi lan không có lý do."
+    },
+    {
+      "id": "c2-03-10-19",
+      "vi": "Vy bổ sung rằng tin một ký ức cũng không buộc cô tin mọi suy luận rút từ nó.",
+      "en": "Vy added that trusting a memory did not require accepting every inference drawn from it.",
+      "explanation": "‘Did not require’ giữ giới hạn đối xứng với câu trước."
+    },
+    {
+      "id": "c2-03-10-20",
+      "vi": "Cả hai đồng ý rằng tri thức trưởng thành khi câu hỏi khó dẫn tới kiểm tra rõ ràng.",
+      "en": "Both agreed that knowledge grows when hard questions lead to clear tests.",
+      "explanation": "‘When’ kết luận vai trò xây dựng của đối thoại nhận thức."
+    }
+  ]
+}

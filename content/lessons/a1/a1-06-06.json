@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-06",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 6,
+  "title": "Chỉ vị trí đồ vật",
+  "sentences": [
+    {
+      "id": "a1-06-06-01",
+      "vi": "Cây bút ở trên bàn.",
+      "en": "The pen is on the desk.",
+      "explanation": "“On” chỉ vị trí trên bề mặt; “the pen” là vật đã biết."
+    },
+    {
+      "id": "a1-06-06-02",
+      "vi": "Quyển sách ở dưới bàn.",
+      "en": "The book is under the desk.",
+      "explanation": "“Under” nghĩa là ở dưới; “book” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-06-03",
+      "vi": "Hộp bút ở trong cặp.",
+      "en": "The pencil case is in the school bag.",
+      "explanation": "“In” chỉ vị trí bên trong; “pencil case” là hộp bút."
+    },
+    {
+      "id": "a1-06-06-04",
+      "vi": "Cục tẩy ở cạnh cây bút.",
+      "en": "The eraser is next to the pen.",
+      "explanation": "“Next to” nghĩa là ngay bên cạnh; “eraser” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-06-05",
+      "vi": "Cái thước ở trước quyển vở.",
+      "en": "The ruler is in front of the notebook.",
+      "explanation": "“In front of” chỉ vị trí phía trước một vật khác."
+    },
+    {
+      "id": "a1-06-06-06",
+      "vi": "Cái ghế ở sau cái bàn.",
+      "en": "The chair is behind the desk.",
+      "explanation": "“Behind” nghĩa là ở phía sau; “chair” số ít dùng “is”."
+    },
+    {
+      "id": "a1-06-06-07",
+      "vi": "Cái bảng ở phía trước lớp.",
+      "en": "The board is at the front of the classroom.",
+      "explanation": "“At the front of” chỉ vị trí phía trước của cả căn phòng."
+    },
+    {
+      "id": "a1-06-06-08",
+      "vi": "Đồng hồ ở trên tường.",
+      "en": "The clock is on the wall.",
+      "explanation": "“On the wall” dùng cho vật treo hoặc gắn trên tường."
+    },
+    {
+      "id": "a1-06-06-09",
+      "vi": "Cái kéo ở trong ngăn kéo.",
+      "en": "The scissors are in the drawer.",
+      "explanation": "“Scissors” là danh từ số nhiều nên dùng “are”; “in” là bên trong."
+    },
+    {
+      "id": "a1-06-06-10",
+      "vi": "Các quyển sách ở trên kệ.",
+      "en": "The books are on the shelf.",
+      "explanation": "“Books” số nhiều đi với “are”; “on the shelf” là trên kệ."
+    },
+    {
+      "id": "a1-06-06-11",
+      "vi": "Cây bút màu đỏ ở bên trái.",
+      "en": "The red pen is on the left.",
+      "explanation": "“On the left” chỉ vị trí bên trái; “red” đứng trước “pen”."
+    },
+    {
+      "id": "a1-06-06-12",
+      "vi": "Cây bút màu xanh ở bên phải.",
+      "en": "The blue pen is on the right.",
+      "explanation": "“On the right” chỉ vị trí bên phải; “blue” đứng trước danh từ."
+    },
+    {
+      "id": "a1-06-06-13",
+      "vi": "Thước kẻ nằm giữa hai quyển sách.",
+      "en": "The ruler is between two books.",
+      "explanation": "“Between” dùng khi vật nằm giữa hai vật; “books” số nhiều sau “two”."
+    },
+    {
+      "id": "a1-06-06-14",
+      "vi": "Trong hộp có một cục tẩy.",
+      "en": "There is an eraser in the box.",
+      "explanation": "“There is” giới thiệu một vật; “an” đứng trước “eraser”."
+    },
+    {
+      "id": "a1-06-06-15",
+      "vi": "Trên bàn có ba cây bút chì.",
+      "en": "There are three pencils on the desk.",
+      "explanation": "“There are” dùng với ba cây bút chì; “on” chỉ vị trí."
+    },
+    {
+      "id": "a1-06-06-16",
+      "vi": "Bạn để vở ở đâu?",
+      "en": "Where did you put your notebook?",
+      "explanation": "“Did” hỏi hành động vừa làm; sau “did” dùng “put” nguyên mẫu."
+    },
+    {
+      "id": "a1-06-06-17",
+      "vi": "Tôi để nó trong cặp.",
+      "en": "I put it in my bag.",
+      "explanation": "“It” thay cho quyển vở; “in” chỉ bên trong cặp."
+    },
+    {
+      "id": "a1-06-06-18",
+      "vi": "Tôi không thấy cây bút của mình.",
+      "en": "I can't see my pen.",
+      "explanation": "“Can't” là “cannot”; sau “can” dùng động từ nguyên mẫu “see”."
+    },
+    {
+      "id": "a1-06-06-19",
+      "vi": "Hãy nhìn dưới ghế.",
+      "en": "Look under the chair.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Look”; “under” là phía dưới."
+    },
+    {
+      "id": "a1-06-06-20",
+      "vi": "À, cây bút ở đó.",
+      "en": "Oh, the pen is there.",
+      "explanation": "“There” chỉ vị trí vừa tìm thấy; “the pen” là cây bút đã nói đến."
+    }
+  ]
+}

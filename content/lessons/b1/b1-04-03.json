@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-03",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 3,
+  "title": "So sánh cách học từ vựng",
+  "sentences": [
+    {"id":"b1-04-03-01","vi":"Tôi đã thử vài cách học từ vựng tiếng Anh khác nhau.","en":"I have tried several different ways to learn English vocabulary.","explanation":"‘Have tried’ nói về kinh nghiệm đến hiện tại; ‘ways to learn’ là các cách học."},
+    {"id":"b1-04-03-02","vi":"Trước đây, tôi thường chép một danh sách dài các từ mới.","en":"I used to copy long lists of new words.","explanation":"‘Used to’ diễn tả thói quen trong quá khứ không còn giữ nguyên."},
+    {"id":"b1-04-03-03","vi":"Cách đó giúp tôi nhận ra mặt chữ, nhưng tôi nhanh quên nghĩa.","en":"That method helped me recognize the written words, but I quickly forgot their meanings.","explanation":"‘Helped me recognize’ nói lợi ích; ‘but’ nối với hạn chế của phương pháp."},
+    {"id":"b1-04-03-04","vi":"Sau đó, tôi bắt đầu dùng thẻ từ với một từ ở mặt trước.","en":"Then I started using flashcards with one word on the front.","explanation":"‘Started using’ dùng động từ thêm ‘-ing’; ‘on the front’ chỉ mặt trước thẻ."},
+    {"id":"b1-04-03-05","vi":"Tôi viết nghĩa và một câu ví dụ ở mặt sau.","en":"I write the meaning and an example sentence on the back.","explanation":"‘On the back’ chỉ mặt sau thẻ; ‘example sentence’ là câu ví dụ giúp nhớ cách dùng."},
+    {"id":"b1-04-03-06","vi":"Thẻ từ giúp tôi tự kiểm tra mà không nhìn đáp án trước.","en":"Flashcards let me test myself without looking at the answer first.","explanation":"‘Let me test myself’ diễn tả khả năng tự kiểm tra; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-03-07","vi":"Tuy nhiên, chỉ nhớ nghĩa một từ vẫn chưa đủ để dùng nó tự nhiên.","en":"However, remembering a word's meaning is not enough to use it naturally.","explanation":"‘However’ chuyển sang hạn chế; ‘is not enough to’ nói việc chưa đủ để đạt mục đích."},
+    {"id":"b1-04-03-08","vi":"Vì thế, tôi học thêm từ mới qua những câu trong bài đọc.","en":"Therefore, I also learn new words through sentences in reading passages.","explanation":"‘Therefore’ dẫn kết quả từ nhận xét trước; ‘through sentences’ chỉ cách học trong ngữ cảnh."},
+    {"id":"b1-04-03-09","vi":"Khi thấy một từ trong ngữ cảnh, tôi dễ đoán cách dùng hơn.","en":"When I see a word in context, I can guess how to use it more easily.","explanation":"‘When’ nêu điều kiện; ‘how to use it’ là cấu trúc hỏi cách dùng gián tiếp."},
+    {"id":"b1-04-03-10","vi":"Ví dụ, tôi nhớ cụm 'make a decision' tốt hơn khi đọc cả câu.","en":"For example, I remember the phrase 'make a decision' better when I read a whole sentence.","explanation":"‘For example’ đưa ví dụ; ‘better when’ so sánh hiệu quả ghi nhớ theo cách học."},
+    {"id":"b1-04-03-11","vi":"Tôi cũng thử học từ mới bằng cách đặt câu về cuộc sống của mình.","en":"I also try learning new words by making sentences about my own life.","explanation":"‘By making’ nêu phương pháp; ‘my own life’ làm câu ví dụ gần với người học."},
+    {"id":"b1-04-03-12","vi":"Những câu tự viết dễ nhớ hơn các ví dụ không liên quan đến tôi.","en":"My own sentences are easier to remember than examples that are unrelated to me.","explanation":"‘Easier ... than’ so sánh hai loại ví dụ; ‘unrelated to me’ nghĩa là không liên quan đến bản thân."},
+    {"id":"b1-04-03-13","vi":"Dù học bằng cách nào, tôi vẫn cần ôn lại từ sau vài ngày.","en":"Whichever method I use, I still need to review the words after a few days.","explanation":"‘Whichever method’ bao quát mọi cách học; ‘still need to’ nhấn mạnh việc ôn tập vẫn cần thiết."},
+    {"id":"b1-04-03-14","vi":"Tôi ôn những từ khó thường xuyên hơn những từ đã quen.","en":"I review difficult words more often than familiar ones.","explanation":"‘More often than’ so sánh tần suất; ‘ones’ thay cho ‘words’ để tránh lặp."},
+    {"id":"b1-04-03-15","vi":"Một ứng dụng nhắc tôi ôn lại các thẻ từ vào những ngày khác nhau.","en":"An app reminds me to review my flashcards on different days.","explanation":"‘Reminds me to review’ diễn tả lời nhắc làm việc gì; ‘on different days’ chỉ lịch ôn phân tán."},
+    {"id":"b1-04-03-16","vi":"Cách này thuận tiện hơn mang theo một cuốn sổ lớn.","en":"This is more convenient than carrying a large notebook.","explanation":"‘More convenient than’ so sánh sự tiện lợi; sau ‘than’ có thể dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-03-17","vi":"Nhưng khi viết tay, tôi tập trung lâu hơn vào từng từ.","en":"But when I write by hand, I spend longer focusing on each word.","explanation":"‘When’ nêu điều kiện; ‘spend longer focusing’ diễn tả dành nhiều thời gian chú ý hơn."},
+    {"id":"b1-04-03-18","vi":"Tôi chọn thẻ từ để ôn nhanh và dùng sổ để ghi các câu ví dụ hay.","en":"I choose flashcards for quick review and a notebook for useful example sentences.","explanation":"Hai cụm ‘for’ nêu mục đích sử dụng của từng công cụ; cấu trúc song song giúp so sánh rõ."},
+    {"id":"b1-04-03-19","vi":"Tôi không nghĩ một cách học phù hợp với tất cả mọi người.","en":"I do not think one method works for everyone.","explanation":"‘Works for everyone’ nghĩa là hiệu quả với tất cả; ‘do not think’ nêu quan điểm cá nhân."},
+    {"id":"b1-04-03-20","vi":"Cách tốt nhất với tôi là kết hợp ôn thẻ từ với dùng từ trong câu thật.","en":"For me, the best approach is to combine flashcard review with using words in real sentences.","explanation":"‘The best approach’ tổng kết lựa chọn; ‘combine ... with ...’ diễn tả kết hợp hai cách học."}
+  ]
+}

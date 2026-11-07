@@ -1,0 +1,92 @@
+1
+00:00:00,099 --> 00:00:01,880
+Thank you for inviting me to the party.
+
+2
+00:00:02,289 --> 00:00:03,320
+I'd be happy to come.
+
+3
+00:00:03,636 --> 00:00:05,800
+Saturday evening works perfectly for me.
+
+4
+00:00:06,068 --> 00:00:07,160
+I'll be there at six.
+
+5
+00:00:07,441 --> 00:00:08,520
+Can I bring a dessert?
+
+6
+00:00:08,768 --> 00:00:10,600
+Thanks for asking me to go to the cinema.
+
+7
+00:00:10,871 --> 00:00:11,720
+That sounds fun.
+
+8
+00:00:12,000 --> 00:00:13,080
+I'd love to go.
+
+9
+00:00:13,339 --> 00:00:14,760
+What time does the movie start?
+
+10
+00:00:14,943 --> 00:00:16,360
+I'll buy my ticket in advance.
+
+11
+00:00:16,598 --> 00:00:17,160
+Thanks.
+
+12
+00:00:17,413 --> 00:00:18,520
+I'll meet you at the cinema.
+
+13
+00:00:18,772 --> 00:00:20,760
+The picnic invitation sounds lovely.
+
+14
+00:00:20,991 --> 00:00:23,320
+I'm free on Sunday morning, so I'll come.
+
+15
+00:00:23,753 --> 00:00:24,680
+Where shall we meet?
+
+16
+00:00:25,038 --> 00:00:26,440
+I'll bring water and fruit.
+
+17
+00:00:26,806 --> 00:00:28,600
+I'm looking forward to seeing everyone.
+
+18
+00:00:29,024 --> 00:00:31,160
+I'm glad you invited me to the art class.
+
+19
+00:00:31,571 --> 00:00:33,320
+I'd like to try watercolor painting.
+
+20
+00:00:33,709 --> 00:00:35,080
+I'll come next Wednesday.
+
+21
+00:00:35,445 --> 00:00:36,920
+Could you tell me what I need to bring?
+
+22
+00:00:37,329 --> 00:00:38,040
+Thanks again.
+
+23
+00:00:38,429 --> 00:00:39,480
+I'll be there on time.
+

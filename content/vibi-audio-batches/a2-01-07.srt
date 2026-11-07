@@ -1,0 +1,80 @@
+1
+00:00:00,094 --> 00:00:02,040
+On weekdays, I get up at six.
+
+2
+00:00:02,302 --> 00:00:04,520
+On weekends, I get up an hour later.
+
+3
+00:00:04,976 --> 00:00:06,760
+I have to go to school on Mondays.
+
+4
+00:00:07,217 --> 00:00:09,320
+On Saturdays, I can stay at home.
+
+5
+00:00:09,801 --> 00:00:11,880
+I have a quick breakfast on school days.
+
+6
+00:00:12,283 --> 00:00:15,320
+On Sundays, my family has a relaxed breakfast.
+
+7
+00:00:15,713 --> 00:00:18,040
+On weekdays, I take the bus to school.
+
+8
+00:00:18,427 --> 00:00:20,920
+On weekends, I often walk in the park.
+
+9
+00:00:21,256 --> 00:00:23,160
+I am busier on weekday mornings.
+
+10
+00:00:23,469 --> 00:00:25,160
+My weekend mornings are quieter.
+
+11
+00:00:25,644 --> 00:00:27,160
+I do my homework after school.
+
+12
+00:00:27,357 --> 00:00:29,960
+I usually play football with my friends on Saturdays.
+
+13
+00:00:30,237 --> 00:00:32,360
+I have lunch in the cafeteria on weekdays.
+
+14
+00:00:32,663 --> 00:00:35,400
+On weekends, I have lunch with my grandparents.
+
+15
+00:00:35,794 --> 00:00:37,640
+I go to bed early on Sunday nights.
+
+16
+00:00:37,957 --> 00:00:40,040
+I often stay up later on Saturday nights.
+
+17
+00:00:40,354 --> 00:00:42,280
+I like the busy pace of school days.
+
+18
+00:00:42,618 --> 00:00:44,760
+I also enjoy my free time on weekends.
+
+19
+00:00:45,013 --> 00:00:47,320
+I look forward to something on both kinds of days.
+
+20
+00:00:47,698 --> 00:00:49,640
+The weekend helps me get ready for the new week.
+

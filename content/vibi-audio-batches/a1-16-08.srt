@@ -1,0 +1,80 @@
+1
+00:00:00,086 --> 00:00:01,240
+It's raining today.
+
+2
+00:00:01,463 --> 00:00:03,560
+I stay indoors when it rains heavily.
+
+3
+00:00:03,824 --> 00:00:05,480
+I like reading on rainy days.
+
+4
+00:00:05,751 --> 00:00:07,560
+My younger brother draws at the table.
+
+5
+00:00:07,867 --> 00:00:09,080
+We play chess together.
+
+6
+00:00:09,454 --> 00:00:10,920
+My mother makes hot tea.
+
+7
+00:00:11,196 --> 00:00:13,320
+I sit by the window and listen to the rain.
+
+8
+00:00:13,656 --> 00:00:15,000
+What do you do when it rains?
+
+9
+00:00:15,263 --> 00:00:17,240
+I usually watch a movie with my family.
+
+10
+00:00:17,514 --> 00:00:18,840
+I don't play soccer outside.
+
+11
+00:00:19,102 --> 00:00:20,520
+We can exercise indoors.
+
+12
+00:00:20,705 --> 00:00:22,200
+I help my father make lunch.
+
+13
+00:00:22,382 --> 00:00:24,680
+In the afternoon, I do my homework.
+
+14
+00:00:24,899 --> 00:00:27,880
+If it rains lightly, I put on a raincoat and go out.
+
+15
+00:00:28,140 --> 00:00:29,880
+I wear boots to keep my feet dry.
+
+16
+00:00:30,141 --> 00:00:32,040
+I take an umbrella when I go to the store.
+
+17
+00:00:32,309 --> 00:00:34,520
+When I get home, I dry my shoes.
+
+18
+00:00:34,852 --> 00:00:37,480
+We listen to music while we wait for the rain to stop.
+
+19
+00:00:37,778 --> 00:00:40,440
+The rain has stopped, so we go into the garden.
+
+20
+00:00:40,807 --> 00:00:42,360
+I like quiet rainy days.
+

@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-03",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 3,
+  "title": "Quá tải lựa chọn",
+  "sentences": [
+    {
+      "id": "c2-04-03-01",
+      "vi": "Trang mua vé cho tôi hiện ra hàng trăm kết quả mà không cho biết chuyến nào phù hợp nhu cầu.",
+      "en": "The booking page shows hundreds of results without indicating which trip suits my needs.",
+      "explanation": "‘Without indicating’ nêu vấn đề thiếu hướng dẫn giữa nhiều lựa chọn."
+    },
+    {
+      "id": "c2-04-03-02",
+      "vi": "Số lựa chọn lớn trở nên nặng nề khi tôi phải tự đoán mọi tiêu chí quan trọng.",
+      "en": "Many options become burdensome when I must infer every relevant criterion myself.",
+      "explanation": "‘When’ xác định nguồn quá tải là công việc so sánh."
+    },
+    {
+      "id": "c2-04-03-03",
+      "vi": "Nếu tôi chỉ cần chuyến đến trước chín giờ, bộ lọc thời gian sẽ giảm việc phải xem.",
+      "en": "If I need to arrive before nine, a time filter reduces the number I must inspect.",
+      "explanation": "Câu điều kiện cho ví dụ giảm tải theo mục tiêu."
+    },
+    {
+      "id": "c2-04-03-04",
+      "vi": "Bộ lọc tốt không xóa lựa chọn; nó giúp những lựa chọn liên quan hiện ra.",
+      "en": "A good filter does not remove choice; it makes relevant options visible.",
+      "explanation": "Dấu chấm phẩy đối chiếu hạn chế và hỗ trợ lựa chọn."
+    },
+    {
+      "id": "c2-04-03-05",
+      "vi": "Tuy nhiên, nếu bộ lọc mặc định giấu vé rẻ, người dùng có thể trả nhiều hơn mà không biết.",
+      "en": "Yet if the default filter hides cheap tickets, users may pay more without realising it.",
+      "explanation": "‘Yet if’ nêu nguy cơ thiết kế bộ lọc thiên lệch."
+    },
+    {
+      "id": "c2-04-03-06",
+      "vi": "Quá tải lựa chọn không thể giải bằng cách tùy tiện giấu phương án.",
+      "en": "Choice overload cannot be solved by concealing options arbitrarily.",
+      "explanation": "‘Cannot be solved by’ đặt giới hạn đạo đức cho giải pháp."
+    },
+    {
+      "id": "c2-04-03-07",
+      "vi": "Nhiều người thấy khó chọn hơn khi các phương án gần giống nhau ở mọi điểm nhỏ.",
+      "en": "Many people find choosing harder when options differ only in minor details.",
+      "explanation": "‘When’ nêu trường hợp các lựa chọn khó phân biệt."
+    },
+    {
+      "id": "c2-04-03-08",
+      "vi": "Sự khác biệt nhỏ dễ kéo dài so sánh mà ít thay đổi kết quả.",
+      "en": "Small differences can prolong comparison while changing little about the outcome.",
+      "explanation": "‘While’ chỉ chi phí so sánh so với lợi ích."
+    },
+    {
+      "id": "c2-04-03-09",
+      "vi": "Một danh sách ngắn các tiêu chí ưu tiên có thể giúp tôi dừng đúng lúc.",
+      "en": "A short list of priorities can help me stop comparing at the right time.",
+      "explanation": "‘Help ... stop’ nêu cách quản lý quá trình lựa chọn."
+    },
+    {
+      "id": "c2-04-03-10",
+      "vi": "Tôi có thể chọn trước ba điều không thể thiếu và bỏ qua phần còn lại.",
+      "en": "I can decide on three non-negotiable features and set aside the rest.",
+      "explanation": "‘Non-negotiable’ diễn đạt tiêu chí bắt buộc trước khi xem phương án."
+    },
+    {
+      "id": "c2-04-03-11",
+      "vi": "Cách ấy chỉ có ích nếu ba điều ấy phản ánh nhu cầu thật, không phải quảng cáo vừa xem.",
+      "en": "That method helps only if the three features reflect real needs rather than a recent advertisement.",
+      "explanation": "‘Only if’ đặt điều kiện cho tiêu chí ưu tiên."
+    },
+    {
+      "id": "c2-04-03-12",
+      "vi": "Các nền tảng thường sắp xếp phương án theo tiêu chí không được giải thích.",
+      "en": "Platforms often rank options by criteria they do not explain.",
+      "explanation": "Mệnh đề quan hệ ‘they do not explain’ chỉ thiếu minh bạch của xếp hạng."
+    },
+    {
+      "id": "c2-04-03-13",
+      "vi": "Thứ hạng đầu có thể khiến người dùng tưởng đó là lựa chọn tốt nhất cho mình.",
+      "en": "A top ranking may lead users to assume it is their best personal choice.",
+      "explanation": "‘May lead ... to assume’ nêu hiệu ứng của thứ tự trình bày."
+    },
+    {
+      "id": "c2-04-03-14",
+      "vi": "Người dùng cần biết xếp hạng dựa vào giá, quảng cáo hay mức phù hợp.",
+      "en": "Users need to know whether ranking reflects price, advertising or suitability.",
+      "explanation": "‘Whether ... or’ liệt kê các khả năng đằng sau thứ hạng."
+    },
+    {
+      "id": "c2-04-03-15",
+      "vi": "Quá tải cũng có thể xuất hiện khi mỗi lựa chọn đòi đọc điều khoản dài khó hiểu.",
+      "en": "Overload can also arise when every option requires reading lengthy, opaque terms.",
+      "explanation": "‘Can also arise when’ mở rộng nguồn quá tải từ số lượng sang độ phức tạp."
+    },
+    {
+      "id": "c2-04-03-16",
+      "vi": "Rút gọn thông tin quan trọng sẽ giúp hơn việc chỉ giảm số phương án.",
+      "en": "Summarising key terms may help more than merely cutting the number of options.",
+      "explanation": "‘More than’ so hai cách giảm gánh nặng."
+    },
+    {
+      "id": "c2-04-03-17",
+      "vi": "Với quyết định có hậu quả lớn, dành thêm thời gian so sánh vẫn có thể đáng công.",
+      "en": "For a consequential decision, extra comparison may still be worthwhile.",
+      "explanation": "‘Still’ giữ giá trị cân nhắc trong trường hợp rủi ro cao."
+    },
+    {
+      "id": "c2-04-03-18",
+      "vi": "Với món hàng nhỏ, so sánh quá lâu có thể tốn hơn lợi ích tiết kiệm được.",
+      "en": "For a minor purchase, prolonged comparison may cost more than the saving it yields.",
+      "explanation": "‘More than’ đánh giá chi phí thời gian so với lợi ích."
+    },
+    {
+      "id": "c2-04-03-19",
+      "vi": "Không có số lựa chọn tối ưu cho mọi người và mọi việc.",
+      "en": "There is no ideal number of options for every person and every decision.",
+      "explanation": "‘No ... every’ bác công thức chung cho mọi bối cảnh."
+    },
+    {
+      "id": "c2-04-03-20",
+      "vi": "Điều quan trọng là thiết kế giúp người ta hiểu, lọc và quay lại lựa chọn khi nhu cầu đổi.",
+      "en": "What matters is a design that lets people understand, filter and revisit options as their needs change.",
+      "explanation": "Ba động từ ‘understand, filter and revisit’ kết luận về cách giảm quá tải."
+    }
+  ]
+}

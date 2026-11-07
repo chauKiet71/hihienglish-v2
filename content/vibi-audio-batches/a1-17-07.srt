@@ -1,0 +1,80 @@
+1
+00:00:00,071 --> 00:00:01,080
+Where is the park?
+
+2
+00:00:01,482 --> 00:00:02,840
+The park is near my home.
+
+3
+00:00:03,140 --> 00:00:05,480
+The park is between the library and the school.
+
+4
+00:00:05,768 --> 00:00:07,880
+The library is to the left of the park.
+
+5
+00:00:08,223 --> 00:00:10,200
+The school is to the right of the park.
+
+6
+00:00:10,433 --> 00:00:12,120
+A road runs along the park.
+
+7
+00:00:12,358 --> 00:00:14,680
+The park's main gate is on the south side.
+
+8
+00:00:15,081 --> 00:00:16,840
+The bus stop is opposite the gate.
+
+9
+00:00:17,099 --> 00:00:18,680
+The bookstore is behind the park.
+
+10
+00:00:18,996 --> 00:00:20,920
+I pass the bookstore to get to the park.
+
+11
+00:00:21,252 --> 00:00:22,600
+Is the park next to the market?
+
+12
+00:00:22,803 --> 00:00:25,160
+No, the market is a little farther away.
+
+13
+00:00:25,465 --> 00:00:27,320
+The park is one block from here.
+
+14
+00:00:27,451 --> 00:00:29,000
+Go straight to the intersection.
+
+15
+00:00:29,169 --> 00:00:31,000
+Then turn left to get to the park.
+
+16
+00:00:31,252 --> 00:00:33,000
+You'll see a row of trees at the gate.
+
+17
+00:00:33,367 --> 00:00:35,160
+The playground is inside the park.
+
+18
+00:00:35,339 --> 00:00:37,560
+The small lake is on the east side of the park.
+
+19
+00:00:37,759 --> 00:00:39,000
+We meet at the park gate.
+
+20
+00:00:39,240 --> 00:00:40,600
+I can find the park easily.
+

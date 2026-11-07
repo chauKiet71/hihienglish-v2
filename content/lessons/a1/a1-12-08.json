@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-08",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 8,
+  "title": "Hỏi về bài tập",
+  "sentences": [
+    {
+      "id": "a1-12-08-01",
+      "vi": "Hôm nay chúng ta có bài tập về nhà không?",
+      "en": "Do we have homework today?",
+      "explanation": "“Do we have” hỏi có hay không; “homework” không đếm được."
+    },
+    {
+      "id": "a1-12-08-02",
+      "vi": "Có, chúng ta có bài tập Toán.",
+      "en": "Yes, we have math homework.",
+      "explanation": "“Math homework” chỉ bài tập môn Toán; không dùng “a”."
+    },
+    {
+      "id": "a1-12-08-03",
+      "vi": "Bài tập ở trang nào?",
+      "en": "What page is the homework on?",
+      "explanation": "Giới từ “on” chỉ bài tập ở trang sách nào."
+    },
+    {
+      "id": "a1-12-08-04",
+      "vi": "Bài tập ở trang mười hai.",
+      "en": "It's on page twelve.",
+      "explanation": "“It's” thay cho bài tập; “on page twelve” chỉ trang."
+    },
+    {
+      "id": "a1-12-08-05",
+      "vi": "Chúng ta cần làm bao nhiêu câu?",
+      "en": "How many questions do we need to do?",
+      "explanation": "“How many” hỏi số câu đếm được; “need to do” là cần làm."
+    },
+    {
+      "id": "a1-12-08-06",
+      "vi": "Chúng ta cần làm năm câu.",
+      "en": "We need to do five questions.",
+      "explanation": "“Five questions” là năm câu; “need to” chỉ yêu cầu."
+    },
+    {
+      "id": "a1-12-08-07",
+      "vi": "Bạn đã làm bài tập chưa?",
+      "en": "Have you done your homework yet?",
+      "explanation": "“Have you done” hỏi việc đã hoàn thành chưa; “yet” dùng trong câu hỏi."
+    },
+    {
+      "id": "a1-12-08-08",
+      "vi": "Tôi đã làm xong bài tập tiếng Anh.",
+      "en": "I've finished my English homework.",
+      "explanation": "“I've finished” cho biết đã hoàn thành."
+    },
+    {
+      "id": "a1-12-08-09",
+      "vi": "Tôi chưa làm bài tập Khoa học.",
+      "en": "I haven't done my science homework yet.",
+      "explanation": "“Haven't done ... yet” nghĩa là đến giờ vẫn chưa làm."
+    },
+    {
+      "id": "a1-12-08-10",
+      "vi": "Bài tập này khó không?",
+      "en": "Is this homework difficult?",
+      "explanation": "Đảo “is” để hỏi đặc điểm; “difficult” là khó."
+    },
+    {
+      "id": "a1-12-08-11",
+      "vi": "Nó hơi khó đối với tôi.",
+      "en": "It's a little difficult for me.",
+      "explanation": "“A little” giảm mức độ; “for me” nêu cảm nhận cá nhân."
+    },
+    {
+      "id": "a1-12-08-12",
+      "vi": "Bạn có thể giúp tôi giải câu này không?",
+      "en": "Can you help me with this question?",
+      "explanation": "“Help me with” là giúp tôi làm việc gì."
+    },
+    {
+      "id": "a1-12-08-13",
+      "vi": "Được, chúng ta cùng đọc đề bài.",
+      "en": "Sure, let's read the question together.",
+      "explanation": "“Let's” rủ cùng làm; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-12-08-14",
+      "vi": "Giáo viên giao bài tập khi nào?",
+      "en": "When did the teacher give us the homework?",
+      "explanation": "“When” hỏi thời điểm; “did” dùng cho quá khứ."
+    },
+    {
+      "id": "a1-12-08-15",
+      "vi": "Cô ấy giao bài tập sáng nay.",
+      "en": "She gave us the homework this morning.",
+      "explanation": "“Gave” là quá khứ của “give”; “this morning” là sáng nay."
+    },
+    {
+      "id": "a1-12-08-16",
+      "vi": "Hạn nộp bài tập là khi nào?",
+      "en": "When is the homework due?",
+      "explanation": "“Due” nói thời hạn phải nộp bài."
+    },
+    {
+      "id": "a1-12-08-17",
+      "vi": "Chúng ta phải nộp vào thứ Sáu.",
+      "en": "We have to hand it in on Friday.",
+      "explanation": "“Have to” chỉ bắt buộc; “hand it in” là nộp bài."
+    },
+    {
+      "id": "a1-12-08-18",
+      "vi": "Tôi sẽ làm bài tập sau bữa tối.",
+      "en": "I'll do my homework after dinner.",
+      "explanation": "“I'll” nói kế hoạch; “after dinner” chỉ thời gian."
+    },
+    {
+      "id": "a1-12-08-19",
+      "vi": "Đừng quên mang vở bài tập.",
+      "en": "Don't forget to bring your workbook.",
+      "explanation": "“Don't forget to” nhắc nhớ; “workbook” là vở bài tập."
+    },
+    {
+      "id": "a1-12-08-20",
+      "vi": "Tôi sẽ kiểm tra lại đáp án.",
+      "en": "I'll check my answers again.",
+      "explanation": "“Check” là kiểm tra; “again” là lần nữa."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,079 --> 00:00:02,600
+In the evening, I have dinner with my family.
+
+2
+00:00:02,900 --> 00:00:04,280
+We eat at six thirty.
+
+3
+00:00:04,698 --> 00:00:06,840
+My father talks about his day at work.
+
+4
+00:00:07,215 --> 00:00:09,080
+I talk about my classes at school.
+
+5
+00:00:09,470 --> 00:00:11,720
+After dinner, I help clear the table.
+
+6
+00:00:12,169 --> 00:00:13,880
+I wash the dishes with my mother.
+
+7
+00:00:14,348 --> 00:00:16,280
+My younger sister reads on the sofa.
+
+8
+00:00:16,813 --> 00:00:19,000
+My father watches the news on television.
+
+9
+00:00:19,343 --> 00:00:20,600
+I finish my homework.
+
+10
+00:00:21,000 --> 00:00:22,680
+I check my schoolbag for tomorrow.
+
+11
+00:00:22,957 --> 00:00:24,600
+I put my English book in my bag.
+
+12
+00:00:24,768 --> 00:00:26,520
+What do you usually do in the evening?
+
+13
+00:00:26,883 --> 00:00:29,000
+I usually listen to quiet music.
+
+14
+00:00:29,279 --> 00:00:31,160
+Sometimes I call my grandparents.
+
+15
+00:00:31,485 --> 00:00:33,000
+I take a shower before bed.
+
+16
+00:00:33,303 --> 00:00:35,240
+I brush my teeth after my shower.
+
+17
+00:00:35,474 --> 00:00:37,000
+My mother says good night to me.
+
+18
+00:00:37,371 --> 00:00:38,920
+I turn off the light at nine.
+
+19
+00:00:39,186 --> 00:00:42,120
+I go to bed early so I can get up on time tomorrow.
+
+20
+00:00:42,395 --> 00:00:43,960
+My evening ends quietly.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a2-02-04",
+  "level": "A2",
+  "topicNumber": 2,
+  "topic": "Thói quen và sở thích",
+  "lessonNumber": 4,
+  "title": "Hỏi bạn thường làm gì",
+  "sentences": [
+    {
+      "id": "a2-02-04-01",
+      "vi": "Bạn thường làm gì sau giờ học?",
+      "en": "What do you usually do after school?",
+      "explanation": "“What do you usually do” hỏi hoạt động thường ngày."
+    },
+    {
+      "id": "a2-02-04-02",
+      "vi": "Tôi thường đến thư viện với bạn.",
+      "en": "I usually go to the library with a friend.",
+      "explanation": "“Usually” chỉ thói quen; “with” nói người đi cùng."
+    },
+    {
+      "id": "a2-02-04-03",
+      "vi": "Bạn đến đó mấy lần một tuần?",
+      "en": "How many times a week do you go there?",
+      "explanation": "“How many times a week” hỏi tần suất mỗi tuần."
+    },
+    {
+      "id": "a2-02-04-04",
+      "vi": "Tôi đến đó khoảng hai lần một tuần.",
+      "en": "I go there about twice a week.",
+      "explanation": "“About twice a week” nghĩa là khoảng hai lần mỗi tuần."
+    },
+    {
+      "id": "a2-02-04-05",
+      "vi": "Bạn làm gì ở thư viện?",
+      "en": "What do you do at the library?",
+      "explanation": "“At the library” chỉ nơi diễn ra hoạt động."
+    },
+    {
+      "id": "a2-02-04-06",
+      "vi": "Tôi đọc sách và đôi khi làm bài tập.",
+      "en": "I read books and sometimes do my homework.",
+      "explanation": "“Sometimes” nghĩa là đôi khi."
+    },
+    {
+      "id": "a2-02-04-07",
+      "vi": "Bạn có thường mượn sách không?",
+      "en": "Do you often borrow books?",
+      "explanation": "“Often” hỏi tần suất; “borrow” là mượn."
+    },
+    {
+      "id": "a2-02-04-08",
+      "vi": "Có, tôi mượn một cuốn mỗi tuần.",
+      "en": "Yes, I borrow one book every week.",
+      "explanation": "“Every week” chỉ việc lặp lại hằng tuần."
+    },
+    {
+      "id": "a2-02-04-09",
+      "vi": "Ngoài việc đọc sách, bạn còn thích gì?",
+      "en": "What else do you enjoy besides reading?",
+      "explanation": "“What else” hỏi thêm điều khác; “besides” là ngoài ra."
+    },
+    {
+      "id": "a2-02-04-10",
+      "vi": "Tôi thích chăm sóc khu vườn nhỏ của nhà mình.",
+      "en": "I enjoy taking care of our small garden.",
+      "explanation": "Sau “enjoy” dùng “taking”; “take care of” là chăm sóc."
+    },
+    {
+      "id": "a2-02-04-11",
+      "vi": "Bạn thường chăm vườn vào lúc nào?",
+      "en": "When do you usually work in the garden?",
+      "explanation": "“When” hỏi thời gian; “work in the garden” là làm vườn."
+    },
+    {
+      "id": "a2-02-04-12",
+      "vi": "Tôi tưới cây vào mỗi buổi chiều.",
+      "en": "I water the plants every afternoon.",
+      "explanation": "“Every afternoon” chỉ thói quen mỗi chiều."
+    },
+    {
+      "id": "a2-02-04-13",
+      "vi": "Bạn làm việc đó một mình à?",
+      "en": "Do you do that by yourself?",
+      "explanation": "“By yourself” nghĩa là một mình, không có ai giúp."
+    },
+    {
+      "id": "a2-02-04-14",
+      "vi": "Không, bố tôi thường giúp tôi.",
+      "en": "No, my father usually helps me.",
+      "explanation": "“Helps” thêm “-s” vì chủ ngữ “my father” số ít."
+    },
+    {
+      "id": "a2-02-04-15",
+      "vi": "Hai bố con trồng gì trong vườn?",
+      "en": "What do you and your father grow in the garden?",
+      "explanation": "“Grow” ở đây nghĩa là trồng cây."
+    },
+    {
+      "id": "a2-02-04-16",
+      "vi": "Chúng tôi trồng cà chua và vài loại rau.",
+      "en": "We grow tomatoes and some vegetables.",
+      "explanation": "“Tomatoes” là cà chua; “some” chỉ một lượng không xác định."
+    },
+    {
+      "id": "a2-02-04-17",
+      "vi": "Bạn có nấu món gì từ rau đó không?",
+      "en": "Do you cook anything with those vegetables?",
+      "explanation": "“Anything” dùng trong câu hỏi; “with” chỉ nguyên liệu."
+    },
+    {
+      "id": "a2-02-04-18",
+      "vi": "Đôi khi mẹ tôi nấu súp từ chúng.",
+      "en": "Sometimes my mother makes soup with them.",
+      "explanation": "“Them” thay cho rau; “sometimes” chỉ đôi khi."
+    },
+    {
+      "id": "a2-02-04-19",
+      "vi": "Nghe như bạn có một thói quen rất thú vị.",
+      "en": "That sounds like an interesting routine.",
+      "explanation": "“Sounds like” là nghe có vẻ; “routine” là thói quen."
+    },
+    {
+      "id": "a2-02-04-20",
+      "vi": "Đúng vậy, tôi mong đến giờ làm vườn mỗi ngày.",
+      "en": "Yes, I look forward to gardening every day.",
+      "explanation": "“Look forward to” là mong chờ; sau “to” này dùng “gardening”."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+1
+00:00:00,103 --> 00:00:02,520
+Excuse me, where is the city library?
+
+2
+00:00:02,858 --> 00:00:04,840
+It's about a ten-minute walk from here.
+
+3
+00:00:05,147 --> 00:00:06,440
+How do I get there?
+
+4
+00:00:06,562 --> 00:00:08,119
+Go straight along this street.
+
+5
+00:00:08,429 --> 00:00:10,440
+How far should I go before turning?
+
+6
+00:00:10,797 --> 00:00:12,760
+Go to the second set of traffic lights.
+
+7
+00:00:13,024 --> 00:00:14,680
+Then do I turn left or right?
+
+8
+00:00:15,102 --> 00:00:16,760
+Turn left at the traffic lights.
+
+9
+00:00:17,087 --> 00:00:18,360
+Do I cross a bridge?
+
+10
+00:00:18,624 --> 00:00:21,320
+Yes, you'll see a small bridge after the pharmacy.
+
+11
+00:00:21,722 --> 00:00:23,800
+Cross the bridge and keep going straight.
+
+12
+00:00:23,923 --> 00:00:26,200
+Which side of the street is the library on?
+
+13
+00:00:26,385 --> 00:00:28,600
+It's on the right, opposite the park.
+
+14
+00:00:28,831 --> 00:00:30,840
+What color is the library building?
+
+15
+00:00:31,088 --> 00:00:33,400
+It's white and has large glass doors.
+
+16
+00:00:33,661 --> 00:00:34,920
+Do I need to turn again?
+
+17
+00:00:35,226 --> 00:00:37,480
+No, just go straight after the bridge.
+
+18
+00:00:37,780 --> 00:00:38,680
+Let me repeat that:
+
+19
+00:00:38,848 --> 00:00:41,720
+go straight, turn left, then cross the bridge.
+
+20
+00:00:41,925 --> 00:00:42,520
+That's right.
+
+21
+00:00:42,667 --> 00:00:44,360
+The library will be on your right.
+
+22
+00:00:44,630 --> 00:00:45,160
+Thank you.
+
+23
+00:00:45,452 --> 00:00:47,080
+Your directions were very clear.
+

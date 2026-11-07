@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:02,520
+Read the story about Hoa and Binh's hobbies.
+
+2
+00:00:02,751 --> 00:00:05,400
+Hoa often goes to the sports center after school.
+
+3
+00:00:05,575 --> 00:00:08,280
+She plays badminton on Mondays and Wednesdays.
+
+4
+00:00:08,439 --> 00:00:10,760
+Hoa likes it because she can play with her friends.
+
+5
+00:00:10,991 --> 00:00:12,920
+She also feels healthier after playing.
+
+6
+00:00:13,217 --> 00:00:14,680
+Binh usually carries a book.
+
+7
+00:00:14,930 --> 00:00:16,440
+He reads on the bus every morning.
+
+8
+00:00:16,618 --> 00:00:19,480
+Binh enjoys adventure stories because they are exciting.
+
+9
+00:00:19,688 --> 00:00:23,000
+At break time, Hoa asks Binh which book he is reading.
+
+10
+00:00:23,227 --> 00:00:24,920
+Binh shows Hoa the book cover.
+
+11
+00:00:25,206 --> 00:00:27,880
+Hoa asks how long Binh usually reads each day.
+
+12
+00:00:28,094 --> 00:00:30,280
+Binh says he reads for about twenty minutes.
+
+13
+00:00:30,494 --> 00:00:32,920
+Binh asks if Hoa plays any other sports.
+
+14
+00:00:33,144 --> 00:00:34,840
+Hoa says she sometimes goes swimming.
+
+15
+00:00:35,060 --> 00:00:37,640
+Hoa likes swimming because the water helps her relax.
+
+16
+00:00:37,844 --> 00:00:39,560
+Binh has never tried badminton.
+
+17
+00:00:39,919 --> 00:00:42,040
+Hoa invites Binh to play on Wednesday.
+
+18
+00:00:42,254 --> 00:00:44,840
+Binh agrees because he wants to try something new.
+
+19
+00:00:45,074 --> 00:00:46,920
+They plan to meet at four o'clock.
+
+20
+00:00:47,191 --> 00:00:49,400
+Binh will bring his book to read on the way there.
+

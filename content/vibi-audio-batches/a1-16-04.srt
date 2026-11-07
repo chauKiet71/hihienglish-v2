@@ -1,0 +1,80 @@
+1
+00:00:00,088 --> 00:00:01,400
+What's the weather like today?
+
+2
+00:00:01,729 --> 00:00:02,920
+It's sunny today.
+
+3
+00:00:03,218 --> 00:00:04,360
+Is it hot outside?
+
+4
+00:00:04,723 --> 00:00:07,000
+Yes, it's very hot outside.
+
+5
+00:00:07,368 --> 00:00:08,600
+Is it raining this morning?
+
+6
+00:00:08,897 --> 00:00:10,840
+No, it's dry this morning.
+
+7
+00:00:11,251 --> 00:00:12,120
+Is it cloudy?
+
+8
+00:00:12,428 --> 00:00:14,920
+Yes, the sky is full of clouds.
+
+9
+00:00:15,250 --> 00:00:16,360
+Is it windy today?
+
+10
+00:00:16,701 --> 00:00:18,440
+Yes, it's quite windy.
+
+11
+00:00:18,824 --> 00:00:20,120
+What's the temperature today?
+
+12
+00:00:20,483 --> 00:00:22,120
+It's twenty-five degrees today.
+
+13
+00:00:22,592 --> 00:00:24,040
+Will it be warm this afternoon?
+
+14
+00:00:24,348 --> 00:00:26,520
+Yes, it will be warmer this afternoon.
+
+15
+00:00:26,731 --> 00:00:28,440
+What will the weather be like tomorrow?
+
+16
+00:00:28,794 --> 00:00:30,120
+It may rain tomorrow.
+
+17
+00:00:30,537 --> 00:00:32,119
+Do you check the weather forecast?
+
+18
+00:00:32,405 --> 00:00:34,280
+Yes, I check it every morning.
+
+19
+00:00:34,735 --> 00:00:36,360
+Will the weather be nice this weekend?
+
+20
+00:00:36,645 --> 00:00:37,960
+I hope it will be sunny.
+

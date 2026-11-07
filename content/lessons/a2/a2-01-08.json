@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-08",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 8,
+  "title": "Nói việc bất ngờ trong ngày",
+  "sentences": [
+    {
+      "id": "a2-01-08-01",
+      "vi": "Sáng nay tôi gặp một chuyện bất ngờ.",
+      "en": "Something unexpected happened to me this morning.",
+      "explanation": "“Unexpected” là bất ngờ; “happened to me” là xảy ra với tôi."
+    },
+    {
+      "id": "a2-01-08-02",
+      "vi": "Chuông báo thức đã không reo.",
+      "en": "My alarm didn't go off.",
+      "explanation": "Sau “didn't” dùng “go”; “go off” nghĩa là chuông reo."
+    },
+    {
+      "id": "a2-01-08-03",
+      "vi": "Tôi thức dậy muộn hơn mọi ngày.",
+      "en": "I woke up later than usual.",
+      "explanation": "“Later than usual” là muộn hơn thường lệ; “woke” là quá khứ."
+    },
+    {
+      "id": "a2-01-08-04",
+      "vi": "Tôi vội mặc quần áo và ra khỏi nhà.",
+      "en": "I got dressed quickly and left the house.",
+      "explanation": "“Got dressed” là mặc quần áo; “left” là đã rời đi."
+    },
+    {
+      "id": "a2-01-08-05",
+      "vi": "Ngay lúc đó trời bắt đầu mưa.",
+      "en": "Just then, it started to rain.",
+      "explanation": "“Just then” chỉ đúng lúc ấy; “started to rain” là bắt đầu mưa."
+    },
+    {
+      "id": "a2-01-08-06",
+      "vi": "Tôi quên mang ô.",
+      "en": "I forgot to bring an umbrella.",
+      "explanation": "“Forgot to bring” là quên mang theo."
+    },
+    {
+      "id": "a2-01-08-07",
+      "vi": "Một người hàng xóm cho tôi mượn ô.",
+      "en": "A neighbor lent me an umbrella.",
+      "explanation": "“Lent” là quá khứ của “lend”, nghĩa là cho mượn."
+    },
+    {
+      "id": "a2-01-08-08",
+      "vi": "Tôi cảm ơn cô ấy trước khi chạy đến trạm xe.",
+      "en": "I thanked her before running to the bus stop.",
+      "explanation": "“Thanked” là đã cảm ơn; “before running” chỉ thứ tự."
+    },
+    {
+      "id": "a2-01-08-09",
+      "vi": "Nhưng xe buýt đã đi mất rồi.",
+      "en": "But the bus was already gone.",
+      "explanation": "“Was already gone” diễn tả xe đã đi mất khi tôi tới."
+    },
+    {
+      "id": "a2-01-08-10",
+      "vi": "Tôi gọi điện cho bố để nhờ giúp.",
+      "en": "I called my father for help.",
+      "explanation": "“Called” là đã gọi; “for help” nêu mục đích."
+    },
+    {
+      "id": "a2-01-08-11",
+      "vi": "Bố bảo tôi chờ ở cửa hàng gần đó.",
+      "en": "He told me to wait at a nearby shop.",
+      "explanation": "“Told me to wait” là bảo tôi chờ; “nearby” là gần đó."
+    },
+    {
+      "id": "a2-01-08-12",
+      "vi": "Tôi mua một chai nước trong khi chờ.",
+      "en": "I bought a bottle of water while I waited.",
+      "explanation": "“While” nối hai việc diễn ra cùng lúc; “bought” là đã mua."
+    },
+    {
+      "id": "a2-01-08-13",
+      "vi": "Bố đến sau mười phút.",
+      "en": "My father arrived ten minutes later.",
+      "explanation": "“Ten minutes later” là mười phút sau."
+    },
+    {
+      "id": "a2-01-08-14",
+      "vi": "Chúng tôi đi đường khác để tránh xe cộ đông đúc.",
+      "en": "We took another route to avoid the traffic.",
+      "explanation": "“To avoid” nêu mục đích; “another route” là đường khác."
+    },
+    {
+      "id": "a2-01-08-15",
+      "vi": "Tôi đến trường đúng lúc chuông vào lớp reo.",
+      "en": "I reached school just as the bell rang.",
+      "explanation": "“Just as” diễn tả hai việc xảy ra gần như cùng lúc."
+    },
+    {
+      "id": "a2-01-08-16",
+      "vi": "Tôi không bị muộn, thật may mắn.",
+      "en": "Luckily, I wasn't late.",
+      "explanation": "“Luckily” nghĩa là may mắn thay; “wasn't” là phủ định quá khứ."
+    },
+    {
+      "id": "a2-01-08-17",
+      "vi": "Mưa tạnh trước giờ nghỉ.",
+      "en": "The rain stopped before break time.",
+      "explanation": "“Stopped” là đã tạnh; “before” chỉ thời điểm trước giờ nghỉ."
+    },
+    {
+      "id": "a2-01-08-18",
+      "vi": "Tôi trả ô cho người hàng xóm sau giờ học.",
+      "en": "I returned the umbrella to my neighbor after school.",
+      "explanation": "“Returned ... to” là trả lại cho ai; “after school” là sau giờ học."
+    },
+    {
+      "id": "a2-01-08-19",
+      "vi": "Cô ấy mỉm cười và hỏi: “Cháu có kịp giờ không?”",
+      "en": "She smiled and asked, “Did you get there on time?”",
+      "explanation": "“Did” mở câu hỏi quá khứ; “on time” nghĩa là đúng giờ."
+    },
+    {
+      "id": "a2-01-08-20",
+      "vi": "Ngày hôm đó làm tôi nhớ phải kiểm tra báo thức.",
+      "en": "That day reminded me to check my alarm.",
+      "explanation": "“Reminded me to” là nhắc tôi làm gì."
+    }
+  ]
+}

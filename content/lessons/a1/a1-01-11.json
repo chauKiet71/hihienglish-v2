@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-11",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Chào khi gặp mặt và Chào tạm biệt",
+  "sentences": [
+    {
+      "id": "a1-01-11-01",
+      "vi": "Chào buổi sáng, tôi là Mai.",
+      "en": "Good morning, I'm Mai.",
+      "explanation": "“Good morning” là lời chào buổi sáng; “I'm” giới thiệu tên người nói."
+    },
+    {
+      "id": "a1-01-11-02",
+      "vi": "Chào Mai, tôi là An.",
+      "en": "Hi, Mai. I'm An.",
+      "explanation": "“Hi” là lời chào thân mật; dấu phẩy tách tên người được chào."
+    },
+    {
+      "id": "a1-01-11-03",
+      "vi": "Rất vui được gặp bạn, An.",
+      "en": "Nice to meet you, An.",
+      "explanation": "“Nice to meet you” dùng khi gặp lần đầu; tên người được gọi đặt sau dấu phẩy."
+    },
+    {
+      "id": "a1-01-11-04",
+      "vi": "Tôi cũng rất vui được gặp bạn.",
+      "en": "Nice to meet you too.",
+      "explanation": "“Too” ở cuối câu thể hiện lời đáp “tôi cũng vậy”."
+    },
+    {
+      "id": "a1-01-11-05",
+      "vi": "Chào buổi chiều, cô Lan.",
+      "en": "Good afternoon, Ms. Lan.",
+      "explanation": "“Good afternoon” chào vào buổi chiều; “Ms.” là cách gọi lịch sự trước tên phụ nữ."
+    },
+    {
+      "id": "a1-01-11-06",
+      "vi": "Chào buổi chiều, cả lớp.",
+      "en": "Good afternoon, class.",
+      "explanation": "“Class” có thể dùng để gọi cả lớp; dấu phẩy tách lời chào và người nghe."
+    },
+    {
+      "id": "a1-01-11-07",
+      "vi": "Bạn khỏe không, Nam?",
+      "en": "How are you, Nam?",
+      "explanation": "“How are you?” hỏi thăm; tên “Nam” sau dấu phẩy chỉ người được hỏi."
+    },
+    {
+      "id": "a1-01-11-08",
+      "vi": "Tôi khỏe, cảm ơn cô.",
+      "en": "I'm fine, thank you.",
+      "explanation": "“I'm” là “I am”; “thank you” bày tỏ lời cảm ơn sau khi trả lời."
+    },
+    {
+      "id": "a1-01-11-09",
+      "vi": "Chào buổi tối, mọi người.",
+      "en": "Good evening, everyone.",
+      "explanation": "“Good evening” là lời chào khi gặp vào buổi tối; “everyone” chỉ cả nhóm."
+    },
+    {
+      "id": "a1-01-11-10",
+      "vi": "Chào Huy, lâu rồi không gặp!",
+      "en": "Hi, Huy. Long time no see!",
+      "explanation": "“Long time no see” là lời chào thân mật khi gặp lại sau thời gian dài."
+    },
+    {
+      "id": "a1-01-11-11",
+      "vi": "Rất vui khi gặp lại bạn.",
+      "en": "It's good to see you again.",
+      "explanation": "“Again” cho biết đây là lần gặp lại, không phải lần đầu."
+    },
+    {
+      "id": "a1-01-11-12",
+      "vi": "Tôi cũng rất vui khi gặp lại bạn.",
+      "en": "It's good to see you again too.",
+      "explanation": "“Too” thêm vào cuối để đáp lại cảm xúc của người kia."
+    },
+    {
+      "id": "a1-01-11-13",
+      "vi": "Xin chào, bạn là bạn mới à?",
+      "en": "Hello, are you new here?",
+      "explanation": "“Are you ...?” là câu hỏi với động từ “be”; “here” chỉ nơi đang nói chuyện."
+    },
+    {
+      "id": "a1-01-11-14",
+      "vi": "Vâng, đây là ngày đầu tiên của tôi.",
+      "en": "Yes, it's my first day.",
+      "explanation": "“It's” là “it is”; “first day” chỉ ngày đầu tiên ở nơi này."
+    },
+    {
+      "id": "a1-01-11-15",
+      "vi": "Chào mừng bạn đến lớp chúng tôi!",
+      "en": "Welcome to our class!",
+      "explanation": "“Welcome to” dùng để chào đón; “our” chỉ lớp của người nói và các bạn."
+    },
+    {
+      "id": "a1-01-11-16",
+      "vi": "Tôi có thể ngồi đây không?",
+      "en": "Can I sit here?",
+      "explanation": "“Can I” dùng để xin phép; sau “can” dùng động từ nguyên mẫu “sit”."
+    },
+    {
+      "id": "a1-01-11-17",
+      "vi": "Được chứ, mời bạn ngồi.",
+      "en": "Of course, please sit down.",
+      "explanation": "“Of course” thể hiện đồng ý; “please” làm lời mời lịch sự."
+    },
+    {
+      "id": "a1-01-11-18",
+      "vi": "Chào An, hẹn gặp lại sau.",
+      "en": "Bye, An. See you later.",
+      "explanation": "“Bye” là lời chào lúc rời đi; “later” nói thời điểm gặp lại chưa cụ thể."
+    },
+    {
+      "id": "a1-01-11-19",
+      "vi": "Hẹn gặp bạn ngày mai, Mai.",
+      "en": "See you tomorrow, Mai.",
+      "explanation": "“Tomorrow” cho biết lần gặp tiếp theo vào ngày mai; tên được tách bằng dấu phẩy."
+    },
+    {
+      "id": "a1-01-11-20",
+      "vi": "Chúc mọi người một ngày tốt lành!",
+      "en": "Have a nice day, everyone!",
+      "explanation": "Câu chúc dùng “Have” ở đầu; “everyone” gọi cả nhóm."
+    }
+  ]
+}

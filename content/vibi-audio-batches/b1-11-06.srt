@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:03,240
+A coworker asked me to review the draft of her presentation.
+
+2
+00:00:03,477 --> 00:00:07,400
+I asked whether she wanted feedback on the content or the layout first.
+
+3
+00:00:07,724 --> 00:00:11,080
+She wanted me to focus on whether the audience could follow the message.
+
+4
+00:00:11,385 --> 00:00:15,240
+I looked through the whole draft before commenting on individual slides.
+
+5
+00:00:15,559 --> 00:00:17,000
+I began with a strength:
+
+6
+00:00:17,256 --> 00:00:19,640
+the introduction stated the goal very clearly.
+
+7
+00:00:19,693 --> 00:00:28,280
+I said, 'I understood right away what problem this presentation aims to solve.' Then I pointed out one part that might confuse the audience.
+
+8
+00:00:28,581 --> 00:00:32,280
+The third slide used an abbreviation without explaining what it meant.
+
+9
+00:00:32,754 --> 00:00:41,240
+I suggested, 'Perhaps you could write out this abbreviation the first time it appears.' I explained that people outside our team might not know that abbreviation.
+
+10
+00:00:41,388 --> 00:00:45,240
+Another chart had labels that were too small when projected on a screen.
+
+11
+00:00:45,618 --> 00:00:49,400
+I suggested increasing the font size instead of removing the chart.
+
+12
+00:00:49,761 --> 00:00:53,560
+She said the chart contained important figures, so she wanted to keep it.
+
+13
+00:00:53,684 --> 00:00:56,920
+I agreed and said the change would make the figures easier to read.
+
+14
+00:00:57,312 --> 00:01:02,440
+I avoided saying 'this slide is bad' because that comment offered no way to improve it.
+
+15
+00:01:02,644 --> 00:01:04,448
+I used phrases like 'I noticed …
+
+16
+00:01:04,448 --> 00:01:06,280
+' to make my point of view clear.
+
+17
+00:01:06,519 --> 00:01:09,720
+I asked whether she wanted me to review it again after the changes.
+
+18
+00:01:10,006 --> 00:01:13,960
+She thanked me for feedback that included specific examples and solutions.
+
+19
+00:01:14,074 --> 00:01:17,640
+We agreed that she would send the revised version the following afternoon.
+
+20
+00:01:17,972 --> 00:01:22,040
+Polite feedback helps someone see what to change while keeping the conversation open.
+

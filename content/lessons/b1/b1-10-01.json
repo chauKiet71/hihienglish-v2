@@ -1,0 +1,30 @@
+{
+  "id": "b1-10-01",
+  "level": "B1",
+  "topicNumber": 10,
+  "topic": "Tìm việc và phỏng vấn",
+  "lessonNumber": 1,
+  "title": "Tìm thông tin tuyển dụng",
+  "sentences": [
+    {"id":"b1-10-01-01","vi":"Tôi bắt đầu tìm việc mới sau khi hoàn thành khóa học thiết kế.","en":"I started looking for a new job after finishing my design course.","explanation":"‘Started looking for’ diễn tả bắt đầu tìm kiếm; sau ‘after’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-10-01-02","vi":"Trước tiên, tôi ghi ra những công việc mình quan tâm.","en":"First, I wrote down the kinds of jobs I was interested in.","explanation":"‘Wrote down’ là ghi lại; ‘be interested in’ nêu lĩnh vực mình quan tâm."},
+    {"id":"b1-10-01-03","vi":"Tôi cũng chọn những thành phố mà mình có thể chuyển đến sống.","en":"I also chose the cities I could move to.","explanation":"‘Could move to’ nói về các nơi có thể chuyển đến; ‘also’ thêm một tiêu chí tìm việc."},
+    {"id":"b1-10-01-04","vi":"Một người bạn giới thiệu cho tôi trang tuyển dụng của một công ty địa phương.","en":"A friend showed me the careers page of a local company.","explanation":"‘Careers page’ là trang đăng cơ hội việc làm của công ty; ‘showed me’ là chỉ cho tôi xem."},
+    {"id":"b1-10-01-05","vi":"Trên trang đó, tôi thấy ba vị trí đang tuyển trong nhóm thiết kế.","en":"On that page, I found three open positions on the design team.","explanation":"‘Open positions’ chỉ các vị trí đang tuyển; ‘on the design team’ xác định bộ phận."},
+    {"id":"b1-10-01-06","vi":"Tôi đọc ngày đăng để biết tin tuyển dụng còn mới hay không.","en":"I checked the posting date to see whether the job listing was still recent.","explanation":"‘Posting date’ là ngày đăng tin; ‘whether’ mở đầu điều cần xác định."},
+    {"id":"b1-10-01-07","vi":"Một vị trí đã được đăng từ ba tháng trước, nên tôi không ưu tiên nó.","en":"One position had been posted three months earlier, so I did not put it first on my list.","explanation":"‘Had been posted’ nói tin được đăng trước lúc tìm; ‘so’ nối lý do với lựa chọn."},
+    {"id":"b1-10-01-08","vi":"Hai vị trí còn lại đều ghi rõ nơi làm việc và loại hợp đồng.","en":"The other two positions clearly stated the workplace and the type of contract.","explanation":"‘The other two’ là hai vị trí còn lại; ‘stated’ cho biết thông tin được ghi rõ."},
+    {"id":"b1-10-01-09","vi":"Tôi lưu đường dẫn của từng tin để có thể đọc lại sau.","en":"I saved the link to each listing so I could read it again later.","explanation":"‘Each listing’ là từng tin tuyển dụng; ‘so I could’ nêu mục đích lưu đường dẫn."},
+    {"id":"b1-10-01-10","vi":"Sau đó, tôi tìm tên công ty trên mạng để xem trang tuyển dụng có phải trang chính thức không.","en":"Then I searched for the company name online to check whether the careers page was official.","explanation":"‘Searched for’ diễn tả tìm kiếm; ‘to check whether’ nêu điều cần kiểm tra."},
+    {"id":"b1-10-01-11","vi":"Tôi cũng xem thông tin tuyển dụng trên trang của một hội nghề nghiệp.","en":"I also looked at job postings on a professional association's website.","explanation":"‘Job postings’ là các tin tuyển dụng; sở hữu cách trong ‘association's website’ chỉ trang của hội."},
+    {"id":"b1-10-01-12","vi":"Ở đó, tôi tìm thấy một vị trí thiết kế có thể làm việc từ xa hai ngày mỗi tuần.","en":"There, I found a design role that allowed remote work two days a week.","explanation":"‘That allowed’ bổ nghĩa cho vị trí; ‘remote work’ là làm việc từ xa."},
+    {"id":"b1-10-01-13","vi":"Tôi ghi lại mức lương được công bố và hạn nộp hồ sơ.","en":"I noted the advertised salary and the application deadline.","explanation":"‘Advertised salary’ là mức lương ghi trong tin; ‘application deadline’ là hạn nộp hồ sơ."},
+    {"id":"b1-10-01-14","vi":"Nếu tin không ghi lương, tôi đánh dấu để hỏi thêm khi liên hệ.","en":"If a listing did not mention pay, I marked it so I could ask when I contacted the employer.","explanation":"‘If’ nêu trường hợp; ‘did not mention pay’ nghĩa là không đề cập mức lương."},
+    {"id":"b1-10-01-15","vi":"Tôi tạo một bảng với tên công ty, chức danh và nguồn tin.","en":"I made a table with the company name, job title, and source of each listing.","explanation":"‘Made a table with’ giới thiệu các cột; ‘source’ là nơi tìm thấy tin."},
+    {"id":"b1-10-01-16","vi":"Bảng đó giúp tôi tránh xem lại cùng một tin nhiều lần.","en":"The table helped me avoid reading the same listing several times.","explanation":"‘Helped me avoid’ nói tác dụng tránh việc gì; sau ‘avoid’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-10-01-17","vi":"Tôi đặt thông báo cho các tin mới có từ khóa ‘thiết kế đồ họa’.","en":"I set up an alert for new listings with the keyword 'graphic design'.","explanation":"‘Set up an alert’ là tạo thông báo; ‘keyword’ chỉ từ khóa dùng để lọc tin."},
+    {"id":"b1-10-01-18","vi":"Mỗi sáng, tôi dành mười lăm phút để kiểm tra các tin mới.","en":"Each morning, I spent fifteen minutes checking new listings.","explanation":"‘Spent fifteen minutes checking’ diễn tả thời gian dành cho hoạt động; sau ‘spend’ dùng ‘-ing’."},
+    {"id":"b1-10-01-19","vi":"Khi thấy một tin phù hợp, tôi đọc kỹ toàn bộ nội dung trước khi nộp hồ sơ.","en":"When I found a suitable listing, I read it carefully before applying.","explanation":"‘Suitable listing’ là tin phù hợp; ‘before applying’ nêu thứ tự hành động."},
+    {"id":"b1-10-01-20","vi":"Nhờ tìm kiếm có hệ thống, tôi có một danh sách ngắn các công việc đáng cân nhắc.","en":"By searching systematically, I built a shortlist of jobs worth considering.","explanation":"‘By searching systematically’ nêu cách làm; ‘shortlist’ là danh sách chọn lọc, và ‘worth considering’ là đáng cân nhắc."}
+  ]
+}

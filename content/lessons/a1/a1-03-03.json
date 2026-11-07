@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-03",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 3,
+  "title": "Nói số điện thoại",
+  "sentences": [
+    {
+      "id": "a1-03-03-01",
+      "vi": "Số điện thoại của bạn là gì?",
+      "en": "What is your phone number?",
+      "explanation": "“Your phone number” là chủ ngữ số ít nên câu hỏi dùng “is”."
+    },
+    {
+      "id": "a1-03-03-02",
+      "vi": "Số của tôi là 555-0101.",
+      "en": "My number is 555-0101.",
+      "explanation": "“My number” là chủ ngữ số ít nên dùng “is”; các chữ số là ví dụ."
+    },
+    {
+      "id": "a1-03-03-03",
+      "vi": "Bạn có thể nói lại số đó không?",
+      "en": "Can you say that number again?",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “say”; “again” yêu cầu lặp lại."
+    },
+    {
+      "id": "a1-03-03-04",
+      "vi": "Xin hãy nói từng chữ số.",
+      "en": "Please say each digit.",
+      "explanation": "“Each digit” nghĩa là từng chữ số; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-03-03-05",
+      "vi": "Chữ số đầu tiên là năm.",
+      "en": "The first digit is five.",
+      "explanation": "“First” là số thứ tự; “the first digit” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-03-03-06",
+      "vi": "Chữ số thứ hai cũng là năm.",
+      "en": "The second digit is also five.",
+      "explanation": "“Also” đứng sau “is” để nói chữ số thứ hai cũng giống như vậy."
+    },
+    {
+      "id": "a1-03-03-07",
+      "vi": "Ba chữ số đầu là năm, năm, năm.",
+      "en": "The first three digits are five, five, five.",
+      "explanation": "“Digits” số nhiều nên đi với “are”; dấu phẩy ngăn các số khi đọc."
+    },
+    {
+      "id": "a1-03-03-08",
+      "vi": "Chữ số tiếp theo là số không.",
+      "en": "The next digit is zero.",
+      "explanation": "“Zero” là số không; “the next digit” số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-03-03-09",
+      "vi": "Tôi nghe thấy số một hay số bảy?",
+      "en": "Did I hear one or seven?",
+      "explanation": "“Did” hỏi lại điều vừa nghe; “or” đưa ra hai khả năng."
+    },
+    {
+      "id": "a1-03-03-10",
+      "vi": "Tôi nói số một.",
+      "en": "I said one.",
+      "explanation": "“Said” là quá khứ của “say”, nhắc lại chữ số đã nói."
+    },
+    {
+      "id": "a1-03-03-11",
+      "vi": "Số đó có mười chữ số.",
+      "en": "That number has ten digits.",
+      "explanation": "“That number” số ít nên dùng “has”; “digits” số nhiều sau “ten”."
+    },
+    {
+      "id": "a1-03-03-12",
+      "vi": "Tôi đã bỏ sót một chữ số.",
+      "en": "I missed one digit.",
+      "explanation": "“Missed” là quá khứ của “miss”, nói một chữ số không được ghi lại."
+    },
+    {
+      "id": "a1-03-03-13",
+      "vi": "Xin hãy đọc nhóm số cuối.",
+      "en": "Please read the last group of digits.",
+      "explanation": "“The last group” chỉ nhóm cuối xác định; “of digits” nêu nhóm gồm các chữ số."
+    },
+    {
+      "id": "a1-03-03-14",
+      "vi": "Nhóm số cuối là không, một, không, hai.",
+      "en": "The last digits are zero, one, zero, two.",
+      "explanation": "“Digits” số nhiều nên dùng “are”; đọc từng chữ số riêng."
+    },
+    {
+      "id": "a1-03-03-15",
+      "vi": "Tôi sẽ đọc lại số điện thoại của bạn.",
+      "en": "I'll read your phone number back.",
+      "explanation": "“Read back” nghĩa là đọc lại thông tin để xác nhận; “I'll” là “I will”."
+    },
+    {
+      "id": "a1-03-03-16",
+      "vi": "Vâng, số đó đúng.",
+      "en": "Yes, that number is correct.",
+      "explanation": "“That number” chỉ số vừa được đọc; “correct” là tính từ sau “is”."
+    },
+    {
+      "id": "a1-03-03-17",
+      "vi": "Không, chữ số cuối là ba.",
+      "en": "No, the last digit is three.",
+      "explanation": "“No” bác bỏ số trước đó; “the last digit” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-03-03-18",
+      "vi": "Tôi có thể lưu số của bạn không?",
+      "en": "Can I save your number?",
+      "explanation": "“Can I” xin phép; sau “can” dùng động từ nguyên mẫu “save”."
+    },
+    {
+      "id": "a1-03-03-19",
+      "vi": "Bạn có thể nhắn tin cho tôi theo số này.",
+      "en": "You can text me at this number.",
+      "explanation": "“Text” là động từ nghĩa là nhắn tin; “at this number” chỉ số liên lạc."
+    },
+    {
+      "id": "a1-03-03-20",
+      "vi": "Cảm ơn, tôi đã ghi lại số.",
+      "en": "Thanks, I wrote the number down.",
+      "explanation": "“Wrote down” là quá khứ của “write down”, nghĩa là ghi lại."
+    }
+  ]
+}

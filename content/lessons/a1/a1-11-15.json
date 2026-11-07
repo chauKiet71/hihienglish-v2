@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-15",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Giới thiệu nhà của mình và Vẽ và mô tả sơ đồ nhà",
+  "sentences": [
+    {
+      "id": "a1-11-15-01",
+      "vi": "Mời bạn vào nhà tôi.",
+      "en": "Please come into my house.",
+      "explanation": "“Come into” chỉ đi từ ngoài vào trong; “please” làm lời mời lịch sự."
+    },
+    {
+      "id": "a1-11-15-02",
+      "vi": "Cảm ơn, nhà bạn rất đẹp.",
+      "en": "Thank you. Your house is very nice.",
+      "explanation": "“Your” chỉ nhà của người nghe; “very” tăng mức độ khen."
+    },
+    {
+      "id": "a1-11-15-03",
+      "vi": "Nhà tôi có hai tầng.",
+      "en": "My house has two floors.",
+      "explanation": "“Has” đi với “my house” số ít; “two floors” là hai tầng."
+    },
+    {
+      "id": "a1-11-15-04",
+      "vi": "Phòng khách ở đâu?",
+      "en": "Where is the living room?",
+      "explanation": "“Where” hỏi vị trí của phòng khách."
+    },
+    {
+      "id": "a1-11-15-05",
+      "vi": "Nó ở ngay sau cửa trước.",
+      "en": "It's just behind the front door.",
+      "explanation": "“Just behind” nghĩa là ngay phía sau."
+    },
+    {
+      "id": "a1-11-15-06",
+      "vi": "Nhà bếp ở cạnh phòng khách à?",
+      "en": "Is the kitchen next to the living room?",
+      "explanation": "Đảo “is” lên đầu để hỏi vị trí; “next to” là bên cạnh."
+    },
+    {
+      "id": "a1-11-15-07",
+      "vi": "Đúng, chúng nằm cạnh nhau.",
+      "en": "Yes, they're next to each other.",
+      "explanation": "“They're” thay cho hai phòng; “next to each other” là cạnh nhau."
+    },
+    {
+      "id": "a1-11-15-08",
+      "vi": "Bạn có thể vẽ sơ đồ nhà không?",
+      "en": "Can you draw a plan of your house?",
+      "explanation": "“Can you” hỏi khả năng hoặc nhờ làm; “plan” là sơ đồ."
+    },
+    {
+      "id": "a1-11-15-09",
+      "vi": "Được, tôi sẽ vẽ tầng dưới trước.",
+      "en": "Sure, I'll draw the ground floor first.",
+      "explanation": "“I'll” nêu quyết định; “first” chỉ bước đầu tiên."
+    },
+    {
+      "id": "a1-11-15-10",
+      "vi": "Đây là cửa trước trên sơ đồ.",
+      "en": "This is the front door on the plan.",
+      "explanation": "“On the plan” chỉ vị trí biểu diễn trên sơ đồ."
+    },
+    {
+      "id": "a1-11-15-11",
+      "vi": "Tôi sẽ vẽ phòng khách ở bên trái.",
+      "en": "I'll draw the living room on the left.",
+      "explanation": "“On the left” chỉ phía trái của sơ đồ."
+    },
+    {
+      "id": "a1-11-15-12",
+      "vi": "Nhà bếp ở bên phải.",
+      "en": "The kitchen is on the right.",
+      "explanation": "“On the right” chỉ phía phải."
+    },
+    {
+      "id": "a1-11-15-13",
+      "vi": "Có phòng tắm ở tầng dưới không?",
+      "en": "Is there a bathroom downstairs?",
+      "explanation": "“Is there” hỏi có một phòng hay không; “downstairs” là tầng dưới."
+    },
+    {
+      "id": "a1-11-15-14",
+      "vi": "Có, nó ở cuối hành lang.",
+      "en": "Yes, it's at the end of the hallway.",
+      "explanation": "“At the end of” chỉ ở cuối; “hallway” là hành lang."
+    },
+    {
+      "id": "a1-11-15-15",
+      "vi": "Tầng trên có bao nhiêu phòng ngủ?",
+      "en": "How many bedrooms are upstairs?",
+      "explanation": "“How many” hỏi số lượng; “upstairs” chỉ tầng trên."
+    },
+    {
+      "id": "a1-11-15-16",
+      "vi": "Có hai phòng ngủ ở tầng trên.",
+      "en": "There are two bedrooms upstairs.",
+      "explanation": "“There are” đi với “two bedrooms” số nhiều."
+    },
+    {
+      "id": "a1-11-15-17",
+      "vi": "Hãy vẽ cầu thang giữa hai phòng.",
+      "en": "Draw the stairs between the two rooms.",
+      "explanation": "“Between” chỉ vị trí ở giữa hai phòng."
+    },
+    {
+      "id": "a1-11-15-18",
+      "vi": "Phòng ngủ của bạn là phòng nào?",
+      "en": "Which one is your bedroom?",
+      "explanation": "“Which one” hỏi chọn một trong các phòng đã vẽ."
+    },
+    {
+      "id": "a1-11-15-19",
+      "vi": "Phòng bên trái là phòng của tôi.",
+      "en": "The room on the left is mine.",
+      "explanation": "“Mine” thay cho “my room”; “on the left” chỉ vị trí."
+    },
+    {
+      "id": "a1-11-15-20",
+      "vi": "Bây giờ sơ đồ nhà đã hoàn thành.",
+      "en": "Now the plan of the house is complete.",
+      "explanation": "“Complete” nghĩa là hoàn thành; “now” chỉ lúc này."
+    }
+  ]
+}

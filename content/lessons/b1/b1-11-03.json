@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-03",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 3,
+  "title": "Hỏi rõ nhiệm vụ",
+  "sentences": [
+    {"id":"b1-11-03-01","vi":"Quản lý nhờ tôi cập nhật trang câu hỏi thường gặp cho khách hàng.","en":"My manager asked me to update the customer FAQ page.","explanation":"‘Asked me to update’ là giao việc cập nhật; ‘FAQ page’ là trang câu hỏi thường gặp."},
+    {"id":"b1-11-03-02","vi":"Tôi hiểu mục tiêu chung nhưng chưa rõ những câu hỏi nào cần sửa.","en":"I understood the general goal, but I was not sure which questions needed changes.","explanation":"‘But’ nêu phần chưa rõ; ‘which questions’ chỉ các mục cụ thể cần sửa."},
+    {"id":"b1-11-03-03","vi":"Tôi hỏi: 'Chị muốn em xem lại toàn bộ trang hay chỉ phần giao hàng?'","en":"I asked, 'Would you like me to review the whole page or just the delivery section?'","explanation":"‘Would you like me to’ là cách hỏi lịch sự; ‘or just’ đưa ra hai phạm vi công việc."},
+    {"id":"b1-11-03-04","vi":"Quản lý nói tôi chỉ cần sửa phần giao hàng trong đợt này.","en":"My manager said I only needed to revise the delivery section this time.","explanation":"‘Only needed to’ giới hạn nhiệm vụ; ‘this time’ chỉ đợt làm việc hiện tại."},
+    {"id":"b1-11-03-05","vi":"Tôi hỏi tiếp ai là người đọc chính của trang đó.","en":"I then asked who the main readers of the page were.","explanation":"‘Asked who’ dẫn câu hỏi gián tiếp; ‘main readers’ là nhóm người đọc chính."},
+    {"id":"b1-11-03-06","vi":"Cô ấy giải thích rằng trang này dành cho khách mua hàng lần đầu.","en":"She explained that the page was for first-time customers.","explanation":"‘Explained that’ dẫn thông tin; ‘first-time customers’ là khách mua lần đầu."},
+    {"id":"b1-11-03-07","vi":"Vì vậy, tôi cần dùng từ đơn giản và tránh những thuật ngữ nội bộ.","en":"Therefore, I needed to use simple words and avoid internal terms.","explanation":"‘Therefore’ nêu kết quả từ thông tin trước; ‘internal terms’ là từ chỉ dùng trong công ty."},
+    {"id":"b1-11-03-08","vi":"Tôi hỏi nguồn nào cung cấp thông tin giao hàng mới nhất.","en":"I asked which source had the latest delivery information.","explanation":"‘Which source’ hỏi nguồn thông tin; ‘latest’ là mới nhất."},
+    {"id":"b1-11-03-09","vi":"Quản lý chỉ tôi đến bảng phí vận chuyển và thời gian giao hàng đã được phê duyệt.","en":"My manager pointed me to the approved table of shipping fees and delivery times.","explanation":"‘Pointed me to’ là chỉ đến nguồn cần xem; ‘approved’ nghĩa là đã được phê duyệt."},
+    {"id":"b1-11-03-10","vi":"Tôi kiểm tra xem có cần viết thêm câu hỏi mới hay không.","en":"I checked whether I needed to add any new questions.","explanation":"‘Checked whether’ dùng để xác nhận yêu cầu; ‘add any new questions’ là bổ sung mục mới."},
+    {"id":"b1-11-03-11","vi":"Cô ấy muốn tôi thêm một câu về việc đổi địa chỉ sau khi đặt hàng.","en":"She wanted me to add a question about changing an address after placing an order.","explanation":"‘Wanted me to add’ nêu yêu cầu cụ thể; sau ‘after’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-11-03-12","vi":"Tôi nhắc lại các việc mình sẽ làm để chắc rằng hai bên hiểu giống nhau.","en":"I repeated the tasks I would do to make sure we understood each other.","explanation":"‘To make sure’ nêu mục đích nhắc lại; ‘understood each other’ là hiểu thống nhất."},
+    {"id":"b1-11-03-13","vi":"Tôi nói: 'Em sẽ sửa phần giao hàng và thêm một câu hỏi về đổi địa chỉ.'","en":"I said, 'I'll revise the delivery section and add one question about changing an address.'","explanation":"‘I'll’ nêu việc sẽ làm; hai động từ ‘revise’ và ‘add’ tóm tắt nhiệm vụ."},
+    {"id":"b1-11-03-14","vi":"Quản lý xác nhận tôi đã hiểu đúng và bổ sung hạn hoàn thành là chiều thứ Năm.","en":"My manager confirmed that I had understood correctly and added a Thursday afternoon deadline.","explanation":"‘Confirmed that’ là xác nhận; ‘deadline’ là hạn hoàn thành."},
+    {"id":"b1-11-03-15","vi":"Tôi hỏi bản nháp cần gửi cho ai trước khi đưa lên trang web.","en":"I asked who I should send the draft to before publishing it on the website.","explanation":"‘Who ... send ... to’ hỏi người nhận; ‘before publishing’ nêu bước cần làm trước khi đăng."},
+    {"id":"b1-11-03-16","vi":"Cô ấy nói bộ phận chăm sóc khách hàng sẽ kiểm tra nội dung trước.","en":"She said the customer service team would review the content first.","explanation":"‘Customer service team’ là bộ phận chăm sóc khách hàng; ‘would review’ nêu bước kiểm tra."},
+    {"id":"b1-11-03-17","vi":"Tôi ghi lại người duyệt, nguồn thông tin và hạn chót trong sổ công việc.","en":"I noted the reviewer, information source, and deadline in my work notebook.","explanation":"Ba danh từ liệt kê thông tin cần nhớ; ‘reviewer’ là người xem và duyệt."},
+    {"id":"b1-11-03-18","vi":"Sau cuộc trao đổi, tôi có thể bắt đầu mà không phải đoán phạm vi nhiệm vụ.","en":"After our conversation, I could start without guessing the scope of the task.","explanation":"‘Without guessing’ là không phải đoán; ‘scope of the task’ là phạm vi công việc."},
+    {"id":"b1-11-03-19","vi":"Nếu gặp thông tin trái nhau, tôi sẽ hỏi lại trước khi tự sửa.","en":"If I find conflicting information, I will ask again before changing anything.","explanation":"‘If ... will’ nêu cách xử lý khi tình huống xảy ra; ‘conflicting information’ là thông tin không khớp."},
+    {"id":"b1-11-03-20","vi":"Những câu hỏi rõ ràng giúp tôi làm đúng việc và tránh sửa đi sửa lại.","en":"Clear questions helped me do the right work and avoid repeated revisions.","explanation":"‘Helped me’ nêu lợi ích; ‘repeated revisions’ là việc phải sửa nhiều lần."}
+  ]
+}

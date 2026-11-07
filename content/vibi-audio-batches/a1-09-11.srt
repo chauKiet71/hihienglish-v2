@@ -1,0 +1,84 @@
+1
+00:00:00,094 --> 00:00:01,480
+I hear the word “shirt”.
+
+2
+00:00:01,658 --> 00:00:03,560
+The speaker is wearing a white shirt.
+
+3
+00:00:03,822 --> 00:00:05,240
+I hear the word “pants”.
+
+4
+00:00:05,498 --> 00:00:07,160
+The pants mentioned are black.
+
+5
+00:00:07,337 --> 00:00:08,840
+The speaker mentions a dress.
+
+6
+00:00:09,048 --> 00:00:10,040
+That dress is red.
+
+7
+00:00:10,300 --> 00:00:11,800
+I hear the word “shoes”.
+
+8
+00:00:12,075 --> 00:00:13,080
+The shoes are brown.
+
+9
+00:00:13,321 --> 00:00:14,840
+The speaker mentions a hat.
+
+10
+00:00:15,045 --> 00:00:16,120
+That hat is yellow.
+
+11
+00:00:16,478 --> 00:00:18,440
+I hear the phrase “blue jeans”.
+
+12
+00:00:18,691 --> 00:00:20,360
+The speaker likes blue jeans.
+
+13
+00:00:20,644 --> 00:00:21,960
+I hear the word “jacket”.
+
+14
+00:00:22,302 --> 00:00:23,640
+The speaker's jacket is green.
+
+15
+00:00:23,808 --> 00:00:25,640
+The speaker mentions white socks.
+
+16
+00:00:25,998 --> 00:00:27,400
+I hear the word “sweater”.
+
+17
+00:00:27,798 --> 00:00:29,240
+That sweater is gray.
+
+18
+00:00:29,476 --> 00:00:31,640
+The speaker is looking for a purple scarf.
+
+19
+00:00:32,051 --> 00:00:33,160
+I hear two colors:
+
+20
+00:00:33,331 --> 00:00:34,280
+blue and white.
+
+21
+00:00:34,488 --> 00:00:35,640
+Choose the blue shirt.
+

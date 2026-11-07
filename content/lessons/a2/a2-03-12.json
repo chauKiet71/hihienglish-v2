@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-12",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Chọn địa điểm đi chơi và Thống nhất thời gian",
+  "sentences": [
+    {
+      "id": "a2-03-12-01",
+      "vi": "Hãy đọc cách Mai và Tuấn lên kế hoạch đi chơi.",
+      "en": "Read how Mai and Tuan plan their outing.",
+      "explanation": "“Plan their outing” là lên kế hoạch đi chơi; “how” hỏi cách làm."
+    },
+    {
+      "id": "a2-03-12-02",
+      "vi": "Mai muốn đi sở thú vào sáng Chủ nhật.",
+      "en": "Mai wants to visit the zoo on Sunday morning.",
+      "explanation": "“Wants to” diễn tả mong muốn; “on” đi với buổi của ngày."
+    },
+    {
+      "id": "a2-03-12-03",
+      "vi": "Tuấn thích đi thủy cung hơn.",
+      "en": "Tuan would rather go to the aquarium.",
+      "explanation": "“Would rather” nghĩa là thích lựa chọn này hơn."
+    },
+    {
+      "id": "a2-03-12-04",
+      "vi": "Hai nơi đều ở trong thành phố.",
+      "en": "Both places are in the city.",
+      "explanation": "“Both” chỉ hai nơi; “in the city” là trong thành phố."
+    },
+    {
+      "id": "a2-03-12-05",
+      "vi": "Sở thú xa nhà Tuấn hơn thủy cung.",
+      "en": "The zoo is farther from Tuan's home than the aquarium is.",
+      "explanation": "“Farther ... than” so sánh khoảng cách của hai nơi."
+    },
+    {
+      "id": "a2-03-12-06",
+      "vi": "Thủy cung gần trạm tàu điện.",
+      "en": "The aquarium is near the train station.",
+      "explanation": "“Near” chỉ vị trí gần; “train station” là ga tàu."
+    },
+    {
+      "id": "a2-03-12-07",
+      "vi": "Mai hỏi Tuấn có thích xem cá không.",
+      "en": "Mai asks Tuan if he likes looking at fish.",
+      "explanation": "“Asks ... if” dẫn câu hỏi có hoặc không."
+    },
+    {
+      "id": "a2-03-12-08",
+      "vi": "Tuấn nói cậu ấy rất thích cá biển.",
+      "en": "Tuan says he really likes sea fish.",
+      "explanation": "“Really” nhấn mạnh mức độ thích; “sea fish” là cá biển."
+    },
+    {
+      "id": "a2-03-12-09",
+      "vi": "Mai chưa đến thủy cung bao giờ.",
+      "en": "Mai has never visited the aquarium.",
+      "explanation": "“Has never visited” nói trải nghiệm chưa có đến hiện tại."
+    },
+    {
+      "id": "a2-03-12-10",
+      "vi": "Vì vậy Mai đồng ý chọn thủy cung.",
+      "en": "So Mai agrees to choose the aquarium.",
+      "explanation": "“So” nêu kết quả; “agrees to” là đồng ý."
+    },
+    {
+      "id": "a2-03-12-11",
+      "vi": "Thủy cung mở cửa lúc chín giờ.",
+      "en": "The aquarium opens at nine.",
+      "explanation": "Thì hiện tại diễn tả giờ mở cửa theo lịch."
+    },
+    {
+      "id": "a2-03-12-12",
+      "vi": "Mai muốn đến đó ngay khi mở cửa.",
+      "en": "Mai wants to arrive when it opens.",
+      "explanation": "“When it opens” chỉ đúng lúc nơi đó mở cửa."
+    },
+    {
+      "id": "a2-03-12-13",
+      "vi": "Tuấn phải giúp bố vào buổi sáng.",
+      "en": "Tuan has to help his father in the morning.",
+      "explanation": "“Has to” diễn tả việc phải làm."
+    },
+    {
+      "id": "a2-03-12-14",
+      "vi": "Cậu ấy chỉ rảnh sau mười giờ.",
+      "en": "He won't be free until after ten.",
+      "explanation": "“Won't be free until” nghĩa là phải đến sau mười giờ mới rảnh."
+    },
+    {
+      "id": "a2-03-12-15",
+      "vi": "Mai đề nghị gặp lúc mười giờ ba mươi.",
+      "en": "Mai suggests meeting at ten thirty.",
+      "explanation": "Sau “suggests” dùng động từ thêm “-ing”."
+    },
+    {
+      "id": "a2-03-12-16",
+      "vi": "Tuấn nói giờ đó rất phù hợp.",
+      "en": "Tuan says that time works well for him.",
+      "explanation": "“Works well for him” nghĩa là phù hợp với cậu ấy."
+    },
+    {
+      "id": "a2-03-12-17",
+      "vi": "Họ sẽ gặp tại cổng thủy cung.",
+      "en": "They'll meet at the aquarium entrance.",
+      "explanation": "“They'll meet” nói cuộc hẹn; “at” chỉ nơi gặp."
+    },
+    {
+      "id": "a2-03-12-18",
+      "vi": "Mai sẽ đi xe buýt đến đó.",
+      "en": "Mai will take the bus there.",
+      "explanation": "“Take the bus” là đi xe buýt; “there” là đến đó."
+    },
+    {
+      "id": "a2-03-12-19",
+      "vi": "Tuấn sẽ đi bộ vì nhà cậu ở gần.",
+      "en": "Tuan will walk because he lives nearby.",
+      "explanation": "“Because” nêu lý do; “nearby” là ở gần."
+    },
+    {
+      "id": "a2-03-12-20",
+      "vi": "Hai bạn dự định ăn trưa sau khi tham quan.",
+      "en": "They plan to have lunch after their visit.",
+      "explanation": "“Plan to” nói dự định; “after” chỉ thứ tự."
+    }
+  ]
+}

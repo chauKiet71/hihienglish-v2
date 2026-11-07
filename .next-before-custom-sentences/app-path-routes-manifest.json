@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/[...path]/route": "/api/[...path]",
+  "/api/app/avatar/route": "/api/app/avatar",
+  "/api/sepay/webhook/route": "/api/sepay/webhook",
+  "/lessons/[level]/[topic]/page": "/lessons/[level]/[topic]",
+  "/page": "/",
+  "/profile/page": "/profile",
+  "/upgrade/page": "/upgrade"
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:01,400
+Do we have homework today?
+
+2
+00:00:01,657 --> 00:00:03,720
+Yes, we have math homework.
+
+3
+00:00:03,854 --> 00:00:05,320
+What page is the homework on?
+
+4
+00:00:05,539 --> 00:00:06,760
+It's on page twelve.
+
+5
+00:00:06,897 --> 00:00:08,600
+How many questions do we need to do?
+
+6
+00:00:08,855 --> 00:00:10,520
+We need to do five questions.
+
+7
+00:00:10,655 --> 00:00:11,880
+Have you done your homework yet?
+
+8
+00:00:12,092 --> 00:00:13,640
+I've finished my English homework.
+
+9
+00:00:13,852 --> 00:00:15,720
+I haven't done my science homework yet.
+
+10
+00:00:15,881 --> 00:00:17,240
+Is this homework difficult?
+
+11
+00:00:17,514 --> 00:00:18,840
+It's a little difficult for me.
+
+12
+00:00:19,101 --> 00:00:20,360
+Can you help me with this question?
+
+13
+00:00:20,593 --> 00:00:22,760
+Sure, let's read the question together.
+
+14
+00:00:23,058 --> 00:00:24,920
+When did the teacher give us the homework?
+
+15
+00:00:25,252 --> 00:00:26,920
+She gave us the homework this morning.
+
+16
+00:00:27,230 --> 00:00:28,520
+When is the homework due?
+
+17
+00:00:28,882 --> 00:00:30,520
+We have to hand it in on Friday.
+
+18
+00:00:30,827 --> 00:00:32,360
+I'll do my homework after dinner.
+
+19
+00:00:32,611 --> 00:00:34,120
+Don't forget to bring your workbook.
+
+20
+00:00:34,313 --> 00:00:35,560
+I'll check my answers again.
+

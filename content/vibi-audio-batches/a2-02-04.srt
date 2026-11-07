@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,720
+What do you usually do after school?
+
+2
+00:00:02,069 --> 00:00:04,280
+I usually go to the library with a friend.
+
+3
+00:00:04,518 --> 00:00:06,200
+How many times a week do you go there?
+
+4
+00:00:06,600 --> 00:00:08,280
+I go there about twice a week.
+
+5
+00:00:08,599 --> 00:00:09,800
+What do you do at the library?
+
+6
+00:00:10,031 --> 00:00:12,280
+I read books and sometimes do my homework.
+
+7
+00:00:12,514 --> 00:00:13,960
+Do you often borrow books?
+
+8
+00:00:14,111 --> 00:00:16,440
+Yes, I borrow one book every week.
+
+9
+00:00:16,730 --> 00:00:18,440
+What else do you enjoy besides reading?
+
+10
+00:00:18,857 --> 00:00:20,840
+I enjoy taking care of our small garden.
+
+11
+00:00:21,034 --> 00:00:22,920
+When do you usually work in the garden?
+
+12
+00:00:23,031 --> 00:00:25,080
+I water the plants every afternoon.
+
+13
+00:00:25,299 --> 00:00:26,760
+Do you do that by yourself?
+
+14
+00:00:27,045 --> 00:00:29,480
+No, my father usually helps me.
+
+15
+00:00:29,634 --> 00:00:31,800
+What do you and your father grow in the garden?
+
+16
+00:00:31,990 --> 00:00:34,120
+We grow tomatoes and some vegetables.
+
+17
+00:00:34,362 --> 00:00:36,200
+Do you cook anything with those vegetables?
+
+18
+00:00:36,447 --> 00:00:38,440
+Sometimes my mother makes soup with them.
+
+19
+00:00:38,651 --> 00:00:40,360
+That sounds like an interesting routine.
+
+20
+00:00:40,545 --> 00:00:43,240
+Yes, I look forward to gardening every day.
+

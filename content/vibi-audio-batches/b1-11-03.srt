@@ -1,0 +1,72 @@
+1
+00:00:00,060 --> 00:00:03,240
+My manager asked me to update the customer FAQ page.
+
+2
+00:00:03,562 --> 00:00:08,600
+I understood the general goal, but I was not sure which questions needed changes.
+
+3
+00:00:08,934 --> 00:00:17,800
+I asked, 'Would you like me to review the whole page or just the delivery section?' My manager said I only needed to revise the delivery section this time.
+
+4
+00:00:18,185 --> 00:00:20,920
+I then asked who the main readers of the page were.
+
+5
+00:00:21,361 --> 00:00:24,280
+She explained that the page was for first-time customers.
+
+6
+00:00:24,511 --> 00:00:28,840
+Therefore, I needed to use simple words and avoid internal terms.
+
+7
+00:00:29,201 --> 00:00:32,280
+I asked which source had the latest delivery information.
+
+8
+00:00:32,452 --> 00:00:36,440
+My manager pointed me to the approved table of shipping fees and delivery times.
+
+9
+00:00:36,838 --> 00:00:39,400
+I checked whether I needed to add any new questions.
+
+10
+00:00:39,677 --> 00:00:43,240
+She wanted me to add a question about changing an address after placing an order.
+
+11
+00:00:43,492 --> 00:00:46,840
+I repeated the tasks I would do to make sure we understood each other.
+
+12
+00:00:47,066 --> 00:00:57,160
+I said, 'I'll revise the delivery section and add one question about changing an address.' My manager confirmed that I had understood correctly and added a Thursday afternoon deadline.
+
+13
+00:00:57,403 --> 00:01:01,240
+I asked who I should send the draft to before publishing it on the website.
+
+14
+00:01:01,476 --> 00:01:04,680
+She said the customer service team would review the content first.
+
+15
+00:01:04,968 --> 00:01:09,320
+I noted the reviewer, information source, and deadline in my work notebook.
+
+16
+00:01:09,513 --> 00:01:13,480
+After our conversation, I could start without guessing the scope of the task.
+
+17
+00:01:13,665 --> 00:01:18,040
+If I find conflicting information, I will ask again before changing anything.
+
+18
+00:01:18,339 --> 00:01:22,440
+Clear questions helped me do the right work and avoid repeated revisions.
+

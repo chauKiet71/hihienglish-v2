@@ -1,0 +1,80 @@
+1
+00:00:00,055 --> 00:00:01,560
+What color is your school bag?
+
+2
+00:00:01,885 --> 00:00:03,240
+My bag is blue.
+
+3
+00:00:03,425 --> 00:00:05,080
+How many compartments does it have?
+
+4
+00:00:05,323 --> 00:00:06,760
+It has two compartments.
+
+5
+00:00:06,953 --> 00:00:08,280
+What is in the front pocket?
+
+6
+00:00:08,558 --> 00:00:10,040
+My pencil case is there.
+
+7
+00:00:10,180 --> 00:00:11,400
+Where is your textbook?
+
+8
+00:00:11,620 --> 00:00:13,000
+It's in the main compartment.
+
+9
+00:00:13,183 --> 00:00:14,440
+Did you bring your notebook?
+
+10
+00:00:14,659 --> 00:00:16,360
+Yes, it's in my bag.
+
+11
+00:00:16,556 --> 00:00:17,400
+Do you have a pen?
+
+12
+00:00:17,712 --> 00:00:18,920
+I have two pens.
+
+13
+00:00:19,183 --> 00:00:20,120
+Did you bring an eraser?
+
+14
+00:00:20,316 --> 00:00:22,120
+No, I forgot my eraser.
+
+15
+00:00:22,253 --> 00:00:23,560
+You can use my eraser.
+
+16
+00:00:23,806 --> 00:00:25,560
+Thanks, I'll give it back later.
+
+17
+00:00:25,682 --> 00:00:26,840
+Do you have everything you need?
+
+18
+00:00:27,135 --> 00:00:28,840
+Yes, I have everything.
+
+19
+00:00:29,005 --> 00:00:30,200
+Class is about to start.
+
+20
+00:00:30,370 --> 00:00:31,800
+Close your bag and sit down.
+

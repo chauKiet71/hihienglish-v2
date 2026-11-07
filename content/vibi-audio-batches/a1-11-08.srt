@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,640
+This is my family's living room.
+
+2
+00:00:01,845 --> 00:00:03,880
+The living room is large and bright.
+
+3
+00:00:04,010 --> 00:00:05,240
+There is a blue sofa.
+
+4
+00:00:05,526 --> 00:00:07,320
+The sofa is in front of the window.
+
+5
+00:00:07,557 --> 00:00:09,240
+We sit on the sofa in the evening.
+
+6
+00:00:09,451 --> 00:00:11,480
+There is a small table beside the sofa.
+
+7
+00:00:11,820 --> 00:00:13,320
+I put my books on the table.
+
+8
+00:00:13,726 --> 00:00:15,640
+The television is opposite the sofa.
+
+9
+00:00:15,880 --> 00:00:18,120
+My father watches the news on television.
+
+10
+00:00:18,558 --> 00:00:20,040
+There is a picture on the wall.
+
+11
+00:00:20,536 --> 00:00:22,200
+The picture has many colors.
+
+12
+00:00:22,395 --> 00:00:24,040
+There is a rug under the table.
+
+13
+00:00:24,525 --> 00:00:26,600
+The rug is soft and warm.
+
+14
+00:00:27,059 --> 00:00:28,920
+My mother reads in the living room.
+
+15
+00:00:29,403 --> 00:00:31,560
+My younger brother plays on the floor.
+
+16
+00:00:32,042 --> 00:00:33,960
+Our friends sit here when they visit.
+
+17
+00:00:34,462 --> 00:00:36,280
+The living room has two windows.
+
+18
+00:00:36,723 --> 00:00:39,640
+In the morning, sunlight shines into the room.
+
+19
+00:00:40,126 --> 00:00:42,360
+We clean the living room every Sunday.
+
+20
+00:00:42,926 --> 00:00:44,680
+This is our family's favorite room.
+

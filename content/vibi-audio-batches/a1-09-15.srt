@@ -1,0 +1,84 @@
+1
+00:00:00,054 --> 00:00:01,400
+We're going on a trip tomorrow.
+
+2
+00:00:01,579 --> 00:00:02,920
+Have you packed your clothes yet?
+
+3
+00:00:03,035 --> 00:00:03,640
+Not yet.
+
+4
+00:00:04,013 --> 00:00:05,080
+I need to buy a jacket.
+
+5
+00:00:05,358 --> 00:00:06,760
+Let's go to the clothing store.
+
+6
+00:00:07,007 --> 00:00:08,520
+Hello, how can I help you?
+
+7
+00:00:08,841 --> 00:00:10,360
+I'm looking for a light jacket.
+
+8
+00:00:10,599 --> 00:00:11,640
+What color do you like?
+
+9
+00:00:11,954 --> 00:00:12,760
+I like blue.
+
+10
+00:00:13,022 --> 00:00:14,440
+Please try this jacket on.
+
+11
+00:00:14,630 --> 00:00:15,800
+This jacket fits me.
+
+12
+00:00:15,979 --> 00:00:16,680
+How much is it?
+
+13
+00:00:16,831 --> 00:00:18,120
+It's twenty-five dollars.
+
+14
+00:00:18,323 --> 00:00:19,400
+Okay, I'll take it.
+
+15
+00:00:19,604 --> 00:00:21,240
+At home, I fold the jacket.
+
+16
+00:00:21,490 --> 00:00:22,680
+I put it in my suitcase.
+
+17
+00:00:22,838 --> 00:00:24,040
+Have you packed a T-shirt?
+
+18
+00:00:24,420 --> 00:00:26,760
+Yes, I've packed two T-shirts.
+
+19
+00:00:26,997 --> 00:00:28,680
+Don't forget socks and shoes.
+
+20
+00:00:28,968 --> 00:00:30,920
+I've put the socks next to the shoes.
+
+21
+00:00:31,116 --> 00:00:32,439
+Now the suitcase is ready.
+

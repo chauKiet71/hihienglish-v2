@@ -1,0 +1,80 @@
+1
+00:00:00,066 --> 00:00:01,320
+My mother is in the kitchen.
+
+2
+00:00:01,625 --> 00:00:03,240
+My father is in the living room.
+
+3
+00:00:03,627 --> 00:00:05,800
+My younger brother is outside in the yard.
+
+4
+00:00:06,334 --> 00:00:07,880
+My sister is at the library.
+
+5
+00:00:08,298 --> 00:00:09,880
+Where is my best friend?
+
+6
+00:00:10,217 --> 00:00:11,480
+My friend is at school.
+
+7
+00:00:11,911 --> 00:00:13,880
+My grandfather is sitting in the garden.
+
+8
+00:00:14,256 --> 00:00:15,720
+My grandmother is near him.
+
+9
+00:00:16,036 --> 00:00:17,960
+Lan is standing in front of the door.
+
+10
+00:00:18,256 --> 00:00:19,960
+Binh is standing behind Lan.
+
+11
+00:00:20,169 --> 00:00:21,640
+I'm sitting to the teacher's left.
+
+12
+00:00:21,935 --> 00:00:23,400
+Minh is sitting to my right.
+
+13
+00:00:23,578 --> 00:00:25,160
+My friends are in the classroom.
+
+14
+00:00:25,434 --> 00:00:27,080
+The teacher is in front of the board.
+
+15
+00:00:27,569 --> 00:00:29,800
+The shop assistant is inside the store.
+
+16
+00:00:30,182 --> 00:00:32,280
+The customer is near the checkout counter.
+
+17
+00:00:32,652 --> 00:00:34,920
+My mother is waiting for me at the school gate.
+
+18
+00:00:35,321 --> 00:00:36,600
+I'm walking toward her.
+
+19
+00:00:36,904 --> 00:00:38,760
+The whole family is at home tonight.
+
+20
+00:00:39,181 --> 00:00:41,000
+No one is outside on the street now.
+

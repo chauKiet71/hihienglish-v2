@@ -1,0 +1,80 @@
+1
+00:00:00,084 --> 00:00:01,160
+Can I borrow your pen?
+
+2
+00:00:01,425 --> 00:00:03,080
+Sure, here is my pen.
+
+3
+00:00:03,321 --> 00:00:04,520
+Can I borrow a pencil?
+
+4
+00:00:04,840 --> 00:00:06,520
+Sorry, I only have one.
+
+5
+00:00:06,840 --> 00:00:07,960
+Do you have a spare pen?
+
+6
+00:00:08,297 --> 00:00:10,040
+Yes, I have an extra one.
+
+7
+00:00:10,387 --> 00:00:11,960
+Can I borrow it for five minutes?
+
+8
+00:00:12,220 --> 00:00:14,200
+Yes, but please give it back.
+
+9
+00:00:14,470 --> 00:00:15,800
+I'll give it back after class.
+
+10
+00:00:16,103 --> 00:00:17,080
+Where is your pen?
+
+11
+00:00:17,532 --> 00:00:18,760
+I left my pen at home.
+
+12
+00:00:19,053 --> 00:00:20,040
+Then use my pen.
+
+13
+00:00:20,333 --> 00:00:21,720
+Thank you very much.
+
+14
+00:00:21,858 --> 00:00:23,400
+This pen writes very well.
+
+15
+00:00:23,683 --> 00:00:24,680
+Do you need the pen now?
+
+16
+00:00:24,920 --> 00:00:26,760
+Not yet, you can keep using it.
+
+17
+00:00:27,038 --> 00:00:27,800
+I'm done with it.
+
+18
+00:00:27,958 --> 00:00:28,920
+Here is your pen.
+
+19
+00:00:29,175 --> 00:00:30,280
+Thanks for giving it back.
+
+20
+00:00:30,470 --> 00:00:32,119
+I'll bring my own pen next time.
+

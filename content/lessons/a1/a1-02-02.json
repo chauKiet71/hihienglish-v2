@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-02",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 2,
+  "title": "Phát âm nguyên âm",
+  "sentences": [
+    {
+      "id": "a1-02-02-01",
+      "vi": "Tiếng Anh có năm chữ cái nguyên âm chính.",
+      "en": "English has five main vowel letters.",
+      "explanation": "“English” là chủ ngữ số ít nên “have” đổi thành “has”; “letters” số nhiều sau “five”."
+    },
+    {
+      "id": "a1-02-02-02",
+      "vi": "Các chữ cái nguyên âm là A, E, I, O và U.",
+      "en": "The vowel letters are A, E, I, O, and U.",
+      "explanation": "“Vowel letters” là chủ ngữ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-02-02-03",
+      "vi": "Chữ A là một chữ cái nguyên âm.",
+      "en": "A is a vowel letter.",
+      "explanation": "“A vowel letter” là cụm danh từ số ít; mạo từ “a” đứng trước âm /v/ của “vowel”."
+    },
+    {
+      "id": "a1-02-02-04",
+      "vi": "Chữ E là một chữ cái nguyên âm.",
+      "en": "E is a vowel letter.",
+      "explanation": "Chủ ngữ là một chữ cái nên dùng “is”; “vowel letter” là danh từ số ít."
+    },
+    {
+      "id": "a1-02-02-05",
+      "vi": "Chữ I là một chữ cái nguyên âm.",
+      "en": "The letter I is a vowel.",
+      "explanation": "“The letter I” là chủ ngữ số ít nên dùng “is”; “a vowel” gọi một chữ nguyên âm."
+    },
+    {
+      "id": "a1-02-02-06",
+      "vi": "Chữ O là một chữ cái nguyên âm.",
+      "en": "O is a vowel letter.",
+      "explanation": "“O” ở đây là tên một chữ cái, vì vậy dùng động từ số ít “is”."
+    },
+    {
+      "id": "a1-02-02-07",
+      "vi": "Chữ U là một chữ cái nguyên âm.",
+      "en": "U is a vowel letter.",
+      "explanation": "“U” là một chữ cái nên chủ ngữ số ít đi với “is”."
+    },
+    {
+      "id": "a1-02-02-08",
+      "vi": "Từ “apple” bắt đầu bằng chữ A.",
+      "en": "The word “apple” starts with A.",
+      "explanation": "“The word” là chủ ngữ số ít, làm “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-02-09",
+      "vi": "Từ “egg” bắt đầu bằng chữ E.",
+      "en": "The word “egg” starts with E.",
+      "explanation": "“Starts with” diễn tả chữ cái đầu của một từ."
+    },
+    {
+      "id": "a1-02-02-10",
+      "vi": "Từ “in” bắt đầu bằng chữ I.",
+      "en": "The word “in” starts with I.",
+      "explanation": "“The word” là chủ ngữ số ít nên dùng “starts”."
+    },
+    {
+      "id": "a1-02-02-11",
+      "vi": "Từ “orange” bắt đầu bằng chữ O.",
+      "en": "The word “orange” starts with O.",
+      "explanation": "“With O” nêu chữ cái mở đầu của từ được đặt trong dấu ngoặc kép."
+    },
+    {
+      "id": "a1-02-02-12",
+      "vi": "Từ “umbrella” bắt đầu bằng chữ U.",
+      "en": "The word “umbrella” starts with U.",
+      "explanation": "“Starts with U” nói về chữ viết đầu tiên, không phải cách phát âm."
+    },
+    {
+      "id": "a1-02-02-13",
+      "vi": "Tôi nghe thấy âm nguyên âm ở đầu từ “apple”.",
+      "en": "I hear a vowel sound at the start of “apple”.",
+      "explanation": "“A vowel sound” là một âm nguyên âm; “at the start of” chỉ vị trí đầu từ."
+    },
+    {
+      "id": "a1-02-02-14",
+      "vi": "Tôi nghe thấy âm nguyên âm ở đầu từ “egg”.",
+      "en": "I hear a vowel sound at the start of “egg”.",
+      "explanation": "“Hear” nói về âm được nghe, khác với “see” nói về chữ viết."
+    },
+    {
+      "id": "a1-02-02-15",
+      "vi": "Từ “cat” có chữ A.",
+      "en": "The word “cat” has the letter A.",
+      "explanation": "“The word” là chủ ngữ số ít nên dùng “has”; câu nói về chữ viết trong từ."
+    },
+    {
+      "id": "a1-02-02-16",
+      "vi": "Từ “pen” có chữ E.",
+      "en": "The word “pen” has the letter E.",
+      "explanation": "“Has the letter E” chỉ chữ E xuất hiện trong cách viết từ."
+    },
+    {
+      "id": "a1-02-02-17",
+      "vi": "Từ “sit” có chữ I.",
+      "en": "The word “sit” has the letter I.",
+      "explanation": "“Has” đi với chủ ngữ số ít “the word”."
+    },
+    {
+      "id": "a1-02-02-18",
+      "vi": "Từ “dog” có chữ O.",
+      "en": "The word “dog” has the letter O.",
+      "explanation": "“The letter O” là chữ cái xuất hiện trong từ “dog”."
+    },
+    {
+      "id": "a1-02-02-19",
+      "vi": "Từ “sun” có chữ U.",
+      "en": "The word “sun” has the letter U.",
+      "explanation": "“Has” diễn tả từ chứa một chữ cái; “sun” được đặt trong dấu ngoặc kép."
+    },
+    {
+      "id": "a1-02-02-20",
+      "vi": "Hãy đọc to các chữ cái nguyên âm.",
+      "en": "Say the vowel letters aloud.",
+      "explanation": "“Say ... aloud” nghĩa là đọc thành tiếng; câu mệnh lệnh bắt đầu bằng “Say”."
+    }
+  ]
+}

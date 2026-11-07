@@ -1,0 +1,80 @@
+1
+00:00:00,053 --> 00:00:01,000
+Who is at home?
+
+2
+00:00:01,359 --> 00:00:02,600
+My mother is at home.
+
+3
+00:00:02,990 --> 00:00:04,520
+My father is in the kitchen.
+
+4
+00:00:04,822 --> 00:00:05,960
+He's cooking dinner.
+
+5
+00:00:06,303 --> 00:00:07,880
+My sister is in the living room.
+
+6
+00:00:08,151 --> 00:00:09,320
+She's reading a book.
+
+7
+00:00:09,620 --> 00:00:11,080
+Where is my younger brother?
+
+8
+00:00:11,314 --> 00:00:12,360
+He's in the bedroom.
+
+9
+00:00:12,773 --> 00:00:14,200
+My grandparents are at home.
+
+10
+00:00:14,510 --> 00:00:16,600
+My grandfather is sitting in the dining room.
+
+11
+00:00:16,932 --> 00:00:18,440
+My grandmother is in the garden.
+
+12
+00:00:18,753 --> 00:00:20,360
+My friend is at the front door.
+
+13
+00:00:20,787 --> 00:00:22,120
+Is anyone in the bathroom?
+
+14
+00:00:22,509 --> 00:00:24,840
+Yes, my younger sister is in there.
+
+15
+00:00:25,049 --> 00:00:25,880
+And where are you?
+
+16
+00:00:26,237 --> 00:00:27,160
+I'm in the study.
+
+17
+00:00:27,522 --> 00:00:29,080
+We're all inside the house.
+
+18
+00:00:29,337 --> 00:00:31,080
+The cat is inside the house too.
+
+19
+00:00:31,384 --> 00:00:32,759
+No one is in the yard now.
+
+20
+00:00:33,174 --> 00:00:35,000
+The whole family is at home tonight.
+

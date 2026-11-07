@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-15",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Nói mình đói hoặc khát và Mô tả thực đơn hằng ngày",
+  "sentences": [
+    {
+      "id": "a1-10-15-01",
+      "vi": "Bạn có đói không?",
+      "en": "Are you hungry?",
+      "explanation": "Đảo “are” lên trước “you” để hỏi tình trạng."
+    },
+    {
+      "id": "a1-10-15-02",
+      "vi": "Có, tôi chưa ăn sáng.",
+      "en": "Yes, I haven't had breakfast.",
+      "explanation": "“Haven't had” diễn tả đến giờ vẫn chưa ăn sáng."
+    },
+    {
+      "id": "a1-10-15-03",
+      "vi": "Tôi thường ăn trứng và bánh mì vào bữa sáng.",
+      "en": "I usually have eggs and bread for breakfast.",
+      "explanation": "“Usually” chỉ thói quen; “for breakfast” nêu bữa ăn."
+    },
+    {
+      "id": "a1-10-15-04",
+      "vi": "Hôm nay bạn muốn ăn gì?",
+      "en": "What would you like to eat today?",
+      "explanation": "“Would you like to” hỏi mong muốn một cách lịch sự."
+    },
+    {
+      "id": "a1-10-15-05",
+      "vi": "Tôi muốn một bát mì.",
+      "en": "I'd like a bowl of noodles.",
+      "explanation": "“A bowl of” chỉ một bát; “I'd like” là muốn lịch sự."
+    },
+    {
+      "id": "a1-10-15-06",
+      "vi": "Bạn có khát không?",
+      "en": "Are you thirsty?",
+      "explanation": "“Thirsty” là khát; đảo “are” để tạo câu hỏi."
+    },
+    {
+      "id": "a1-10-15-07",
+      "vi": "Có, cho tôi một cốc nước nhé.",
+      "en": "Yes, a glass of water, please.",
+      "explanation": "“A glass of” là một cốc; “please” làm lời yêu cầu lịch sự."
+    },
+    {
+      "id": "a1-10-15-08",
+      "vi": "Bữa trưa của bạn thường có món gì?",
+      "en": "What do you usually have for lunch?",
+      "explanation": "“Usually” hỏi thói quen; “for lunch” chỉ bữa trưa."
+    },
+    {
+      "id": "a1-10-15-09",
+      "vi": "Tôi thường ăn cơm với cá.",
+      "en": "I usually have rice with fish.",
+      "explanation": "“With” giới thiệu món cá ăn cùng cơm."
+    },
+    {
+      "id": "a1-10-15-10",
+      "vi": "Bạn có ăn rau không?",
+      "en": "Do you eat vegetables?",
+      "explanation": "“Do you” hỏi thói quen ở hiện tại đơn."
+    },
+    {
+      "id": "a1-10-15-11",
+      "vi": "Có, tôi ăn rau mỗi ngày.",
+      "en": "Yes, I eat vegetables every day.",
+      "explanation": "“Every day” chỉ thói quen hằng ngày."
+    },
+    {
+      "id": "a1-10-15-12",
+      "vi": "Tôi hơi đói vào buổi chiều.",
+      "en": "I get a little hungry in the afternoon.",
+      "explanation": "“Get hungry” là bắt đầu thấy đói; “a little” giảm mức độ."
+    },
+    {
+      "id": "a1-10-15-13",
+      "vi": "Bạn thường ăn gì khi đó?",
+      "en": "What do you usually eat then?",
+      "explanation": "“Then” chỉ thời điểm vừa nhắc; “usually” hỏi thói quen."
+    },
+    {
+      "id": "a1-10-15-14",
+      "vi": "Tôi ăn một quả chuối hoặc một quả táo.",
+      "en": "I eat a banana or an apple.",
+      "explanation": "“Or” đưa ra lựa chọn; “an” đứng trước “apple”."
+    },
+    {
+      "id": "a1-10-15-15",
+      "vi": "Gia đình bạn ăn tối lúc mấy giờ?",
+      "en": "What time does your family have dinner?",
+      "explanation": "“Does” dùng với “your family” số ít; “have dinner” là ăn tối."
+    },
+    {
+      "id": "a1-10-15-16",
+      "vi": "Chúng tôi ăn tối lúc bảy giờ.",
+      "en": "We have dinner at seven.",
+      "explanation": "“At seven” chỉ giờ ăn cụ thể."
+    },
+    {
+      "id": "a1-10-15-17",
+      "vi": "Bữa tối thường có món gì?",
+      "en": "What's usually for dinner?",
+      "explanation": "“Usually” hỏi món ăn thường có; “for dinner” chỉ bữa tối."
+    },
+    {
+      "id": "a1-10-15-18",
+      "vi": "Chúng tôi thường ăn súp và thịt gà.",
+      "en": "We usually have soup and chicken.",
+      "explanation": "“And” nối hai món; “usually” nói tần suất."
+    },
+    {
+      "id": "a1-10-15-19",
+      "vi": "Sau bữa tối, tôi không còn đói.",
+      "en": "After dinner, I'm not hungry anymore.",
+      "explanation": "“Anymore” trong câu phủ định nghĩa là không còn nữa."
+    },
+    {
+      "id": "a1-10-15-20",
+      "vi": "Tôi chỉ cần thêm một ít nước.",
+      "en": "I just need a little more water.",
+      "explanation": "“A little more” chỉ thêm một lượng nhỏ; “water” không đếm được."
+    }
+  ]
+}

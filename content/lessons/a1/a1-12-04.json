@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-04",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 4,
+  "title": "Hỏi giờ bắt đầu học",
+  "sentences": [
+    {
+      "id": "a1-12-04-01",
+      "vi": "Giờ học bắt đầu lúc mấy giờ?",
+      "en": "What time do classes start?",
+      "explanation": "“What time” hỏi giờ; “do” đi với “classes” số nhiều."
+    },
+    {
+      "id": "a1-12-04-02",
+      "vi": "Giờ học bắt đầu lúc bảy rưỡi.",
+      "en": "Classes start at seven thirty.",
+      "explanation": "“At” đứng trước giờ cụ thể; “classes” số nhiều."
+    },
+    {
+      "id": "a1-12-04-03",
+      "vi": "Trường bạn bắt đầu học lúc mấy giờ?",
+      "en": "What time does your school start?",
+      "explanation": "“Does” đi với “your school” số ít; động từ chính giữ dạng “start”."
+    },
+    {
+      "id": "a1-12-04-04",
+      "vi": "Trường tôi bắt đầu học lúc tám giờ.",
+      "en": "My school starts at eight.",
+      "explanation": "“Starts” đi với “my school” số ít."
+    },
+    {
+      "id": "a1-12-04-05",
+      "vi": "Hôm nay tiết đầu bắt đầu lúc tám giờ.",
+      "en": "The first class starts at eight today.",
+      "explanation": "“First class” là tiết đầu; “starts” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-12-04-06",
+      "vi": "Tiết Toán bắt đầu lúc tám giờ mười lăm.",
+      "en": "Math starts at eight fifteen.",
+      "explanation": "“At eight fifteen” chỉ tám giờ mười lăm."
+    },
+    {
+      "id": "a1-12-04-07",
+      "vi": "Bạn đến trường lúc mấy giờ?",
+      "en": "What time do you get to school?",
+      "explanation": "“Get to school” nghĩa là đến trường; “what time” hỏi giờ."
+    },
+    {
+      "id": "a1-12-04-08",
+      "vi": "Tôi đến trường lúc bảy giờ.",
+      "en": "I get to school at seven.",
+      "explanation": "“At seven” nêu giờ đến trường."
+    },
+    {
+      "id": "a1-12-04-09",
+      "vi": "Bạn có đến trước giờ học không?",
+      "en": "Do you arrive before class starts?",
+      "explanation": "“Before” chỉ đến sớm hơn thời điểm bắt đầu học."
+    },
+    {
+      "id": "a1-12-04-10",
+      "vi": "Có, tôi đến sớm mười phút.",
+      "en": "Yes, I arrive ten minutes early.",
+      "explanation": "“Ten minutes early” nghĩa là sớm mười phút."
+    },
+    {
+      "id": "a1-12-04-11",
+      "vi": "Chuông reo lúc bảy giờ hai mươi lăm.",
+      "en": "The bell rings at seven twenty-five.",
+      "explanation": "“Rings” đi với “the bell” số ít."
+    },
+    {
+      "id": "a1-12-04-12",
+      "vi": "Chúng tôi vào lớp sau tiếng chuông.",
+      "en": "We go into class after the bell.",
+      "explanation": "“After the bell” chỉ sau khi chuông reo."
+    },
+    {
+      "id": "a1-12-04-13",
+      "vi": "Giờ học tiếng Anh bắt đầu lúc mấy giờ?",
+      "en": "What time does English class start?",
+      "explanation": "“Does” đi với “English class” số ít."
+    },
+    {
+      "id": "a1-12-04-14",
+      "vi": "Tiết tiếng Anh bắt đầu lúc chín giờ.",
+      "en": "English class starts at nine.",
+      "explanation": "“At nine” là lúc chín giờ."
+    },
+    {
+      "id": "a1-12-04-15",
+      "vi": "Thứ Hai chúng ta bắt đầu sớm hơn.",
+      "en": "We start earlier on Mondays.",
+      "explanation": "“Earlier” là sớm hơn; “on Mondays” chỉ các ngày thứ Hai."
+    },
+    {
+      "id": "a1-12-04-16",
+      "vi": "Thứ Sáu chúng ta bắt đầu muộn hơn.",
+      "en": "We start later on Fridays.",
+      "explanation": "“Later” là muộn hơn; “on Fridays” chỉ các ngày thứ Sáu."
+    },
+    {
+      "id": "a1-12-04-17",
+      "vi": "Đừng đến muộn giờ học.",
+      "en": "Don't be late for class.",
+      "explanation": "“Don't” tạo lời nhắc không làm; “late for class” là muộn học."
+    },
+    {
+      "id": "a1-12-04-18",
+      "vi": "Tôi xem đồng hồ trước khi đi học.",
+      "en": "I check the clock before I leave for school.",
+      "explanation": "“Before” nối hai hành động theo thứ tự thời gian."
+    },
+    {
+      "id": "a1-12-04-19",
+      "vi": "Bây giờ là bảy giờ mười phút.",
+      "en": "It's seven ten now.",
+      "explanation": "“It's” được dùng để nói giờ; “now” là bây giờ."
+    },
+    {
+      "id": "a1-12-04-20",
+      "vi": "Chúng ta còn hai mươi phút trước giờ học.",
+      "en": "We have twenty minutes before class starts.",
+      "explanation": "“Have twenty minutes” chỉ thời gian còn lại."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-08",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 8,
+  "title": "Yêu cầu hỗ trợ",
+  "sentences": [
+    {"id":"b1-11-08-01","vi":"Tôi được giao chuẩn bị bảng tổng hợp phản hồi của khách hàng trước chiều thứ Sáu.","en":"I was asked to prepare a summary spreadsheet of customer feedback by Friday afternoon.","explanation":"‘Was asked to prepare’ là được giao chuẩn bị; ‘summary spreadsheet’ là bảng tính tổng hợp."},
+    {"id":"b1-11-08-02","vi":"Tôi đã nhập dữ liệu nhưng một công thức trong bảng tính cho ra kết quả sai.","en":"I had entered the data, but one spreadsheet formula produced the wrong result.","explanation":"‘Had entered’ chỉ việc đã xong trước khi gặp lỗi; ‘spreadsheet formula’ là công thức bảng tính."},
+    {"id":"b1-11-08-03","vi":"Trước tiên, tôi kiểm tra lại những ô được dùng trong công thức.","en":"First, I checked the cells used in the formula.","explanation":"‘First’ nêu bước đầu; ‘cells’ là các ô trong bảng tính."},
+    {"id":"b1-11-08-04","vi":"Tôi cũng xem hướng dẫn của nhóm nhưng vẫn chưa tìm ra lỗi.","en":"I also read the team's guide, but I still could not find the error.","explanation":"‘But’ đối chiếu việc đã thử với kết quả; ‘could not find’ là chưa tìm được."},
+    {"id":"b1-11-08-05","vi":"Tôi quyết định nhờ một đồng nghiệp có kinh nghiệm về bảng tính.","en":"I decided to ask a coworker with spreadsheet experience for help.","explanation":"‘Decided to ask ... for help’ là quyết định nhờ hỗ trợ; ‘with ... experience’ nêu thế mạnh của người đó."},
+    {"id":"b1-11-08-06","vi":"Tôi hỏi trước xem cô ấy có rảnh mười phút trong buổi sáng không.","en":"I first asked whether she had ten minutes free that morning.","explanation":"‘Asked whether’ là hỏi có hoặc không; ‘ten minutes free’ là khoảng thời gian rảnh."},
+    {"id":"b1-11-08-07","vi":"Cô ấy nói có thể giúp tôi sau cuộc họp lúc mười giờ.","en":"She said she could help me after her ten o'clock meeting.","explanation":"‘Could help’ nêu khả năng hỗ trợ; ‘after ... meeting’ chỉ thời điểm phù hợp."},
+    {"id":"b1-11-08-08","vi":"Tôi cảm ơn và gửi trước đường dẫn đến bảng tính.","en":"I thanked her and sent the spreadsheet link in advance.","explanation":"‘In advance’ là gửi trước; ‘spreadsheet link’ là đường dẫn đến bảng tính."},
+    {"id":"b1-11-08-09","vi":"Trong tin nhắn, tôi nêu rõ công thức nào sai và kết quả mình mong đợi.","en":"In my message, I identified the faulty formula and the result I expected.","explanation":"‘Identified’ là chỉ rõ; ‘faulty formula’ là công thức bị lỗi."},
+    {"id":"b1-11-08-10","vi":"Tôi nói rằng mình đã kiểm tra các ô và đọc hướng dẫn của nhóm.","en":"I explained that I had checked the cells and read the team's guide.","explanation":"‘Explained that’ dẫn việc đã thử; ‘had checked’ đặt các bước ấy trước lúc nhờ giúp."},
+    {"id":"b1-11-08-11","vi":"Nhờ vậy, cô ấy biết tôi cần giúp ở bước nào.","en":"That way, she knew exactly where I needed help.","explanation":"‘That way’ nêu tác dụng của tin nhắn rõ ràng; ‘where I needed help’ chỉ chỗ vướng."},
+    {"id":"b1-11-08-12","vi":"Khi gặp nhau, cô ấy chỉ ra rằng tôi đã chọn thiếu một hàng dữ liệu.","en":"When we met, she pointed out that I had left one data row out of the formula.","explanation":"‘Pointed out that’ là chỉ ra; ‘had left ... out’ nghĩa là đã bỏ sót."},
+    {"id":"b1-11-08-13","vi":"Tôi hỏi cách mở rộng phạm vi công thức mà không làm thay đổi dữ liệu gốc.","en":"I asked how to extend the formula's range without changing the original data.","explanation":"‘Asked how to’ hỏi cách làm; ‘without changing’ nêu điều cần tránh."},
+    {"id":"b1-11-08-14","vi":"Cô ấy hướng dẫn tôi chọn lại các ô và kiểm tra tổng một lần nữa.","en":"She showed me how to select the cells again and check the total once more.","explanation":"‘Showed me how to’ là hướng dẫn cách làm; ‘once more’ nghĩa là thêm một lần."},
+    {"id":"b1-11-08-15","vi":"Sau khi sửa, kết quả khớp với số liệu trong báo cáo gốc.","en":"After the correction, the result matched the figures in the original report.","explanation":"‘Matched’ là khớp với; ‘original report’ là báo cáo làm nguồn đối chiếu."},
+    {"id":"b1-11-08-16","vi":"Tôi ghi lại cách sửa để lần sau có thể tự xử lý.","en":"I wrote down the fix so I could handle the same problem myself next time.","explanation":"‘Wrote down the fix’ là ghi cách sửa; ‘so I could’ nêu mục đích học lại."},
+    {"id":"b1-11-08-17","vi":"Tôi cảm ơn cô ấy vì đã dành thời gian giải thích từng bước.","en":"I thanked her for taking the time to explain each step.","explanation":"‘Thanked ... for taking the time’ là cảm ơn vì đã dành thời gian; ‘each step’ là từng bước."},
+    {"id":"b1-11-08-18","vi":"Tôi báo với quản lý rằng bảng tổng hợp vẫn sẽ hoàn thành đúng hạn.","en":"I told my manager that the summary spreadsheet would still be ready on time.","explanation":"‘Would still be ready’ nói tiến độ sau khi xử lý lỗi; ‘on time’ là đúng hạn."},
+    {"id":"b1-11-08-19","vi":"Tôi không nhờ đồng nghiệp làm thay cả bảng; tôi chỉ xin hỗ trợ ở phần bị vướng.","en":"I did not ask my coworker to do the whole task for me; I only asked for help with the part I was stuck on.","explanation":"‘Do ... for me’ là làm thay; ‘stuck on’ chỉ phần đang gặp khó."},
+    {"id":"b1-11-08-20","vi":"Một lời nhờ cụ thể và đúng lúc giúp cả hai tiết kiệm thời gian.","en":"A clear, well-timed request for help saved both of us time.","explanation":"‘Request for help’ là lời nhờ hỗ trợ; ‘saved ... time’ nêu lợi ích cho hai bên."}
+  ]
+}

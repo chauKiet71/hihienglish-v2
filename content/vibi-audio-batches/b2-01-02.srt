@@ -1,0 +1,80 @@
+1
+00:00:00,048 --> 00:00:03,720
+My team often stays at the office for an extra hour at the end of the day.
+
+2
+00:00:04,073 --> 00:00:07,720
+At first, we assumed the workload was simply too heavy.
+
+3
+00:00:08,051 --> 00:00:11,560
+However, the number of weekly tasks had hardly changed.
+
+4
+00:00:12,121 --> 00:00:15,400
+We began tracking the time spent on each type of task.
+
+5
+00:00:15,701 --> 00:00:19,000
+The data showed that meetings took up nearly a third of the working day.
+
+6
+00:00:19,290 --> 00:00:22,440
+Many meetings had neither a clear purpose nor a decision-maker.
+
+7
+00:00:22,617 --> 00:00:26,600
+After each interruption, we needed extra time to regain our focus.
+
+8
+00:00:26,807 --> 00:00:31,080
+Another factor was that urgent requests often arrived late in the afternoon.
+
+9
+00:00:31,455 --> 00:00:35,080
+Not every request actually needed to be handled that same day.
+
+10
+00:00:35,288 --> 00:00:38,440
+We had confused high priority with an immediate deadline.
+
+11
+00:00:38,815 --> 00:00:43,320
+Our manager also noticed that we rarely raised concerns about capacity in advance.
+
+12
+00:00:43,459 --> 00:00:48,280
+As a result, new work was assigned even when everyone's schedule was already full.
+
+13
+00:00:48,666 --> 00:00:53,400
+Overtime had several causes, so one change alone was unlikely to solve it.
+
+14
+00:00:53,583 --> 00:00:58,040
+The team decided to meet only when discussion or a shared decision was necessary.
+
+15
+00:00:58,260 --> 00:01:02,360
+Simple updates will be sent in writing so people can read them when convenient.
+
+16
+00:01:02,686 --> 00:01:06,040
+We asked task owners to state the actual deadline clearly.
+
+17
+00:01:06,373 --> 00:01:10,520
+If a new task changes our priorities, the manager will help revise the plan.
+
+18
+00:01:10,839 --> 00:01:14,680
+After a month, we will compare our overtime hours with the previous month's.
+
+19
+00:01:14,967 --> 00:01:19,560
+If overtime falls but tasks are delayed, we will need to reconsider our approach.
+
+20
+00:01:19,751 --> 00:01:25,000
+The aim is to complete important work during working hours, not merely to leave the office earlier.
+

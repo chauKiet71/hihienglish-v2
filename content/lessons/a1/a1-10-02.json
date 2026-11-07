@@ -1,0 +1,130 @@
+{
+  "id": "a1-10-02",
+  "level": "A1",
+  "topicNumber": 10,
+  "topic": "Đồ ăn và thức uống",
+  "lessonNumber": 2,
+  "title": "Gọi tên đồ uống",
+  "sentences": [
+    {
+      "id": "a1-10-02-01",
+      "vi": "Tôi muốn uống nước.",
+      "en": "I'd like some water.",
+      "explanation": "“Some water” chỉ một ít nước; “water” không đếm được."
+    },
+    {
+      "id": "a1-10-02-02",
+      "vi": "Nước này lạnh.",
+      "en": "This water is cold.",
+      "explanation": "“This” chỉ nước đang nói đến; “cold” tả nhiệt độ."
+    },
+    {
+      "id": "a1-10-02-03",
+      "vi": "Bạn có muốn một cốc nước không?",
+      "en": "Would you like a glass of water?",
+      "explanation": "“A glass of” là một cốc; “would you like” là lời mời lịch sự."
+    },
+    {
+      "id": "a1-10-02-04",
+      "vi": "Tôi uống sữa vào buổi sáng.",
+      "en": "I drink milk in the morning.",
+      "explanation": "“Milk” không đếm được; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a1-10-02-05",
+      "vi": "Đây là một hộp sữa.",
+      "en": "This is a carton of milk.",
+      "explanation": "“A carton of” chỉ một hộp đựng đồ uống."
+    },
+    {
+      "id": "a1-10-02-06",
+      "vi": "Em gái tôi thích nước cam.",
+      "en": "My sister likes orange juice.",
+      "explanation": "“Likes” thêm “s” với chủ ngữ số ít; “orange juice” là nước cam."
+    },
+    {
+      "id": "a1-10-02-07",
+      "vi": "Tôi muốn một ly nước táo.",
+      "en": "I'd like a glass of apple juice.",
+      "explanation": "“A glass of” đếm một ly; “apple juice” không đếm được."
+    },
+    {
+      "id": "a1-10-02-08",
+      "vi": "Bạn có uống trà không?",
+      "en": "Do you drink tea?",
+      "explanation": "“Do you” hỏi thói quen; “tea” là trà nói chung."
+    },
+    {
+      "id": "a1-10-02-09",
+      "vi": "Có, tôi uống trà mỗi tối.",
+      "en": "Yes, I drink tea every evening.",
+      "explanation": "“Every evening” chỉ thói quen lặp lại."
+    },
+    {
+      "id": "a1-10-02-10",
+      "vi": "Trà này hơi nóng.",
+      "en": "This tea is a little hot.",
+      "explanation": "“A little” giảm mức độ cho tính từ “hot”."
+    },
+    {
+      "id": "a1-10-02-11",
+      "vi": "Bố tôi uống cà phê đen.",
+      "en": "My father drinks black coffee.",
+      "explanation": "“Drinks” thêm “s” với chủ ngữ số ít; “black coffee” là cà phê đen."
+    },
+    {
+      "id": "a1-10-02-12",
+      "vi": "Tôi không uống cà phê.",
+      "en": "I don't drink coffee.",
+      "explanation": "“Don't” phủ định với “I”; “coffee” nói chung không cần mạo từ."
+    },
+    {
+      "id": "a1-10-02-13",
+      "vi": "Cho tôi một tách cà phê, xin vui lòng.",
+      "en": "A cup of coffee, please.",
+      "explanation": "“A cup of” chỉ một tách; “please” làm lời gọi món lịch sự."
+    },
+    {
+      "id": "a1-10-02-14",
+      "vi": "Bạn có nước chanh không?",
+      "en": "Do you have lemonade?",
+      "explanation": "“Do you have” hỏi có sẵn đồ uống; “lemonade” là nước chanh."
+    },
+    {
+      "id": "a1-10-02-15",
+      "vi": "Có, nước chanh ở trong tủ lạnh.",
+      "en": "Yes, the lemonade is in the fridge.",
+      "explanation": "“The lemonade” chỉ nước chanh cụ thể; “in the fridge” nêu vị trí."
+    },
+    {
+      "id": "a1-10-02-16",
+      "vi": "Tôi thích sinh tố xoài.",
+      "en": "I like mango smoothies.",
+      "explanation": "Danh từ số nhiều “smoothies” dùng khi nói chung về loại đồ uống."
+    },
+    {
+      "id": "a1-10-02-17",
+      "vi": "Sinh tố này ngọt.",
+      "en": "This smoothie is sweet.",
+      "explanation": "“This smoothie” chỉ ly cụ thể; “sweet” là ngọt."
+    },
+    {
+      "id": "a1-10-02-18",
+      "vi": "Chúng tôi uống nước sau khi chạy.",
+      "en": "We drink water after running.",
+      "explanation": "“After running” chỉ thời điểm sau hoạt động chạy."
+    },
+    {
+      "id": "a1-10-02-19",
+      "vi": "Bạn muốn đồ uống nóng hay lạnh?",
+      "en": "Would you like a hot or cold drink?",
+      "explanation": "“Or” đưa ra hai lựa chọn; “a drink” là một đồ uống."
+    },
+    {
+      "id": "a1-10-02-20",
+      "vi": "Tôi muốn một đồ uống lạnh.",
+      "en": "I'd like a cold drink.",
+      "explanation": "“Cold” đứng trước “drink” để nói đồ uống lạnh."
+    }
+  ]
+}

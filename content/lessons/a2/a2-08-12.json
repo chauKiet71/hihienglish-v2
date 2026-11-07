@@ -1,0 +1,130 @@
+{
+  "id": "a2-08-12",
+  "level": "A2",
+  "topicNumber": 8,
+  "topic": "Đặt phòng khách sạn",
+  "lessonNumber": 12,
+  "title": "Đọc tình huống về: Hỏi ngày còn phòng và Nói số khách",
+  "sentences": [
+    {
+      "id": "a2-08-12-01",
+      "vi": "Hãy đọc các tin nhắn về đặt phòng của gia đình Lan.",
+      "en": "Read the messages about Lan's family hotel booking.",
+      "explanation": "“About” nêu chủ đề tin nhắn; “booking” là việc đặt phòng."
+    },
+    {
+      "id": "a2-08-12-02",
+      "vi": "Gia đình Lan muốn đi chơi từ ngày sáu đến ngày tám tháng Tám.",
+      "en": "Lan's family wants to travel from August sixth to August eighth.",
+      "explanation": "“From ... to” nêu khoảng ngày; “wants to travel” là muốn đi chơi."
+    },
+    {
+      "id": "a2-08-12-03",
+      "vi": "Lan hỏi khách sạn còn phòng trong hai đêm đó không.",
+      "en": "Lan asks if the hotel has a room for those two nights.",
+      "explanation": "“Asks if” dẫn câu hỏi có hoặc không; “two nights” là hai đêm."
+    },
+    {
+      "id": "a2-08-12-04",
+      "vi": "Nhân viên hỏi đoàn có bao nhiêu khách.",
+      "en": "The clerk asks how many guests are coming.",
+      "explanation": "“How many guests” hỏi số khách; “are coming” là sẽ đến."
+    },
+    {
+      "id": "a2-08-12-05",
+      "vi": "Lan nói có hai người lớn và hai trẻ em.",
+      "en": "Lan says there are two adults and two children.",
+      "explanation": "“There are” dùng để nêu số người."
+    },
+    {
+      "id": "a2-08-12-06",
+      "vi": "Một bé bảy tuổi, bé kia mười tuổi.",
+      "en": "One child is seven, and the other is ten.",
+      "explanation": "“The other” chỉ đứa trẻ còn lại."
+    },
+    {
+      "id": "a2-08-12-07",
+      "vi": "Lan muốn một phòng cho cả gia đình.",
+      "en": "Lan wants one room for the whole family.",
+      "explanation": "“For the whole family” nêu người sẽ ở."
+    },
+    {
+      "id": "a2-08-12-08",
+      "vi": "Nhân viên kiểm tra phòng gia đình.",
+      "en": "The clerk checks the family rooms.",
+      "explanation": "“Family rooms” là loại phòng cho gia đình; “checks” là kiểm tra."
+    },
+    {
+      "id": "a2-08-12-09",
+      "vi": "Đêm ngày sáu còn một phòng gia đình.",
+      "en": "One family room is available on the night of the sixth.",
+      "explanation": "“Available” nghĩa là còn phòng; “the sixth” là ngày sáu."
+    },
+    {
+      "id": "a2-08-12-10",
+      "vi": "Nhưng đêm ngày bảy đã kín phòng.",
+      "en": "But the hotel is fully booked on the night of the seventh.",
+      "explanation": "“Fully booked” nghĩa là hết phòng; “but” nêu trở ngại."
+    },
+    {
+      "id": "a2-08-12-11",
+      "vi": "Lan hỏi ngày tám và chín còn phòng không.",
+      "en": "Lan asks if the eighth and ninth are available.",
+      "explanation": "“Asks if” hỏi tình trạng còn phòng của hai ngày."
+    },
+    {
+      "id": "a2-08-12-12",
+      "vi": "Nhân viên nói cả hai đêm đều còn phòng.",
+      "en": "The clerk says both nights are available.",
+      "explanation": "“Both nights” là cả hai đêm; “available” là còn."
+    },
+    {
+      "id": "a2-08-12-13",
+      "vi": "Gia đình có thể nhận phòng ngày tám.",
+      "en": "The family can check in on the eighth.",
+      "explanation": "“Check in” là nhận phòng; “on” đi với ngày."
+    },
+    {
+      "id": "a2-08-12-14",
+      "vi": "Họ sẽ trả phòng vào ngày mười.",
+      "en": "They will check out on the tenth.",
+      "explanation": "“Check out” là trả phòng; ở đêm mùng tám và chín."
+    },
+    {
+      "id": "a2-08-12-15",
+      "vi": "Lan hỏi phòng có đủ giường không.",
+      "en": "Lan asks if the room has enough beds.",
+      "explanation": "“Enough beds” là đủ giường cho khách."
+    },
+    {
+      "id": "a2-08-12-16",
+      "vi": "Phòng có một giường lớn và hai giường nhỏ.",
+      "en": "The room has one large bed and two small beds.",
+      "explanation": "“Has” nêu đồ trong phòng; liệt kê loại giường."
+    },
+    {
+      "id": "a2-08-12-17",
+      "vi": "Hai người lớn sẽ ngủ trên giường lớn.",
+      "en": "The adults will sleep in the large bed.",
+      "explanation": "“Will sleep” nói sắp xếp tương lai; “in” đi với giường."
+    },
+    {
+      "id": "a2-08-12-18",
+      "vi": "Mỗi trẻ sẽ có một giường nhỏ.",
+      "en": "Each child will have a small bed.",
+      "explanation": "“Each child” là mỗi trẻ, dùng động từ số ít."
+    },
+    {
+      "id": "a2-08-12-19",
+      "vi": "Lan xác nhận lại có bốn khách trong hai đêm.",
+      "en": "Lan confirms four guests for two nights.",
+      "explanation": "“Confirms” là xác nhận; “for two nights” nêu thời gian."
+    },
+    {
+      "id": "a2-08-12-20",
+      "vi": "Nhân viên gửi thông tin ngày mới cho Lan.",
+      "en": "The clerk sends Lan the new dates.",
+      "explanation": "“Sends someone something” là gửi thông tin cho ai."
+    }
+  ]
+}

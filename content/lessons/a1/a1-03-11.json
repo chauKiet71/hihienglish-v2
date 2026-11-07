@@ -1,0 +1,130 @@
+{
+  "id": "a1-03-11",
+  "level": "A1",
+  "topicNumber": 3,
+  "topic": "Số đếm, ngày và giờ",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Đếm từ 0 đến 20 và Đếm từ 21 đến 100",
+  "sentences": [
+    {
+      "id": "a1-03-11-01",
+      "vi": "Tôi nghe thấy số không.",
+      "en": "I hear zero.",
+      "explanation": "“Hear” nói về số được nghe; “zero” nghĩa là số không."
+    },
+    {
+      "id": "a1-03-11-02",
+      "vi": "Tôi nghe thấy số một.",
+      "en": "I hear one.",
+      "explanation": "“One” là số một; hiện tại đơn với “I” dùng “hear”."
+    },
+    {
+      "id": "a1-03-11-03",
+      "vi": "Số tiếp theo là hai.",
+      "en": "The next number is two.",
+      "explanation": "“The next number” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-03-11-04",
+      "vi": "Bạn nói số ba hay số bốn?",
+      "en": "Did you say three or four?",
+      "explanation": "“Did” hỏi lại điều vừa nghe; “or” đưa ra hai lựa chọn."
+    },
+    {
+      "id": "a1-03-11-05",
+      "vi": "Tôi nói số bốn.",
+      "en": "I said four.",
+      "explanation": "“Said” là quá khứ của “say”, nhắc lại số vừa nói."
+    },
+    {
+      "id": "a1-03-11-06",
+      "vi": "Tôi nghe thấy năm và sáu.",
+      "en": "I hear five and six.",
+      "explanation": "“And” nối hai số cùng được nghe thấy."
+    },
+    {
+      "id": "a1-03-11-07",
+      "vi": "Số bảy đứng trước số tám.",
+      "en": "Seven comes before eight.",
+      "explanation": "“Comes before” diễn tả thứ tự; “seven” là chủ ngữ số ít."
+    },
+    {
+      "id": "a1-03-11-08",
+      "vi": "Số chín đứng sau số tám.",
+      "en": "Nine comes after eight.",
+      "explanation": "“Comes after” nói số chín theo sau số tám."
+    },
+    {
+      "id": "a1-03-11-09",
+      "vi": "Xin hãy đọc số mười.",
+      "en": "Please say the number ten.",
+      "explanation": "“Please” làm câu yêu cầu lịch sự; “the number ten” xác định số cần đọc."
+    },
+    {
+      "id": "a1-03-11-10",
+      "vi": "Tôi nghe thấy số mười một.",
+      "en": "I hear eleven.",
+      "explanation": "“Eleven” là số 11; “hear” dùng để nói điều nghe được."
+    },
+    {
+      "id": "a1-03-11-11",
+      "vi": "Đó là mười hai, không phải hai mươi.",
+      "en": "That's twelve, not twenty.",
+      "explanation": "“That's” là “that is”; “not twenty” sửa số bị nghe nhầm."
+    },
+    {
+      "id": "a1-03-11-12",
+      "vi": "Tôi nghe thấy số mười ba.",
+      "en": "I hear thirteen.",
+      "explanation": "“Thirteen” là 13, có đuôi “-teen” trong cách viết."
+    },
+    {
+      "id": "a1-03-11-13",
+      "vi": "Tôi nghe thấy số ba mươi.",
+      "en": "I hear thirty.",
+      "explanation": "“Thirty” là 30, có đuôi “-ty” trong cách viết."
+    },
+    {
+      "id": "a1-03-11-14",
+      "vi": "Số đó là mười bốn hay bốn mươi?",
+      "en": "Is that fourteen or forty?",
+      "explanation": "Câu hỏi với “be” bắt đầu bằng “is”; “or” nêu hai số dễ nhầm."
+    },
+    {
+      "id": "a1-03-11-15",
+      "vi": "Xin hãy nhấn rõ âm cuối của “fifteen”.",
+      "en": "Please stress the end of “fifteen”.",
+      "explanation": "“Stress” là nhấn âm; “fifteen” thường nhấn vào âm tiết cuối khi nói riêng."
+    },
+    {
+      "id": "a1-03-11-16",
+      "vi": "Tôi nghe thấy số năm mươi.",
+      "en": "I hear fifty.",
+      "explanation": "“Fifty” là 50; câu ngắn tập trung vào nhận diện số nghe được."
+    },
+    {
+      "id": "a1-03-11-17",
+      "vi": "Số tiếp theo là sáu mươi.",
+      "en": "The next number is sixty.",
+      "explanation": "“Next” chỉ số tiếp theo; “the next number” số ít dùng “is”."
+    },
+    {
+      "id": "a1-03-11-18",
+      "vi": "Tôi đã nghe bảy mươi, không phải mười bảy.",
+      "en": "I heard seventy, not seventeen.",
+      "explanation": "“Heard” là quá khứ của “hear”; “not seventeen” sửa sự nhầm lẫn."
+    },
+    {
+      "id": "a1-03-11-19",
+      "vi": "Số cuối cùng là chín mươi chín.",
+      "en": "The last number is ninety-nine.",
+      "explanation": "Số ghép “ninety-nine” dùng dấu gạch nối."
+    },
+    {
+      "id": "a1-03-11-20",
+      "vi": "Hãy đọc lại số một trăm.",
+      "en": "Please say one hundred again.",
+      "explanation": "“Again” yêu cầu lặp lại; “one hundred” không thêm “s” vào “hundred”."
+    }
+  ]
+}

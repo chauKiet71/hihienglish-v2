@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-09",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 9,
+  "title": "Giới thiệu nhà của mình",
+  "sentences": [
+    {
+      "id": "a1-11-09-01",
+      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
+      "en": "I live in a small house.",
+      "explanation": "“Live in” chỉ nơi ở; “small” đứng trước “house”."
+    },
+    {
+      "id": "a1-11-09-02",
+      "vi": "Nhà tôi ở gần trường.",
+      "en": "My house is near the school.",
+      "explanation": "“Near” nghĩa là gần; “the school” chỉ ngôi trường đã biết."
+    },
+    {
+      "id": "a1-11-09-03",
+      "vi": "Nhà có hai tầng.",
+      "en": "The house has two floors.",
+      "explanation": "“Has” đi với chủ ngữ số ít; “two floors” là hai tầng."
+    },
+    {
+      "id": "a1-11-09-04",
+      "vi": "Cửa trước màu xanh lá.",
+      "en": "The front door is green.",
+      "explanation": "“Front door” là cửa chính phía trước; “is green” nêu màu."
+    },
+    {
+      "id": "a1-11-09-05",
+      "vi": "Có một khu vườn nhỏ trước nhà.",
+      "en": "There is a small garden in front of the house.",
+      "explanation": "“There is” giới thiệu một khu vườn; “in front of” chỉ phía trước."
+    },
+    {
+      "id": "a1-11-09-06",
+      "vi": "Bố tôi trồng hoa trong vườn.",
+      "en": "My father grows flowers in the garden.",
+      "explanation": "“Grows” đi với chủ ngữ số ít; “in” chỉ trong vườn."
+    },
+    {
+      "id": "a1-11-09-07",
+      "vi": "Phòng khách ở tầng dưới.",
+      "en": "The living room is downstairs.",
+      "explanation": "“Downstairs” chỉ ở tầng dưới."
+    },
+    {
+      "id": "a1-11-09-08",
+      "vi": "Gia đình tôi ngồi cùng nhau ở đó.",
+      "en": "My family sits there together.",
+      "explanation": "“There” thay cho phòng khách; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-11-09-09",
+      "vi": "Nhà bếp ở cạnh phòng khách.",
+      "en": "The kitchen is next to the living room.",
+      "explanation": "“Next to” chỉ vị trí bên cạnh."
+    },
+    {
+      "id": "a1-11-09-10",
+      "vi": "Chúng tôi ăn trong bếp.",
+      "en": "We eat in the kitchen.",
+      "explanation": "“In the kitchen” chỉ nơi ăn."
+    },
+    {
+      "id": "a1-11-09-11",
+      "vi": "Có một phòng tắm ở tầng dưới.",
+      "en": "There is a bathroom downstairs.",
+      "explanation": "“There is” nói có một phòng; “downstairs” chỉ tầng dưới."
+    },
+    {
+      "id": "a1-11-09-12",
+      "vi": "Hai phòng ngủ ở tầng trên.",
+      "en": "The two bedrooms are upstairs.",
+      "explanation": "“Two bedrooms” số nhiều đi với “are”."
+    },
+    {
+      "id": "a1-11-09-13",
+      "vi": "Phòng ngủ của tôi ở bên trái.",
+      "en": "My bedroom is on the left.",
+      "explanation": "“On the left” chỉ vị trí bên trái."
+    },
+    {
+      "id": "a1-11-09-14",
+      "vi": "Phòng của bố mẹ tôi ở bên phải.",
+      "en": "My parents' room is on the right.",
+      "explanation": "“Parents'” chỉ sở hữu của cả bố mẹ; “on the right” là bên phải."
+    },
+    {
+      "id": "a1-11-09-15",
+      "vi": "Tôi có một chiếc bàn học trong phòng.",
+      "en": "I have a desk in my room.",
+      "explanation": "“In my room” chỉ vị trí của bàn học."
+    },
+    {
+      "id": "a1-11-09-16",
+      "vi": "Nhà chúng tôi cũng có một nhà để xe.",
+      "en": "Our house also has a garage.",
+      "explanation": "“Also” bổ sung tiện ích; “garage” là nhà để xe."
+    },
+    {
+      "id": "a1-11-09-17",
+      "vi": "Xe đạp của tôi ở trong nhà để xe.",
+      "en": "My bicycle is in the garage.",
+      "explanation": "“In” chỉ xe ở bên trong nhà để xe."
+    },
+    {
+      "id": "a1-11-09-18",
+      "vi": "Nhà tôi không lớn nhưng ấm cúng.",
+      "en": "My house isn't big, but it's cozy.",
+      "explanation": "“But” nối hai ý đối lập; “cozy” là ấm cúng."
+    },
+    {
+      "id": "a1-11-09-19",
+      "vi": "Bạn bè tôi thích đến chơi nhà.",
+      "en": "My friends like visiting my house.",
+      "explanation": "“Like visiting” diễn tả sở thích đến thăm."
+    },
+    {
+      "id": "a1-11-09-20",
+      "vi": "Tôi rất yêu ngôi nhà của mình.",
+      "en": "I love my home very much.",
+      "explanation": "“Home” nhấn mạnh nơi gắn bó; “very much” tăng mức độ yêu thích."
+    }
+  ]
+}

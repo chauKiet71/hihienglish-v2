@@ -1,0 +1,80 @@
+1
+00:00:00,058 --> 00:00:01,960
+My father likes reading the newspaper.
+
+2
+00:00:02,153 --> 00:00:03,640
+He reads it every morning.
+
+3
+00:00:04,024 --> 00:00:05,320
+My mother likes gardening.
+
+4
+00:00:05,616 --> 00:00:07,640
+She grows flowers in front of the house.
+
+5
+00:00:07,898 --> 00:00:10,200
+My older sister likes listening to music.
+
+6
+00:00:10,506 --> 00:00:12,360
+She listens to music after school.
+
+7
+00:00:12,666 --> 00:00:14,360
+My younger brother likes soccer.
+
+8
+00:00:14,601 --> 00:00:16,440
+He plays in the park on Sundays.
+
+9
+00:00:16,763 --> 00:00:18,360
+My grandfather likes fishing.
+
+10
+00:00:18,633 --> 00:00:20,040
+He goes fishing with a friend.
+
+11
+00:00:20,447 --> 00:00:21,800
+My grandmother likes cooking.
+
+12
+00:00:22,122 --> 00:00:23,400
+She teaches me to bake.
+
+13
+00:00:23,596 --> 00:00:25,880
+My whole family likes having dinner together.
+
+14
+00:00:26,292 --> 00:00:27,880
+We don't like eating too late.
+
+15
+00:00:28,186 --> 00:00:30,360
+My father and I like walking.
+
+16
+00:00:30,813 --> 00:00:33,240
+My mother and sister like watching movies.
+
+17
+00:00:33,595 --> 00:00:35,960
+My younger brother and I like playing chess.
+
+18
+00:00:36,405 --> 00:00:38,600
+My family has many different hobbies.
+
+19
+00:00:38,918 --> 00:00:41,400
+On weekends, we talk about our hobbies.
+
+20
+00:00:41,801 --> 00:00:44,120
+I like it when our family spends time together.
+

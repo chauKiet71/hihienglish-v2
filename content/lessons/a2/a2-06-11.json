@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-11",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Hỏi cách đến một nơi và Nói đi thẳng và rẽ",
+  "sentences": [
+    {
+      "id": "a2-06-11-01",
+      "vi": "Xin lỗi, thư viện thành phố ở đâu?",
+      "en": "Excuse me, where is the city library?",
+      "explanation": "“Excuse me” mở lời lịch sự; “where” hỏi vị trí."
+    },
+    {
+      "id": "a2-06-11-02",
+      "vi": "Thư viện cách đây khoảng mười phút đi bộ.",
+      "en": "It's about a ten-minute walk from here.",
+      "explanation": "“Ten-minute walk” là quãng đi bộ mười phút."
+    },
+    {
+      "id": "a2-06-11-03",
+      "vi": "Tôi đi đến đó như thế nào?",
+      "en": "How do I get there?",
+      "explanation": "“How do I get there” hỏi cách đến nơi."
+    },
+    {
+      "id": "a2-06-11-04",
+      "vi": "Hãy đi thẳng trên con đường này.",
+      "en": "Go straight along this street.",
+      "explanation": "“Go straight along” là đi thẳng theo con đường."
+    },
+    {
+      "id": "a2-06-11-05",
+      "vi": "Tôi cần đi bao xa trước khi rẽ?",
+      "en": "How far should I go before turning?",
+      "explanation": "“How far” hỏi quãng đường; “before turning” là trước khi rẽ."
+    },
+    {
+      "id": "a2-06-11-06",
+      "vi": "Đi đến đèn giao thông thứ hai.",
+      "en": "Go to the second set of traffic lights.",
+      "explanation": "“Second set” xác định cụm đèn thứ hai."
+    },
+    {
+      "id": "a2-06-11-07",
+      "vi": "Sau đó tôi rẽ trái hay rẽ phải?",
+      "en": "Then do I turn left or right?",
+      "explanation": "“Then” hỏi bước tiếp; “left or right” là hai hướng."
+    },
+    {
+      "id": "a2-06-11-08",
+      "vi": "Hãy rẽ trái tại đèn giao thông.",
+      "en": "Turn left at the traffic lights.",
+      "explanation": "“At” chỉ nơi rẽ; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a2-06-11-09",
+      "vi": "Tôi có đi qua một cây cầu không?",
+      "en": "Do I cross a bridge?",
+      "explanation": "“Cross a bridge” là đi qua cầu."
+    },
+    {
+      "id": "a2-06-11-10",
+      "vi": "Có, bạn sẽ thấy cây cầu nhỏ sau hiệu thuốc.",
+      "en": "Yes, you'll see a small bridge after the pharmacy.",
+      "explanation": "“After the pharmacy” xác định mốc sau hiệu thuốc."
+    },
+    {
+      "id": "a2-06-11-11",
+      "vi": "Hãy đi qua cầu và tiếp tục thẳng.",
+      "en": "Cross the bridge and keep going straight.",
+      "explanation": "“Keep going straight” là tiếp tục đi thẳng."
+    },
+    {
+      "id": "a2-06-11-12",
+      "vi": "Thư viện nằm bên nào đường?",
+      "en": "Which side of the street is the library on?",
+      "explanation": "“Which side” hỏi bên trái hay phải."
+    },
+    {
+      "id": "a2-06-11-13",
+      "vi": "Nó nằm bên phải, đối diện công viên.",
+      "en": "It's on the right, opposite the park.",
+      "explanation": "“Opposite” nghĩa là đối diện."
+    },
+    {
+      "id": "a2-06-11-14",
+      "vi": "Tòa nhà thư viện có màu gì?",
+      "en": "What color is the library building?",
+      "explanation": "“What color” hỏi màu của tòa nhà."
+    },
+    {
+      "id": "a2-06-11-15",
+      "vi": "Nó màu trắng và có cửa kính lớn.",
+      "en": "It's white and has large glass doors.",
+      "explanation": "“Has” nêu đặc điểm; “glass doors” là cửa kính."
+    },
+    {
+      "id": "a2-06-11-16",
+      "vi": "Tôi có cần rẽ thêm lần nữa không?",
+      "en": "Do I need to turn again?",
+      "explanation": "“Again” là thêm lần nữa; “need to” hỏi sự cần thiết."
+    },
+    {
+      "id": "a2-06-11-17",
+      "vi": "Không, sau cây cầu chỉ cần đi thẳng.",
+      "en": "No, just go straight after the bridge.",
+      "explanation": "“Just” nghĩa là chỉ cần; “after” chỉ mốc."
+    },
+    {
+      "id": "a2-06-11-18",
+      "vi": "Để tôi nhắc lại: đi thẳng, rẽ trái rồi qua cầu.",
+      "en": "Let me repeat that: go straight, turn left, then cross the bridge.",
+      "explanation": "“Let me repeat” dùng để kiểm tra đã hiểu."
+    },
+    {
+      "id": "a2-06-11-19",
+      "vi": "Đúng rồi, thư viện sẽ ở bên phải.",
+      "en": "That's right. The library will be on your right.",
+      "explanation": "“That's right” xác nhận; “on your right” là bên phải."
+    },
+    {
+      "id": "a2-06-11-20",
+      "vi": "Cảm ơn bạn, lời chỉ dẫn rất rõ.",
+      "en": "Thank you. Your directions were very clear.",
+      "explanation": "“Directions” là lời chỉ đường; “clear” là rõ ràng."
+    }
+  ]
+}

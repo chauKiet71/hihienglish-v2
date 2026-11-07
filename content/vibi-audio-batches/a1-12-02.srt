@@ -1,0 +1,80 @@
+1
+00:00:00,063 --> 00:00:01,480
+What is the name of your school?
+
+2
+00:00:01,743 --> 00:00:04,520
+My school is called Hoa Sen Primary School.
+
+3
+00:00:04,773 --> 00:00:06,760
+I go to Hoa Sen Primary School.
+
+4
+00:00:06,905 --> 00:00:07,880
+Where is your school?
+
+5
+00:00:08,216 --> 00:00:09,720
+My school is near my home.
+
+6
+00:00:09,969 --> 00:00:11,240
+Which school do you go to?
+
+7
+00:00:11,501 --> 00:00:13,480
+I go to Binh Minh Secondary School.
+
+8
+00:00:13,716 --> 00:00:15,480
+The school's name means sunrise.
+
+9
+00:00:15,790 --> 00:00:17,080
+Write the name of your school.
+
+10
+00:00:17,342 --> 00:00:19,240
+My school's name has three words.
+
+11
+00:00:19,478 --> 00:00:20,360
+Is your school big?
+
+12
+00:00:20,773 --> 00:00:22,840
+Yes, my school is quite big.
+
+13
+00:00:23,017 --> 00:00:25,720
+My younger brother goes to the same school as me.
+
+14
+00:00:25,952 --> 00:00:28,200
+My best friend goes to a different school.
+
+15
+00:00:28,400 --> 00:00:30,360
+That school is called Hoa Binh School.
+
+16
+00:00:30,604 --> 00:00:32,600
+I can see the school's name on the gate.
+
+17
+00:00:32,799 --> 00:00:34,920
+The school's name is written in blue letters.
+
+18
+00:00:35,115 --> 00:00:38,040
+We often say our school's name when we introduce ourselves.
+
+19
+00:00:38,307 --> 00:00:39,640
+I'm proud of my school.
+
+20
+00:00:39,841 --> 00:00:41,640
+I remember the name of my new school.
+

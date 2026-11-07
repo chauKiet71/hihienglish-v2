@@ -1,0 +1,80 @@
+1
+00:00:00,119 --> 00:00:06,040
+Independent study lets me choose my pace, but it also requires me to notice when I have misunderstood something.
+
+2
+00:00:06,252 --> 00:00:10,280
+Before starting a topic, I write down what I want to be able to do afterwards.
+
+3
+00:00:10,467 --> 00:00:14,440
+A goal such as ‘understand this whole chapter’ is too broad to track.
+
+4
+00:00:14,638 --> 00:00:18,520
+I turn it into a goal of explaining three main ideas in my own words.
+
+5
+00:00:18,650 --> 00:00:22,760
+After reading, I try to summarise the material without looking back at it.
+
+6
+00:00:23,348 --> 00:00:28,760
+If I cannot explain a point, I write a specific question and look for a suitable source.
+
+7
+00:00:29,378 --> 00:00:33,960
+I do not trust an answer simply because it appears at the top of the search results.
+
+8
+00:00:34,437 --> 00:00:37,720
+I check the author, the update date and the evidence cited.
+
+9
+00:00:37,934 --> 00:00:42,840
+Disagreement between two sources may show that the question is more complex than I assumed.
+
+10
+00:00:43,084 --> 00:00:47,560
+In that case, I note where the sources agree and where their explanations differ.
+
+11
+00:00:47,993 --> 00:00:51,320
+Independent study does not mean solving every question alone.
+
+12
+00:00:51,683 --> 00:00:55,560
+I can ask classmates or a teacher once I have identified where I am stuck.
+
+13
+00:00:55,775 --> 00:00:59,320
+A clear question often helps others give more useful feedback.
+
+14
+00:00:59,522 --> 00:01:04,120
+I schedule study time but leave room to adjust when unexpected tasks arise.
+
+15
+00:01:04,337 --> 00:01:09,560
+If I repeatedly miss my targets, I review the workload instead of simply blaming myself.
+
+16
+00:01:09,726 --> 00:01:13,400
+The original plan may have underestimated the time needed for practice.
+
+17
+00:01:13,607 --> 00:01:17,480
+I track what I can do, not just how many hours I sit in front of a screen.
+
+18
+00:01:17,641 --> 00:01:22,360
+An application task often tells me more about my understanding than rereading my notes.
+
+19
+00:01:22,662 --> 00:01:27,160
+Even so, I need a break when I notice I am reading without taking anything in.
+
+20
+00:01:27,550 --> 00:01:33,400
+Effective independent study combines clear goals, reliable sources and opportunities for feedback.
+

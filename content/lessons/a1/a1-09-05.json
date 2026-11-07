@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-05",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 5,
+  "title": "Chọn quần áo theo thời tiết",
+  "sentences": [
+    {
+      "id": "a1-09-05-01",
+      "vi": "Hôm nay trời lạnh.",
+      "en": "It's cold today.",
+      "explanation": "“It” là chủ ngữ giả khi nói thời tiết; “cold” nghĩa là lạnh."
+    },
+    {
+      "id": "a1-09-05-02",
+      "vi": "Hãy mặc áo khoác vào.",
+      "en": "Put on a jacket.",
+      "explanation": "“Put on” nhấn mạnh hành động mặc áo vào."
+    },
+    {
+      "id": "a1-09-05-03",
+      "vi": "Tôi sẽ mặc một chiếc áo len.",
+      "en": "I'll wear a sweater.",
+      "explanation": "“I'll” diễn đạt quyết định; “wear” nói món đồ sẽ mặc."
+    },
+    {
+      "id": "a1-09-05-04",
+      "vi": "Bạn cần một chiếc khăn quàng cổ không?",
+      "en": "Do you need a scarf?",
+      "explanation": "“Do you need” hỏi nhu cầu; “a scarf” là một chiếc khăn."
+    },
+    {
+      "id": "a1-09-05-05",
+      "vi": "Có, cổ tôi lạnh.",
+      "en": "Yes, my neck is cold.",
+      "explanation": "“My neck” là cổ của tôi; “is cold” nói cảm giác lạnh."
+    },
+    {
+      "id": "a1-09-05-06",
+      "vi": "Trời đang mưa.",
+      "en": "It's raining.",
+      "explanation": "“It's raining” là cách nói thời tiết đang mưa."
+    },
+    {
+      "id": "a1-09-05-07",
+      "vi": "Hãy mặc áo mưa của bạn.",
+      "en": "Put on your raincoat.",
+      "explanation": "“Put on” chỉ hành động mặc vào; “your raincoat” là áo mưa của bạn."
+    },
+    {
+      "id": "a1-09-05-08",
+      "vi": "Tôi sẽ đi ủng khi trời mưa.",
+      "en": "I'll wear boots when it rains.",
+      "explanation": "“When it rains” nói lúc trời mưa; “boots” là ủng."
+    },
+    {
+      "id": "a1-09-05-09",
+      "vi": "Hôm nay trời rất nóng.",
+      "en": "It's very hot today.",
+      "explanation": "“Very” tăng mức độ cho tính từ “hot”."
+    },
+    {
+      "id": "a1-09-05-10",
+      "vi": "Tôi muốn mặc áo phông mỏng.",
+      "en": "I want to wear a light T-shirt.",
+      "explanation": "“Light” ở đây chỉ chất liệu mỏng, nhẹ; “want to wear” là muốn mặc."
+    },
+    {
+      "id": "a1-09-05-11",
+      "vi": "Đừng mặc chiếc áo khoác dày đó.",
+      "en": "Don't wear that thick coat.",
+      "explanation": "“Don't” mở đầu câu khuyên không làm; “thick” nghĩa là dày."
+    },
+    {
+      "id": "a1-09-05-12",
+      "vi": "Tôi sẽ mặc quần đùi.",
+      "en": "I'll wear shorts.",
+      "explanation": "“Shorts” là quần đùi, thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-05-13",
+      "vi": "Trời nắng, hãy đội mũ nhé.",
+      "en": "It's sunny, so wear a hat.",
+      "explanation": "“So” nối thời tiết nắng với lời khuyên đội mũ."
+    },
+    {
+      "id": "a1-09-05-14",
+      "vi": "Tôi cần kính râm.",
+      "en": "I need sunglasses.",
+      "explanation": "“Sunglasses” là kính râm, danh từ số nhiều."
+    },
+    {
+      "id": "a1-09-05-15",
+      "vi": "Buổi sáng trời mát.",
+      "en": "It's cool in the morning.",
+      "explanation": "“Cool” là mát; “in the morning” chỉ thời gian buổi sáng."
+    },
+    {
+      "id": "a1-09-05-16",
+      "vi": "Tôi sẽ mang theo một chiếc áo khoác nhẹ.",
+      "en": "I'll bring a light jacket.",
+      "explanation": "“Bring” là mang theo; “light jacket” là áo khoác mỏng."
+    },
+    {
+      "id": "a1-09-05-17",
+      "vi": "Trời có tuyết ở đây không?",
+      "en": "Does it snow here?",
+      "explanation": "“Does it snow” hỏi hiện tượng tuyết rơi ở nơi này."
+    },
+    {
+      "id": "a1-09-05-18",
+      "vi": "Có, hãy đeo găng tay.",
+      "en": "Yes, wear gloves.",
+      "explanation": "“Wear gloves” là đeo găng tay để giữ ấm."
+    },
+    {
+      "id": "a1-09-05-19",
+      "vi": "Thời tiết ấm nên tôi không cần áo len.",
+      "en": "It's warm, so I don't need a sweater.",
+      "explanation": "“So” chỉ kết quả; “don't need” nghĩa là không cần."
+    },
+    {
+      "id": "a1-09-05-20",
+      "vi": "Hãy xem thời tiết trước khi chọn quần áo.",
+      "en": "Check the weather before you choose your clothes.",
+      "explanation": "“Before” nối hai hành động theo thứ tự thời gian."
+    }
+  ]
+}

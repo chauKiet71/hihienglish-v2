@@ -1,0 +1,80 @@
+1
+00:00:00,097 --> 00:00:01,480
+How much is this sandwich?
+
+2
+00:00:01,684 --> 00:00:02,920
+It's five dollars.
+
+3
+00:00:03,221 --> 00:00:04,680
+How much is a bowl of soup?
+
+4
+00:00:04,929 --> 00:00:06,840
+A bowl of soup is four dollars.
+
+5
+00:00:07,026 --> 00:00:08,920
+Is the chicken and rice expensive?
+
+6
+00:00:09,177 --> 00:00:11,000
+No, it's seven dollars.
+
+7
+00:00:11,284 --> 00:00:13,160
+How much is a glass of orange juice?
+
+8
+00:00:13,362 --> 00:00:15,240
+One glass is three dollars.
+
+9
+00:00:15,479 --> 00:00:17,080
+I only have ten dollars.
+
+10
+00:00:17,315 --> 00:00:19,320
+Do I have enough for soup and a sandwich?
+
+11
+00:00:19,571 --> 00:00:22,040
+Yes, the total is nine dollars.
+
+12
+00:00:22,310 --> 00:00:23,640
+I have one dollar left.
+
+13
+00:00:23,920 --> 00:00:25,320
+What's the price of the salad?
+
+14
+00:00:25,416 --> 00:00:27,240
+The salad costs six dollars.
+
+15
+00:00:27,503 --> 00:00:29,080
+Is the fish cheaper than the chicken?
+
+16
+00:00:29,277 --> 00:00:31,480
+No, the fish is one dollar more.
+
+17
+00:00:31,686 --> 00:00:33,000
+Is the cake on sale today?
+
+18
+00:00:33,326 --> 00:00:35,720
+Yes, a slice is only two dollars.
+
+19
+00:00:35,872 --> 00:00:37,800
+How much are two slices of cake?
+
+20
+00:00:38,010 --> 00:00:39,800
+Two slices are four dollars.
+

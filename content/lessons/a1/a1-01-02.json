@@ -1,0 +1,130 @@
+{
+  "id": "a1-01-02",
+  "level": "A1",
+  "topicNumber": 1,
+  "topic": "Chào hỏi và giới thiệu bản thân",
+  "lessonNumber": 2,
+  "title": "Chào tạm biệt",
+  "sentences": [
+    {
+      "id": "a1-01-02-01",
+      "vi": "Tạm biệt!",
+      "en": "Goodbye!",
+      "explanation": "“Goodbye” là lời chào khi rời đi, dùng được trong cả tình huống thân mật và lịch sự."
+    },
+    {
+      "id": "a1-01-02-02",
+      "vi": "Chào nhé!",
+      "en": "Bye!",
+      "explanation": "“Bye” là cách nói ngắn, thân mật của “Goodbye”."
+    },
+    {
+      "id": "a1-01-02-03",
+      "vi": "Hẹn gặp lại!",
+      "en": "See you later!",
+      "explanation": "“See you later” dùng khi dự kiến gặp lại; “later” nghĩa là vào lúc sau."
+    },
+    {
+      "id": "a1-01-02-04",
+      "vi": "Hẹn gặp bạn ngày mai!",
+      "en": "See you tomorrow!",
+      "explanation": "“Tomorrow” là ngày mai; đặt sau “See you” để nói thời điểm gặp lại."
+    },
+    {
+      "id": "a1-01-02-05",
+      "vi": "Hẹn gặp bạn vào thứ Hai!",
+      "en": "See you on Monday!",
+      "explanation": "Dùng giới từ “on” trước ngày trong tuần như “Monday”."
+    },
+    {
+      "id": "a1-01-02-06",
+      "vi": "Hẹn gặp lại ở trường!",
+      "en": "See you at school!",
+      "explanation": "Dùng “at school” để chỉ địa điểm gặp lại là trường học."
+    },
+    {
+      "id": "a1-01-02-07",
+      "vi": "Hẹn gặp bạn sớm!",
+      "en": "See you soon!",
+      "explanation": "“Soon” diễn tả thời điểm gần trong tương lai, không cần nêu ngày cụ thể."
+    },
+    {
+      "id": "a1-01-02-08",
+      "vi": "Chúc bạn một ngày tốt lành!",
+      "en": "Have a nice day!",
+      "explanation": "Câu chúc bắt đầu bằng động từ “Have”; “a” đứng trước danh từ số ít “day”."
+    },
+    {
+      "id": "a1-01-02-09",
+      "vi": "Chúc bạn một buổi tối vui vẻ!",
+      "en": "Have a nice evening!",
+      "explanation": "“Evening” chỉ buổi tối; “Have a nice evening” là lời chúc lúc chia tay."
+    },
+    {
+      "id": "a1-01-02-10",
+      "vi": "Chúc bạn ngủ ngon!",
+      "en": "Good night!",
+      "explanation": "“Good night” thường nói lúc chia tay vào đêm muộn hoặc trước khi ngủ."
+    },
+    {
+      "id": "a1-01-02-11",
+      "vi": "Tôi phải đi rồi.",
+      "en": "I have to go now.",
+      "explanation": "“Have to + động từ nguyên mẫu” diễn tả việc cần làm; “now” là lúc này."
+    },
+    {
+      "id": "a1-01-02-12",
+      "vi": "Đến giờ tôi về nhà rồi.",
+      "en": "It's time for me to go home.",
+      "explanation": "“It's time for + người + to + động từ” nói đã đến lúc ai đó làm việc gì."
+    },
+    {
+      "id": "a1-01-02-13",
+      "vi": "Tôi sẽ gặp lại bạn sau.",
+      "en": "I'll see you later.",
+      "explanation": "“I'll” là dạng rút gọn của “I will”, dùng để nói về lần gặp sau."
+    },
+    {
+      "id": "a1-01-02-14",
+      "vi": "Hãy giữ liên lạc nhé!",
+      "en": "Keep in touch!",
+      "explanation": "“Keep in touch” là cụm cố định nghĩa là tiếp tục liên lạc."
+    },
+    {
+      "id": "a1-01-02-15",
+      "vi": "Hãy nhắn tin cho tôi nhé.",
+      "en": "Text me later.",
+      "explanation": "“Text” ở đầu câu là động từ mệnh lệnh; “me” là người nhận tin nhắn."
+    },
+    {
+      "id": "a1-01-02-16",
+      "vi": "Cảm ơn vì hôm nay.",
+      "en": "Thank you for today.",
+      "explanation": "Dùng “thank you for + danh từ” để nói lời cảm ơn về một việc hoặc khoảng thời gian."
+    },
+    {
+      "id": "a1-01-02-17",
+      "vi": "Tôi rất vui vì được gặp bạn.",
+      "en": "It was nice to meet you.",
+      "explanation": "“It was nice to meet you” thường dùng khi kết thúc lần gặp đầu tiên; “was” chỉ việc vừa qua."
+    },
+    {
+      "id": "a1-01-02-18",
+      "vi": "Chúng ta sẽ nói chuyện sau nhé.",
+      "en": "Let's talk later.",
+      "explanation": "“Let's + động từ nguyên mẫu” là lời đề nghị cùng làm việc gì; “later” là sau này."
+    },
+    {
+      "id": "a1-01-02-19",
+      "vi": "Về nhà an toàn nhé!",
+      "en": "Have a safe trip home!",
+      "explanation": "“Have a safe trip home” chúc người khác về nhà an toàn; “safe” bổ nghĩa cho “trip”."
+    },
+    {
+      "id": "a1-01-02-20",
+      "vi": "Tạm biệt mọi người!",
+      "en": "Goodbye, everyone!",
+      "explanation": "“Everyone” gọi cả nhóm; dấu phẩy tách lời chào và người được chào."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-12",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 12,
+  "title": "Đánh giá các cách diễn giải về: Quá tải lựa chọn và Hối tiếc sau quyết định",
+  "sentences": [
+    {
+      "id": "c2-04-12-01",
+      "vi": "Một bài báo cho rằng càng nhiều phương án càng gây hối tiếc sau quyết định.",
+      "en": "One article argues that more options inevitably cause post-decision regret.",
+      "explanation": "‘Inevitably’ làm rõ tính tuyệt đối cần đánh giá."
+    },
+    {
+      "id": "c2-04-12-02",
+      "vi": "Ví dụ của bài báo là một cửa hàng có ba trăm loại trà.",
+      "en": "Its example is a shop offering three hundred kinds of tea.",
+      "explanation": "‘Offering’ mô tả tình huống chứng cứ của tác giả."
+    },
+    {
+      "id": "c2-04-12-03",
+      "vi": "Một người mua ở đó mất nhiều thời gian chọn, nhưng ta chưa biết họ có hối tiếc sau khi uống không.",
+      "en": "A customer takes longer to choose there, but we do not know whether they regret the purchase afterwards.",
+      "explanation": "‘But ... whether’ tách thời gian chọn khỏi hối tiếc."
+    },
+    {
+      "id": "c2-04-12-04",
+      "vi": "Bài báo đã dùng một dấu hiệu quá tải làm bằng chứng cho cảm xúc xảy ra muộn hơn.",
+      "en": "The article treats a sign of overload as evidence of a later emotion.",
+      "explanation": "‘Treats ... as evidence’ chỉ chỗ đánh đồng hai hiện tượng."
+    },
+    {
+      "id": "c2-04-12-05",
+      "vi": "Một cách diễn giải khác cho rằng người mua chậm vì họ thích khám phá trà mới.",
+      "en": "Another reading suggests that the customer is slow because they enjoy exploring new teas.",
+      "explanation": "‘Suggests that’ đưa giả thuyết thay thế có thể kiểm tra."
+    },
+    {
+      "id": "c2-04-12-06",
+      "vi": "Để phân xử, ta cần hỏi họ về trải nghiệm trong lúc chọn và sau khi dùng.",
+      "en": "To decide between these readings, we need to ask about the experience during choice and after use.",
+      "explanation": "‘During ... and after’ tách hai thời điểm cần đo."
+    },
+    {
+      "id": "c2-04-12-07",
+      "vi": "Một khảo sát chỉ hỏi ngay tại quầy sẽ bỏ sót sự hài lòng về sau.",
+      "en": "A survey conducted only at the counter would miss later satisfaction.",
+      "explanation": "‘Would miss’ nêu giới hạn của thời điểm khảo sát."
+    },
+    {
+      "id": "c2-04-12-08",
+      "vi": "Một bài khác nói hối tiếc luôn là dấu hiệu ta đã chọn sai.",
+      "en": "A second article treats regret as an infallible sign of a bad decision.",
+      "explanation": "‘Infallible sign’ nêu tiêu chí tuyệt đối của cách đọc thứ hai."
+    },
+    {
+      "id": "c2-04-12-09",
+      "vi": "Cách đọc ấy bỏ qua thông tin mới xuất hiện sau quyết định.",
+      "en": "That reading ignores information that emerged only after the decision.",
+      "explanation": "Mệnh đề quan hệ chỉ yếu tố không thể biết trước."
+    },
+    {
+      "id": "c2-04-12-10",
+      "vi": "Nếu chuyến tàu bị hủy bất ngờ, tiếc vì đã mua vé không chứng minh quyết định lúc mua là tệ.",
+      "en": "If the train is cancelled unexpectedly, regretting the ticket does not prove the purchase was unwise at the time.",
+      "explanation": "Câu điều kiện tách kết quả bất ngờ khỏi chất lượng quyết định trước đó."
+    },
+    {
+      "id": "c2-04-12-11",
+      "vi": "Tuy nhiên, nếu tôi bỏ qua cảnh báo rõ ràng, hối tiếc có thể chỉ một lỗi cần học.",
+      "en": "If I ignored a clear warning, however, regret may reveal a mistake worth learning from.",
+      "explanation": "‘However’ nêu trường hợp hối tiếc chứa thông tin hữu ích."
+    },
+    {
+      "id": "c2-04-12-12",
+      "vi": "Vì thế, cần đánh giá cả thông tin có trước quyết định lẫn điều xảy ra sau đó.",
+      "en": "We therefore need to assess both what was known beforehand and what happened afterwards.",
+      "explanation": "‘Both ... and’ nêu hai tầng đánh giá."
+    },
+    {
+      "id": "c2-04-12-13",
+      "vi": "Một người mua có thể thấy nhẹ nhõm khi danh sách ngắn hơn, nhưng không tìm được loại trà mình cần.",
+      "en": "A shopper may welcome a shorter list yet fail to find the tea they need.",
+      "explanation": "‘Yet’ nêu đánh đổi giữa dễ chọn và phù hợp."
+    },
+    {
+      "id": "c2-04-12-14",
+      "vi": "Cảm giác nhẹ nhõm trước mắt không đủ để kết luận thiết kế tốt hơn cho mọi người.",
+      "en": "Immediate relief is not enough to conclude that the design serves everyone better.",
+      "explanation": "‘Not enough’ giới hạn kết luận từ cảm xúc ngắn hạn."
+    },
+    {
+      "id": "c2-04-12-15",
+      "vi": "Cách diễn giải thuyết phục nhất phân biệt quá tải, hối tiếc và sự không phù hợp của phương án.",
+      "en": "The strongest reading distinguishes overload, regret and poor fit between an option and a person's needs.",
+      "explanation": "‘Distinguishes’ tách ba hiện tượng gần nhau nhưng khác."
+    },
+    {
+      "id": "c2-04-12-16",
+      "vi": "Mỗi hiện tượng cần câu hỏi đo lường khác nhau.",
+      "en": "Each phenomenon calls for a different measurement question.",
+      "explanation": "‘Calls for’ nêu hệ quả phương pháp của phân biệt."
+    },
+    {
+      "id": "c2-04-12-17",
+      "vi": "Ta cũng nên xét ai bị loại khỏi các lựa chọn khi danh sách được rút gọn.",
+      "en": "We should also ask who loses access when the list is shortened.",
+      "explanation": "‘Who’ đưa vấn đề công bằng vào đánh giá."
+    },
+    {
+      "id": "c2-04-12-18",
+      "vi": "Một thiết kế tốt cho người mua điển hình có thể bất tiện cho người có nhu cầu hiếm.",
+      "en": "A design that helps the typical buyer may fail someone with uncommon needs.",
+      "explanation": "‘May fail’ nêu giới hạn của tối ưu theo số đông."
+    },
+    {
+      "id": "c2-04-12-19",
+      "vi": "Đánh giá các cách đọc cần dữ liệu về hành vi, cảm nhận và nhu cầu của nhiều nhóm.",
+      "en": "Evaluating these readings requires evidence about behaviour, feelings and different groups' needs.",
+      "explanation": "Danh sách ba loại chứng cứ tránh kết luận từ một ví dụ."
+    },
+    {
+      "id": "c2-04-12-20",
+      "vi": "Không nên dùng một câu chuyện chọn trà để khẳng định quy luật cho mọi quyết định đời sống.",
+      "en": "A story about choosing tea should not be turned into a universal law about life's decisions.",
+      "explanation": "‘Should not be turned into’ kết luận chống khái quát quá mức."
+    }
+  ]
+}

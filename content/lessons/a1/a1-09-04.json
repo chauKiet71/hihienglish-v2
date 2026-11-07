@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-04",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 4,
+  "title": "Nói mình đang mặc gì",
+  "sentences": [
+    {
+      "id": "a1-09-04-01",
+      "vi": "Hôm nay bạn đang mặc gì?",
+      "en": "What are you wearing today?",
+      "explanation": "Hiện tại tiếp diễn “are wearing” hỏi trang phục đang mặc lúc này."
+    },
+    {
+      "id": "a1-09-04-02",
+      "vi": "Tôi đang mặc một chiếc áo phông trắng.",
+      "en": "I'm wearing a white T-shirt.",
+      "explanation": "“Am wearing” diễn tả việc đang mặc; màu “white” đứng trước danh từ."
+    },
+    {
+      "id": "a1-09-04-03",
+      "vi": "Tôi cũng đang mặc quần jean xanh.",
+      "en": "I'm also wearing blue jeans.",
+      "explanation": "“Also” nghĩa là cũng; “jeans” thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-04-04",
+      "vi": "Bạn đang đi giày gì?",
+      "en": "What shoes are you wearing?",
+      "explanation": "“What shoes” hỏi loại giày; “are wearing” chỉ hiện tại."
+    },
+    {
+      "id": "a1-09-04-05",
+      "vi": "Tôi đang đi giày thể thao màu đen.",
+      "en": "I'm wearing black sneakers.",
+      "explanation": "“Sneakers” là giày thể thao; “black” đứng trước danh từ."
+    },
+    {
+      "id": "a1-09-04-06",
+      "vi": "Em gái tôi đang mặc một chiếc váy đỏ.",
+      "en": "My sister is wearing a red dress.",
+      "explanation": "Chủ ngữ số ít “my sister” đi với “is wearing”."
+    },
+    {
+      "id": "a1-09-04-07",
+      "vi": "Anh ấy đang đội mũ xanh.",
+      "en": "He's wearing a blue hat.",
+      "explanation": "“Wear a hat” diễn tả việc đội mũ trong tiếng Anh."
+    },
+    {
+      "id": "a1-09-04-08",
+      "vi": "Mẹ tôi đang đeo một chiếc khăn quàng cổ.",
+      "en": "My mother is wearing a scarf.",
+      "explanation": "“Wear a scarf” là quàng hoặc đeo khăn trên người."
+    },
+    {
+      "id": "a1-09-04-09",
+      "vi": "Bạn có đang mặc áo khoác không?",
+      "en": "Are you wearing a jacket?",
+      "explanation": "Đảo “are” lên trước “you” để hỏi về việc đang mặc."
+    },
+    {
+      "id": "a1-09-04-10",
+      "vi": "Không, tôi không mặc áo khoác.",
+      "en": "No, I'm not wearing a jacket.",
+      "explanation": "“Am not wearing” phủ định hiện tại tiếp diễn."
+    },
+    {
+      "id": "a1-09-04-11",
+      "vi": "Bố tôi đang mặc áo sơ mi trắng.",
+      "en": "My father is wearing a white shirt.",
+      "explanation": "“Is wearing” đi với chủ ngữ số ít “my father”."
+    },
+    {
+      "id": "a1-09-04-12",
+      "vi": "Ông ấy đang mặc quần dài màu xám.",
+      "en": "He's wearing gray trousers.",
+      "explanation": "“Trousers” là quần dài và thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-04-13",
+      "vi": "Các bạn đang mặc đồng phục à?",
+      "en": "Are you wearing uniforms?",
+      "explanation": "“Are you wearing” hỏi trang phục hiện tại; “uniforms” chỉ nhiều bộ đồng phục."
+    },
+    {
+      "id": "a1-09-04-14",
+      "vi": "Vâng, chúng tôi đang mặc đồng phục học sinh.",
+      "en": "Yes, we're wearing school uniforms.",
+      "explanation": "“We're wearing” dùng cho “we”; “school uniforms” là đồng phục học sinh."
+    },
+    {
+      "id": "a1-09-04-15",
+      "vi": "Chiếc áo tôi đang mặc có màu vàng.",
+      "en": "The shirt I'm wearing is yellow.",
+      "explanation": "“I'm wearing” bổ nghĩa cho “the shirt”; “is yellow” nói màu áo."
+    },
+    {
+      "id": "a1-09-04-16",
+      "vi": "Bạn đang đeo găng tay à?",
+      "en": "Are you wearing gloves?",
+      "explanation": "“Wear gloves” là đeo găng tay; “gloves” số nhiều."
+    },
+    {
+      "id": "a1-09-04-17",
+      "vi": "Tôi đang đi tất màu trắng.",
+      "en": "I'm wearing white socks.",
+      "explanation": "“Wear socks” là mang tất; “socks” số nhiều."
+    },
+    {
+      "id": "a1-09-04-18",
+      "vi": "Cô ấy đang mặc một chiếc áo len ấm.",
+      "en": "She's wearing a warm sweater.",
+      "explanation": "“Warm” đứng trước “sweater” để tả chiếc áo len."
+    },
+    {
+      "id": "a1-09-04-19",
+      "vi": "Hôm nay chúng tôi đều mặc đồ màu xanh.",
+      "en": "We're all wearing blue today.",
+      "explanation": "“All” nói tất cả chúng tôi; “wearing blue” chỉ trang phục màu xanh."
+    },
+    {
+      "id": "a1-09-04-20",
+      "vi": "Tôi không mặc chiếc áo cũ đó hôm nay.",
+      "en": "I'm not wearing that old shirt today.",
+      "explanation": "“Not wearing” phủ định việc đang mặc; “that old shirt” chỉ áo cụ thể."
+    }
+  ]
+}

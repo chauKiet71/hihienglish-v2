@@ -1,0 +1,80 @@
+1
+00:00:00,111 --> 00:00:02,360
+How far is it from here to the bus station?
+
+2
+00:00:02,718 --> 00:00:04,680
+It's about one kilometer from here.
+
+3
+00:00:05,145 --> 00:00:06,600
+Can I walk that distance?
+
+4
+00:00:07,258 --> 00:00:09,560
+Yes, the route is quite flat.
+
+5
+00:00:09,916 --> 00:00:11,800
+How far is the hotel from the beach?
+
+6
+00:00:12,254 --> 00:00:14,280
+It's only about five hundred meters.
+
+7
+00:00:14,741 --> 00:00:17,720
+Is the museum close to the train station or far away?
+
+8
+00:00:18,291 --> 00:00:20,920
+The museum is about three blocks from the station.
+
+9
+00:00:21,339 --> 00:00:23,960
+I want to know how far the park is from the school.
+
+10
+00:00:24,080 --> 00:00:25,960
+The park is right across from the school.
+
+11
+00:00:26,247 --> 00:00:28,360
+Is it far from the café to the library?
+
+12
+00:00:28,612 --> 00:00:30,760
+No, they're only one street apart.
+
+13
+00:00:30,973 --> 00:00:33,320
+It's two kilometers from my house to the market.
+
+14
+00:00:33,459 --> 00:00:36,280
+How much farther is it from the market to the post office?
+
+15
+00:00:36,447 --> 00:00:38,440
+It's about another three hundred meters.
+
+16
+00:00:38,646 --> 00:00:40,440
+Is the station near the city center?
+
+17
+00:00:40,638 --> 00:00:44,040
+No, the station is almost five kilometers from the center.
+
+18
+00:00:44,211 --> 00:00:46,200
+Then taking the bus may be easier.
+
+19
+00:00:46,407 --> 00:00:48,520
+Check the map for the exact distance.
+
+20
+00:00:48,738 --> 00:00:50,920
+The road sign says two kilometers to go.
+

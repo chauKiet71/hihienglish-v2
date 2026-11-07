@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-11",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên nghề phổ biến và Hỏi ai làm nghề gì",
+  "sentences": [
+    {
+      "id": "a1-13-11-01",
+      "vi": "Tôi nghe thấy từ “teacher”.",
+      "en": "I hear the word “teacher”.",
+      "explanation": "“The word” giới thiệu từ được nghe; “teacher” là giáo viên."
+    },
+    {
+      "id": "a1-13-11-02",
+      "vi": "Người nói là giáo viên.",
+      "en": "The speaker is a teacher.",
+      "explanation": "Tên nghề số ít “teacher” cần “a”."
+    },
+    {
+      "id": "a1-13-11-03",
+      "vi": "Tôi nghe thấy từ “doctor”.",
+      "en": "I hear the word “doctor”.",
+      "explanation": "“Doctor” nghĩa là bác sĩ."
+    },
+    {
+      "id": "a1-13-11-04",
+      "vi": "Bố của người nói là bác sĩ.",
+      "en": "The speaker's father is a doctor.",
+      "explanation": "“Speaker's” chỉ sở hữu; “a doctor” nêu nghề."
+    },
+    {
+      "id": "a1-13-11-05",
+      "vi": "Tôi nghe thấy từ “nurse”.",
+      "en": "I hear the word “nurse”.",
+      "explanation": "“Nurse” là y tá."
+    },
+    {
+      "id": "a1-13-11-06",
+      "vi": "Người nói hỏi y tá làm việc ở đâu.",
+      "en": "The speaker asks where a nurse works.",
+      "explanation": "“Asks where” dẫn câu hỏi gián tiếp về địa điểm."
+    },
+    {
+      "id": "a1-13-11-07",
+      "vi": "Tôi nghe thấy từ “chef”.",
+      "en": "I hear the word “chef”.",
+      "explanation": "“Chef” là đầu bếp chuyên nghiệp."
+    },
+    {
+      "id": "a1-13-11-08",
+      "vi": "Chị của người nói là đầu bếp.",
+      "en": "The speaker's sister is a chef.",
+      "explanation": "“Sister” số ít đi với “is”; “a chef” nêu nghề."
+    },
+    {
+      "id": "a1-13-11-09",
+      "vi": "Tôi nghe thấy cụm từ “bus driver”.",
+      "en": "I hear the phrase “bus driver”.",
+      "explanation": "“Phrase” là cụm từ; “bus driver” là tài xế xe buýt."
+    },
+    {
+      "id": "a1-13-11-10",
+      "vi": "Ai lái xe buýt?",
+      "en": "Who drives the bus?",
+      "explanation": "“Who” hỏi người; “drives” nói hành động lái xe."
+    },
+    {
+      "id": "a1-13-11-11",
+      "vi": "Tài xế xe buýt lái xe.",
+      "en": "The bus driver drives the bus.",
+      "explanation": "“Drives” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-11-12",
+      "vi": "Tôi nghe thấy từ “farmer”.",
+      "en": "I hear the word “farmer”.",
+      "explanation": "“Farmer” nghĩa là nông dân."
+    },
+    {
+      "id": "a1-13-11-13",
+      "vi": "Ông của người nói là nông dân.",
+      "en": "The speaker's grandfather is a farmer.",
+      "explanation": "“Grandfather” số ít đi với “is”."
+    },
+    {
+      "id": "a1-13-11-14",
+      "vi": "Tôi nghe thấy từ “baker”.",
+      "en": "I hear the word “baker”.",
+      "explanation": "“Baker” là thợ làm bánh."
+    },
+    {
+      "id": "a1-13-11-15",
+      "vi": "Ai làm bánh mì?",
+      "en": "Who makes bread?",
+      "explanation": "“Who” hỏi người làm; “bread” không đếm được."
+    },
+    {
+      "id": "a1-13-11-16",
+      "vi": "Thợ làm bánh làm bánh mì.",
+      "en": "The baker makes bread.",
+      "explanation": "“Makes” đi với chủ ngữ số ít “the baker”."
+    },
+    {
+      "id": "a1-13-11-17",
+      "vi": "Người nói nhắc đến cảnh sát.",
+      "en": "The speaker mentions a police officer.",
+      "explanation": "“Mentions” là nhắc đến; “a police officer” là một cảnh sát."
+    },
+    {
+      "id": "a1-13-11-18",
+      "vi": "Cảnh sát làm việc ở đâu?",
+      "en": "Where does the police officer work?",
+      "explanation": "Sau “does”, động từ chính là “work”."
+    },
+    {
+      "id": "a1-13-11-19",
+      "vi": "Tôi nghe thấy từ “firefighter”.",
+      "en": "I hear the word “firefighter”.",
+      "explanation": "“Firefighter” là lính cứu hỏa."
+    },
+    {
+      "id": "a1-13-11-20",
+      "vi": "Hãy chọn hình có lính cứu hỏa.",
+      "en": "Choose the picture of the firefighter.",
+      "explanation": "“Picture of” chỉ hình về một người; “choose” là chọn."
+    }
+  ]
+}

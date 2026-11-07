@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-01",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 1,
+  "title": "Nêu ý tưởng cuối tuần",
+  "sentences": [
+    {
+      "id": "a2-03-01-01",
+      "vi": "Cuối tuần này chúng ta có thể làm gì?",
+      "en": "What could we do this weekend?",
+      "explanation": "“Could” dùng để gợi ý khả năng; “this weekend” là cuối tuần này."
+    },
+    {
+      "id": "a2-03-01-02",
+      "vi": "Tôi nghĩ chúng ta nên đi dã ngoại.",
+      "en": "I think we should have a picnic.",
+      "explanation": "“Should” đưa ra gợi ý; “have a picnic” là đi dã ngoại."
+    },
+    {
+      "id": "a2-03-01-03",
+      "vi": "Công viên gần hồ có nhiều cây lớn.",
+      "en": "The park by the lake has many large trees.",
+      "explanation": "“By the lake” chỉ vị trí gần hồ; “has” đi với “park”."
+    },
+    {
+      "id": "a2-03-01-04",
+      "vi": "Chúng ta có thể ngồi dưới bóng cây.",
+      "en": "We could sit in the shade of a tree.",
+      "explanation": "“Could” gợi ý; “in the shade” là dưới bóng râm."
+    },
+    {
+      "id": "a2-03-01-05",
+      "vi": "Bạn muốn đi vào thứ Bảy hay Chủ nhật?",
+      "en": "Would you rather go on Saturday or Sunday?",
+      "explanation": "“Would you rather” hỏi muốn chọn phương án nào hơn."
+    },
+    {
+      "id": "a2-03-01-06",
+      "vi": "Chủ nhật hợp với tôi hơn.",
+      "en": "Sunday works better for me.",
+      "explanation": "“Works better for me” nghĩa là phù hợp với tôi hơn."
+    },
+    {
+      "id": "a2-03-01-07",
+      "vi": "Chúng ta sẽ mang đồ ăn từ nhà nhé?",
+      "en": "Shall we bring food from home?",
+      "explanation": "“Shall we” dùng để đề nghị cùng làm."
+    },
+    {
+      "id": "a2-03-01-08",
+      "vi": "Tôi có thể làm bánh mì kẹp.",
+      "en": "I can make sandwiches.",
+      "explanation": "“Can” nói việc tôi có thể làm; “sandwiches” là bánh mì kẹp."
+    },
+    {
+      "id": "a2-03-01-09",
+      "vi": "Tôi sẽ mang trái cây và nước uống.",
+      "en": "I'll bring fruit and drinks.",
+      "explanation": "“I'll bring” diễn tả lời nhận mang đồ."
+    },
+    {
+      "id": "a2-03-01-10",
+      "vi": "Chúng ta nên kiểm tra dự báo thời tiết trước.",
+      "en": "We should check the weather forecast first.",
+      "explanation": "“Should” nêu việc nên làm; “first” là trước tiên."
+    },
+    {
+      "id": "a2-03-01-11",
+      "vi": "Nếu trời mưa, chúng ta có thể đi xem phim.",
+      "en": "If it rains, we could go to the cinema.",
+      "explanation": "“If” nêu điều kiện; “could” đưa ra phương án khác."
+    },
+    {
+      "id": "a2-03-01-12",
+      "vi": "Tôi cũng muốn mời Linh đi cùng.",
+      "en": "I'd also like to invite Linh.",
+      "explanation": "“I'd like to” diễn tả mong muốn; “also” là cũng."
+    },
+    {
+      "id": "a2-03-01-13",
+      "vi": "Linh thích các hoạt động ngoài trời.",
+      "en": "Linh enjoys outdoor activities.",
+      "explanation": "“Outdoor activities” là các hoạt động ngoài trời."
+    },
+    {
+      "id": "a2-03-01-14",
+      "vi": "Tôi sẽ nhắn tin hỏi bạn ấy.",
+      "en": "I'll send her a message to ask.",
+      "explanation": "“To ask” nêu mục đích nhắn tin; “her” chỉ Linh."
+    },
+    {
+      "id": "a2-03-01-15",
+      "vi": "Chúng ta có nên mang theo một quả bóng không?",
+      "en": "Should we bring a ball too?",
+      "explanation": "“Should we” hỏi ý kiến; “too” là thêm nữa."
+    },
+    {
+      "id": "a2-03-01-16",
+      "vi": "Có, chúng ta có thể chơi sau bữa trưa.",
+      "en": "Yes, we can play after lunch.",
+      "explanation": "“After lunch” chỉ thời điểm; “can” chỉ khả năng."
+    },
+    {
+      "id": "a2-03-01-17",
+      "vi": "Tôi thích kế hoạch này vì không tốn nhiều tiền.",
+      "en": "I like this plan because it doesn't cost much.",
+      "explanation": "“Because” nêu lý do; “doesn't cost much” là không tốn nhiều."
+    },
+    {
+      "id": "a2-03-01-18",
+      "vi": "Chúng ta sẽ có thời gian trò chuyện cùng nhau.",
+      "en": "We'll have time to talk together.",
+      "explanation": "“Have time to” nghĩa là có thời gian để làm gì."
+    },
+    {
+      "id": "a2-03-01-19",
+      "vi": "Tôi mong đến Chủ nhật rồi.",
+      "en": "I'm looking forward to Sunday.",
+      "explanation": "“Look forward to” diễn tả mong chờ."
+    },
+    {
+      "id": "a2-03-01-20",
+      "vi": "Hãy chốt giờ và điểm hẹn trước tối thứ Sáu.",
+      "en": "Let's decide on a time and meeting place by Friday evening.",
+      "explanation": "“By Friday evening” nghĩa là chậm nhất tối thứ Sáu."
+    }
+  ]
+}

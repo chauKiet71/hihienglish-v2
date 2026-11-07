@@ -1,0 +1,130 @@
+{
+  "id": "a2-01-11",
+  "level": "A2",
+  "topicNumber": 1,
+  "topic": "Kể về một ngày của tôi",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Nhắc lại lịch sinh hoạt và Nói giờ bắt đầu ngày mới",
+  "sentences": [
+    {
+      "id": "a2-01-11-01",
+      "vi": "Bạn thường bắt đầu ngày mới lúc mấy giờ?",
+      "en": "What time do you usually start your day?",
+      "explanation": "“What time” hỏi giờ; “usually” hỏi thói quen."
+    },
+    {
+      "id": "a2-01-11-02",
+      "vi": "Tôi thường dậy lúc sáu giờ mười lăm.",
+      "en": "I usually get up at six fifteen.",
+      "explanation": "“At” đứng trước giờ; “get up” là ra khỏi giường."
+    },
+    {
+      "id": "a2-01-11-03",
+      "vi": "Bạn có ăn sáng ngay không?",
+      "en": "Do you have breakfast right away?",
+      "explanation": "“Do you” mở câu hỏi thói quen; “right away” là ngay."
+    },
+    {
+      "id": "a2-01-11-04",
+      "vi": "Không, tôi đánh răng trước.",
+      "en": "No, I brush my teeth first.",
+      "explanation": "“First” nghĩa là trước tiên; “brush my teeth” là đánh răng."
+    },
+    {
+      "id": "a2-01-11-05",
+      "vi": "Sau đó bạn làm gì?",
+      "en": "What do you do after that?",
+      "explanation": "“After that” hỏi hành động tiếp theo."
+    },
+    {
+      "id": "a2-01-11-06",
+      "vi": "Tôi mặc quần áo rồi ăn sáng.",
+      "en": "I get dressed and then have breakfast.",
+      "explanation": "“Then” nối việc kế tiếp; “get dressed” là mặc quần áo."
+    },
+    {
+      "id": "a2-01-11-07",
+      "vi": "Bạn thường ăn gì vào buổi sáng?",
+      "en": "What do you usually eat in the morning?",
+      "explanation": "“What” hỏi món ăn; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a2-01-11-08",
+      "vi": "Tôi thường ăn trứng và bánh mì nướng.",
+      "en": "I usually have eggs and toast.",
+      "explanation": "“Have” cũng có nghĩa là ăn; “toast” là bánh mì nướng."
+    },
+    {
+      "id": "a2-01-11-09",
+      "vi": "Bạn rời nhà lúc mấy giờ?",
+      "en": "What time do you leave home?",
+      "explanation": "“Leave home” là rời nhà; “what time” hỏi giờ."
+    },
+    {
+      "id": "a2-01-11-10",
+      "vi": "Tôi rời nhà lúc bảy giờ kém mười.",
+      "en": "I leave home at ten to seven.",
+      "explanation": "“Ten to seven” là bảy giờ kém mười."
+    },
+    {
+      "id": "a2-01-11-11",
+      "vi": "Bạn đi học bằng cách nào?",
+      "en": "How do you get to school?",
+      "explanation": "“How” hỏi phương tiện hoặc cách đi đến trường."
+    },
+    {
+      "id": "a2-01-11-12",
+      "vi": "Tôi đi xe đạp vì trường khá gần.",
+      "en": "I ride my bike because the school is quite close.",
+      "explanation": "“Because” nêu lý do; “quite close” là khá gần."
+    },
+    {
+      "id": "a2-01-11-13",
+      "vi": "Bạn mất bao lâu để đến đó?",
+      "en": "How long does it take you to get there?",
+      "explanation": "Mẫu “How long does it take” hỏi mất bao nhiêu thời gian."
+    },
+    {
+      "id": "a2-01-11-14",
+      "vi": "Chỉ khoảng mười lăm phút.",
+      "en": "Only about fifteen minutes.",
+      "explanation": "“Only about” nghĩa là chỉ khoảng."
+    },
+    {
+      "id": "a2-01-11-15",
+      "vi": "Giờ học đầu tiên bắt đầu lúc mấy giờ?",
+      "en": "What time does your first class begin?",
+      "explanation": "“Does” đi với “class” số ít; “begin” là bắt đầu."
+    },
+    {
+      "id": "a2-01-11-16",
+      "vi": "Tiết đầu bắt đầu lúc bảy giờ ba mươi.",
+      "en": "It begins at seven thirty.",
+      "explanation": "“It” thay cho tiết đầu; “at” chỉ giờ."
+    },
+    {
+      "id": "a2-01-11-17",
+      "vi": "Bạn có thời gian gặp bạn bè trước giờ học không?",
+      "en": "Do you have time to see your friends before class?",
+      "explanation": "“Have time to” diễn tả có thời gian làm việc gì."
+    },
+    {
+      "id": "a2-01-11-18",
+      "vi": "Có, chúng tôi thường nói chuyện vài phút.",
+      "en": "Yes, we usually talk for a few minutes.",
+      "explanation": "“For a few minutes” chỉ khoảng thời gian trò chuyện."
+    },
+    {
+      "id": "a2-01-11-19",
+      "vi": "Nghe như bạn có một buổi sáng khá bận.",
+      "en": "It sounds like you have a busy morning.",
+      "explanation": "“It sounds like” dùng để nhận xét từ điều vừa nghe."
+    },
+    {
+      "id": "a2-01-11-20",
+      "vi": "Đúng vậy, nhưng tôi thích bắt đầu sớm.",
+      "en": "Yes, but I like starting early.",
+      "explanation": "“But” nối ý tương phản; “starting early” là bắt đầu sớm."
+    }
+  ]
+}

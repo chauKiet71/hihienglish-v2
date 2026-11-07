@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,240
+What size do you wear?
+
+2
+00:00:01,546 --> 00:00:02,520
+I wear a small.
+
+3
+00:00:02,847 --> 00:00:04,440
+Do you have this shirt in medium?
+
+4
+00:00:04,811 --> 00:00:06,600
+Yes, we have it in medium.
+
+5
+00:00:06,931 --> 00:00:08,200
+I'd like to try a large.
+
+6
+00:00:08,338 --> 00:00:09,960
+This size is too small for me.
+
+7
+00:00:10,408 --> 00:00:11,640
+Does that size fit you?
+
+8
+00:00:12,070 --> 00:00:13,560
+Yes, it fits me.
+
+9
+00:00:13,880 --> 00:00:15,320
+This dress is a little loose.
+
+10
+00:00:15,699 --> 00:00:17,080
+Do you have a smaller size?
+
+11
+00:00:17,388 --> 00:00:18,920
+These pants are too long.
+
+12
+00:00:19,125 --> 00:00:20,680
+I need a shorter pair of pants.
+
+13
+00:00:20,985 --> 00:00:22,040
+Do these shoes fit you?
+
+14
+00:00:22,387 --> 00:00:23,880
+No, they're a little tight.
+
+15
+00:00:24,204 --> 00:00:25,640
+What shoe size do you wear?
+
+16
+00:00:25,839 --> 00:00:27,720
+I wear size thirty-eight shoes.
+
+17
+00:00:28,002 --> 00:00:29,720
+Do you have these in size thirty-eight?
+
+18
+00:00:30,061 --> 00:00:31,800
+This size fits perfectly.
+
+19
+00:00:32,030 --> 00:00:33,000
+I'll take this size.
+
+20
+00:00:33,333 --> 00:00:35,400
+I'd like to exchange it for a larger size.
+

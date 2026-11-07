@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:01,240
+What do you like to eat?
+
+2
+00:00:01,511 --> 00:00:02,680
+I like to eat noodles.
+
+3
+00:00:02,949 --> 00:00:04,120
+What do you like to drink?
+
+4
+00:00:04,240 --> 00:00:05,560
+I like orange juice.
+
+5
+00:00:05,853 --> 00:00:07,080
+Which subject do you like?
+
+6
+00:00:07,334 --> 00:00:08,280
+I like science.
+
+7
+00:00:08,561 --> 00:00:10,120
+What do you like doing after school?
+
+8
+00:00:10,345 --> 00:00:11,240
+I like reading.
+
+9
+00:00:11,528 --> 00:00:12,360
+Do you like swimming?
+
+10
+00:00:12,582 --> 00:00:14,520
+Yes, I like swimming in summer.
+
+11
+00:00:14,801 --> 00:00:16,520
+What color does your younger sister like?
+
+12
+00:00:16,654 --> 00:00:17,640
+She likes yellow.
+
+13
+00:00:17,858 --> 00:00:19,400
+What food does your father like?
+
+14
+00:00:19,592 --> 00:00:20,920
+My father likes fish.
+
+15
+00:00:21,114 --> 00:00:22,840
+What sport does your friend like playing?
+
+16
+00:00:23,018 --> 00:00:24,840
+My friend likes playing basketball.
+
+17
+00:00:25,161 --> 00:00:27,320
+Do you prefer sunny days or rainy days?
+
+18
+00:00:27,661 --> 00:00:29,080
+I prefer sunny days.
+
+19
+00:00:29,270 --> 00:00:30,760
+Why do you like sunny days?
+
+20
+00:00:30,905 --> 00:00:32,439
+Because I can play outside.
+

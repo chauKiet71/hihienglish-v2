@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-11",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 11,
+  "title": "Nghe và nhận biết: Gọi tên các môn học và Nói tên trường",
+  "sentences": [
+    {
+      "id": "a1-12-11-01",
+      "vi": "Tôi nghe thấy từ “math”.",
+      "en": "I hear the word “math”.",
+      "explanation": "“The word” giới thiệu từ được nghe; “math” là môn Toán."
+    },
+    {
+      "id": "a1-12-11-02",
+      "vi": "Người nói có tiết Toán hôm nay.",
+      "en": "The speaker has math today.",
+      "explanation": "“Has math” nghĩa là có tiết Toán; “has” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-12-11-03",
+      "vi": "Tôi nghe thấy từ “English”.",
+      "en": "I hear the word “English”.",
+      "explanation": "“English” là tiếng Anh và luôn viết hoa."
+    },
+    {
+      "id": "a1-12-11-04",
+      "vi": "Người nói thích môn tiếng Anh.",
+      "en": "The speaker likes English.",
+      "explanation": "“Likes” đi với “the speaker” số ít."
+    },
+    {
+      "id": "a1-12-11-05",
+      "vi": "Tôi nghe thấy từ “science”.",
+      "en": "I hear the word “science”.",
+      "explanation": "“Science” là môn Khoa học."
+    },
+    {
+      "id": "a1-12-11-06",
+      "vi": "Lớp học Khoa học bắt đầu lúc chín giờ.",
+      "en": "Science class starts at nine.",
+      "explanation": "“Starts” đi với “science class” số ít; “at nine” chỉ giờ."
+    },
+    {
+      "id": "a1-12-11-07",
+      "vi": "Tôi nghe thấy từ “history”.",
+      "en": "I hear the word “history”.",
+      "explanation": "“History” là môn Lịch sử."
+    },
+    {
+      "id": "a1-12-11-08",
+      "vi": "Người nói học Lịch sử vào thứ Ba.",
+      "en": "The speaker studies history on Tuesday.",
+      "explanation": "“Studies” đi với chủ ngữ số ít; “on” đứng trước thứ."
+    },
+    {
+      "id": "a1-12-11-09",
+      "vi": "Tôi nghe thấy từ “geography”.",
+      "en": "I hear the word “geography”.",
+      "explanation": "“Geography” là môn Địa lý."
+    },
+    {
+      "id": "a1-12-11-10",
+      "vi": "Người nói dùng bản đồ trong giờ Địa lý.",
+      "en": "The speaker uses a map in geography class.",
+      "explanation": "“Uses” đi với chủ ngữ số ít; “in ... class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-11-11",
+      "vi": "Tôi nghe thấy cụm từ “Hoa Sen School”.",
+      "en": "I hear the phrase “Hoa Sen School”.",
+      "explanation": "“Phrase” là cụm từ; tên trường được giữ nguyên phần tên riêng."
+    },
+    {
+      "id": "a1-12-11-12",
+      "vi": "Trường của người nói tên là Hoa Sen.",
+      "en": "The speaker's school is called Hoa Sen.",
+      "explanation": "“Speaker's” chỉ sở hữu; “is called” giới thiệu tên."
+    },
+    {
+      "id": "a1-12-11-13",
+      "vi": "Tôi nghe thấy tên “Binh Minh School”.",
+      "en": "I hear the name “Binh Minh School”.",
+      "explanation": "“The name” chỉ tên riêng được nghe."
+    },
+    {
+      "id": "a1-12-11-14",
+      "vi": "Bạn ấy học ở Trường Bình Minh.",
+      "en": "The student goes to Binh Minh School.",
+      "explanation": "“Goes to” có thể nói đang theo học tại trường."
+    },
+    {
+      "id": "a1-12-11-15",
+      "vi": "Người nói nhắc đến môn Âm nhạc.",
+      "en": "The speaker mentions music.",
+      "explanation": "“Mentions” là nhắc đến; “music” là môn Âm nhạc."
+    },
+    {
+      "id": "a1-12-11-16",
+      "vi": "Môn Âm nhạc là môn yêu thích của bạn ấy.",
+      "en": "Music is the student's favorite subject.",
+      "explanation": "“Favorite subject” là môn học yêu thích nhất."
+    },
+    {
+      "id": "a1-12-11-17",
+      "vi": "Tôi nghe thấy tên “Trường Hòa Bình”.",
+      "en": "I hear the name “Hoa Binh School”.",
+      "explanation": "“The name” giới thiệu tên trường được nghe."
+    },
+    {
+      "id": "a1-12-11-18",
+      "vi": "Trường Hòa Bình ở gần nhà.",
+      "en": "Hoa Binh School is near the house.",
+      "explanation": "“Near” nghĩa là gần; tên trường làm chủ ngữ."
+    },
+    {
+      "id": "a1-12-11-19",
+      "vi": "Hãy chọn môn học bạn nghe thấy.",
+      "en": "Choose the subject you hear.",
+      "explanation": "“You hear” bổ nghĩa cho “the subject”; “choose” là chọn."
+    },
+    {
+      "id": "a1-12-11-20",
+      "vi": "Hãy viết tên trường của người nói.",
+      "en": "Write the name of the speaker's school.",
+      "explanation": "“The name of” chỉ tên của trường; “speaker's” chỉ sở hữu."
+    }
+  ]
+}

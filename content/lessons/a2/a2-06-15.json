@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-15",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 15,
+  "title": "Xử lý tình huống về: Giải thích đường thay thế và Đóng vai người hỏi đường",
+  "sentences": [
+    {
+      "id": "a2-06-15-01",
+      "vi": "Xin lỗi, tôi muốn đến phòng khám gần đây.",
+      "en": "Excuse me, I need to get to the nearby clinic.",
+      "explanation": "“Excuse me” mở lời lịch sự; “get to” là đến nơi."
+    },
+    {
+      "id": "a2-06-15-02",
+      "vi": "Tôi nên đi theo đường nào?",
+      "en": "Which road should I take?",
+      "explanation": "“Which road” hỏi chọn con đường nào."
+    },
+    {
+      "id": "a2-06-15-03",
+      "vi": "Thông thường bạn có thể đi thẳng qua cây cầu nhỏ.",
+      "en": "Normally, you can go straight across the small bridge.",
+      "explanation": "“Normally” là thông thường; “across” là qua cầu."
+    },
+    {
+      "id": "a2-06-15-04",
+      "vi": "Nhưng hôm nay cây cầu đang đóng để sửa.",
+      "en": "But the bridge is closed for repairs today.",
+      "explanation": "“But” nêu trở ngại; “closed for repairs” là đóng để sửa."
+    },
+    {
+      "id": "a2-06-15-05",
+      "vi": "Vậy có lối khác không?",
+      "en": "Is there another way, then?",
+      "explanation": "“Another way” là lối khác; “then” nối với tình huống vừa nêu."
+    },
+    {
+      "id": "a2-06-15-06",
+      "vi": "Có, bạn có thể đi vòng qua chợ.",
+      "en": "Yes, you can go around the market.",
+      "explanation": "“Go around” nghĩa là đi vòng qua."
+    },
+    {
+      "id": "a2-06-15-07",
+      "vi": "Tôi rẽ ở đâu để đến chợ?",
+      "en": "Where do I turn to get to the market?",
+      "explanation": "“Where do I turn” hỏi điểm rẽ; “to get to” nêu đích."
+    },
+    {
+      "id": "a2-06-15-08",
+      "vi": "Hãy rẽ trái ở hiệu thuốc.",
+      "en": "Turn left at the pharmacy.",
+      "explanation": "“At” chỉ mốc rẽ; “turn left” là rẽ trái."
+    },
+    {
+      "id": "a2-06-15-09",
+      "vi": "Tôi cần đi bao xa trước ngã rẽ tiếp theo?",
+      "en": "How far should I go before the next turn?",
+      "explanation": "“How far” hỏi quãng đường; “before the next turn” là trước ngã rẽ tới."
+    },
+    {
+      "id": "a2-06-15-10",
+      "vi": "Đi khoảng hai trăm mét đến cổng chợ.",
+      "en": "Go about two hundred meters to the market gate.",
+      "explanation": "“About” là khoảng; “to” chỉ đích của đoạn đường."
+    },
+    {
+      "id": "a2-06-15-11",
+      "vi": "Tôi cần đi vào chợ không?",
+      "en": "Do I need to go into the market?",
+      "explanation": "“Go into” là đi vào trong; “need to” hỏi có cần."
+    },
+    {
+      "id": "a2-06-15-12",
+      "vi": "Không, hãy đi theo con đường bên phải chợ.",
+      "en": "No, follow the road to the right of the market.",
+      "explanation": "“To the right of” là ở phía bên phải của chợ."
+    },
+    {
+      "id": "a2-06-15-13",
+      "vi": "Đường đó có dẫn đến phòng khám không?",
+      "en": "Does that road lead to the clinic?",
+      "explanation": "“Lead to” nghĩa là dẫn đến; “does” đi với “road”."
+    },
+    {
+      "id": "a2-06-15-14",
+      "vi": "Có, phòng khám ở cạnh trường tiểu học.",
+      "en": "Yes, the clinic is next to the primary school.",
+      "explanation": "“Next to” nghĩa là sát bên; “primary school” là trường tiểu học."
+    },
+    {
+      "id": "a2-06-15-15",
+      "vi": "Lối đi vòng có dài hơn nhiều không?",
+      "en": "Is the detour much longer?",
+      "explanation": "“Detour” là lối đi vòng; “much longer” là dài hơn nhiều."
+    },
+    {
+      "id": "a2-06-15-16",
+      "vi": "Chỉ dài hơn khoảng năm phút đi bộ.",
+      "en": "It's only about five minutes longer on foot.",
+      "explanation": "“Five minutes longer” so sánh thời gian; “on foot” là đi bộ."
+    },
+    {
+      "id": "a2-06-15-17",
+      "vi": "Để tôi nhắc lại: rẽ trái ở hiệu thuốc.",
+      "en": "Let me repeat: turn left at the pharmacy.",
+      "explanation": "“Let me repeat” là để tôi nhắc lại để kiểm tra."
+    },
+    {
+      "id": "a2-06-15-18",
+      "vi": "Rồi đi bên phải chợ đến trường tiểu học.",
+      "en": "Then follow the road to the right of the market to the school.",
+      "explanation": "“Then” chỉ bước sau; “follow the road” là đi theo đường."
+    },
+    {
+      "id": "a2-06-15-19",
+      "vi": "Đúng rồi, phòng khám ở ngay cạnh trường.",
+      "en": "That's right. The clinic is right beside the school.",
+      "explanation": "“That's right” xác nhận; “beside” là cạnh."
+    },
+    {
+      "id": "a2-06-15-20",
+      "vi": "Cảm ơn bạn đã chỉ đường khác cho tôi.",
+      "en": "Thank you for showing me another way.",
+      "explanation": "Sau “thank you for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

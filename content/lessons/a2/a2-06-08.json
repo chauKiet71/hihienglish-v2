@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-08",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 8,
+  "title": "Chỉ đường khi bị lạc",
+  "sentences": [
+    {
+      "id": "a2-06-08-01",
+      "vi": "Xin lỗi, tôi nghĩ mình bị lạc.",
+      "en": "Excuse me, I think I'm lost.",
+      "explanation": "“I'm lost” nghĩa là bị lạc; “excuse me” mở lời lịch sự."
+    },
+    {
+      "id": "a2-06-08-02",
+      "vi": "Tôi đang cố tìm nhà ga.",
+      "en": "I'm trying to find the train station.",
+      "explanation": "“Trying to find” là đang cố tìm; “station” là ga."
+    },
+    {
+      "id": "a2-06-08-03",
+      "vi": "Bạn đang đứng gần địa điểm nào?",
+      "en": "What place are you near now?",
+      "explanation": "“Near” hỏi mốc xung quanh vị trí hiện tại."
+    },
+    {
+      "id": "a2-06-08-04",
+      "vi": "Tôi đứng trước một cửa hàng có biển xanh.",
+      "en": "I'm in front of a shop with a blue sign.",
+      "explanation": "“In front of” là trước mặt; “with” mô tả biển hiệu."
+    },
+    {
+      "id": "a2-06-08-05",
+      "vi": "Bạn có nhìn thấy bưu điện bên kia đường không?",
+      "en": "Can you see the post office across the street?",
+      "explanation": "“Across the street” là bên kia đường."
+    },
+    {
+      "id": "a2-06-08-06",
+      "vi": "Có, tôi thấy tòa nhà màu vàng.",
+      "en": "Yes, I can see the yellow building.",
+      "explanation": "“Can see” là nhìn thấy; “yellow building” là tòa nhà vàng."
+    },
+    {
+      "id": "a2-06-08-07",
+      "vi": "Vậy bạn đang ở đường Hoa.",
+      "en": "Then you're on Hoa Street.",
+      "explanation": "“Then” rút ra kết luận; “on” đi với tên đường."
+    },
+    {
+      "id": "a2-06-08-08",
+      "vi": "Bạn đã đi quá chỗ rẽ đến nhà ga.",
+      "en": "You've gone past the turn to the station.",
+      "explanation": "“Gone past” là đã đi quá; “turn” là ngã rẽ."
+    },
+    {
+      "id": "a2-06-08-09",
+      "vi": "Tôi cần quay lại bao xa?",
+      "en": "How far do I need to go back?",
+      "explanation": "“How far” hỏi quãng phải quay lại; “go back” là trở lại."
+    },
+    {
+      "id": "a2-06-08-10",
+      "vi": "Hãy đi ngược lại khoảng một trăm mét.",
+      "en": "Go back about one hundred meters.",
+      "explanation": "“About” là khoảng; “meters” là mét."
+    },
+    {
+      "id": "a2-06-08-11",
+      "vi": "Bạn sẽ thấy một ngã tư có đèn giao thông.",
+      "en": "You'll see an intersection with traffic lights.",
+      "explanation": "“With” mô tả ngã tư có đèn; “intersection” là ngã tư."
+    },
+    {
+      "id": "a2-06-08-12",
+      "vi": "Ở đó rẽ trái và đi thẳng.",
+      "en": "Turn left there and go straight.",
+      "explanation": "“There” chỉ tại ngã tư vừa nói; hai động từ là hai bước."
+    },
+    {
+      "id": "a2-06-08-13",
+      "vi": "Nhà ga nằm sau siêu thị.",
+      "en": "The station is behind the supermarket.",
+      "explanation": "“Behind” nghĩa là phía sau."
+    },
+    {
+      "id": "a2-06-08-14",
+      "vi": "Siêu thị sẽ ở bên nào?",
+      "en": "Which side will the supermarket be on?",
+      "explanation": "“Which side” hỏi siêu thị ở bên trái hay bên phải."
+    },
+    {
+      "id": "a2-06-08-15",
+      "vi": "Sau khi rẽ, siêu thị sẽ ở bên phải.",
+      "en": "After you turn, the supermarket will be on your right.",
+      "explanation": "“After you turn” chỉ thứ tự; “on your right” là bên phải."
+    },
+    {
+      "id": "a2-06-08-16",
+      "vi": "Bạn có thể gửi vị trí của mình cho tôi không?",
+      "en": "Can you send me your location?",
+      "explanation": "“Send me your location” là gửi vị trí hiện tại."
+    },
+    {
+      "id": "a2-06-08-17",
+      "vi": "Được, tôi sẽ gửi ghim vị trí qua điện thoại.",
+      "en": "Sure, I'll send you a location pin on my phone.",
+      "explanation": "“Location pin” là ghim vị trí trên bản đồ."
+    },
+    {
+      "id": "a2-06-08-18",
+      "vi": "Tôi sẽ kiểm tra bản đồ và đi theo đường bạn nói.",
+      "en": "I'll check the map and follow your directions.",
+      "explanation": "“Follow your directions” là làm theo chỉ đường."
+    },
+    {
+      "id": "a2-06-08-19",
+      "vi": "Nếu vẫn không thấy ga, tôi sẽ gọi lại.",
+      "en": "If I still can't find the station, I'll call again.",
+      "explanation": "“If” nêu tình huống; “call again” là gọi lại."
+    },
+    {
+      "id": "a2-06-08-20",
+      "vi": "Cảm ơn, giờ tôi biết mình đang ở đâu.",
+      "en": "Thanks, now I know where I am.",
+      "explanation": "“Where I am” là vị trí của tôi trong câu gián tiếp."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,097 --> 00:00:01,000
+I am tall.
+
+2
+00:00:01,214 --> 00:00:01,960
+She is short.
+
+3
+00:00:02,310 --> 00:00:04,360
+My older brother is taller than me.
+
+4
+00:00:04,633 --> 00:00:06,520
+My younger sister is shorter than me.
+
+5
+00:00:06,775 --> 00:00:08,440
+My father is very tall.
+
+6
+00:00:08,759 --> 00:00:10,200
+My mother isn't very tall.
+
+7
+00:00:10,388 --> 00:00:11,400
+How tall are you?
+
+8
+00:00:11,890 --> 00:00:14,680
+I am 1.60 meters tall.
+
+9
+00:00:15,053 --> 00:00:17,880
+I am 1.70 meters tall.
+
+10
+00:00:18,207 --> 00:00:20,680
+She is 1.55 meters tall.
+
+11
+00:00:20,807 --> 00:00:23,160
+He is one hundred and eighty centimeters tall.
+
+12
+00:00:23,410 --> 00:00:24,920
+This baby is still small.
+
+13
+00:00:25,065 --> 00:00:26,840
+Those two friends are the same height.
+
+14
+00:00:27,159 --> 00:00:29,240
+Lan and I are almost the same height.
+
+15
+00:00:29,431 --> 00:00:31,240
+Nam is the tallest in the class.
+
+16
+00:00:31,549 --> 00:00:33,320
+Mai is the shortest in the group.
+
+17
+00:00:33,575 --> 00:00:35,720
+I am taller than I was last year.
+
+18
+00:00:35,902 --> 00:00:36,840
+She is growing.
+
+19
+00:00:37,081 --> 00:00:39,480
+My height is 1.65 meters.
+
+20
+00:00:39,771 --> 00:00:40,760
+Write down your height.
+

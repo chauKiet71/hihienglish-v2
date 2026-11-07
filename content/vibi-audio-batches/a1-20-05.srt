@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:01,720
+I don't like getting up too early.
+
+2
+00:00:01,994 --> 00:00:04,280
+I don't like waiting a long time for the bus.
+
+3
+00:00:04,649 --> 00:00:06,360
+I don't like running in hot weather.
+
+4
+00:00:06,715 --> 00:00:08,920
+I don't like swimming when the water is cold.
+
+5
+00:00:09,420 --> 00:00:11,640
+My younger brother doesn't like washing dishes.
+
+6
+00:00:11,956 --> 00:00:13,560
+He prefers wiping the table.
+
+7
+00:00:14,122 --> 00:00:15,960
+I don't like doing homework late at night.
+
+8
+00:00:16,329 --> 00:00:17,880
+I do my homework after school.
+
+9
+00:00:18,216 --> 00:00:20,280
+My friend doesn't like playing table tennis.
+
+10
+00:00:20,634 --> 00:00:22,120
+My friend prefers badminton.
+
+11
+00:00:22,328 --> 00:00:24,360
+I don't like listening to loud music.
+
+12
+00:00:24,674 --> 00:00:26,200
+I prefer quiet music.
+
+13
+00:00:26,455 --> 00:00:28,360
+My mother doesn't like shopping in crowds.
+
+14
+00:00:28,566 --> 00:00:30,520
+She goes to the market early in the morning.
+
+15
+00:00:30,864 --> 00:00:32,680
+I don't like walking in heavy rain.
+
+16
+00:00:32,997 --> 00:00:35,080
+I usually stay home on rainy days.
+
+17
+00:00:35,296 --> 00:00:37,880
+My older sister doesn't like watching scary movies.
+
+18
+00:00:38,017 --> 00:00:39,320
+I don't like playing alone.
+
+19
+00:00:39,527 --> 00:00:41,000
+Is there an activity you don't like?
+
+20
+00:00:41,313 --> 00:00:43,240
+I don't like sitting still for too long.
+

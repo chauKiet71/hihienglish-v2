@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-01",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 1,
+  "title": "Giới thiệu bạn thân",
+  "sentences": [
+    {
+      "id": "a1-05-01-01",
+      "vi": "Đây là bạn thân của tôi.",
+      "en": "This is my best friend.",
+      "explanation": "“Best friend” nghĩa là bạn thân nhất; “my” chỉ quan hệ với người nói."
+    },
+    {
+      "id": "a1-05-01-02",
+      "vi": "Bạn ấy tên là Linh.",
+      "en": "Her name is Linh.",
+      "explanation": "“Her” chỉ bạn nữ; “her name” số ít đi với “is”."
+    },
+    {
+      "id": "a1-05-01-03",
+      "vi": "Chúng tôi học cùng lớp.",
+      "en": "We are in the same class.",
+      "explanation": "“The same class” nghĩa là cùng một lớp; “we” đi với “are”."
+    },
+    {
+      "id": "a1-05-01-04",
+      "vi": "Chúng tôi gặp nhau ở trường.",
+      "en": "We met at school.",
+      "explanation": "“Met” là quá khứ của “meet”, nói lần đầu hai người gặp nhau."
+    },
+    {
+      "id": "a1-05-01-05",
+      "vi": "Linh sống gần nhà tôi.",
+      "en": "Linh lives near my house.",
+      "explanation": "Tên riêng số ít làm “live” thêm “s”; “near” là gần."
+    },
+    {
+      "id": "a1-05-01-06",
+      "vi": "Bạn ấy mười ba tuổi.",
+      "en": "She is thirteen years old.",
+      "explanation": "Tuổi dùng “be + số tuổi + years old”; “she” đi với “is”."
+    },
+    {
+      "id": "a1-05-01-07",
+      "vi": "Bạn ấy rất thân thiện.",
+      "en": "She is very friendly.",
+      "explanation": "“Very” đứng trước tính từ “friendly” để tăng mức độ."
+    },
+    {
+      "id": "a1-05-01-08",
+      "vi": "Bạn ấy thường giúp tôi.",
+      "en": "She often helps me.",
+      "explanation": "“Often” chỉ tần suất; “she” làm “help” thêm “s”."
+    },
+    {
+      "id": "a1-05-01-09",
+      "vi": "Linh thích đọc sách.",
+      "en": "Linh likes reading books.",
+      "explanation": "Sau “likes” có thể dùng động từ dạng “-ing” để nói sở thích."
+    },
+    {
+      "id": "a1-05-01-10",
+      "vi": "Tôi cũng thích đọc sách.",
+      "en": "I like reading books too.",
+      "explanation": "“Too” đặt cuối câu để diễn đạt ý “cũng”."
+    },
+    {
+      "id": "a1-05-01-11",
+      "vi": "Chúng tôi cùng chơi cầu lông.",
+      "en": "We play badminton together.",
+      "explanation": "“Together” nghĩa là cùng nhau; “we” dùng động từ “play” không thêm “s”."
+    },
+    {
+      "id": "a1-05-01-12",
+      "vi": "Chúng tôi nói chuyện sau giờ học.",
+      "en": "We talk after school.",
+      "explanation": "“After school” là sau giờ học; hiện tại đơn nói thói quen."
+    },
+    {
+      "id": "a1-05-01-13",
+      "vi": "Bạn ấy biết lắng nghe.",
+      "en": "She is a good listener.",
+      "explanation": "“A good listener” là người biết lắng nghe; danh từ số ít cần “a”."
+    },
+    {
+      "id": "a1-05-01-14",
+      "vi": "Tôi tin tưởng Linh.",
+      "en": "I trust Linh.",
+      "explanation": "“Trust” là động từ nghĩa là tin tưởng; tên riêng làm tân ngữ."
+    },
+    {
+      "id": "a1-05-01-15",
+      "vi": "Chúng tôi giúp nhau làm bài tập.",
+      "en": "We help each other with homework.",
+      "explanation": "“Each other” diễn tả hành động qua lại; “with homework” nêu việc giúp."
+    },
+    {
+      "id": "a1-05-01-16",
+      "vi": "Linh luôn nhớ sinh nhật tôi.",
+      "en": "Linh always remembers my birthday.",
+      "explanation": "“Always” đứng trước động từ thường; “Linh” làm “remember” thêm “s”."
+    },
+    {
+      "id": "a1-05-01-17",
+      "vi": "Tôi thích ở bên bạn ấy.",
+      "en": "I like spending time with her.",
+      "explanation": "Sau “like” có thể dùng “spending”; “with her” nghĩa là cùng bạn ấy."
+    },
+    {
+      "id": "a1-05-01-18",
+      "vi": "Chúng tôi đôi khi đi công viên.",
+      "en": "We sometimes go to the park.",
+      "explanation": "“Sometimes” chỉ tần suất và đứng trước động từ “go”."
+    },
+    {
+      "id": "a1-05-01-19",
+      "vi": "Linh là một người bạn tốt.",
+      "en": "Linh is a good friend.",
+      "explanation": "“A good friend” là cụm danh từ số ít; tính từ “good” đứng trước “friend”."
+    },
+    {
+      "id": "a1-05-01-20",
+      "vi": "Tôi rất vui vì có bạn ấy.",
+      "en": "I'm glad to have her as a friend.",
+      "explanation": "“Glad to + động từ nguyên mẫu” diễn tả niềm vui; “as a friend” nêu vai trò."
+    }
+  ]
+}

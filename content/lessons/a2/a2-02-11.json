@@ -1,0 +1,130 @@
+{
+  "id": "a2-02-11",
+  "level": "A2",
+  "topicNumber": 2,
+  "topic": "Thói quen và sở thích",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Nói thói quen mỗi tuần và Nói sở thích mới",
+  "sentences": [
+    {
+      "id": "a2-02-11-01",
+      "vi": "Bạn thường làm gì vào các tối thứ Ba?",
+      "en": "What do you usually do on Tuesday evenings?",
+      "explanation": "“On Tuesday evenings” hỏi việc lặp lại mỗi tối thứ Ba."
+    },
+    {
+      "id": "a2-02-11-02",
+      "vi": "Tôi thường đi học nhảy.",
+      "en": "I usually go to a dance class.",
+      "explanation": "“Usually” chỉ thói quen; “dance class” là lớp học nhảy."
+    },
+    {
+      "id": "a2-02-11-03",
+      "vi": "Bạn bắt đầu học nhảy từ khi nào?",
+      "en": "When did you start taking dance classes?",
+      "explanation": "“When did you start” hỏi thời điểm bắt đầu trong quá khứ."
+    },
+    {
+      "id": "a2-02-11-04",
+      "vi": "Tôi mới bắt đầu ba tuần trước.",
+      "en": "I started just three weeks ago.",
+      "explanation": "“Just three weeks ago” là mới ba tuần trước."
+    },
+    {
+      "id": "a2-02-11-05",
+      "vi": "Vậy đó là sở thích mới của bạn à?",
+      "en": "So is that your new hobby?",
+      "explanation": "“So” nối với thông tin vừa nghe; “new hobby” là sở thích mới."
+    },
+    {
+      "id": "a2-02-11-06",
+      "vi": "Đúng vậy, trước đây tôi chỉ chơi bóng rổ.",
+      "en": "Yes. Before that, I only played basketball.",
+      "explanation": "“Before that” chỉ thời gian trước khi học nhảy."
+    },
+    {
+      "id": "a2-02-11-07",
+      "vi": "Bạn còn chơi bóng rổ không?",
+      "en": "Do you still play basketball?",
+      "explanation": "“Still” hỏi liệu việc cũ còn tiếp tục không."
+    },
+    {
+      "id": "a2-02-11-08",
+      "vi": "Có, tôi chơi vào các sáng Chủ nhật.",
+      "en": "Yes, I play on Sunday mornings.",
+      "explanation": "“On Sunday mornings” chỉ thói quen mỗi sáng Chủ nhật."
+    },
+    {
+      "id": "a2-02-11-09",
+      "vi": "Một tuần bạn học nhảy mấy lần?",
+      "en": "How many times a week do you have dance class?",
+      "explanation": "“How many times a week” hỏi tần suất."
+    },
+    {
+      "id": "a2-02-11-10",
+      "vi": "Chỉ một lần, vào tối thứ Ba.",
+      "en": "Just once, on Tuesday evenings.",
+      "explanation": "“Once” là một lần; “on” đi với buổi của thứ."
+    },
+    {
+      "id": "a2-02-11-11",
+      "vi": "Bạn thích điều gì ở lớp học đó?",
+      "en": "What do you like about the class?",
+      "explanation": "“Like about” hỏi điểm yêu thích của một điều."
+    },
+    {
+      "id": "a2-02-11-12",
+      "vi": "Tôi thích âm nhạc và những người bạn mới.",
+      "en": "I like the music and my new friends.",
+      "explanation": "“The music” chỉ nhạc trong lớp; “new friends” là bạn mới."
+    },
+    {
+      "id": "a2-02-11-13",
+      "vi": "Học những bước nhảy có khó không?",
+      "en": "Is it hard to learn the dance steps?",
+      "explanation": "“Is it hard to” hỏi một việc có khó không; “steps” là bước nhảy."
+    },
+    {
+      "id": "a2-02-11-14",
+      "vi": "Lúc đầu hơi khó, nhưng giờ dễ hơn rồi.",
+      "en": "It was a little hard at first, but it's easier now.",
+      "explanation": "“At first” đối chiếu với “now”; “easier” là dễ hơn."
+    },
+    {
+      "id": "a2-02-11-15",
+      "vi": "Bạn có tập ở nhà không?",
+      "en": "Do you practice at home?",
+      "explanation": "“Do you” hỏi thói quen; “at home” chỉ nơi tập."
+    },
+    {
+      "id": "a2-02-11-16",
+      "vi": "Có, tôi tập khoảng mười phút mỗi ngày.",
+      "en": "Yes, I practice for about ten minutes a day.",
+      "explanation": "“For about ten minutes” chỉ thời lượng; “a day” là mỗi ngày."
+    },
+    {
+      "id": "a2-02-11-17",
+      "vi": "Tôi có thể đến xem lớp của bạn không?",
+      "en": "Can I come and watch your class?",
+      "explanation": "“Can I” hỏi xin phép; “come and watch” là đến xem."
+    },
+    {
+      "id": "a2-02-11-18",
+      "vi": "Được chứ, khách có thể xem buổi học tuần sau.",
+      "en": "Sure. Visitors can watch next week's class.",
+      "explanation": "“Visitors” là khách; “next week's” chỉ buổi học tuần sau."
+    },
+    {
+      "id": "a2-02-11-19",
+      "vi": "Tôi sẽ đến và cổ vũ bạn.",
+      "en": "I'll come and cheer you on.",
+      "explanation": "“Cheer you on” nghĩa là cổ vũ bạn."
+    },
+    {
+      "id": "a2-02-11-20",
+      "vi": "Cảm ơn, có bạn ở đó tôi sẽ bớt lo.",
+      "en": "Thanks. I'll feel less nervous with you there.",
+      "explanation": "“Less nervous” là bớt lo; “with you there” nêu điều giúp yên tâm."
+    }
+  ]
+}

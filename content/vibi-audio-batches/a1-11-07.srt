@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,000
+This is our kitchen.
+
+2
+00:00:01,315 --> 00:00:02,920
+The kitchen is small but clean.
+
+3
+00:00:03,176 --> 00:00:05,320
+There is a table in the middle of the kitchen.
+
+4
+00:00:05,597 --> 00:00:07,480
+There are four chairs around the table.
+
+5
+00:00:07,741 --> 00:00:09,560
+The refrigerator is next to the door.
+
+6
+00:00:09,689 --> 00:00:11,320
+The milk is in the refrigerator.
+
+7
+00:00:11,496 --> 00:00:13,160
+The stove is beside the sink.
+
+8
+00:00:13,489 --> 00:00:15,000
+My mother cooks on the stove.
+
+9
+00:00:15,209 --> 00:00:16,760
+I wash the dishes in the sink.
+
+10
+00:00:16,955 --> 00:00:18,680
+The cups are in the kitchen cabinet.
+
+11
+00:00:18,895 --> 00:00:20,200
+The plates are on the shelf.
+
+12
+00:00:20,328 --> 00:00:22,040
+There is a window above the sink.
+
+13
+00:00:22,371 --> 00:00:24,120
+Light comes in through the window.
+
+14
+00:00:24,533 --> 00:00:26,280
+We have breakfast in the kitchen.
+
+15
+00:00:26,675 --> 00:00:28,600
+My father makes tea in the kitchen.
+
+16
+00:00:28,988 --> 00:00:31,000
+There is a bowl of fruit on the table.
+
+17
+00:00:31,291 --> 00:00:32,680
+I put apples in the bowl.
+
+18
+00:00:33,067 --> 00:00:34,520
+We keep the kitchen tidy.
+
+19
+00:00:34,922 --> 00:00:37,080
+After dinner, I wipe the table.
+
+20
+00:00:37,590 --> 00:00:39,000
+I like this bright kitchen.
+

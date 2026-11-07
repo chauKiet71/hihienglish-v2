@@ -1,0 +1,30 @@
+{
+  "id": "b1-01-02",
+  "level": "B1",
+  "topicNumber": 1,
+  "topic": "Những trải nghiệm đáng nhớ",
+  "lessonNumber": 2,
+  "title": "Mô tả bối cảnh",
+  "sentences": [
+    {"id":"b1-01-02-01","vi":"Câu chuyện xảy ra vào một chiều mưa tháng bảy.","en":"The story took place on a rainy afternoon in July.","explanation":"“Took place” xác định thời điểm một sự kiện xảy ra; “on” đi với một buổi cụ thể."},
+    {"id":"b1-01-02-02","vi":"Khi ấy, gia đình tôi đang nghỉ ở một thị trấn ven biển.","en":"At the time, my family was staying in a seaside town.","explanation":"Quá khứ tiếp diễn “was staying” dựng bối cảnh đang kéo dài khi câu chuyện bắt đầu."},
+    {"id":"b1-01-02-03","vi":"Khách sạn của chúng tôi cách bãi biển khoảng mười phút đi bộ.","en":"Our hotel was about a ten-minute walk from the beach.","explanation":"“A ten-minute walk” diễn tả khoảng cách bằng thời gian đi bộ; “minute” ở dạng số ít trong tính từ ghép."},
+    {"id":"b1-01-02-04","vi":"Trời đã âm u từ sáng, nhưng chưa có cơn mưa nào.","en":"The sky had been cloudy since morning, but it had not rained yet.","explanation":"Quá khứ hoàn thành mô tả tình trạng kéo dài trước thời điểm kể; “yet” nhấn mạnh mưa chưa xảy ra."},
+    {"id":"b1-01-02-05","vi":"Đường phố vắng hơn thường lệ vì nhiều người ở trong nhà.","en":"The streets were quieter than usual because many people had stayed indoors.","explanation":"“Quieter than usual” so sánh với ngày thường; “because” đưa ra nguyên nhân."},
+    {"id":"b1-01-02-06","vi":"Mùi bánh mới nướng bay ra từ một tiệm nhỏ gần quảng trường.","en":"The smell of freshly baked bread came from a small shop near the square.","explanation":"“Freshly baked” mô tả bánh vừa nướng; chi tiết mùi hương làm bối cảnh sống động."},
+    {"id":"b1-01-02-07","vi":"Tôi đang đứng dưới mái hiên để chờ bạn.","en":"I was standing under an awning while I waited for my friend.","explanation":"“Was standing” dựng hành động nền; “while” nối với việc chờ diễn ra cùng lúc."},
+    {"id":"b1-01-02-08","vi":"Một vài người đi xe đạp vội vã chạy ngang qua.","en":"A few cyclists hurried past me.","explanation":"“Hurried past” nói chuyển động nhanh ngang qua người kể; câu ngắn thêm hoạt động vào khung cảnh."},
+    {"id":"b1-01-02-09","vi":"Tiếng chuông nhà thờ vang lên đúng ba giờ.","en":"The church bells rang at exactly three o'clock.","explanation":"Quá khứ đơn “rang” đánh dấu sự kiện ngắn trong bối cảnh; “exactly” nhấn mạnh giờ chính xác."},
+    {"id":"b1-01-02-10","vi":"Lúc đó, tôi chưa biết buổi chiều ấy sẽ đặc biệt đến mức nào.","en":"At that moment, I had no idea how special that afternoon would be.","explanation":"“Had no idea” nói người kể chưa biết; “would be” diễn tả tương lai nhìn từ quá khứ."},
+    {"id":"b1-01-02-11","vi":"Bạn tôi vừa chuyển đến thị trấn được một tuần.","en":"My friend had moved to the town only a week earlier.","explanation":"“Had moved” cho biết việc chuyển đến xảy ra trước thời điểm câu chuyện; “earlier” làm rõ khoảng cách thời gian."},
+    {"id":"b1-01-02-12","vi":"Chúng tôi đã hẹn gặp nhau trước cửa thư viện.","en":"We had agreed to meet outside the library.","explanation":"Quá khứ hoàn thành “had agreed” đặt cuộc hẹn trước cảnh chờ đợi; “outside” chỉ vị trí bên ngoài."},
+    {"id":"b1-01-02-13","vi":"Từ chỗ tôi đứng, có thể nhìn thấy ngọn hải đăng ở xa.","en":"From where I stood, I could see the lighthouse in the distance.","explanation":"“From where I stood” xác định góc nhìn; “could see” diễn tả khả năng quan sát lúc đó."},
+    {"id":"b1-01-02-14","vi":"Sóng mạnh đến nỗi tiếng biển át cả tiếng xe.","en":"The waves were so strong that the sound of the sea drowned out the traffic.","explanation":"“So ... that” diễn tả kết quả; “drowned out” nghĩa là âm thanh này át âm thanh khác."},
+    {"id":"b1-01-02-15","vi":"Không khí mát hơn hẳn so với buổi sáng.","en":"The air was much cooler than it had been that morning.","explanation":"“Much cooler than” nhấn mạnh mức chênh lệch; “had been” so với trạng thái trước đó."},
+    {"id":"b1-01-02-16","vi":"Tôi mặc áo khoác mỏng nhưng vẫn thấy lạnh.","en":"I was wearing a light jacket, yet I still felt cold.","explanation":"“Was wearing” tả trang phục trong bối cảnh; “yet” nối hai ý trái dự đoán."},
+    {"id":"b1-01-02-17","vi":"Những giọt mưa đầu tiên rơi khi tôi đang xem đồng hồ.","en":"The first drops of rain fell while I was checking my watch.","explanation":"Quá khứ đơn “fell” là việc xảy ra; quá khứ tiếp diễn “was checking” là việc đang diễn ra."},
+    {"id":"b1-01-02-18","vi":"Chỉ vài phút sau, quảng trường gần như không còn ai.","en":"Within a few minutes, the square was almost empty.","explanation":"“Within a few minutes” nêu khoảng thời gian thay đổi; “almost empty” tả kết quả trong khung cảnh."},
+    {"id":"b1-01-02-19","vi":"Tất cả những chi tiết ấy khiến tôi nhớ rất rõ ngày hôm đó.","en":"All those details are why I remember that day so clearly.","explanation":"“Are why” nối các chi tiết với lý do còn nhớ; hiện tại đơn nói cảm nhận vẫn đúng bây giờ."},
+    {"id":"b1-01-02-20","vi":"Khi kể một kỷ niệm, tôi thường bắt đầu bằng nơi chốn, thời gian và thời tiết.","en":"When I tell a story from memory, I usually begin with the place, the time, and the weather.","explanation":"“When” giới thiệu thói quen kể chuyện; ba chi tiết song song giúp người nghe hình dung bối cảnh."}
+  ]
+}

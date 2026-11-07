@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-04",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 4,
+  "title": "Đưa ý kiến trong cuộc họp",
+  "sentences": [
+    {"id":"b1-11-04-01","vi":"Trong cuộc họp, nhóm tôi bàn cách giảm thời gian trả lời email của khách hàng.","en":"In the meeting, my team discussed how to reduce the time it took to answer customer emails.","explanation":"‘Discussed how to’ nêu vấn đề cần giải quyết; ‘customer emails’ là email của khách hàng."},
+    {"id":"b1-11-04-02","vi":"Tôi nghe đồng nghiệp trình bày số liệu trước khi đưa ý kiến.","en":"I listened to my coworker present the figures before sharing my opinion.","explanation":"‘Listened to ... present’ nêu việc lắng nghe; ‘before sharing’ chỉ thứ tự trao đổi."},
+    {"id":"b1-11-04-03","vi":"Trung bình, khách phải chờ hai ngày mới nhận được phản hồi.","en":"On average, customers waited two days for a reply.","explanation":"‘On average’ là tính trung bình; ‘waited ... for a reply’ nêu thời gian chờ."},
+    {"id":"b1-11-04-04","vi":"Tôi giơ tay khi người chủ trì hỏi nhóm có đề xuất nào không.","en":"I raised my hand when the meeting leader asked for suggestions.","explanation":"‘Raised my hand’ là giơ tay; ‘asked for suggestions’ là mời nêu đề xuất."},
+    {"id":"b1-11-04-05","vi":"Tôi nói: 'Theo tôi, chúng ta nên phân loại email trước khi trả lời.'","en":"I said, 'I think we should sort the emails before replying.'","explanation":"‘I think we should’ là cách đưa ý kiến; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-11-04-06","vi":"Tôi giải thích rằng những câu hỏi đơn giản thường có thể được xử lý nhanh.","en":"I explained that simple questions could often be handled quickly.","explanation":"‘Explained that’ dẫn lý do; ‘could be handled’ là cấu trúc bị động chỉ việc có thể xử lý."},
+    {"id":"b1-11-04-07","vi":"Các trường hợp phức tạp có thể được chuyển cho người có kinh nghiệm hơn.","en":"More complex cases could be passed to someone with more experience.","explanation":"‘More complex’ là phức tạp hơn; ‘could be passed to’ là có thể chuyển cho."},
+    {"id":"b1-11-04-08","vi":"Tôi đưa ra ví dụ về email chỉ hỏi giờ mở cửa của cửa hàng.","en":"I gave an example of an email that only asked about the shop's opening hours.","explanation":"‘Gave an example of’ đưa ví dụ; ‘opening hours’ là giờ mở cửa."},
+    {"id":"b1-11-04-09","vi":"Một đồng nghiệp hỏi ai sẽ dành thời gian phân loại các email đó.","en":"A coworker asked who would spend time sorting those emails.","explanation":"‘Asked who’ dẫn câu hỏi gián tiếp; ‘sorting’ là phân loại."},
+    {"id":"b1-11-04-10","vi":"Tôi thừa nhận rằng đề xuất cần tính đến khối lượng công việc của nhóm.","en":"I acknowledged that the suggestion needed to account for the team's workload.","explanation":"‘Acknowledged that’ là thừa nhận; ‘account for’ nghĩa là tính đến."},
+    {"id":"b1-11-04-11","vi":"Tôi đề nghị thử phân loại trong một tuần thay vì thay đổi quy trình ngay.","en":"I suggested trying the sorting method for one week instead of changing the process immediately.","explanation":"‘Suggested trying’ là đề nghị thử; ‘instead of’ nêu phương án tránh thay đổi vội."},
+    {"id":"b1-11-04-12","vi":"Trong tuần thử nghiệm, mỗi sáng một người sẽ xem các email mới trong mười phút.","en":"During the trial week, one person would review new emails for ten minutes each morning.","explanation":"‘During the trial week’ nêu khoảng thử; ‘each morning’ chỉ tần suất."},
+    {"id":"b1-11-04-13","vi":"Tôi nói rõ đây chỉ là ý tưởng ban đầu và mong được nghe cách khác.","en":"I made it clear that this was an initial idea and welcomed other approaches.","explanation":"‘Initial idea’ là ý tưởng ban đầu; ‘welcomed other approaches’ thể hiện sẵn sàng nghe phương án khác."},
+    {"id":"b1-11-04-14","vi":"Một người khác đề xuất dùng mẫu trả lời cho các câu hỏi lặp lại.","en":"Another teammate suggested using reply templates for repeated questions.","explanation":"‘Suggested using’ là đề xuất dùng; ‘reply templates’ là các mẫu câu trả lời."},
+    {"id":"b1-11-04-15","vi":"Tôi đồng ý rằng mẫu trả lời có thể giúp nhóm tiết kiệm thời gian.","en":"I agreed that reply templates could save the team time.","explanation":"‘Agreed that’ nêu sự đồng ý; ‘could save ... time’ chỉ lợi ích có thể có."},
+    {"id":"b1-11-04-16","vi":"Tôi hỏi liệu chúng tôi có thể thử cả hai cách trong cùng một tuần không.","en":"I asked whether we could test both approaches in the same week.","explanation":"‘Asked whether’ dẫn câu hỏi có hoặc không; ‘both approaches’ chỉ hai cách vừa nêu."},
+    {"id":"b1-11-04-17","vi":"Người chủ trì nói nhóm cần theo dõi thời gian trả lời để biết cách nào hiệu quả hơn.","en":"The meeting leader said the team needed to track response times to see which approach worked better.","explanation":"‘Needed to track’ nêu việc cần đo; ‘which approach worked better’ là cách nào hiệu quả hơn."},
+    {"id":"b1-11-04-18","vi":"Tôi nhận ghi lại số liệu trước và sau tuần thử nghiệm.","en":"I offered to record the figures before and after the trial week.","explanation":"‘Offered to’ là chủ động nhận việc; ‘before and after’ nêu hai mốc so sánh."},
+    {"id":"b1-11-04-19","vi":"Cuối cuộc họp, người chủ trì tóm tắt hai ý tưởng và giao việc cụ thể.","en":"At the end of the meeting, the leader summarized both ideas and assigned specific tasks.","explanation":"‘Summarized’ là tóm tắt; ‘assigned specific tasks’ là giao phần việc rõ ràng."},
+    {"id":"b1-11-04-20","vi":"Tôi nhận ra đề xuất của mình hữu ích hơn khi có lý do, ví dụ và cách thử.","en":"I realized my suggestion was more useful when I supported it with a reason, an example, and a way to test it.","explanation":"‘Realized’ dẫn điều rút ra; ‘supported it with’ là đưa căn cứ cho đề xuất."}
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a2-03-05",
+  "level": "A2",
+  "topicNumber": 3,
+  "topic": "Lên kế hoạch cuối tuần",
+  "lessonNumber": 5,
+  "title": "Dự tính chi phí",
+  "sentences": [
+    {
+      "id": "a2-03-05-01",
+      "vi": "Chúng ta cần tính tiền cho chuyến đi.",
+      "en": "We need to work out the cost of the trip.",
+      "explanation": "“Work out the cost” nghĩa là tính tổng chi phí."
+    },
+    {
+      "id": "a2-03-05-02",
+      "vi": "Vé xe buýt giá bao nhiêu?",
+      "en": "How much is the bus ticket?",
+      "explanation": "“How much” hỏi giá tiền; “ticket” là vé."
+    },
+    {
+      "id": "a2-03-05-03",
+      "vi": "Vé một lượt là mười nghìn đồng.",
+      "en": "A one-way ticket costs ten thousand dong.",
+      "explanation": "“Costs” chỉ giá; “one-way” là một lượt."
+    },
+    {
+      "id": "a2-03-05-04",
+      "vi": "Vậy vé khứ hồi là hai mươi nghìn đồng.",
+      "en": "So a return ticket costs twenty thousand dong.",
+      "explanation": "“So” nêu kết quả tính toán; “return ticket” là vé khứ hồi."
+    },
+    {
+      "id": "a2-03-05-05",
+      "vi": "Vé vào bảo tàng có giá ba mươi nghìn đồng.",
+      "en": "The museum ticket costs thirty thousand dong.",
+      "explanation": "“Costs” đi với chủ ngữ số ít “ticket”."
+    },
+    {
+      "id": "a2-03-05-06",
+      "vi": "Học sinh có được giảm giá không?",
+      "en": "Is there a student discount?",
+      "explanation": "“Is there” hỏi có hay không; “student discount” là giảm giá học sinh."
+    },
+    {
+      "id": "a2-03-05-07",
+      "vi": "Có, học sinh chỉ trả hai mươi nghìn đồng.",
+      "en": "Yes, students only pay twenty thousand dong.",
+      "explanation": "“Only” nhấn mạnh số tiền sau giảm giá."
+    },
+    {
+      "id": "a2-03-05-08",
+      "vi": "Bạn nhớ mang thẻ học sinh nhé.",
+      "en": "Remember to bring your student card.",
+      "explanation": "“Remember to” là nhớ làm gì; “student card” là thẻ học sinh."
+    },
+    {
+      "id": "a2-03-05-09",
+      "vi": "Chúng ta cũng cần tiền ăn trưa.",
+      "en": "We also need money for lunch.",
+      "explanation": "“Also” là cũng; “for lunch” nêu khoản chi."
+    },
+    {
+      "id": "a2-03-05-10",
+      "vi": "Một suất ăn ở đó khoảng bốn mươi nghìn đồng.",
+      "en": "A meal there is about forty thousand dong.",
+      "explanation": "“About” chỉ mức giá ước lượng."
+    },
+    {
+      "id": "a2-03-05-11",
+      "vi": "Tôi có thể mang bánh mì từ nhà.",
+      "en": "I can bring a sandwich from home.",
+      "explanation": "“Can bring” là có thể mang; “from home” chỉ nguồn."
+    },
+    {
+      "id": "a2-03-05-12",
+      "vi": "Như vậy bạn sẽ tiết kiệm tiền ăn trưa.",
+      "en": "That way, you'll save money on lunch.",
+      "explanation": "“That way” là bằng cách đó; “save money” là tiết kiệm."
+    },
+    {
+      "id": "a2-03-05-13",
+      "vi": "Tôi muốn mua một chai nước nữa.",
+      "en": "I want to buy a bottle of water too.",
+      "explanation": "“Too” nghĩa là thêm nữa; “a bottle of” chỉ đơn vị."
+    },
+    {
+      "id": "a2-03-05-14",
+      "vi": "Nước có giá khoảng mười nghìn đồng.",
+      "en": "Water costs about ten thousand dong.",
+      "explanation": "“Costs” nói giá; “about” là khoảng."
+    },
+    {
+      "id": "a2-03-05-15",
+      "vi": "Tổng chi phí của tôi sẽ là bao nhiêu?",
+      "en": "What will my total cost be?",
+      "explanation": "“Total cost” là tổng chi phí; “will” hỏi dự tính."
+    },
+    {
+      "id": "a2-03-05-16",
+      "vi": "Nếu mang đồ ăn, bạn cần khoảng năm mươi nghìn đồng.",
+      "en": "If you bring food, you'll need about fifty thousand dong.",
+      "explanation": "“If” nêu điều kiện; 20 nghìn xe, 20 nghìn vé, 10 nghìn nước."
+    },
+    {
+      "id": "a2-03-05-17",
+      "vi": "Tôi sẽ mang thêm một ít tiền phòng khi cần.",
+      "en": "I'll bring a little extra money just in case.",
+      "explanation": "“Just in case” nghĩa là phòng khi cần."
+    },
+    {
+      "id": "a2-03-05-18",
+      "vi": "Chúng ta không cần mua quà lưu niệm.",
+      "en": "We don't need to buy souvenirs.",
+      "explanation": "“Don't need to” là không cần; “souvenirs” là quà lưu niệm."
+    },
+    {
+      "id": "a2-03-05-19",
+      "vi": "Tôi sẽ ghi các khoản chi vào điện thoại.",
+      "en": "I'll write the costs down on my phone.",
+      "explanation": "“Write ... down” là ghi lại; “on my phone” chỉ nơi ghi."
+    },
+    {
+      "id": "a2-03-05-20",
+      "vi": "Lập ngân sách giúp chuyến đi thoải mái hơn.",
+      "en": "Making a budget makes the trip less stressful.",
+      "explanation": "“Making a budget” làm chủ ngữ; “less stressful” là bớt áp lực."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-20-09",
+  "level": "A1",
+  "topicNumber": 20,
+  "topic": "Nói về điều mình thích và không thích",
+  "lessonNumber": 9,
+  "title": "Viết danh sách yêu thích",
+  "sentences": [
+    {
+      "id": "a1-20-09-01",
+      "vi": "Hãy viết ba món ăn bạn thích.",
+      "en": "Write three foods you like.",
+      "explanation": "“Three foods” là ba loại món ăn; “you like” bổ nghĩa cho chúng."
+    },
+    {
+      "id": "a1-20-09-02",
+      "vi": "Món đầu tiên là cơm.",
+      "en": "The first food is rice.",
+      "explanation": "“First” chỉ vị trí đầu tiên trong danh sách."
+    },
+    {
+      "id": "a1-20-09-03",
+      "vi": "Món thứ hai là cá.",
+      "en": "The second food is fish.",
+      "explanation": "“Second” là thứ hai; “fish” là món cá."
+    },
+    {
+      "id": "a1-20-09-04",
+      "vi": "Món thứ ba là súp.",
+      "en": "The third food is soup.",
+      "explanation": "“Third” là thứ ba; “soup” là súp."
+    },
+    {
+      "id": "a1-20-09-05",
+      "vi": "Tôi thích cơm vì nó dễ ăn.",
+      "en": "I like rice because it's easy to eat.",
+      "explanation": "“Because” nêu lý do; “easy to eat” là dễ ăn."
+    },
+    {
+      "id": "a1-20-09-06",
+      "vi": "Tôi thích cá vì nó ngon.",
+      "en": "I like fish because it tastes good.",
+      "explanation": "“Tastes good” diễn tả vị ngon; “because” nối lý do."
+    },
+    {
+      "id": "a1-20-09-07",
+      "vi": "Tôi thích súp nóng vào ngày lạnh.",
+      "en": "I like hot soup on cold days.",
+      "explanation": "“On cold days” chỉ những ngày lạnh; “hot” đứng trước “soup”."
+    },
+    {
+      "id": "a1-20-09-08",
+      "vi": "Hãy viết hai hoạt động bạn thích.",
+      "en": "Write two activities you like.",
+      "explanation": "“Two activities” là hai hoạt động; “you like” xác định loại hoạt động."
+    },
+    {
+      "id": "a1-20-09-09",
+      "vi": "Tôi thích đọc sách.",
+      "en": "I like reading.",
+      "explanation": "Sau “like” dùng dạng “-ing” để nói sở thích."
+    },
+    {
+      "id": "a1-20-09-10",
+      "vi": "Tôi cũng thích đi bộ.",
+      "en": "I also like walking.",
+      "explanation": "“Also” bổ sung sở thích thứ hai."
+    },
+    {
+      "id": "a1-20-09-11",
+      "vi": "Hãy thêm màu yêu thích của bạn.",
+      "en": "Add your favorite color.",
+      "explanation": "“Favorite color” là màu yêu thích nhất; “add” là thêm."
+    },
+    {
+      "id": "a1-20-09-12",
+      "vi": "Màu yêu thích của tôi là xanh dương.",
+      "en": "My favorite color is blue.",
+      "explanation": "“Is blue” nêu màu; “favorite” đứng trước danh từ."
+    },
+    {
+      "id": "a1-20-09-13",
+      "vi": "Hãy viết mùa bạn thích nhất.",
+      "en": "Write your favorite season.",
+      "explanation": "“Favorite season” là mùa thích nhất."
+    },
+    {
+      "id": "a1-20-09-14",
+      "vi": "Tôi thích mùa xuân nhất.",
+      "en": "I like spring best.",
+      "explanation": "“Best” nhấn mạnh thích nhất."
+    },
+    {
+      "id": "a1-20-09-15",
+      "vi": "Hãy viết một món bạn không thích.",
+      "en": "Write one food you don't like.",
+      "explanation": "“Don't like” bổ nghĩa cho món ăn không thích."
+    },
+    {
+      "id": "a1-20-09-16",
+      "vi": "Tôi không thích hành tây.",
+      "en": "I don't like onions.",
+      "explanation": "“Don't like” phủ định sở thích; “onions” nói chung."
+    },
+    {
+      "id": "a1-20-09-17",
+      "vi": "Hãy xem lại danh sách của bạn.",
+      "en": "Read your list again.",
+      "explanation": "“Again” nghĩa là lần nữa; “your list” là danh sách của bạn."
+    },
+    {
+      "id": "a1-20-09-18",
+      "vi": "Danh sách của tôi có sáu mục.",
+      "en": "My list has six items.",
+      "explanation": "“Has” đi với “my list” số ít; “items” là các mục."
+    },
+    {
+      "id": "a1-20-09-19",
+      "vi": "Tôi sẽ kể danh sách đó cho bạn tôi.",
+      "en": "I'll tell my friend what's on my list.",
+      "explanation": "“What's on my list” là những gì có trong danh sách."
+    },
+    {
+      "id": "a1-20-09-20",
+      "vi": "Bạn tôi cũng thích hai món trong danh sách.",
+      "en": "My friend likes two things on the list too.",
+      "explanation": "“Too” nghĩa là cũng; “two things” chỉ hai mục."
+    }
+  ]
+}

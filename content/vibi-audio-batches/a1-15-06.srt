@@ -1,0 +1,80 @@
+1
+00:00:00,047 --> 00:00:01,160
+Where do you play soccer?
+
+2
+00:00:01,529 --> 00:00:03,240
+I play soccer on the school field.
+
+3
+00:00:03,548 --> 00:00:05,400
+My younger brother plays in the park.
+
+4
+00:00:05,656 --> 00:00:06,840
+Where do you play basketball?
+
+5
+00:00:07,174 --> 00:00:09,240
+We play basketball at a court near home.
+
+6
+00:00:09,675 --> 00:00:11,640
+The basketball court is behind the school.
+
+7
+00:00:11,925 --> 00:00:12,920
+Where do you swim?
+
+8
+00:00:13,210 --> 00:00:14,760
+I swim at the public pool.
+
+9
+00:00:15,031 --> 00:00:16,680
+The pool is next to the library.
+
+10
+00:00:17,206 --> 00:00:20,200
+My older sister plays badminton in the sports hall.
+
+11
+00:00:20,665 --> 00:00:22,680
+My father plays tennis at the park court.
+
+12
+00:00:22,805 --> 00:00:23,960
+I run around the lake.
+
+13
+00:00:24,146 --> 00:00:26,040
+Do you run indoors or outdoors?
+
+14
+00:00:26,489 --> 00:00:28,040
+I run outdoors when it's cool.
+
+15
+00:00:28,242 --> 00:00:29,640
+We cycle on the bike path.
+
+16
+00:00:29,927 --> 00:00:32,520
+My younger sister practices dancing at the studio.
+
+17
+00:00:32,910 --> 00:00:34,360
+Do you play table tennis at home?
+
+18
+00:00:34,728 --> 00:00:37,240
+Yes, the table tennis table is in the garage.
+
+19
+00:00:37,522 --> 00:00:39,000
+We only play in safe areas.
+
+20
+00:00:39,269 --> 00:00:41,240
+My favorite sports field is near my home.
+

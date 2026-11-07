@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:01,640
+I go swimming twice a week.
+
+2
+00:00:02,087 --> 00:00:04,840
+I usually swim on Tuesdays and Fridays.
+
+3
+00:00:05,093 --> 00:00:08,119
+On Mondays, I practice the piano after school.
+
+4
+00:00:08,619 --> 00:00:10,840
+I spend about half an hour practicing.
+
+5
+00:00:11,297 --> 00:00:13,960
+On Wednesdays, I help my mother with the shopping.
+
+6
+00:00:14,325 --> 00:00:16,280
+We usually buy vegetables and fruit.
+
+7
+00:00:16,662 --> 00:00:19,320
+I meet my friends in the park on Thursday afternoons.
+
+8
+00:00:19,510 --> 00:00:21,480
+We play badminton if the weather is nice.
+
+9
+00:00:21,762 --> 00:00:23,400
+Friday is my busiest day.
+
+10
+00:00:23,612 --> 00:00:26,520
+On Fridays, I go swimming and study English.
+
+11
+00:00:26,814 --> 00:00:29,240
+On Saturday mornings, I clean my room.
+
+12
+00:00:29,739 --> 00:00:31,480
+I do the laundry every weekend.
+
+13
+00:00:31,832 --> 00:00:35,160
+On Saturday afternoons, I have time to read stories.
+
+14
+00:00:35,613 --> 00:00:37,880
+I often call my grandparents on Sundays.
+
+15
+00:00:38,168 --> 00:00:40,120
+Sometimes the whole family visits them.
+
+16
+00:00:40,451 --> 00:00:42,520
+I plan the new week on Sunday evenings.
+
+17
+00:00:42,825 --> 00:00:44,840
+I write important tasks in a notebook.
+
+18
+00:00:45,109 --> 00:00:47,160
+This habit helps me remember what I need to do.
+
+19
+00:00:47,365 --> 00:00:49,240
+I still make time to rest every day.
+
+20
+00:00:49,488 --> 00:00:51,560
+My week is busy but fairly balanced.
+

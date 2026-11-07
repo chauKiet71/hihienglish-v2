@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-10",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 10,
+  "title": "Viết bài so sánh",
+  "sentences": [
+    {"id":"b1-06-10-01","vi":"Bài viết này so sánh khu phố tôi sống với ngôi làng của dì tôi.","en":"This essay compares my neighbourhood with my aunt's village.","explanation":"‘Compares ... with’ giới thiệu hai đối tượng; sở hữu cách ‘aunt's’ chỉ làng của dì."},
+    {"id":"b1-06-10-02","vi":"Tôi sẽ xem xét chỗ ở, giao thông và các hoạt động hằng ngày.","en":"I will look at housing, transport, and daily activities.","explanation":"‘Will look at’ nêu ba tiêu chí bài viết sẽ xét; các danh từ được liệt kê song song."},
+    {"id":"b1-06-10-03","vi":"Khu phố tôi có nhiều căn hộ và rất ít nhà có sân riêng.","en":"My neighbourhood has many apartments and very few homes with private yards.","explanation":"‘Very few’ chỉ số lượng ít; ‘with private yards’ xác định loại nhà."},
+    {"id":"b1-06-10-04","vi":"Ở làng của dì, nhà thường có nhiều không gian ngoài trời hơn.","en":"In my aunt's village, homes usually have more outdoor space.","explanation":"‘More outdoor space’ so sánh không gian; ‘usually’ giới hạn nhận xét."},
+    {"id":"b1-06-10-05","vi":"Tôi thích ban công nhỏ ở căn hộ, nhưng dì tôi có thể trồng cây trong vườn.","en":"I enjoy my apartment's small balcony, but my aunt can grow plants in her garden.","explanation":"‘But’ đối chiếu hai kiểu không gian; ‘can grow’ nêu khả năng của dì."},
+    {"id":"b1-06-10-06","vi":"Tiền thuê nhà ở hai nơi khác nhau, nhưng diện tích cũng không giống nhau.","en":"Rent differs between the two places, but the amount of space does too.","explanation":"‘Differs between’ nêu khác biệt; ‘does too’ thay cho ‘differs’ để tránh lặp."},
+    {"id":"b1-06-10-07","vi":"Vì thế, chỉ so tiền thuê sẽ không cho thấy đầy đủ giá trị của chỗ ở.","en":"Therefore, comparing rent alone does not show the full value of a home.","explanation":"‘Therefore’ dẫn kết luận; ‘comparing rent alone’ chỉ cách so sánh chưa đủ."},
+    {"id":"b1-06-10-08","vi":"Về giao thông, tôi có thể chọn giữa xe buýt và tàu điện.","en":"For transport, I can choose between buses and trains.","explanation":"‘For transport’ chuyển tiêu chí; ‘choose between’ nêu hai lựa chọn."},
+    {"id":"b1-06-10-09","vi":"Nếu lỡ một chuyến xe hoặc tàu, tôi thường không phải chờ quá lâu.","en":"If I miss a bus or train, I usually do not have to wait too long.","explanation":"‘If’ nêu tình huống; ‘usually’ giới hạn nhận xét về thời gian chờ."},
+    {"id":"b1-06-10-10","vi":"Ở làng, dì tôi thường đi xe đạp cho các việc gần nhà.","en":"In the village, my aunt often cycles for errands close to home.","explanation":"‘Cycles for errands’ nói cách đi làm việc vặt; ‘close to home’ chỉ khoảng cách."},
+    {"id":"b1-06-10-11","vi":"Khi cần vào thị trấn, dì phải xem giờ của chuyến xe buýt duy nhất.","en":"When she needs to go into town, she has to check the time of the only bus.","explanation":"‘When’ nêu tình huống; ‘has to’ diễn tả việc cần làm."},
+    {"id":"b1-06-10-12","vi":"Như vậy, đi lại gần nhà ở làng thuận tiện, còn đi xa cần chuẩn bị hơn.","en":"Thus, local trips in the village are easy, while longer journeys need more planning.","explanation":"‘Thus’ nêu kết luận từ ví dụ; ‘while’ đối chiếu việc đi gần và đi xa."},
+    {"id":"b1-06-10-13","vi":"Khu tôi sống có thư viện, rạp phim và nhiều lớp học buổi tối.","en":"My area has a library, a cinema, and many evening classes.","explanation":"Ba tiện ích được liệt kê sau ‘has’; ‘evening classes’ là lớp buổi tối."},
+    {"id":"b1-06-10-14","vi":"Tôi có thể quyết định đi đâu sau giờ làm mà không phải lên kế hoạch sớm.","en":"I can decide where to go after work without planning far ahead.","explanation":"‘Where to go’ là địa điểm cần chọn; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-06-10-15","vi":"Ở làng của dì, ít hoạt động có lịch cố định hơn.","en":"In my aunt's village, fewer activities have fixed schedules.","explanation":"‘Fewer’ dùng với danh từ đếm được ‘activities’; ‘fixed schedules’ là lịch cố định."},
+    {"id":"b1-06-10-16","vi":"Tuy nhiên, dì thường gặp hàng xóm ở sân chung để trò chuyện.","en":"However, my aunt often meets neighbours in the shared courtyard to chat.","explanation":"‘However’ thêm một mặt tích cực; ‘to chat’ nêu mục đích gặp."},
+    {"id":"b1-06-10-17","vi":"Các cuộc gặp ấy không có vé hay giờ bắt đầu cụ thể.","en":"Those meetings have no tickets or fixed starting times.","explanation":"‘Those meetings’ nhắc lại việc gặp hàng xóm; ‘fixed’ là cố định."},
+    {"id":"b1-06-10-18","vi":"Cả hai nơi đều cho tôi cơ hội gặp gỡ, nhưng theo những cách khác nhau.","en":"Both places offer chances to meet people, but in different ways.","explanation":"‘Both places’ chỉ hai nơi; ‘but’ nhấn mạnh cách gặp khác nhau."},
+    {"id":"b1-06-10-19","vi":"Với công việc hiện tại, tôi chọn sống ở thành phố vì dễ đi làm hơn.","en":"With my current job, I choose city life because my commute is easier.","explanation":"‘With my current job’ nêu hoàn cảnh riêng; ‘because’ nêu lý do lựa chọn."},
+    {"id":"b1-06-10-20","vi":"Nếu công việc đổi, tôi có thể cân nhắc lại ngôi làng vì thích không gian rộng.","en":"If my job changes, I may reconsider the village because I like its open space.","explanation":"‘If’ nêu điều kiện tương lai; ‘may reconsider’ nói khả năng thay đổi lựa chọn."}
+  ]
+}

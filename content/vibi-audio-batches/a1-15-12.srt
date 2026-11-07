@@ -1,0 +1,76 @@
+1
+00:00:00,114 --> 00:00:01,400
+Read Mai's card.
+
+2
+00:00:01,670 --> 00:00:06,200
+The card says, “I like swimming.” Which sport does Mai like?
+
+3
+00:00:06,598 --> 00:00:07,960
+Mai likes swimming.
+
+4
+00:00:08,248 --> 00:00:09,720
+Look at the picture of the pool.
+
+5
+00:00:10,015 --> 00:00:11,800
+That's where Mai practices swimming.
+
+6
+00:00:12,146 --> 00:00:13,640
+Read Binh's second card.
+
+7
+00:00:14,015 --> 00:00:15,720
+Binh likes playing basketball.
+
+8
+00:00:16,024 --> 00:00:17,240
+Does Binh like soccer?
+
+9
+00:00:17,568 --> 00:00:19,880
+No, the card doesn't mention soccer.
+
+10
+00:00:20,163 --> 00:00:21,960
+Choose the picture with the basketball.
+
+11
+00:00:22,231 --> 00:00:23,880
+The basketball is next to the hoop.
+
+12
+00:00:24,239 --> 00:00:25,560
+Read the passage about An.
+
+13
+00:00:25,754 --> 00:00:27,160
+An's hobby is cycling.
+
+14
+00:00:27,573 --> 00:00:29,240
+What does An wear when cycling?
+
+15
+00:00:29,586 --> 00:00:30,680
+An wears a helmet.
+
+16
+00:00:30,976 --> 00:00:33,640
+Find the names of two sports in the text.
+
+17
+00:00:33,967 --> 00:00:36,280
+The two sports are swimming and basketball.
+
+18
+00:00:36,429 --> 00:00:37,400
+Who likes cycling?
+
+19
+00:00:37,700 --> 00:00:39,640
+An is the one who likes cycling.
+

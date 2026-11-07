@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-13",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Mô tả phòng ngủ và Hỏi nhà có bao nhiêu phòng",
+  "sentences": [
+    {
+      "id": "a1-11-13-01",
+      "vi": "Phòng ngủ của bạn như thế nào?",
+      "en": "What is your bedroom like?",
+      "explanation": "“What ... like?” hỏi đặc điểm của căn phòng."
+    },
+    {
+      "id": "a1-11-13-02",
+      "vi": "Phòng ngủ của tôi nhỏ nhưng ấm cúng.",
+      "en": "My bedroom is small but cozy.",
+      "explanation": "“But” nối hai đặc điểm; “cozy” là ấm cúng."
+    },
+    {
+      "id": "a1-11-13-03",
+      "vi": "Trong phòng có giường không?",
+      "en": "Is there a bed in your room?",
+      "explanation": "“Is there” hỏi có một đồ vật hay không."
+    },
+    {
+      "id": "a1-11-13-04",
+      "vi": "Có, giường ở cạnh cửa sổ.",
+      "en": "Yes, the bed is next to the window.",
+      "explanation": "“Next to” chỉ giường ở bên cạnh cửa sổ."
+    },
+    {
+      "id": "a1-11-13-05",
+      "vi": "Bạn có bàn học không?",
+      "en": "Do you have a desk?",
+      "explanation": "“Do you have” hỏi sở hữu; “a desk” là bàn học."
+    },
+    {
+      "id": "a1-11-13-06",
+      "vi": "Có, bàn học ở trước giường.",
+      "en": "Yes, my desk is in front of the bed.",
+      "explanation": "“In front of” chỉ phía trước giường."
+    },
+    {
+      "id": "a1-11-13-07",
+      "vi": "Phòng bạn có bao nhiêu cửa sổ?",
+      "en": "How many windows are in your room?",
+      "explanation": "“How many” hỏi số lượng cửa sổ đếm được."
+    },
+    {
+      "id": "a1-11-13-08",
+      "vi": "Phòng tôi có hai cửa sổ.",
+      "en": "My room has two windows.",
+      "explanation": "“Has” đi với “my room” số ít; “windows” số nhiều."
+    },
+    {
+      "id": "a1-11-13-09",
+      "vi": "Bạn để sách ở đâu?",
+      "en": "Where do you keep your books?",
+      "explanation": "“Where” hỏi vị trí; “keep” là cất giữ."
+    },
+    {
+      "id": "a1-11-13-10",
+      "vi": "Tôi để sách trên kệ.",
+      "en": "I keep my books on a shelf.",
+      "explanation": "“On a shelf” chỉ trên một chiếc kệ."
+    },
+    {
+      "id": "a1-11-13-11",
+      "vi": "Nhà bạn có bao nhiêu phòng?",
+      "en": "How many rooms does your house have?",
+      "explanation": "Sau “does”, động từ chính giữ dạng “have”."
+    },
+    {
+      "id": "a1-11-13-12",
+      "vi": "Nhà tôi có năm phòng.",
+      "en": "My house has five rooms.",
+      "explanation": "“Five rooms” là số nhiều; “has” đi với “house”."
+    },
+    {
+      "id": "a1-11-13-13",
+      "vi": "Có bao nhiêu phòng ngủ?",
+      "en": "How many bedrooms are there?",
+      "explanation": "“There” dùng trong cấu trúc hỏi số lượng phòng hiện có."
+    },
+    {
+      "id": "a1-11-13-14",
+      "vi": "Có hai phòng ngủ.",
+      "en": "There are two bedrooms.",
+      "explanation": "“There are” đi với danh từ số nhiều."
+    },
+    {
+      "id": "a1-11-13-15",
+      "vi": "Nhà bạn có mấy phòng tắm?",
+      "en": "How many bathrooms does your house have?",
+      "explanation": "“How many” hỏi số lượng phòng tắm."
+    },
+    {
+      "id": "a1-11-13-16",
+      "vi": "Nhà tôi chỉ có một phòng tắm.",
+      "en": "My house has only one bathroom.",
+      "explanation": "“Only” nhấn mạnh chỉ có một phòng."
+    },
+    {
+      "id": "a1-11-13-17",
+      "vi": "Phòng khách ở đâu?",
+      "en": "Where is the living room?",
+      "explanation": "“Where” hỏi vị trí của phòng khách."
+    },
+    {
+      "id": "a1-11-13-18",
+      "vi": "Phòng khách ở cạnh nhà bếp.",
+      "en": "The living room is next to the kitchen.",
+      "explanation": "“Next to” chỉ hai phòng kề nhau."
+    },
+    {
+      "id": "a1-11-13-19",
+      "vi": "Bạn thích phòng nào nhất?",
+      "en": "Which room do you like best?",
+      "explanation": "“Which room” hỏi chọn một phòng; “best” là thích nhất."
+    },
+    {
+      "id": "a1-11-13-20",
+      "vi": "Tôi thích phòng ngủ vì ở đó yên tĩnh.",
+      "en": "I like my bedroom because it's quiet.",
+      "explanation": "“Because” nêu lý do; “quiet” nghĩa là yên tĩnh."
+    }
+  ]
+}

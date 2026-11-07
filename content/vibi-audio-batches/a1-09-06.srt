@@ -1,0 +1,80 @@
+1
+00:00:00,082 --> 00:00:01,240
+How much is this shirt?
+
+2
+00:00:01,405 --> 00:00:02,440
+It's ten dollars.
+
+3
+00:00:02,758 --> 00:00:03,960
+How much are those jeans?
+
+4
+00:00:04,183 --> 00:00:05,320
+They're twenty dollars.
+
+5
+00:00:05,654 --> 00:00:07,080
+Is the red dress expensive?
+
+6
+00:00:07,345 --> 00:00:08,760
+No, it's quite cheap.
+
+7
+00:00:09,005 --> 00:00:10,440
+Do you know the price of this jacket?
+
+8
+00:00:10,687 --> 00:00:11,960
+Let me check the price tag.
+
+9
+00:00:12,199 --> 00:00:14,040
+The price tag says thirty dollars.
+
+10
+00:00:14,273 --> 00:00:15,560
+How much are these shoes?
+
+11
+00:00:15,734 --> 00:00:17,000
+The shoes are on sale.
+
+12
+00:00:17,262 --> 00:00:19,160
+The new price is fifteen dollars.
+
+13
+00:00:19,430 --> 00:00:20,520
+Is this sweater cheaper?
+
+14
+00:00:20,763 --> 00:00:22,600
+Yes, it's cheaper than that one.
+
+15
+00:00:22,750 --> 00:00:24,200
+I only have ten dollars.
+
+16
+00:00:24,392 --> 00:00:26,280
+Do you have a hat for under ten dollars?
+
+17
+00:00:26,505 --> 00:00:28,200
+The blue hat is eight dollars.
+
+18
+00:00:28,330 --> 00:00:29,320
+I'll take that hat.
+
+19
+00:00:29,518 --> 00:00:30,520
+Can I pay by card?
+
+20
+00:00:30,672 --> 00:00:32,759
+Yes, the total is eight dollars.
+

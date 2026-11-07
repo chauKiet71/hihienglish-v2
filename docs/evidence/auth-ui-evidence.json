@@ -1,0 +1,19 @@
+{
+  "contract": "Hihi English learner account dialog: create an account, sign in, verify email, reset password and resume study. Keep guest learning available. Prioritize heading, form, primary action, Google option, then alternate path. Match the existing mint, cream, clay, rounded controls and Be Vietnam Pro typography in src/styles.css. Fit 390x844 and 1440x1000 with native modal focus and readable Vietnamese labels.",
+  "targetViewports": ["390x844", "1440x1000"],
+  "accessibility": { "status": "pass", "evidence": "Playwright located form inputs by accessible names, verified native dialog roles and Escape closure, and exercised buttons and input validation. CSS retains visible focus outlines." },
+  "responsive": { "status": "pass", "evidence": "Desktop and 390px mobile screenshots were reviewed; the mobile reset dialog fits its viewport without horizontal overflow and controls remain readable." },
+  "contentStates": {
+    "loading": { "status": "pass", "evidence": "A delayed login request displayed a disabled 'Đang xử lý…' submit button." },
+    "empty": { "status": "not-applicable", "reason": "The account form has no collection or empty result set; a new account begins with empty study progress." },
+    "error": { "status": "pass", "evidence": "An aborted login request displayed an alert and left the form enabled for retry." },
+    "partial": { "status": "not-applicable", "reason": "Each account action returns one complete response; there is no partial result view." },
+    "success": { "status": "pass", "evidence": "The registration and verification test reached the account profile; the reset test reached the password changed state." },
+    "permission": { "status": "not-applicable", "reason": "The account dialog does not request device permissions; Google provider setup is handled by site configuration." }
+  },
+  "renderedEvidence": [
+    { "viewport": "1440x1000", "artifact": "auth-login-desktop.png", "observation": "Two-column learner sign-in dialog uses the existing green, cream and clay style with clear form hierarchy." },
+    { "viewport": "390x844", "artifact": "auth-login-mobile.png", "observation": "Single-column login dialog fits a narrow phone viewport." },
+    { "viewport": "390x844", "artifact": "auth-reset-mobile.png", "observation": "Six-digit code and new password form fits the phone viewport and retains its actions." }
+  ]
+}

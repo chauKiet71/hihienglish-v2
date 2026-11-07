@@ -1,0 +1,130 @@
+{
+  "id": "a2-09-03",
+  "level": "A2",
+  "topicNumber": 9,
+  "topic": "Gọi món và xử lý yêu cầu tại nhà hàng",
+  "lessonNumber": 3,
+  "title": "Hỏi thành phần món",
+  "sentences": [
+    {
+      "id": "a2-09-03-01",
+      "vi": "Món súp này gồm những nguyên liệu gì?",
+      "en": "What ingredients are in this soup?",
+      "explanation": "“What ingredients” hỏi các thành phần; “in” là trong món."
+    },
+    {
+      "id": "a2-09-03-02",
+      "vi": "Món súp có bí đỏ, hành và sữa.",
+      "en": "It contains pumpkin, onion, and milk.",
+      "explanation": "“Contains” nghĩa là có chứa; liệt kê nguyên liệu."
+    },
+    {
+      "id": "a2-09-03-03",
+      "vi": "Món này có thịt gà không?",
+      "en": "Does it have chicken in it?",
+      "explanation": "“Does ... have” hỏi một thành phần; “in it” là trong món."
+    },
+    {
+      "id": "a2-09-03-04",
+      "vi": "Không, súp này không có thịt.",
+      "en": "No, this soup doesn't contain meat.",
+      "explanation": "“Doesn't contain” là không chứa; “meat” là thịt."
+    },
+    {
+      "id": "a2-09-03-05",
+      "vi": "Nước dùng được nấu từ rau hay thịt?",
+      "en": "Is the broth made from vegetables or meat?",
+      "explanation": "“Made from” hỏi nguyên liệu nấu nước dùng."
+    },
+    {
+      "id": "a2-09-03-06",
+      "vi": "Nước dùng được nấu từ rau.",
+      "en": "The broth is made from vegetables.",
+      "explanation": "“Is made from” nghĩa là được làm từ."
+    },
+    {
+      "id": "a2-09-03-07",
+      "vi": "Món mì có trứng không?",
+      "en": "Do the noodles contain eggs?",
+      "explanation": "“Contain” là có chứa; “eggs” là trứng."
+    },
+    {
+      "id": "a2-09-03-08",
+      "vi": "Có, bột mì dùng để làm món này có trứng.",
+      "en": "Yes, the dough used for these noodles has eggs.",
+      "explanation": "“Used for” chỉ bột được dùng cho món mì; “has” là có."
+    },
+    {
+      "id": "a2-09-03-09",
+      "vi": "Nước sốt này làm từ gì?",
+      "en": "What is this sauce made of?",
+      "explanation": "“Made of” hỏi thành phần của nước sốt."
+    },
+    {
+      "id": "a2-09-03-10",
+      "vi": "Nó có cà chua và một ít tỏi.",
+      "en": "It has tomatoes and a little garlic.",
+      "explanation": "“A little” dùng với lượng tỏi không đếm được."
+    },
+    {
+      "id": "a2-09-03-11",
+      "vi": "Món cá có dùng bơ không?",
+      "en": "Is butter used in the fish dish?",
+      "explanation": "“Is ... used” hỏi một nguyên liệu có được dùng không."
+    },
+    {
+      "id": "a2-09-03-12",
+      "vi": "Có, đầu bếp dùng bơ để nướng cá.",
+      "en": "Yes, the chef uses butter to cook the fish.",
+      "explanation": "“Uses ... to” là dùng nguyên liệu để làm gì."
+    },
+    {
+      "id": "a2-09-03-13",
+      "vi": "Món rau này có vị cay từ đâu?",
+      "en": "What makes this vegetable dish spicy?",
+      "explanation": "“What makes ... spicy” hỏi thành phần tạo vị cay."
+    },
+    {
+      "id": "a2-09-03-14",
+      "vi": "Đầu bếp cho thêm ớt đỏ.",
+      "en": "The chef adds red chili.",
+      "explanation": "“Adds” nghĩa là thêm vào; “red chili” là ớt đỏ."
+    },
+    {
+      "id": "a2-09-03-15",
+      "vi": "Bạn có thể bỏ ớt ra được không?",
+      "en": "Could you leave out the chili?",
+      "explanation": "“Leave out” nghĩa là bỏ một thành phần khỏi món."
+    },
+    {
+      "id": "a2-09-03-16",
+      "vi": "Được, chúng tôi có thể làm món không cay.",
+      "en": "Yes, we can make it without chili.",
+      "explanation": "“Without” nghĩa là không có; “can” nói khả năng đáp ứng."
+    },
+    {
+      "id": "a2-09-03-17",
+      "vi": "Món tráng miệng có những loại trái cây nào?",
+      "en": "Which fruits are in the dessert?",
+      "explanation": "“Which fruits” hỏi các loại trái cây cụ thể."
+    },
+    {
+      "id": "a2-09-03-18",
+      "vi": "Hôm nay món đó có xoài và chuối.",
+      "en": "Today it has mango and banana.",
+      "explanation": "“Has” nêu nguyên liệu; “today” chỉ phiên bản hôm nay."
+    },
+    {
+      "id": "a2-09-03-19",
+      "vi": "Tôi sẽ hỏi lại nếu cần biết nguyên liệu khác.",
+      "en": "I'll ask again if I need to know about another ingredient.",
+      "explanation": "“If” nêu điều kiện; “ingredient” là nguyên liệu."
+    },
+    {
+      "id": "a2-09-03-20",
+      "vi": "Cảm ơn vì đã giải thích rõ thành phần món.",
+      "en": "Thanks for explaining the ingredients clearly.",
+      "explanation": "Sau “thanks for” dùng động từ thêm “-ing”."
+    }
+  ]
+}

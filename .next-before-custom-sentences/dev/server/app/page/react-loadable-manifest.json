@@ -1,0 +1,13 @@
+{
+  "[project]/src/App.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/App.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/content_lessons_a1_192jp3cg8p0nr._.js",
+      "static/chunks/content_lessons_a2_0p4-ggtxl12gv._.js",
+      "static/chunks/content_lessons_b1_1bj5azi58-h09._.js",
+      "static/chunks/src_1n931ksm1ysbg._.js",
+      "static/chunks/node_modules_lucide-react_dist_esm_00ng7ewrwrnsm._.js",
+      "static/chunks/src_components_0m8m1walu7j14._.css"
+    ]
+  }
+}

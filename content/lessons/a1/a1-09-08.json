@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-08",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 8,
+  "title": "Nói trang phục yêu thích",
+  "sentences": [
+    {
+      "id": "a1-09-08-01",
+      "vi": "Trang phục yêu thích của bạn là gì?",
+      "en": "What's your favorite outfit?",
+      "explanation": "“Favorite outfit” là bộ trang phục yêu thích; “what's” hỏi đó là gì."
+    },
+    {
+      "id": "a1-09-08-02",
+      "vi": "Tôi thích một chiếc áo phông và quần jean.",
+      "en": "I like a T-shirt and jeans.",
+      "explanation": "“And” nối hai món đồ trong bộ trang phục."
+    },
+    {
+      "id": "a1-09-08-03",
+      "vi": "Tôi thường mặc chúng vào cuối tuần.",
+      "en": "I often wear them on weekends.",
+      "explanation": "“Them” thay cho áo và quần; “often” chỉ tần suất."
+    },
+    {
+      "id": "a1-09-08-04",
+      "vi": "Chiếc áo phông yêu thích của tôi màu xanh lá.",
+      "en": "My favorite T-shirt is green.",
+      "explanation": "“Favorite” đứng trước danh từ; “is green” nói màu áo."
+    },
+    {
+      "id": "a1-09-08-05",
+      "vi": "Nó rất mềm và thoải mái.",
+      "en": "It's very soft and comfortable.",
+      "explanation": "“Soft” và “comfortable” cùng mô tả chiếc áo."
+    },
+    {
+      "id": "a1-09-08-06",
+      "vi": "Tôi thích đi giày thể thao với quần jean.",
+      "en": "I like wearing sneakers with jeans.",
+      "explanation": "“Like wearing” diễn tả sở thích; “with” nối các món đồ mặc cùng nhau."
+    },
+    {
+      "id": "a1-09-08-07",
+      "vi": "Bạn thích chiếc váy nào nhất?",
+      "en": "Which dress do you like best?",
+      "explanation": "“Which dress” hỏi chọn trong các váy; “best” chỉ thích nhất."
+    },
+    {
+      "id": "a1-09-08-08",
+      "vi": "Tôi thích chiếc váy màu vàng nhất.",
+      "en": "I like the yellow dress best.",
+      "explanation": "“The yellow dress” chỉ chiếc váy cụ thể; “best” nhấn mạnh sự yêu thích."
+    },
+    {
+      "id": "a1-09-08-09",
+      "vi": "Tôi mặc nó vào những dịp đặc biệt.",
+      "en": "I wear it on special occasions.",
+      "explanation": "“It” thay cho váy; “on special occasions” là vào dịp đặc biệt."
+    },
+    {
+      "id": "a1-09-08-10",
+      "vi": "Mẹ tôi thích chiếc áo khoác màu đỏ.",
+      "en": "My mother likes the red coat.",
+      "explanation": "Với “my mother” số ít, động từ hiện tại đơn thêm “s”: “likes”."
+    },
+    {
+      "id": "a1-09-08-11",
+      "vi": "Mẹ mặc nó mỗi khi trời lạnh.",
+      "en": "She wears it whenever it's cold.",
+      "explanation": "“Whenever” nghĩa là bất cứ khi nào; “wears” đi với “she”."
+    },
+    {
+      "id": "a1-09-08-12",
+      "vi": "Bố tôi thích áo sơ mi trắng.",
+      "en": "My father likes white shirts.",
+      "explanation": "“White shirts” nói chung về loại áo; không dùng mạo từ."
+    },
+    {
+      "id": "a1-09-08-13",
+      "vi": "Bố mặc áo sơ mi đi làm.",
+      "en": "He wears shirts to work.",
+      "explanation": "“To work” chỉ nơi đến; “wears” là thói quen của bố."
+    },
+    {
+      "id": "a1-09-08-14",
+      "vi": "Em trai tôi thích quần đùi.",
+      "en": "My younger brother likes shorts.",
+      "explanation": "“Shorts” là quần đùi và thường ở dạng số nhiều."
+    },
+    {
+      "id": "a1-09-08-15",
+      "vi": "Em ấy mặc quần đùi khi chơi bóng đá.",
+      "en": "He wears shorts when he plays soccer.",
+      "explanation": "“When” chỉ lúc chơi bóng; hai động từ hiện tại đơn nói thói quen."
+    },
+    {
+      "id": "a1-09-08-16",
+      "vi": "Tôi không thích những đôi giày quá chật.",
+      "en": "I don't like shoes that are too tight.",
+      "explanation": "“Too tight” nghĩa là quá chật; “that are” bổ nghĩa cho “shoes”."
+    },
+    {
+      "id": "a1-09-08-17",
+      "vi": "Tôi thích quần áo dễ mặc.",
+      "en": "I like clothes that are easy to wear.",
+      "explanation": "“That are easy to wear” giải thích loại quần áo tôi thích."
+    },
+    {
+      "id": "a1-09-08-18",
+      "vi": "Màu yêu thích của tôi là màu xanh dương.",
+      "en": "My favorite color is blue.",
+      "explanation": "“Favorite color” là màu yêu thích; “is” nối với tên màu."
+    },
+    {
+      "id": "a1-09-08-19",
+      "vi": "Vì thế tôi có nhiều áo màu xanh dương.",
+      "en": "That's why I have many blue shirts.",
+      "explanation": "“That's why” nêu kết quả từ sở thích màu sắc."
+    },
+    {
+      "id": "a1-09-08-20",
+      "vi": "Tôi thích bộ đồ này vì nó thoải mái.",
+      "en": "I like this outfit because it's comfortable.",
+      "explanation": "“Because” đưa ra lý do yêu thích bộ trang phục."
+    }
+  ]
+}

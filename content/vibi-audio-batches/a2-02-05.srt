@@ -1,0 +1,80 @@
+1
+00:00:00,093 --> 00:00:01,800
+I enjoy swimming and cycling.
+
+2
+00:00:02,072 --> 00:00:04,280
+Swimming is more pleasant on hot days.
+
+3
+00:00:04,479 --> 00:00:07,160
+Cycling is more convenient when I want to go farther.
+
+4
+00:00:07,296 --> 00:00:08,760
+I need a pool to go swimming.
+
+5
+00:00:08,894 --> 00:00:10,760
+I only need a bike to go cycling.
+
+6
+00:00:10,940 --> 00:00:12,360
+Swimming helps me feel cool.
+
+7
+00:00:12,545 --> 00:00:14,600
+Cycling helps me explore new streets.
+
+8
+00:00:14,744 --> 00:00:16,200
+I go swimming twice a week.
+
+9
+00:00:16,329 --> 00:00:18,120
+I ride my bike almost every day.
+
+10
+00:00:18,333 --> 00:00:20,120
+So I cycle more often than I swim.
+
+11
+00:00:20,289 --> 00:00:23,320
+My friend enjoys reading books and watching movies.
+
+12
+00:00:23,676 --> 00:00:26,680
+Reading a book usually takes longer than watching a movie.
+
+13
+00:00:27,038 --> 00:00:29,480
+Watching movies is easier to do with friends.
+
+14
+00:00:29,786 --> 00:00:31,560
+A book gives her more details.
+
+15
+00:00:31,869 --> 00:00:34,360
+A movie lets her hear the characters' voices.
+
+16
+00:00:34,611 --> 00:00:37,160
+She chooses reading when she wants some quiet time.
+
+17
+00:00:37,484 --> 00:00:39,800
+She chooses a movie when she wants to relax.
+
+18
+00:00:40,128 --> 00:00:41,480
+Both hobbies make her happy.
+
+19
+00:00:41,817 --> 00:00:43,640
+Neither hobby is better for everyone.
+
+20
+00:00:43,862 --> 00:00:45,560
+Choose a hobby that fits your schedule.
+

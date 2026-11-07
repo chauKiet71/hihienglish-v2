@@ -1,0 +1,130 @@
+{
+  "id": "c2-04-01",
+  "level": "C2",
+  "topicNumber": 4,
+  "topic": "Nghịch lý của sự lựa chọn",
+  "lessonNumber": 1,
+  "title": "Lựa chọn và hạnh phúc",
+  "sentences": [
+    {
+      "id": "c2-04-01-01",
+      "vi": "Tôi có thể chọn giữa nhiều công việc, nhưng số lựa chọn lớn không tự làm tôi hài lòng hơn.",
+      "en": "I can choose among many jobs, but more options do not automatically make me happier.",
+      "explanation": "‘But ... not automatically’ tách số lựa chọn khỏi mức hạnh phúc."
+    },
+    {
+      "id": "c2-04-01-02",
+      "vi": "Mỗi lời mời mới cũng khiến tôi nghĩ đến cuộc sống mình sẽ bỏ lỡ nếu chọn lời mời khác.",
+      "en": "Each new offer makes me imagine the life I would miss by choosing another.",
+      "explanation": "‘Would miss’ diễn đạt khả năng không xảy ra sau quyết định."
+    },
+    {
+      "id": "c2-04-01-03",
+      "vi": "Khả năng tưởng tượng ấy có thể hữu ích khi nó làm rõ điều tôi coi trọng.",
+      "en": "That imagination can help when it clarifies what I value.",
+      "explanation": "‘When’ xác định điều kiện so sánh có ích."
+    },
+    {
+      "id": "c2-04-01-04",
+      "vi": "Nó trở thành gánh nặng nếu tôi đòi một lựa chọn không có bất kỳ mất mát nào.",
+      "en": "It becomes a burden if I demand a choice with no loss whatsoever.",
+      "explanation": "‘If’ nêu kỳ vọng bất khả thi gây áp lực."
+    },
+    {
+      "id": "c2-04-01-05",
+      "vi": "Một người có hai giờ rảnh có thể hạnh phúc hơn khi tự chọn đi dạo thay vì bị ra lệnh.",
+      "en": "Someone with two free hours may enjoy a walk more when they choose it than when they are ordered to go.",
+      "explanation": "‘More ... than’ so tác động của quyền tự chọn."
+    },
+    {
+      "id": "c2-04-01-06",
+      "vi": "Quyền tự chọn mang giá trị riêng ngay cả khi hoạt động cuối cùng giống nhau.",
+      "en": "The ability to choose has value of its own even when the resulting activity is identical.",
+      "explanation": "‘Even when’ tách giá trị tự chủ khỏi kết quả."
+    },
+    {
+      "id": "c2-04-01-07",
+      "vi": "Tuy nhiên, phải quyết định mọi chi tiết nhỏ có thể lấy hết năng lượng dành cho việc quan trọng.",
+      "en": "Yet deciding every minor detail can drain energy needed for important choices.",
+      "explanation": "‘Yet’ nêu chi phí của việc quyết định liên tục."
+    },
+    {
+      "id": "c2-04-01-08",
+      "vi": "Một thực đơn ngắn đôi khi giúp tôi thưởng thức bữa ăn thay vì tính toán mãi.",
+      "en": "A short menu sometimes lets me enjoy the meal instead of deliberating endlessly.",
+      "explanation": "‘Instead of’ so trải nghiệm thưởng thức với quá trình cân nhắc."
+    },
+    {
+      "id": "c2-04-01-09",
+      "vi": "Điều đó không có nghĩa mọi người nên có cùng một thực đơn.",
+      "en": "That does not mean everyone should be given the same menu.",
+      "explanation": "‘Does not mean’ giới hạn kết luận từ một ví dụ cá nhân."
+    },
+    {
+      "id": "c2-04-01-10",
+      "vi": "Người có nhu cầu ăn uống khác có thể cần nhiều lựa chọn phù hợp hơn.",
+      "en": "Someone with different dietary needs may require a wider range of suitable options.",
+      "explanation": "‘May require’ chỉ vai trò nhu cầu trong đánh giá phạm vi lựa chọn."
+    },
+    {
+      "id": "c2-04-01-11",
+      "vi": "Hạnh phúc phụ thuộc một phần vào việc lựa chọn có thật và có ý nghĩa đối với người chọn.",
+      "en": "Happiness depends partly on whether the available options are real and meaningful to the chooser.",
+      "explanation": "‘Depends partly on whether’ nêu điều kiện chất lượng của lựa chọn."
+    },
+    {
+      "id": "c2-04-01-12",
+      "vi": "Một danh sách dài các việc không đủ lương không tạo ra tự do nghề nghiệp đáng kể.",
+      "en": "A long list of underpaid jobs offers little meaningful career freedom.",
+      "explanation": "‘Little meaningful’ phân biệt số lượng hình thức với cơ hội thật."
+    },
+    {
+      "id": "c2-04-01-13",
+      "vi": "Ngược lại, một vài cơ hội tốt có thể đem lại quyền chủ động lớn.",
+      "en": "Conversely, a few good opportunities can provide substantial agency.",
+      "explanation": "‘Conversely’ đưa trường hợp đối xứng để so chất lượng lựa chọn."
+    },
+    {
+      "id": "c2-04-01-14",
+      "vi": "Sự hài lòng cũng chịu ảnh hưởng bởi mức kỳ vọng trước khi quyết định.",
+      "en": "Satisfaction is also shaped by expectations formed before a decision.",
+      "explanation": "‘Is shaped by’ nêu tác động của kỳ vọng lên đánh giá kết quả."
+    },
+    {
+      "id": "c2-04-01-15",
+      "vi": "Nếu tôi tin phải có phương án hoàn hảo, một lựa chọn tốt vẫn có thể khiến tôi thất vọng.",
+      "en": "If I expect a perfect option, even a good choice may disappoint me.",
+      "explanation": "‘Even’ nhấn nghịch lý kỳ vọng cao làm giảm hài lòng."
+    },
+    {
+      "id": "c2-04-01-16",
+      "vi": "Nếu tôi biết mọi phương án đều có đánh đổi, tôi dễ đánh giá kết quả công bằng hơn.",
+      "en": "If I recognise that every option involves trade-offs, I can judge the outcome more fairly.",
+      "explanation": "Câu điều kiện nêu tác dụng của nhận thức về đánh đổi."
+    },
+    {
+      "id": "c2-04-01-17",
+      "vi": "Lựa chọn cũng có thể đem lại ý nghĩa khi nó thể hiện cam kết với người khác.",
+      "en": "Choice can also bring meaning when it expresses a commitment to others.",
+      "explanation": "‘When’ nêu nguồn hạnh phúc không chỉ từ sở thích cá nhân."
+    },
+    {
+      "id": "c2-04-01-18",
+      "vi": "Chọn chăm sóc một người thân có thể vất vả mà vẫn phù hợp điều tôi muốn trở thành.",
+      "en": "Choosing to care for a relative may be demanding yet consistent with the person I want to become.",
+      "explanation": "‘Yet’ giữ đồng thời vất vả và ý nghĩa."
+    },
+    {
+      "id": "c2-04-01-19",
+      "vi": "Không nên đo hạnh phúc chỉ bằng cảm giác dễ chịu ngay sau quyết định.",
+      "en": "We should not measure happiness solely by how pleasant a choice feels immediately afterwards.",
+      "explanation": "‘Solely by’ giới hạn cách đo hạnh phúc trong ngắn hạn."
+    },
+    {
+      "id": "c2-04-01-20",
+      "vi": "Một lựa chọn tốt có thể làm cuộc sống rộng hơn dù lúc đầu nó khiến ta lo lắng.",
+      "en": "A good choice may enlarge a life even if it initially causes anxiety.",
+      "explanation": "‘Even if’ kết luận rằng lo lắng ban đầu không phủ định giá trị lâu dài."
+    }
+  ]
+}

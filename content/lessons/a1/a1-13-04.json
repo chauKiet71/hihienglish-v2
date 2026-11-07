@@ -1,0 +1,130 @@
+{
+  "id": "a1-13-04",
+  "level": "A1",
+  "topicNumber": 13,
+  "topic": "Nghề nghiệp quen thuộc",
+  "lessonNumber": 4,
+  "title": "Ghép nghề với nơi làm việc",
+  "sentences": [
+    {
+      "id": "a1-13-04-01",
+      "vi": "Giáo viên làm việc ở trường.",
+      "en": "A teacher works at a school.",
+      "explanation": "“Works at” chỉ nơi làm việc; chủ ngữ số ít đi với “works”."
+    },
+    {
+      "id": "a1-13-04-02",
+      "vi": "Hãy nối giáo viên với trường học.",
+      "en": "Match the teacher with the school.",
+      "explanation": "“Match ... with” là ghép hai mục liên quan."
+    },
+    {
+      "id": "a1-13-04-03",
+      "vi": "Bác sĩ làm việc ở bệnh viện.",
+      "en": "A doctor works at a hospital.",
+      "explanation": "“At a hospital” chỉ nơi làm việc của bác sĩ."
+    },
+    {
+      "id": "a1-13-04-04",
+      "vi": "Hãy nối bác sĩ với bệnh viện.",
+      "en": "Match the doctor with the hospital.",
+      "explanation": "“With” nối nghề với địa điểm phù hợp."
+    },
+    {
+      "id": "a1-13-04-05",
+      "vi": "Đầu bếp làm việc trong nhà hàng.",
+      "en": "A chef works in a restaurant.",
+      "explanation": "“In a restaurant” chỉ bên trong nhà hàng."
+    },
+    {
+      "id": "a1-13-04-06",
+      "vi": "Đầu bếp nấu ăn trong bếp.",
+      "en": "The chef cooks in the kitchen.",
+      "explanation": "“Cooks” đi với chủ ngữ số ít; “in” chỉ trong bếp."
+    },
+    {
+      "id": "a1-13-04-07",
+      "vi": "Nông dân làm việc ở trang trại.",
+      "en": "A farmer works on a farm.",
+      "explanation": "Tiếng Anh dùng “on a farm” khi nói làm việc ở trang trại."
+    },
+    {
+      "id": "a1-13-04-08",
+      "vi": "Nông dân trồng rau ở đó.",
+      "en": "The farmer grows vegetables there.",
+      "explanation": "“There” thay cho trang trại; “grows” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-04-09",
+      "vi": "Y tá làm việc ở đâu?",
+      "en": "Where does a nurse work?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “work”."
+    },
+    {
+      "id": "a1-13-04-10",
+      "vi": "Y tá làm việc ở bệnh viện.",
+      "en": "A nurse works at a hospital.",
+      "explanation": "“Works at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-04-11",
+      "vi": "Lính cứu hỏa làm việc ở trạm cứu hỏa.",
+      "en": "A firefighter works at a fire station.",
+      "explanation": "“Fire station” là trạm cứu hỏa; “at” chỉ nơi làm việc."
+    },
+    {
+      "id": "a1-13-04-12",
+      "vi": "Xe cứu hỏa đỗ ở trạm.",
+      "en": "The fire truck is at the station.",
+      "explanation": "“At the station” chỉ vị trí của xe cứu hỏa."
+    },
+    {
+      "id": "a1-13-04-13",
+      "vi": "Cảnh sát làm việc ở đồn cảnh sát.",
+      "en": "A police officer works at a police station.",
+      "explanation": "“Police station” là đồn cảnh sát."
+    },
+    {
+      "id": "a1-13-04-14",
+      "vi": "Cảnh sát cũng làm việc ngoài đường.",
+      "en": "Police officers also work on the streets.",
+      "explanation": "“Also” bổ sung nơi làm việc; “officers” số nhiều đi với “work”."
+    },
+    {
+      "id": "a1-13-04-15",
+      "vi": "Thợ làm bánh làm việc ở tiệm bánh.",
+      "en": "A baker works at a bakery.",
+      "explanation": "“Baker” là thợ làm bánh; “bakery” là tiệm bánh."
+    },
+    {
+      "id": "a1-13-04-16",
+      "vi": "Thợ làm bánh bán bánh mì ở đó.",
+      "en": "The baker sells bread there.",
+      "explanation": "“There” thay cho tiệm bánh; “sells” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-13-04-17",
+      "vi": "Nhân viên bán hàng làm việc trong cửa hàng.",
+      "en": "A shop assistant works in a store.",
+      "explanation": "“In a store” chỉ nơi làm việc bên trong cửa hàng."
+    },
+    {
+      "id": "a1-13-04-18",
+      "vi": "Tài xế xe buýt làm việc trên xe buýt.",
+      "en": "A bus driver works on a bus.",
+      "explanation": "“On a bus” là cách nói ở trên xe buýt."
+    },
+    {
+      "id": "a1-13-04-19",
+      "vi": "Hãy chọn nơi làm việc của tài xế xe buýt.",
+      "en": "Choose where a bus driver works.",
+      "explanation": "“Where” giới thiệu địa điểm cần chọn."
+    },
+    {
+      "id": "a1-13-04-20",
+      "vi": "Hãy kiểm tra các cặp nghề và nơi làm việc.",
+      "en": "Check the job and workplace pairs.",
+      "explanation": "“Workplace” là nơi làm việc; “pairs” là các cặp đã ghép."
+    }
+  ]
+}

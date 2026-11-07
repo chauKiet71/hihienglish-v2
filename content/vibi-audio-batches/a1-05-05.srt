@@ -1,0 +1,80 @@
+1
+00:00:00,067 --> 00:00:01,720
+My friend is very kind.
+
+2
+00:00:02,033 --> 00:00:03,640
+She is friendly to everyone.
+
+3
+00:00:03,871 --> 00:00:04,840
+He is helpful.
+
+4
+00:00:05,157 --> 00:00:05,960
+She is funny.
+
+5
+00:00:06,266 --> 00:00:07,400
+He is a little shy.
+
+6
+00:00:07,648 --> 00:00:09,480
+She is often quiet in class.
+
+7
+00:00:09,730 --> 00:00:10,760
+He talks a lot.
+
+8
+00:00:11,100 --> 00:00:12,440
+She is always on time.
+
+9
+00:00:12,690 --> 00:00:13,720
+He works hard.
+
+10
+00:00:13,990 --> 00:00:15,240
+She is very patient.
+
+11
+00:00:15,459 --> 00:00:16,840
+He has many ideas.
+
+12
+00:00:17,173 --> 00:00:18,120
+She likes sharing.
+
+13
+00:00:18,394 --> 00:00:19,400
+He listens to me.
+
+14
+00:00:19,615 --> 00:00:21,160
+She always tells the truth.
+
+15
+00:00:21,439 --> 00:00:22,280
+He is brave.
+
+16
+00:00:22,560 --> 00:00:24,600
+She stays calm when there is a problem.
+
+17
+00:00:24,859 --> 00:00:26,280
+He is polite to teachers.
+
+18
+00:00:26,530 --> 00:00:27,960
+She makes friends easily.
+
+19
+00:00:28,255 --> 00:00:29,720
+I like her personality.
+
+20
+00:00:29,985 --> 00:00:31,240
+He is a reliable friend.
+

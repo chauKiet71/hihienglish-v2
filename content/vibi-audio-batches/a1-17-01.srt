@@ -1,0 +1,80 @@
+1
+00:00:00,084 --> 00:00:01,080
+This is a park.
+
+2
+00:00:01,321 --> 00:00:02,600
+People walk in the park.
+
+3
+00:00:02,806 --> 00:00:03,960
+This is a library.
+
+4
+00:00:04,156 --> 00:00:05,960
+I borrow books from the library.
+
+5
+00:00:06,176 --> 00:00:07,160
+This is a hospital.
+
+6
+00:00:07,463 --> 00:00:08,920
+Doctors work at the hospital.
+
+7
+00:00:09,119 --> 00:00:10,120
+This is a school.
+
+8
+00:00:10,341 --> 00:00:11,720
+Children learn at school.
+
+9
+00:00:11,937 --> 00:00:13,160
+This is a post office.
+
+10
+00:00:13,373 --> 00:00:15,080
+I send a letter at the post office.
+
+11
+00:00:15,283 --> 00:00:16,120
+This is a bank.
+
+12
+00:00:16,281 --> 00:00:18,120
+My mother goes to the bank on Monday.
+
+13
+00:00:18,263 --> 00:00:19,400
+This is a supermarket.
+
+14
+00:00:19,588 --> 00:00:21,160
+We buy food at the supermarket.
+
+15
+00:00:21,414 --> 00:00:22,680
+This is a train station.
+
+16
+00:00:22,859 --> 00:00:24,280
+Trains stop at the station.
+
+17
+00:00:24,558 --> 00:00:25,640
+This is a bus stop.
+
+18
+00:00:25,850 --> 00:00:27,320
+I wait for the bus at the stop.
+
+19
+00:00:27,549 --> 00:00:28,520
+This is a museum.
+
+20
+00:00:28,657 --> 00:00:30,440
+I look at paintings in the museum.
+

@@ -1,0 +1,88 @@
+1
+00:00:00,098 --> 00:00:01,880
+Are you free this Saturday afternoon?
+
+2
+00:00:02,148 --> 00:00:03,560
+I'm free after two o'clock.
+
+3
+00:00:03,896 --> 00:00:05,480
+Would you like to go cycling with me?
+
+4
+00:00:05,755 --> 00:00:06,840
+That sounds good.
+
+5
+00:00:07,149 --> 00:00:07,960
+Where shall we go?
+
+6
+00:00:08,479 --> 00:00:10,360
+We could cycle around the lake.
+
+7
+00:00:10,741 --> 00:00:12,280
+Is the path around the lake long?
+
+8
+00:00:12,634 --> 00:00:15,160
+No, it's only about three kilometers.
+
+9
+00:00:15,520 --> 00:00:16,920
+Do you need to borrow a bike?
+
+10
+00:00:17,214 --> 00:00:19,080
+No, I have a bike at home.
+
+11
+00:00:19,314 --> 00:00:20,680
+Shall we meet at the park gate?
+
+12
+00:00:21,037 --> 00:00:21,640
+Sure.
+
+13
+00:00:21,983 --> 00:00:23,320
+Is three o'clock okay?
+
+14
+00:00:23,615 --> 00:00:25,160
+Three o'clock works well for me.
+
+15
+00:00:25,344 --> 00:00:27,080
+We could invite Lan to join us.
+
+16
+00:00:27,332 --> 00:00:29,720
+Lan likes cycling too, doesn't she?
+
+17
+00:00:30,066 --> 00:00:31,960
+Yes, I'll send her a message.
+
+18
+00:00:32,321 --> 00:00:33,960
+What shall we do if it rains?
+
+19
+00:00:34,353 --> 00:00:35,960
+We could play chess at my house.
+
+20
+00:00:36,445 --> 00:00:38,520
+Good idea, but I hope it's sunny.
+
+21
+00:00:38,918 --> 00:00:40,440
+I'll bring drinks for everyone.
+
+22
+00:00:40,779 --> 00:00:42,440
+See you on Saturday afternoon.
+

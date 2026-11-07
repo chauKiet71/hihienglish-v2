@@ -1,0 +1,30 @@
+{
+  "id": "b1-11-07",
+  "level": "B1",
+  "topicNumber": 11,
+  "topic": "Giao tiếp tại nơi làm việc",
+  "lessonNumber": 7,
+  "title": "Giải quyết hiểu lầm",
+  "sentences": [
+    {"id":"b1-11-07-01","vi":"Tôi gửi một bản nháp áp phích cho đồng nghiệp vào sáng thứ Tư.","en":"I sent a draft poster to my coworker on Wednesday morning.","explanation":"‘Draft poster’ là áp phích bản nháp; ‘on Wednesday morning’ nêu thời điểm."},
+    {"id":"b1-11-07-02","vi":"Trong email, tôi viết rằng bản này đã sẵn sàng để xem.","en":"In the email, I wrote that it was ready for review.","explanation":"‘Ready for review’ nghĩa là sẵn sàng để được xem và góp ý, chưa phải bản cuối."},
+    {"id":"b1-11-07-03","vi":"Đồng nghiệp hiểu nhầm đó là bản đã được duyệt.","en":"My coworker mistakenly thought it was the approved version.","explanation":"‘Mistakenly thought’ là hiểu nhầm; ‘approved version’ là bản đã được duyệt."},
+    {"id":"b1-11-07-04","vi":"Cô ấy lên lịch đăng áp phích lên mạng vào chiều hôm đó.","en":"She scheduled the poster to go online that afternoon.","explanation":"‘Scheduled ... to go online’ là hẹn giờ đăng; ‘that afternoon’ là chiều hôm ấy."},
+    {"id":"b1-11-07-05","vi":"Tôi thấy lịch đăng và nhận ra chúng tôi chưa hiểu giống nhau.","en":"I saw the publishing schedule and realized that we had understood the message differently.","explanation":"‘Realized that’ dẫn điều nhận ra; ‘differently’ nghĩa là theo hai cách khác nhau."},
+    {"id":"b1-11-07-06","vi":"Tôi không trách cô ấy vì email của tôi cũng chưa đủ rõ.","en":"I did not blame her because my email had not been clear enough either.","explanation":"‘Did not blame’ là không đổ lỗi; ‘either’ nhấn mạnh phần thiếu rõ ràng của mình."},
+    {"id":"b1-11-07-07","vi":"Tôi nhắn: 'Xin lỗi, có lẽ tôi đã diễn đạt chưa rõ.'","en":"I wrote, 'Sorry, I may not have explained this clearly.'","explanation":"‘May not have’ diễn tả khả năng mình đã làm chưa tốt; lời xin lỗi giữ giọng lịch sự."},
+    {"id":"b1-11-07-08","vi":"Tôi nói tiếp: 'Đây là bản để góp ý, chưa phải bản đã duyệt.'","en":"I added, 'This version is for feedback; it has not been approved yet.'","explanation":"‘For feedback’ là để nhận góp ý; ‘not ... yet’ nhấn mạnh chưa được duyệt."},
+    {"id":"b1-11-07-09","vi":"Đồng nghiệp trả lời rằng cô ấy đã hiểu 'sẵn sàng để xem' là 'sẵn sàng để đăng'.","en":"My coworker replied that she had taken 'ready for review' to mean 'ready to publish'.","explanation":"‘Had taken ... to mean’ là đã hiểu một cụm theo nghĩa khác; hai cụm trong nháy đơn thể hiện chỗ nhầm."},
+    {"id":"b1-11-07-10","vi":"Tôi cảm ơn cô ấy đã giải thích để chúng tôi tìm đúng nguyên nhân.","en":"I thanked her for explaining so we could identify the cause of the misunderstanding.","explanation":"‘Thanked her for’ là cảm ơn vì; ‘so we could’ nêu mục đích tìm nguyên nhân."},
+    {"id":"b1-11-07-11","vi":"Tôi hỏi liệu cô ấy có thể dừng lịch đăng trong lúc chúng tôi sửa áp phích không.","en":"I asked whether she could pause the scheduled post while we revised the poster.","explanation":"‘Asked whether’ dẫn lời nhờ lịch sự; ‘while’ nêu hai việc diễn ra cùng lúc."},
+    {"id":"b1-11-07-12","vi":"Cô ấy kiểm tra và xác nhận bài đăng chưa được đưa lên mạng.","en":"She checked and confirmed that the post had not gone online yet.","explanation":"‘Confirmed that’ là xác nhận; ‘had not ... yet’ nêu việc chưa xảy ra."},
+    {"id":"b1-11-07-13","vi":"Chúng tôi thống nhất gửi bản đã sửa cho quản lý duyệt trước trưa thứ Năm.","en":"We agreed to send the revised version to the manager for approval by Thursday noon.","explanation":"‘Agreed to send’ là thống nhất gửi; ‘for approval’ nêu mục đích duyệt."},
+    {"id":"b1-11-07-14","vi":"Chỉ sau khi quản lý đồng ý, đồng nghiệp mới đặt lại lịch đăng.","en":"My coworker would reschedule the post only after the manager approved it.","explanation":"‘Only after’ nhấn mạnh điều kiện trước; ‘reschedule’ là đặt lại lịch."},
+    {"id":"b1-11-07-15","vi":"Tôi gửi một email ngắn để xác nhận lại các bước này.","en":"I sent a short email to confirm these steps in writing.","explanation":"‘To confirm’ nêu mục đích; ‘in writing’ là xác nhận bằng văn bản."},
+    {"id":"b1-11-07-16","vi":"Trong email, tôi ghi rõ ai sửa áp phích và ai chờ duyệt để đăng.","en":"In the email, I stated who would revise the poster and who would wait for approval before posting it.","explanation":"‘Stated who’ nêu người phụ trách; ‘before posting’ chỉ thứ tự việc làm."},
+    {"id":"b1-11-07-17","vi":"Lần sau, tôi sẽ viết 'bản nháp cần góp ý' ngay trong dòng chủ đề.","en":"Next time, I will put 'draft for feedback' in the subject line.","explanation":"‘Next time’ chuyển sang kế hoạch cải thiện; ‘subject line’ là dòng chủ đề email."},
+    {"id":"b1-11-07-18","vi":"Đồng nghiệp đề nghị thêm nhãn 'đã duyệt' cho tệp cuối cùng.","en":"My coworker suggested adding an 'approved' label to the final file.","explanation":"‘Suggested adding’ là đề nghị thêm; nhãn ‘approved’ chỉ bản đã được duyệt."},
+    {"id":"b1-11-07-19","vi":"Chúng tôi đều đồng ý cách đó sẽ giúp tránh nhầm lẫn lần sau.","en":"We both agreed that this would help prevent the same confusion in the future.","explanation":"‘Both agreed’ nêu sự thống nhất; ‘help prevent’ là giúp ngăn việc lặp lại."},
+    {"id":"b1-11-07-20","vi":"Việc hỏi lại và xác nhận bằng email giúp chúng tôi giải quyết hiểu lầm mà không căng thẳng.","en":"Asking again and confirming the steps by email helped us clear up the misunderstanding without tension.","explanation":"‘Clear up the misunderstanding’ là giải quyết hiểu lầm; ‘without tension’ là không gây căng thẳng."}
+  ]
+}

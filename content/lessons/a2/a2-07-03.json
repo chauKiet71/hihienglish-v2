@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-03",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 3,
+  "title": "Hỏi giá vé",
+  "sentences": [
+    {
+      "id": "a2-07-03-01",
+      "vi": "Xin lỗi, vé xe buýt đến trung tâm giá bao nhiêu?",
+      "en": "Excuse me, how much is a bus ticket to the center?",
+      "explanation": "“How much” hỏi giá; “to the center” chỉ điểm đến."
+    },
+    {
+      "id": "a2-07-03-02",
+      "vi": "Vé một lượt là mười lăm nghìn đồng.",
+      "en": "A one-way ticket is fifteen thousand dong.",
+      "explanation": "“One-way ticket” là vé một lượt; “is” nối với giá."
+    },
+    {
+      "id": "a2-07-03-03",
+      "vi": "Học sinh có được giảm giá không?",
+      "en": "Is there a student discount?",
+      "explanation": "“Is there” hỏi có hay không; “discount” là giảm giá."
+    },
+    {
+      "id": "a2-07-03-04",
+      "vi": "Có, vé học sinh chỉ mười nghìn đồng.",
+      "en": "Yes, a student ticket is only ten thousand dong.",
+      "explanation": "“Only” nhấn mạnh giá ưu đãi."
+    },
+    {
+      "id": "a2-07-03-05",
+      "vi": "Tôi cần xuất trình thẻ học sinh chứ?",
+      "en": "Do I need to show my student card?",
+      "explanation": "“Need to” hỏi có bắt buộc; “show” là xuất trình."
+    },
+    {
+      "id": "a2-07-03-06",
+      "vi": "Có, hãy đưa thẻ khi mua vé.",
+      "en": "Yes, please show it when you buy the ticket.",
+      "explanation": "“When” chỉ lúc mua vé; “it” thay cho thẻ."
+    },
+    {
+      "id": "a2-07-03-07",
+      "vi": "Vé khứ hồi thông thường có rẻ hơn hai vé lẻ không?",
+      "en": "Is a standard return ticket cheaper than two single tickets?",
+      "explanation": "“Cheaper than” so sánh giá; “standard” là vé thông thường."
+    },
+    {
+      "id": "a2-07-03-08",
+      "vi": "Vé khứ hồi giá hai mươi lăm nghìn đồng.",
+      "en": "A return ticket costs twenty-five thousand dong.",
+      "explanation": "“Costs” dùng để nêu giá của một vé."
+    },
+    {
+      "id": "a2-07-03-09",
+      "vi": "Như vậy tôi tiết kiệm được năm nghìn đồng.",
+      "en": "That saves me five thousand dong.",
+      "explanation": "“Saves me” nghĩa là giúp tôi tiết kiệm."
+    },
+    {
+      "id": "a2-07-03-10",
+      "vi": "Vé tàu đến ga kế tiếp giá bao nhiêu?",
+      "en": "How much is the train ticket to the next station?",
+      "explanation": "“How much” hỏi giá; “next station” là ga kế tiếp."
+    },
+    {
+      "id": "a2-07-03-11",
+      "vi": "Vé tàu là bốn mươi nghìn đồng.",
+      "en": "The train ticket is forty thousand dong.",
+      "explanation": "“Is” nối tên vé với mức giá."
+    },
+    {
+      "id": "a2-07-03-12",
+      "vi": "Giá đó đã bao gồm chỗ ngồi chưa?",
+      "en": "Does that price include a seat?",
+      "explanation": "Sau “does” dùng “include” nguyên mẫu; “seat” là ghế."
+    },
+    {
+      "id": "a2-07-03-13",
+      "vi": "Có, bạn sẽ có một chỗ ngồi.",
+      "en": "Yes, you'll have a seat.",
+      "explanation": "“You'll have” nghĩa là sẽ có; “seat” là chỗ ngồi."
+    },
+    {
+      "id": "a2-07-03-14",
+      "vi": "Trẻ em dưới sáu tuổi có phải mua vé không?",
+      "en": "Do children under six need a ticket?",
+      "explanation": "“Under six” nghĩa là dưới sáu tuổi; “need” là cần."
+    },
+    {
+      "id": "a2-07-03-15",
+      "vi": "Theo bảng giá này, trẻ dưới sáu tuổi không cần vé.",
+      "en": "According to this fare list, children under six don't need a ticket.",
+      "explanation": "“According to” nêu nguồn; “under six” là dưới sáu tuổi."
+    },
+    {
+      "id": "a2-07-03-16",
+      "vi": "Tôi có thể xem bảng giá ở đâu?",
+      "en": "Where can I see the fare list?",
+      "explanation": "“Where” hỏi nơi; “fare list” là bảng giá vé."
+    },
+    {
+      "id": "a2-07-03-17",
+      "vi": "Bảng giá nằm cạnh quầy vé.",
+      "en": "The fare list is next to the ticket counter.",
+      "explanation": "“Next to” là cạnh; “ticket counter” là quầy vé."
+    },
+    {
+      "id": "a2-07-03-18",
+      "vi": "Giá vé có thay đổi vào cuối tuần không?",
+      "en": "Do fares change on weekends?",
+      "explanation": "“Do ... change” hỏi giá có đổi; “on weekends” là cuối tuần."
+    },
+    {
+      "id": "a2-07-03-19",
+      "vi": "Theo bảng này, giá cuối tuần vẫn như ngày thường.",
+      "en": "According to this list, weekend fares are the same.",
+      "explanation": "“According to” nêu nguồn; “the same” là không đổi."
+    },
+    {
+      "id": "a2-07-03-20",
+      "vi": "Cảm ơn, giờ tôi biết cần chuẩn bị bao nhiêu tiền.",
+      "en": "Thanks, now I know how much money to bring.",
+      "explanation": "“How much money to bring” là cần mang bao nhiêu tiền."
+    }
+  ]
+}

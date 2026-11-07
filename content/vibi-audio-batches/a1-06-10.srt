@@ -1,0 +1,80 @@
+1
+00:00:00,091 --> 00:00:01,080
+Is my bag ready?
+
+2
+00:00:01,482 --> 00:00:03,160
+I need to bring my textbook.
+
+3
+00:00:03,559 --> 00:00:05,240
+The textbook is in my bag.
+
+4
+00:00:05,584 --> 00:00:07,320
+I need to bring two notebooks.
+
+5
+00:00:07,563 --> 00:00:09,240
+The two notebooks are in my bag.
+
+6
+00:00:09,588 --> 00:00:10,600
+Do I have a pen?
+
+7
+00:00:11,122 --> 00:00:12,760
+Yes, I have a pen.
+
+8
+00:00:13,058 --> 00:00:14,120
+Do I have a pencil?
+
+9
+00:00:14,309 --> 00:00:16,120
+No, the pencil is on the desk.
+
+10
+00:00:16,297 --> 00:00:17,800
+I'll put the pencil in my bag.
+
+11
+00:00:18,026 --> 00:00:19,160
+Do I have an eraser?
+
+12
+00:00:19,468 --> 00:00:21,240
+The eraser is in the pencil case.
+
+13
+00:00:21,446 --> 00:00:22,520
+Where is my ruler?
+
+14
+00:00:22,686 --> 00:00:24,600
+The ruler is next to the pencil case.
+
+15
+00:00:24,867 --> 00:00:26,280
+Do I need to bring scissors?
+
+16
+00:00:26,418 --> 00:00:28,360
+No, I don't need scissors today.
+
+17
+00:00:28,544 --> 00:00:30,040
+I have everything for class.
+
+18
+00:00:30,256 --> 00:00:31,800
+Check the bag one more time.
+
+19
+00:00:31,998 --> 00:00:33,320
+I haven't forgotten anything.
+
+20
+00:00:33,514 --> 00:00:34,680
+Now I can go to school.
+

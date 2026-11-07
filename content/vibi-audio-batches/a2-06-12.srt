@@ -1,0 +1,84 @@
+1
+00:00:00,063 --> 00:00:01,800
+Mai wants to find a craft shop.
+
+2
+00:00:01,995 --> 00:00:04,200
+She asks for directions from the bus stop.
+
+3
+00:00:04,398 --> 00:00:06,760
+A woman points out a red building to Mai.
+
+4
+00:00:06,945 --> 00:00:08,600
+It's the post office on the corner.
+
+5
+00:00:08,749 --> 00:00:10,920
+Mai needs to go past the post office.
+
+6
+00:00:11,056 --> 00:00:12,920
+Then she turns right at the pharmacy.
+
+7
+00:00:13,062 --> 00:00:14,760
+The pharmacy has a green sign.
+
+8
+00:00:15,040 --> 00:00:17,640
+Mai asks how far the shop is from the pharmacy.
+
+9
+00:00:18,003 --> 00:00:20,520
+The woman says it's only about three hundred meters.
+
+10
+00:00:20,725 --> 00:00:22,680
+Mai can see a bakery on her left.
+
+11
+00:00:22,801 --> 00:00:24,920
+The craft shop is opposite the bakery.
+
+12
+00:00:25,120 --> 00:00:27,400
+Mai asks if she needs to cross the street.
+
+13
+00:00:27,610 --> 00:00:29,720
+Yes, the shop is on the other side.
+
+14
+00:00:29,965 --> 00:00:32,439
+The woman reminds Mai to use the crosswalk.
+
+15
+00:00:32,624 --> 00:00:34,600
+Mai asks if it's far from here.
+
+16
+00:00:34,854 --> 00:00:37,720
+The woman says the whole route is about half a kilometer.
+
+17
+00:00:37,937 --> 00:00:39,560
+Mai repeats the landmarks:
+
+18
+00:00:39,757 --> 00:00:42,600
+the post office, pharmacy, and bakery.
+
+19
+00:00:42,918 --> 00:00:45,560
+The woman nods to show that Mai got it right.
+
+20
+00:00:45,818 --> 00:00:47,720
+Mai thanks her and starts walking.
+
+21
+00:00:48,055 --> 00:00:50,200
+At last, she sees the shop sign.
+

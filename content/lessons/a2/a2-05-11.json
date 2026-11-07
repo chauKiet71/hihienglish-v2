@@ -1,0 +1,130 @@
+{
+  "id": "a2-05-11",
+  "level": "A2",
+  "topicNumber": 5,
+  "topic": "Kể về kỳ nghỉ đã qua",
+  "lessonNumber": 11,
+  "title": "Nghe hội thoại về: Nói điểm đến và Nói phương tiện di chuyển",
+  "sentences": [
+    {
+      "id": "a2-05-11-01",
+      "vi": "Kỳ nghỉ vừa rồi bạn đã đi đâu?",
+      "en": "Where did you go on your last holiday?",
+      "explanation": "“Where did you go” hỏi nơi đến trong quá khứ."
+    },
+    {
+      "id": "a2-05-11-02",
+      "vi": "Tôi đến Quy Nhơn cùng gia đình.",
+      "en": "I went to Quy Nhon with my family.",
+      "explanation": "“Went to” là đã đi đến; “with” chỉ người đi cùng."
+    },
+    {
+      "id": "a2-05-11-03",
+      "vi": "Bạn đi đến đó bằng cách nào?",
+      "en": "How did you get there?",
+      "explanation": "“How did you get there” hỏi phương tiện di chuyển."
+    },
+    {
+      "id": "a2-05-11-04",
+      "vi": "Chúng tôi đi bằng máy bay.",
+      "en": "We went by plane.",
+      "explanation": "“By plane” chỉ phương tiện; không dùng mạo từ sau “by”."
+    },
+    {
+      "id": "a2-05-11-05",
+      "vi": "Chuyến bay mất bao lâu?",
+      "en": "How long was the flight?",
+      "explanation": "“How long” hỏi thời lượng; “flight” là chuyến bay."
+    },
+    {
+      "id": "a2-05-11-06",
+      "vi": "Khoảng một tiếng rưỡi.",
+      "en": "About an hour and a half.",
+      "explanation": "“An hour and a half” là một tiếng rưỡi."
+    },
+    {
+      "id": "a2-05-11-07",
+      "vi": "Từ sân bay, bạn đến khách sạn bằng gì?",
+      "en": "How did you get from the airport to the hotel?",
+      "explanation": "“From ... to” chỉ lộ trình; “how” hỏi cách đi."
+    },
+    {
+      "id": "a2-05-11-08",
+      "vi": "Chúng tôi đi taxi vì có nhiều hành lý.",
+      "en": "We took a taxi because we had a lot of luggage.",
+      "explanation": "“Because” nêu lý do; “luggage” là hành lý."
+    },
+    {
+      "id": "a2-05-11-09",
+      "vi": "Bạn ở Quy Nhơn mấy ngày?",
+      "en": "How many days did you stay in Quy Nhon?",
+      "explanation": "“How many days” hỏi số ngày; “did ... stay” là đã ở."
+    },
+    {
+      "id": "a2-05-11-10",
+      "vi": "Chúng tôi ở đó bốn ngày.",
+      "en": "We stayed there for four days.",
+      "explanation": "“For four days” chỉ thời gian ở lại."
+    },
+    {
+      "id": "a2-05-11-11",
+      "vi": "Bạn đi quanh thành phố bằng cách nào?",
+      "en": "How did you get around the city?",
+      "explanation": "“Get around” nghĩa là đi lại trong một khu vực."
+    },
+    {
+      "id": "a2-05-11-12",
+      "vi": "Chúng tôi thường đi bộ ở khu gần biển.",
+      "en": "We usually walked around the area near the beach.",
+      "explanation": "“Usually walked” nói thói quen trong kỳ nghỉ đã qua."
+    },
+    {
+      "id": "a2-05-11-13",
+      "vi": "Khi đi xa hơn, chúng tôi dùng xe buýt.",
+      "en": "When we went farther, we took the bus.",
+      "explanation": "“When” nêu trường hợp; “took the bus” là đi xe buýt."
+    },
+    {
+      "id": "a2-05-11-14",
+      "vi": "Xe buýt có dễ tìm không?",
+      "en": "Was it easy to find a bus?",
+      "explanation": "“Was it easy to” hỏi việc đó có dễ không."
+    },
+    {
+      "id": "a2-05-11-15",
+      "vi": "Có, trạm xe ở gần khách sạn.",
+      "en": "Yes, the bus stop was near our hotel.",
+      "explanation": "“Near” chỉ vị trí; “was” kể điều trong kỳ nghỉ."
+    },
+    {
+      "id": "a2-05-11-16",
+      "vi": "Bạn có đi thuyền trong chuyến đi không?",
+      "en": "Did you take a boat trip?",
+      "explanation": "“Did you” hỏi việc quá khứ; “boat trip” là chuyến đi thuyền."
+    },
+    {
+      "id": "a2-05-11-17",
+      "vi": "Có, chúng tôi đi thuyền đến một bãi biển nhỏ.",
+      "en": "Yes, we took a boat to a small beach.",
+      "explanation": "“Took a boat to” là đi thuyền đến nơi nào."
+    },
+    {
+      "id": "a2-05-11-18",
+      "vi": "Chuyến đi thuyền có vui không?",
+      "en": "Did you enjoy the boat trip?",
+      "explanation": "“Did you enjoy” hỏi cảm nhận về trải nghiệm đã qua."
+    },
+    {
+      "id": "a2-05-11-19",
+      "vi": "Rất vui, tôi rất thích ngắm bờ biển từ thuyền.",
+      "en": "Yes, I loved seeing the coast from the boat.",
+      "explanation": "“Loved seeing” là rất thích ngắm; “coast” là bờ biển."
+    },
+    {
+      "id": "a2-05-11-20",
+      "vi": "Tôi muốn thử chuyến đi như thế vào năm sau.",
+      "en": "I'd like to try a trip like that next year.",
+      "explanation": "“I'd like to” diễn tả mong muốn; “like that” là như thế."
+    }
+  ]
+}

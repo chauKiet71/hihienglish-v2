@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-10",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 10,
+  "title": "Nói cảm giác khỏe hoặc mệt",
+  "sentences": [
+    {
+      "id": "a1-08-10-01",
+      "vi": "Hôm nay tôi khỏe.",
+      "en": "I feel well today.",
+      "explanation": "“Feel well” diễn tả tình trạng khỏe; “today” chỉ hôm nay."
+    },
+    {
+      "id": "a1-08-10-02",
+      "vi": "Bạn có khỏe không?",
+      "en": "Are you feeling well?",
+      "explanation": "Hiện tại tiếp diễn “are ... feeling” hỏi cảm giác lúc này."
+    },
+    {
+      "id": "a1-08-10-03",
+      "vi": "Có, tôi khỏe.",
+      "en": "Yes, I feel fine.",
+      "explanation": "“Feel fine” là cách nói tự nhiên khi cảm thấy ổn."
+    },
+    {
+      "id": "a1-08-10-04",
+      "vi": "Hôm nay tôi hơi mệt.",
+      "en": "I'm a little tired today.",
+      "explanation": "“A little” giảm mức độ của tính từ “tired”."
+    },
+    {
+      "id": "a1-08-10-05",
+      "vi": "Bạn ấy rất mệt.",
+      "en": "She is very tired.",
+      "explanation": "“Very” đứng trước “tired” để tăng mức độ."
+    },
+    {
+      "id": "a1-08-10-06",
+      "vi": "Tôi buồn ngủ.",
+      "en": "I'm sleepy.",
+      "explanation": "“Sleepy” là tính từ diễn tả buồn ngủ, đứng sau “am”."
+    },
+    {
+      "id": "a1-08-10-07",
+      "vi": "Tôi cần nghỉ một chút.",
+      "en": "I need a short break.",
+      "explanation": "“Need” diễn tả nhu cầu; “a short break” là một quãng nghỉ ngắn."
+    },
+    {
+      "id": "a1-08-10-08",
+      "vi": "Tôi đã ngủ ngon đêm qua.",
+      "en": "I slept well last night.",
+      "explanation": "“Slept” là quá khứ của “sleep”; “well” bổ nghĩa cho việc ngủ."
+    },
+    {
+      "id": "a1-08-10-09",
+      "vi": "Bây giờ tôi thấy khỏe hơn.",
+      "en": "I feel better now.",
+      "explanation": "“Better” là dạng so sánh hơn của “well” khi nói tình trạng."
+    },
+    {
+      "id": "a1-08-10-10",
+      "vi": "Bạn ấy trông không khỏe.",
+      "en": "He doesn't look well.",
+      "explanation": "“Doesn't” phủ định hiện tại đơn với “he”; sau đó dùng “look”."
+    },
+    {
+      "id": "a1-08-10-11",
+      "vi": "Tôi thấy hơi yếu.",
+      "en": "I feel a little weak.",
+      "explanation": "“A little” đứng trước tính từ “weak” để chỉ mức độ nhẹ."
+    },
+    {
+      "id": "a1-08-10-12",
+      "vi": "Tôi có đủ sức để đi bộ.",
+      "en": "I have enough energy to walk.",
+      "explanation": "“Enough energy” là đủ năng lượng; “to walk” nêu hoạt động."
+    },
+    {
+      "id": "a1-08-10-13",
+      "vi": "Hôm nay tôi không có nhiều sức.",
+      "en": "I don't have much energy today.",
+      "explanation": "“Don't have” phủ định hiện tại đơn với “I”; “much” đi với “energy”."
+    },
+    {
+      "id": "a1-08-10-14",
+      "vi": "Bạn có cần ngồi xuống không?",
+      "en": "Do you need to sit down?",
+      "explanation": "“Need to + động từ nguyên mẫu” nêu việc cần làm; câu hỏi với “you” dùng “do”."
+    },
+    {
+      "id": "a1-08-10-15",
+      "vi": "Có, tôi muốn ngồi một lát.",
+      "en": "Yes, I want to sit for a while.",
+      "explanation": "“For a while” chỉ một khoảng ngắn; “want to” nêu mong muốn."
+    },
+    {
+      "id": "a1-08-10-16",
+      "vi": "Tôi đã sẵn sàng học tiếp.",
+      "en": "I'm ready to study again.",
+      "explanation": "“Ready to + động từ nguyên mẫu” là sẵn sàng làm việc gì."
+    },
+    {
+      "id": "a1-08-10-17",
+      "vi": "Bạn ấy cảm thấy vui và khỏe.",
+      "en": "She feels happy and healthy.",
+      "explanation": "“Feels” đi với chủ ngữ số ít; “and” nối hai tính từ chỉ trạng thái."
+    },
+    {
+      "id": "a1-08-10-18",
+      "vi": "Tôi thường thấy khỏe vào buổi sáng.",
+      "en": "I usually feel well in the morning.",
+      "explanation": "“Usually” chỉ thói quen; “in the morning” chỉ buổi sáng."
+    },
+    {
+      "id": "a1-08-10-19",
+      "vi": "Buổi chiều tôi dễ mệt.",
+      "en": "I get tired in the afternoon.",
+      "explanation": "“Get tired” diễn tả trở nên mệt; “in” dùng với buổi chiều."
+    },
+    {
+      "id": "a1-08-10-20",
+      "vi": "Tôi sẽ nghỉ ngơi tối nay.",
+      "en": "I'll rest tonight.",
+      "explanation": "“I'll” là “I will”; “tonight” chỉ tối nay."
+    }
+  ]
+}

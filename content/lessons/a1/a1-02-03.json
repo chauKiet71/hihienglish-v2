@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-03",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 3,
+  "title": "Phát âm phụ âm",
+  "sentences": [
+    {
+      "id": "a1-02-03-01",
+      "vi": "Chữ B là một chữ cái phụ âm.",
+      "en": "The letter B is a consonant.",
+      "explanation": "“The letter B” là chủ ngữ số ít nên dùng “is”; “a consonant” nghĩa là một phụ âm."
+    },
+    {
+      "id": "a1-02-03-02",
+      "vi": "Chữ C là một chữ cái phụ âm.",
+      "en": "The letter C is a consonant.",
+      "explanation": "Mạo từ “a” đứng trước âm phụ âm đầu của “consonant”."
+    },
+    {
+      "id": "a1-02-03-03",
+      "vi": "Chữ D đứng đầu từ “dog”.",
+      "en": "The letter D starts the word “dog”.",
+      "explanation": "“The letter D” số ít nên động từ “start” thêm “s”."
+    },
+    {
+      "id": "a1-02-03-04",
+      "vi": "Từ “ball” bắt đầu bằng chữ B.",
+      "en": "The word “ball” starts with B.",
+      "explanation": "“Starts with” nêu chữ cái đầu tiên của một từ."
+    },
+    {
+      "id": "a1-02-03-05",
+      "vi": "Từ “cat” bắt đầu bằng chữ C.",
+      "en": "The word “cat” starts with C.",
+      "explanation": "“The word” là chủ ngữ số ít nên dùng “starts”."
+    },
+    {
+      "id": "a1-02-03-06",
+      "vi": "Từ “fish” bắt đầu bằng chữ F.",
+      "en": "The word “fish” starts with F.",
+      "explanation": "Câu nói về chữ viết đầu từ; “with F” chỉ chữ F."
+    },
+    {
+      "id": "a1-02-03-07",
+      "vi": "Từ “go” bắt đầu bằng chữ G.",
+      "en": "The word “go” starts with G.",
+      "explanation": "“Starts with G” diễn tả vị trí chữ G trong cách viết."
+    },
+    {
+      "id": "a1-02-03-08",
+      "vi": "Từ “hat” bắt đầu bằng chữ H.",
+      "en": "The word “hat” starts with H.",
+      "explanation": "“Hat” được đặt trong dấu ngoặc kép vì đang nói về từ, không phải chiếc mũ."
+    },
+    {
+      "id": "a1-02-03-09",
+      "vi": "Từ “jam” bắt đầu bằng chữ J.",
+      "en": "The word “jam” starts with J.",
+      "explanation": "“The word” là chủ ngữ số ít; “starts” có đuôi “s”."
+    },
+    {
+      "id": "a1-02-03-10",
+      "vi": "Từ “kite” bắt đầu bằng chữ K.",
+      "en": "The word “kite” starts with K.",
+      "explanation": "“Starts with” chỉ chữ cái mở đầu, không nói toàn bộ cách phát âm."
+    },
+    {
+      "id": "a1-02-03-11",
+      "vi": "Tôi nghe âm /b/ ở đầu từ “ball”.",
+      "en": "I hear /b/ at the start of “ball”.",
+      "explanation": "“Hear” nói về âm thanh; âm /b/ xuất hiện ở đầu cách phát âm “ball”."
+    },
+    {
+      "id": "a1-02-03-12",
+      "vi": "Tôi nghe âm /m/ ở đầu từ “man”.",
+      "en": "I hear /m/ at the start of “man”.",
+      "explanation": "“At the start of” chỉ vị trí âm /m/ trong từ được đọc."
+    },
+    {
+      "id": "a1-02-03-13",
+      "vi": "Âm /n/ ở đầu từ “net”.",
+      "en": "The sound /n/ is at the start of “net”.",
+      "explanation": "“The sound /n/” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-02-03-14",
+      "vi": "Hãy đọc âm /p/ trong từ “pen”.",
+      "en": "Say the /p/ sound in “pen”.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng “Say”; “the /p/ sound” chỉ âm cần luyện."
+    },
+    {
+      "id": "a1-02-03-15",
+      "vi": "Tôi nghe âm /r/ trong từ “red”.",
+      "en": "I hear /r/ in “red”.",
+      "explanation": "Giới từ “in” cho biết âm /r/ nằm trong cách phát âm từ “red”."
+    },
+    {
+      "id": "a1-02-03-16",
+      "vi": "Hãy kéo dài âm /s/ trong từ “sun”.",
+      "en": "Hold the /s/ sound in “sun”.",
+      "explanation": "“Hold the sound” là cách hướng dẫn kéo dài âm; /s/ có thể được kéo dài khi luyện nói."
+    },
+    {
+      "id": "a1-02-03-17",
+      "vi": "Âm /t/ ở đầu từ “top”.",
+      "en": "The /t/ sound is at the start of “top”.",
+      "explanation": "“The /t/ sound” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-02-03-18",
+      "vi": "Tôi nghe âm /v/ ở đầu từ “van”.",
+      "en": "I hear /v/ at the start of “van”.",
+      "explanation": "“Hear” nhấn mạnh âm nghe được, không chỉ chữ V trong cách viết."
+    },
+    {
+      "id": "a1-02-03-19",
+      "vi": "Hãy đọc âm /j/ ở đầu từ “yes”.",
+      "en": "Say the /j/ sound at the start of “yes”.",
+      "explanation": "Chữ Y trong “yes” biểu thị âm /j/; “at the start of” nêu vị trí âm."
+    },
+    {
+      "id": "a1-02-03-20",
+      "vi": "Tôi nghe âm /z/ ở đầu từ “zoo”.",
+      "en": "I hear /z/ at the start of “zoo”.",
+      "explanation": "Âm /z/ ở đầu “zoo”; “hear” dùng khi nói về cách phát âm."
+    }
+  ]
+}

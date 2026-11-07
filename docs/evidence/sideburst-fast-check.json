@@ -1,0 +1,32 @@
+{
+  "playbackRate": 2,
+  "results": [
+    {
+      "mode": "desktop-full",
+      "runtimeMs": 1253.4000000022352,
+      "centerDx": 0,
+      "centerDy": 0,
+      "movementPx": 165.86708933407365,
+      "intervalMs": 131.90000000223517,
+      "pageErrors": []
+    },
+    {
+      "mode": "desktop-reduced",
+      "runtimeMs": 1001.2000000029802,
+      "centerDx": 0,
+      "centerDy": 0,
+      "movementPx": 84.52272000442639,
+      "intervalMs": 125.10000000149012,
+      "pageErrors": []
+    },
+    {
+      "mode": "mobile-reduced",
+      "runtimeMs": 1002.8000000007451,
+      "centerDx": 0,
+      "centerDy": 0,
+      "movementPx": 53.40917500414,
+      "intervalMs": 131.89999999850988,
+      "pageErrors": []
+    }
+  ]
+}

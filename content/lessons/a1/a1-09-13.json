@@ -1,0 +1,130 @@
+{
+  "id": "a1-09-13",
+  "level": "A1",
+  "topicNumber": 9,
+  "topic": "Quần áo",
+  "lessonNumber": 13,
+  "title": "Luyện nói theo cặp: Chọn quần áo theo thời tiết và Hỏi giá áo quần",
+  "sentences": [
+    {
+      "id": "a1-09-13-01",
+      "vi": "Hôm nay trời lạnh phải không?",
+      "en": "It's cold today, isn't it?",
+      "explanation": "Câu hỏi đuôi “isn't it?” dùng để xác nhận thời tiết."
+    },
+    {
+      "id": "a1-09-13-02",
+      "vi": "Đúng vậy, tôi cần một chiếc áo khoác.",
+      "en": "Yes, I need a coat.",
+      "explanation": "“Need” chỉ nhu cầu; “a coat” là áo khoác giữ ấm."
+    },
+    {
+      "id": "a1-09-13-03",
+      "vi": "Chiếc áo khoác này giá bao nhiêu?",
+      "en": "How much is this coat?",
+      "explanation": "“How much” hỏi giá của chiếc áo khoác cụ thể."
+    },
+    {
+      "id": "a1-09-13-04",
+      "vi": "Nó giá ba mươi đô la.",
+      "en": "It's thirty dollars.",
+      "explanation": "“It's” thay cho áo khoác; giá tiền theo sau “is”."
+    },
+    {
+      "id": "a1-09-13-05",
+      "vi": "Giá đó hơi cao đối với tôi.",
+      "en": "That's a little expensive for me.",
+      "explanation": "“A little expensive” là hơi đắt; “for me” chỉ đánh giá cá nhân."
+    },
+    {
+      "id": "a1-09-13-06",
+      "vi": "Chiếc áo khoác màu xanh rẻ hơn.",
+      "en": "The blue coat is cheaper.",
+      "explanation": "“Cheaper” là rẻ hơn; “blue” đứng trước “coat”."
+    },
+    {
+      "id": "a1-09-13-07",
+      "vi": "Nó giá bao nhiêu?",
+      "en": "How much is it?",
+      "explanation": "“It” thay cho chiếc áo khoác xanh vừa nhắc."
+    },
+    {
+      "id": "a1-09-13-08",
+      "vi": "Nó giá hai mươi đô la.",
+      "en": "It's twenty dollars.",
+      "explanation": "Cấu trúc “It's + giá tiền” trả lời câu hỏi về giá."
+    },
+    {
+      "id": "a1-09-13-09",
+      "vi": "Tôi sẽ thử chiếc áo khoác màu xanh.",
+      "en": "I'll try on the blue coat.",
+      "explanation": "“Try on” là mặc thử; “I'll” nêu quyết định."
+    },
+    {
+      "id": "a1-09-13-10",
+      "vi": "Trời đang mưa, bạn cần áo mưa không?",
+      "en": "It's raining. Do you need a raincoat?",
+      "explanation": "“It's raining” chỉ trời đang mưa; “do you need” hỏi nhu cầu."
+    },
+    {
+      "id": "a1-09-13-11",
+      "vi": "Có, áo mưa màu vàng giá bao nhiêu?",
+      "en": "Yes. How much is the yellow raincoat?",
+      "explanation": "“The yellow raincoat” chỉ chiếc áo mưa màu vàng cụ thể."
+    },
+    {
+      "id": "a1-09-13-12",
+      "vi": "Áo mưa đó giá mười lăm đô la.",
+      "en": "That raincoat is fifteen dollars.",
+      "explanation": "“That” trỏ chiếc áo đã nhắc; “is” nối với giá."
+    },
+    {
+      "id": "a1-09-13-13",
+      "vi": "Hôm nay trời nóng, bạn muốn mua gì?",
+      "en": "It's hot today. What would you like to buy?",
+      "explanation": "“Would you like to buy” hỏi dự định mua một cách lịch sự."
+    },
+    {
+      "id": "a1-09-13-14",
+      "vi": "Tôi muốn mua một chiếc áo phông nhẹ.",
+      "en": "I'd like to buy a light T-shirt.",
+      "explanation": "“Light” chỉ áo mỏng, nhẹ, hợp trời nóng."
+    },
+    {
+      "id": "a1-09-13-15",
+      "vi": "Chiếc áo phông trắng giá mười đô la.",
+      "en": "The white T-shirt is ten dollars.",
+      "explanation": "Màu đứng trước danh từ; giá theo sau “is”."
+    },
+    {
+      "id": "a1-09-13-16",
+      "vi": "Tôi cũng cần một chiếc mũ.",
+      "en": "I also need a hat.",
+      "explanation": "“Also” bổ sung món đồ cần mua."
+    },
+    {
+      "id": "a1-09-13-17",
+      "vi": "Chiếc mũ đó giá tám đô la.",
+      "en": "That hat is eight dollars.",
+      "explanation": "“That hat” chỉ chiếc mũ đang xem; “is” nêu giá."
+    },
+    {
+      "id": "a1-09-13-18",
+      "vi": "Áo phông và mũ tổng cộng bao nhiêu?",
+      "en": "How much are the T-shirt and hat together?",
+      "explanation": "Hai món đồ làm chủ ngữ số nhiều nên dùng “are”; “together” là cộng lại."
+    },
+    {
+      "id": "a1-09-13-19",
+      "vi": "Tổng cộng là mười tám đô la.",
+      "en": "They're eighteen dollars altogether.",
+      "explanation": "“Altogether” nghĩa là tổng cộng; “they're” thay cho hai món đồ."
+    },
+    {
+      "id": "a1-09-13-20",
+      "vi": "Tôi sẽ mua cả hai.",
+      "en": "I'll buy both.",
+      "explanation": "“Both” chỉ cả hai món hàng vừa nói."
+    }
+  ]
+}

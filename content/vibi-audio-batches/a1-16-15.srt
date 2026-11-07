@@ -1,0 +1,84 @@
+1
+00:00:00,075 --> 00:00:01,640
+Is it sunny where you live today?
+
+2
+00:00:02,067 --> 00:00:04,680
+Yes, it's sunny and pleasant today.
+
+3
+00:00:05,153 --> 00:00:07,320
+What do you usually do on sunny days?
+
+4
+00:00:07,675 --> 00:00:09,320
+I usually cycle to the park.
+
+5
+00:00:09,574 --> 00:00:10,600
+Who do you go with?
+
+6
+00:00:10,904 --> 00:00:12,360
+I go with my younger brother.
+
+7
+00:00:12,810 --> 00:00:14,200
+What do you two do at the park?
+
+8
+00:00:14,521 --> 00:00:16,760
+We play badminton in the shade of the trees.
+
+9
+00:00:17,023 --> 00:00:18,200
+Remember to bring water.
+
+10
+00:00:18,379 --> 00:00:19,080
+Of course.
+
+11
+00:00:19,450 --> 00:00:20,920
+I always bring a water bottle.
+
+12
+00:00:21,196 --> 00:00:22,840
+What is summer like where you live?
+
+13
+00:00:23,103 --> 00:00:25,000
+Summer is usually hot and rainy.
+
+14
+00:00:25,188 --> 00:00:26,680
+Is it sunny on summer mornings?
+
+15
+00:00:26,885 --> 00:00:29,320
+Yes, but it may rain in the afternoon.
+
+16
+00:00:29,586 --> 00:00:31,080
+So when do you go to the park?
+
+17
+00:00:31,386 --> 00:00:33,400
+I go in the morning when it isn't too hot.
+
+18
+00:00:33,587 --> 00:00:35,080
+Is winter cold where you live?
+
+19
+00:00:35,519 --> 00:00:37,640
+Yes, I wear a coat in winter.
+
+20
+00:00:37,970 --> 00:00:39,800
+What kind of weather do you like best?
+
+21
+00:00:40,177 --> 00:00:43,560
+I like cool, sunny days because I can play outside.
+

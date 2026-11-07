@@ -1,0 +1,80 @@
+1
+00:00:00,070 --> 00:00:02,920
+Read the messages about Lan's family hotel booking.
+
+2
+00:00:03,337 --> 00:00:07,240
+Lan's family wants to travel from August sixth to August eighth.
+
+3
+00:00:07,616 --> 00:00:10,760
+Lan asks if the hotel has a room for those two nights.
+
+4
+00:00:11,144 --> 00:00:13,320
+The clerk asks how many guests are coming.
+
+5
+00:00:13,788 --> 00:00:16,280
+Lan says there are two adults and two children.
+
+6
+00:00:16,719 --> 00:00:19,480
+One child is seven, and the other is ten.
+
+7
+00:00:19,979 --> 00:00:22,280
+Lan wants one room for the whole family.
+
+8
+00:00:22,601 --> 00:00:24,200
+The clerk checks the family rooms.
+
+9
+00:00:24,375 --> 00:00:27,240
+One family room is available on the night of the sixth.
+
+10
+00:00:27,491 --> 00:00:30,200
+But the hotel is fully booked on the night of the seventh.
+
+11
+00:00:30,518 --> 00:00:33,160
+Lan asks if the eighth and ninth are available.
+
+12
+00:00:33,336 --> 00:00:35,480
+The clerk says both nights are available.
+
+13
+00:00:35,598 --> 00:00:37,320
+The family can check in on the eighth.
+
+14
+00:00:37,504 --> 00:00:39,000
+They will check out on the tenth.
+
+15
+00:00:39,200 --> 00:00:41,320
+Lan asks if the room has enough beds.
+
+16
+00:00:41,545 --> 00:00:44,360
+The room has one large bed and two small beds.
+
+17
+00:00:44,471 --> 00:00:46,440
+The adults will sleep in the large bed.
+
+18
+00:00:46,794 --> 00:00:48,680
+Each child will have a small bed.
+
+19
+00:00:48,983 --> 00:00:51,640
+Lan confirms four guests for two nights.
+
+20
+00:00:51,876 --> 00:00:53,720
+The clerk sends Lan the new dates.
+

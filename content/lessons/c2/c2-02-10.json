@@ -1,0 +1,130 @@
+{
+  "id": "c2-02-10",
+  "level": "C2",
+  "topicNumber": 2,
+  "topic": "Quyền lực của ngôn ngữ và cách diễn đạt",
+  "lessonNumber": 10,
+  "title": "Viết bài diễn giải phong cách",
+  "sentences": [
+    {
+      "id": "c2-02-10-01",
+      "vi": "Bài diễn giải này xem xét vì sao cùng một đề nghị nghe như mệnh lệnh trong bản ghi nhớ nhưng như lời mời trong thư cá nhân.",
+      "en": "This stylistic analysis asks why the same proposal sounds like an order in a memo but an invitation in a personal letter.",
+      "explanation": "‘Asks why’ nêu câu hỏi phân tích; ‘but’ đối chiếu hai thể loại."
+    },
+    {
+      "id": "c2-02-10-02",
+      "vi": "Bản ghi nhớ mở bằng 'phải hoàn thành', đặt nghĩa vụ trước người thực hiện.",
+      "en": "The memo opens with 'must be completed', placing the obligation before the person responsible.",
+      "explanation": "‘Placing’ giải thích hiệu ứng của cấu trúc bị động."
+    },
+    {
+      "id": "c2-02-10-03",
+      "vi": "Lá thư bắt đầu bằng 'liệu bạn có thể giúp', trao cho người nhận cảm giác được lựa chọn.",
+      "en": "The letter begins with 'could you help', giving the recipient a sense of choice.",
+      "explanation": "‘Giving’ nối câu hỏi lịch sự với tác động giao tiếp."
+    },
+    {
+      "id": "c2-02-10-04",
+      "vi": "Sự khác biệt không chỉ nằm ở một động từ mà ở quan hệ mỗi văn bản dựng lên.",
+      "en": "The difference lies not in one verb alone but in the relationship each text constructs.",
+      "explanation": "‘Not ... alone but’ mở rộng phân tích từ từ vựng sang quan hệ."
+    },
+    {
+      "id": "c2-02-10-05",
+      "vi": "Bản ghi nhớ giả định người nhận đang ở trong một hệ thống thứ bậc.",
+      "en": "The memo assumes that its readers occupy a hierarchy.",
+      "explanation": "‘Assumes that’ nêu tiền đề ngầm của phong cách hành chính."
+    },
+    {
+      "id": "c2-02-10-06",
+      "vi": "Lá thư giả định người viết cần thuyết phục một người có thể từ chối.",
+      "en": "The letter assumes that the writer must persuade someone who can refuse.",
+      "explanation": "‘Who can refuse’ chỉ quyền lựa chọn của người nhận."
+    },
+    {
+      "id": "c2-02-10-07",
+      "vi": "Tuy nhiên, lời mời lịch sự vẫn có thể là mệnh lệnh nếu người viết có quyền phạt.",
+      "en": "Yet a polite invitation can still function as an order if the writer can impose a penalty.",
+      "explanation": "‘Can still function as’ tách hình thức lịch sự khỏi quyền lực thực tế."
+    },
+    {
+      "id": "c2-02-10-08",
+      "vi": "Vì vậy, phân tích phong cách phải xét cả giọng điệu lẫn hoàn cảnh sử dụng.",
+      "en": "Stylistic analysis must therefore consider tone as well as the circumstances of use.",
+      "explanation": "‘As well as’ kết hợp đặc điểm văn bản với bối cảnh."
+    },
+    {
+      "id": "c2-02-10-09",
+      "vi": "Bản ghi nhớ dùng danh từ trừu tượng 'triển khai' thay cho động từ chỉ ai làm gì.",
+      "en": "The memo uses the abstract noun 'implementation' instead of a verb showing who does what.",
+      "explanation": "‘Instead of’ nêu lựa chọn ngữ pháp che chủ thể."
+    },
+    {
+      "id": "c2-02-10-10",
+      "vi": "Lá thư dùng động từ 'gửi' và ghi rõ ngày, khiến hành động dễ hình dung hơn.",
+      "en": "The letter uses 'send' and gives a date, making the action easier to picture.",
+      "explanation": "‘Making’ nêu tác dụng của động từ cụ thể và thời điểm."
+    },
+    {
+      "id": "c2-02-10-11",
+      "vi": "Nhưng sự cụ thể cũng có thể phục vụ kiểm soát nếu mọi bước đều bị giám sát quá mức.",
+      "en": "Yet specificity can also enable control when every step is monitored excessively.",
+      "explanation": "‘Can also’ bổ sung mặt khác của tính cụ thể."
+    },
+    {
+      "id": "c2-02-10-12",
+      "vi": "Không nên mặc nhiên xem văn bản thân mật là đạo đức hơn văn bản trang trọng.",
+      "en": "We should not assume that an informal text is more ethical than a formal one.",
+      "explanation": "‘Should not assume’ bác phán đoán đạo đức chỉ từ phong cách."
+    },
+    {
+      "id": "c2-02-10-13",
+      "vi": "Một thông báo khẩn đôi khi cần mệnh lệnh ngắn để tránh nhầm lẫn.",
+      "en": "An urgent notice sometimes needs a short command to prevent confusion.",
+      "explanation": "‘To prevent’ nêu mục đích hợp lý của câu mệnh lệnh."
+    },
+    {
+      "id": "c2-02-10-14",
+      "vi": "Một lời giải thích dài trong hoàn cảnh ấy có thể làm chậm hành động cần thiết.",
+      "en": "A lengthy explanation in that setting might delay necessary action.",
+      "explanation": "‘Might’ đánh giá khả năng theo bối cảnh khẩn cấp."
+    },
+    {
+      "id": "c2-02-10-15",
+      "vi": "Ngược lại, quyết định lâu dài cần lý do đủ rõ để người chịu ảnh hưởng phản hồi.",
+      "en": "By contrast, a lasting decision calls for reasons clear enough for those affected to respond.",
+      "explanation": "‘By contrast’ đổi bối cảnh; ‘enough for’ nêu chuẩn minh bạch."
+    },
+    {
+      "id": "c2-02-10-16",
+      "vi": "Phong cách phù hợp phụ thuộc vào mục đích, người đọc và quyền phản hồi của họ.",
+      "en": "Appropriate style depends on purpose, audience and their ability to respond.",
+      "explanation": "‘Depends on’ liệt kê ba yếu tố đánh giá phong cách."
+    },
+    {
+      "id": "c2-02-10-17",
+      "vi": "Trong bản thảo mới, tôi thay câu 'việc điều chỉnh sẽ được tiến hành' bằng 'chúng tôi sẽ giảm giờ mở cửa'.",
+      "en": "In the revision, I replace 'adjustments will be made' with 'we will shorten opening hours'.",
+      "explanation": "‘Replace ... with’ cho ví dụ sửa câu để nêu chủ thể và hành động."
+    },
+    {
+      "id": "c2-02-10-18",
+      "vi": "Câu mới không mềm hơn, nhưng cho người đọc thông tin họ cần để đánh giá quyết định.",
+      "en": "The new sentence is no gentler, but it gives readers what they need to assess the decision.",
+      "explanation": "‘But’ giải thích lợi ích của câu rõ thay vì câu dịu."
+    },
+    {
+      "id": "c2-02-10-19",
+      "vi": "Tôi vẫn giữ lời giải thích về lý do và cách người dân có thể góp ý.",
+      "en": "I also retain an explanation of the reasons and how residents can comment.",
+      "explanation": "‘Also retain’ bổ sung thông tin cần có sau câu hành động."
+    },
+    {
+      "id": "c2-02-10-20",
+      "vi": "Diễn giải phong cách tốt chỉ ra hình thức ngôn ngữ tạo điều kiện cho hành động nào.",
+      "en": "A sound stylistic analysis shows which actions a form of language makes possible.",
+      "explanation": "‘Which actions’ kết luận bằng chức năng thực tế của phong cách."
+    }
+  ]
+}

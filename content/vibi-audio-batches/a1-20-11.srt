@@ -1,0 +1,64 @@
+1
+00:00:00,096 --> 00:00:04,760
+I hear the sentence, “I like apples.” The speaker likes eating apples.
+
+2
+00:00:05,078 --> 00:00:10,280
+I hear the sentence, “I don't like apples.” The speaker doesn't like eating apples.
+
+3
+00:00:10,531 --> 00:00:11,880
+I hear the word “rice”.
+
+4
+00:00:12,129 --> 00:00:13,400
+The person likes rice.
+
+5
+00:00:13,665 --> 00:00:14,920
+I hear the word “fish”.
+
+6
+00:00:15,246 --> 00:00:16,520
+The speaker doesn't like fish.
+
+7
+00:00:16,841 --> 00:00:18,440
+I hear the phrase “chicken soup”.
+
+8
+00:00:18,854 --> 00:00:20,360
+The speaker likes chicken soup.
+
+9
+00:00:20,754 --> 00:00:22,040
+I hear the word “onions”.
+
+10
+00:00:22,369 --> 00:00:23,800
+The speaker doesn't like onions.
+
+11
+00:00:23,933 --> 00:00:29,880
+I hear the sentence, “My younger sibling likes bananas.” The speaker's younger sibling likes bananas.
+
+12
+00:00:30,317 --> 00:00:35,880
+I hear the sentence, “My father doesn't like coffee.” The speaker's father doesn't like coffee.
+
+13
+00:00:36,274 --> 00:00:38,520
+Choose the picture of the food the speaker likes.
+
+14
+00:00:38,778 --> 00:00:41,000
+Cross out the food the speaker doesn't like.
+
+15
+00:00:41,308 --> 00:00:44,520
+I hear one positive sentence and one negative sentence.
+
+16
+00:00:44,788 --> 00:00:47,320
+Write “likes” or “doesn't like” next to the food name.
+

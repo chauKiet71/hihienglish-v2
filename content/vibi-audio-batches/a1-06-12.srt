@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:01,880
+There are three pens on the desk.
+
+2
+00:00:02,151 --> 00:00:03,240
+Two pens are blue.
+
+3
+00:00:03,438 --> 00:00:04,680
+The other pen is red.
+
+4
+00:00:04,884 --> 00:00:06,360
+How many blue pens are there?
+
+5
+00:00:06,557 --> 00:00:08,039
+There are two blue pens.
+
+6
+00:00:08,236 --> 00:00:10,040
+There are four notebooks in the bag.
+
+7
+00:00:10,302 --> 00:00:11,560
+One notebook is yellow.
+
+8
+00:00:11,803 --> 00:00:13,080
+Three notebooks are white.
+
+9
+00:00:13,309 --> 00:00:14,760
+How many white notebooks are there?
+
+10
+00:00:14,982 --> 00:00:16,440
+There are three white notebooks.
+
+11
+00:00:16,700 --> 00:00:18,280
+There are five books on the shelf.
+
+12
+00:00:18,424 --> 00:00:19,960
+Two books have green covers.
+
+13
+00:00:20,101 --> 00:00:21,560
+Three books have black covers.
+
+14
+00:00:21,747 --> 00:00:23,160
+Which book has a green cover?
+
+15
+00:00:23,423 --> 00:00:25,320
+There is an orange book on the desk.
+
+16
+00:00:25,541 --> 00:00:27,640
+There are two pink erasers in the box.
+
+17
+00:00:27,770 --> 00:00:29,800
+Are there any blue erasers in that box?
+
+18
+00:00:29,985 --> 00:00:32,520
+No, there are no blue erasers in the box.
+
+19
+00:00:32,699 --> 00:00:34,520
+There are fifteen objects in total.
+
+20
+00:00:34,693 --> 00:00:36,120
+Count the red objects again.
+

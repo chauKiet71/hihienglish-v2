@@ -1,0 +1,80 @@
+1
+00:00:00,071 --> 00:00:00,840
+What is this?
+
+2
+00:00:01,097 --> 00:00:01,880
+What is that?
+
+3
+00:00:02,081 --> 00:00:02,840
+Is this a pen?
+
+4
+00:00:03,100 --> 00:00:04,600
+Yes, it is a pen.
+
+5
+00:00:04,806 --> 00:00:06,280
+No, it is a pencil.
+
+6
+00:00:06,549 --> 00:00:07,480
+What do you call this?
+
+7
+00:00:07,607 --> 00:00:08,440
+It's a ruler.
+
+8
+00:00:08,630 --> 00:00:09,640
+What is that for?
+
+9
+00:00:09,849 --> 00:00:11,480
+It's for drawing straight lines.
+
+10
+00:00:11,667 --> 00:00:12,680
+What is this called?
+
+11
+00:00:12,966 --> 00:00:14,040
+It's called an eraser.
+
+12
+00:00:14,219 --> 00:00:15,240
+Do you know this word?
+
+13
+00:00:15,527 --> 00:00:16,840
+I don't know its English name.
+
+14
+00:00:17,039 --> 00:00:18,040
+Can you say its name?
+
+15
+00:00:18,253 --> 00:00:19,480
+Please say that word again.
+
+16
+00:00:19,699 --> 00:00:20,920
+Is this a pencil case?
+
+17
+00:00:21,109 --> 00:00:22,920
+Yes, it's my pencil case.
+
+18
+00:00:23,097 --> 00:00:24,120
+Where are the scissors?
+
+19
+00:00:24,328 --> 00:00:25,320
+They are in the drawer.
+
+20
+00:00:25,504 --> 00:00:27,160
+Thanks, now I know its name.
+

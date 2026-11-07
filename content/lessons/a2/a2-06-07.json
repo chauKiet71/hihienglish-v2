@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-07",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 7,
+  "title": "Kiểm tra đã hiểu đường",
+  "sentences": [
+    {
+      "id": "a2-06-07-01",
+      "vi": "Để tôi nhắc lại đường đi xem đúng chưa.",
+      "en": "Let me repeat the directions to check I understood.",
+      "explanation": "“Repeat the directions” là nhắc lại chỉ dẫn; “to check” nêu mục đích."
+    },
+    {
+      "id": "a2-06-07-02",
+      "vi": "Trước tiên tôi đi thẳng đến đèn giao thông.",
+      "en": "First, I go straight to the traffic lights.",
+      "explanation": "“First” là bước đầu; “go straight” là đi thẳng."
+    },
+    {
+      "id": "a2-06-07-03",
+      "vi": "Sau đó tôi rẽ trái, đúng không?",
+      "en": "Then I turn left, right?",
+      "explanation": "“Then” nêu bước sau; “right?” hỏi xác nhận."
+    },
+    {
+      "id": "a2-06-07-04",
+      "vi": "Đúng, hãy rẽ trái ở đèn giao thông.",
+      "en": "Yes, turn left at the traffic lights.",
+      "explanation": "“At” xác định vị trí rẽ."
+    },
+    {
+      "id": "a2-06-07-05",
+      "vi": "Tôi có cần đi qua ngân hàng không?",
+      "en": "Do I need to go past the bank?",
+      "explanation": "“Go past” là đi qua; “need to” hỏi có cần."
+    },
+    {
+      "id": "a2-06-07-06",
+      "vi": "Có, ngân hàng sẽ ở bên phải bạn.",
+      "en": "Yes, the bank will be on your right.",
+      "explanation": "“On your right” là bên phải người đi."
+    },
+    {
+      "id": "a2-06-07-07",
+      "vi": "Sau ngân hàng tôi rẽ phải ngay à?",
+      "en": "Do I turn right immediately after the bank?",
+      "explanation": "“Immediately after” nghĩa là ngay sau mốc."
+    },
+    {
+      "id": "a2-06-07-08",
+      "vi": "Chưa, hãy đi thẳng thêm một dãy nhà.",
+      "en": "Not yet. Go straight for one more block.",
+      "explanation": "“Not yet” là chưa; “one more block” là thêm một dãy."
+    },
+    {
+      "id": "a2-06-07-09",
+      "vi": "À, tôi rẽ ở cửa hàng sách phải không?",
+      "en": "Oh, I turn at the bookshop, don't I?",
+      "explanation": "Đuôi hỏi “don't I?” dùng để xác nhận điều mình nghĩ."
+    },
+    {
+      "id": "a2-06-07-10",
+      "vi": "Đúng rồi, hãy rẽ phải tại cửa hàng sách.",
+      "en": "That's right. Turn right at the bookshop.",
+      "explanation": "“That's right” là xác nhận; “at” chỉ mốc rẽ."
+    },
+    {
+      "id": "a2-06-07-11",
+      "vi": "Như vậy tôi sẽ thấy bưu điện trước mặt.",
+      "en": "So I'll see the post office ahead of me.",
+      "explanation": "“So” nêu kết quả; “ahead of me” là phía trước."
+    },
+    {
+      "id": "a2-06-07-12",
+      "vi": "Bạn nói đúng, bưu điện ở cuối phố.",
+      "en": "Exactly, the post office is at the end of the street.",
+      "explanation": "“At the end of” là ở cuối phố."
+    },
+    {
+      "id": "a2-06-07-13",
+      "vi": "Tôi đi bộ đến đó mất khoảng bao lâu?",
+      "en": "About how long will it take me to walk there?",
+      "explanation": "“How long will it take me” hỏi thời gian cá nhân cần."
+    },
+    {
+      "id": "a2-06-07-14",
+      "vi": "Khoảng tám phút từ đây.",
+      "en": "About eight minutes from here.",
+      "explanation": "“From here” lấy vị trí hiện tại làm mốc."
+    },
+    {
+      "id": "a2-06-07-15",
+      "vi": "Giờ tôi đã hiểu chỗ cần rẽ.",
+      "en": "I understand where I need to turn now.",
+      "explanation": "“Where I need to turn” là nơi cần rẽ."
+    },
+    {
+      "id": "a2-06-07-16",
+      "vi": "Bạn có thể chỉ lại chỗ cửa hàng sách trên bản đồ không?",
+      "en": "Could you show me the bookshop on the map again?",
+      "explanation": "“Could you” nhờ lịch sự; “again” là lại."
+    },
+    {
+      "id": "a2-06-07-17",
+      "vi": "Đây, cửa hàng sách nằm đối diện tiệm bánh.",
+      "en": "Here it is. The bookshop is opposite the bakery.",
+      "explanation": "“Opposite” là đối diện; “here it is” dùng khi chỉ vị trí."
+    },
+    {
+      "id": "a2-06-07-18",
+      "vi": "Tôi sẽ tìm tiệm bánh để khỏi đi quá.",
+      "en": "I'll look for the bakery so I don't go too far.",
+      "explanation": "“So” nêu mục đích; “too far” là quá xa."
+    },
+    {
+      "id": "a2-06-07-19",
+      "vi": "Tôi sẽ dùng tiệm bánh làm mốc để nhận ra chỗ rẽ.",
+      "en": "I'll use the bakery as a landmark for the turn.",
+      "explanation": "“As a landmark” là làm mốc; “for the turn” là cho chỗ rẽ."
+    },
+    {
+      "id": "a2-06-07-20",
+      "vi": "Đúng, giờ bạn đã nắm đúng đường rồi.",
+      "en": "Yes, you've got the directions right now.",
+      "explanation": "“Got ... right” nghĩa là hiểu đúng; “directions” là chỉ đường."
+    }
+  ]
+}

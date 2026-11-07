@@ -1,0 +1,130 @@
+{
+  "id": "a1-12-05",
+  "level": "A1",
+  "topicNumber": 12,
+  "topic": "Trường học",
+  "lessonNumber": 5,
+  "title": "Nói môn học yêu thích",
+  "sentences": [
+    {
+      "id": "a1-12-05-01",
+      "vi": "Môn học yêu thích của bạn là gì?",
+      "en": "What's your favorite subject?",
+      "explanation": "“Favorite subject” là môn học thích nhất."
+    },
+    {
+      "id": "a1-12-05-02",
+      "vi": "Môn học yêu thích của tôi là tiếng Anh.",
+      "en": "My favorite subject is English.",
+      "explanation": "“English” viết hoa; “is” nối chủ ngữ với tên môn."
+    },
+    {
+      "id": "a1-12-05-03",
+      "vi": "Tôi thích học từ mới.",
+      "en": "I like learning new words.",
+      "explanation": "“Like learning” nêu sở thích; “new words” là từ mới."
+    },
+    {
+      "id": "a1-12-05-04",
+      "vi": "Em gái tôi thích môn Toán nhất.",
+      "en": "My younger sister likes math best.",
+      "explanation": "“Likes” đi với chủ ngữ số ít; “best” nhấn mạnh thích nhất."
+    },
+    {
+      "id": "a1-12-05-05",
+      "vi": "Em ấy thích giải bài toán.",
+      "en": "She likes solving math problems.",
+      "explanation": "“Likes solving” nói hoạt động yêu thích; “math problems” là bài toán."
+    },
+    {
+      "id": "a1-12-05-06",
+      "vi": "Bạn có thích môn Khoa học không?",
+      "en": "Do you like science?",
+      "explanation": "“Do you like” hỏi sở thích; “science” là môn Khoa học."
+    },
+    {
+      "id": "a1-12-05-07",
+      "vi": "Có, tôi thích làm thí nghiệm.",
+      "en": "Yes, I like doing experiments.",
+      "explanation": "“Like doing” diễn tả sở thích làm một việc."
+    },
+    {
+      "id": "a1-12-05-08",
+      "vi": "Tôi thích môn Mĩ thuật hơn môn Lịch sử.",
+      "en": "I prefer art to history.",
+      "explanation": "“Prefer A to B” nghĩa là thích A hơn B."
+    },
+    {
+      "id": "a1-12-05-09",
+      "vi": "Tôi thích vẽ tranh trong giờ Mĩ thuật.",
+      "en": "I enjoy drawing in art class.",
+      "explanation": "“Enjoy drawing” là thích vẽ; “in art class” chỉ giờ học."
+    },
+    {
+      "id": "a1-12-05-10",
+      "vi": "Bố tôi từng thích môn Địa lý.",
+      "en": "My father used to like geography.",
+      "explanation": "“Used to” nói sở thích trong quá khứ."
+    },
+    {
+      "id": "a1-12-05-11",
+      "vi": "Bạn tôi thích môn Thể dục.",
+      "en": "My friend likes PE.",
+      "explanation": "“Likes” thêm “s” với chủ ngữ số ít; “PE” là Thể dục."
+    },
+    {
+      "id": "a1-12-05-12",
+      "vi": "Bạn ấy thích chạy và chơi bóng.",
+      "en": "My friend likes running and playing ball games.",
+      "explanation": "“And” nối hai hoạt động yêu thích."
+    },
+    {
+      "id": "a1-12-05-13",
+      "vi": "Môn Âm nhạc cũng rất vui.",
+      "en": "Music is fun too.",
+      "explanation": "“Too” nghĩa là cũng; “fun” là vui."
+    },
+    {
+      "id": "a1-12-05-14",
+      "vi": "Tôi thích hát cùng bạn bè.",
+      "en": "I like singing with my friends.",
+      "explanation": "“Like singing” diễn tả sở thích; “with” chỉ cùng ai."
+    },
+    {
+      "id": "a1-12-05-15",
+      "vi": "Tôi không thích bài kiểm tra khó.",
+      "en": "I don't like difficult tests.",
+      "explanation": "“Don't like” là không thích; “difficult” tả bài kiểm tra."
+    },
+    {
+      "id": "a1-12-05-16",
+      "vi": "Nhưng tôi thích học điều mới.",
+      "en": "But I like learning new things.",
+      "explanation": "“But” chuyển sang ý đối lập; “new things” là điều mới."
+    },
+    {
+      "id": "a1-12-05-17",
+      "vi": "Thầy giáo hỏi cả lớp về môn học yêu thích.",
+      "en": "The teacher asks the class about their favorite subjects.",
+      "explanation": "“Asks ... about” nghĩa là hỏi về một chủ đề."
+    },
+    {
+      "id": "a1-12-05-18",
+      "vi": "Ba học sinh chọn môn Tin học.",
+      "en": "Three students choose computer science.",
+      "explanation": "“Three students” số nhiều nên động từ “choose” không thêm “s”."
+    },
+    {
+      "id": "a1-12-05-19",
+      "vi": "Tôi thích môn học này vì giáo viên rất tốt.",
+      "en": "I like this subject because the teacher is kind.",
+      "explanation": "“Because” nêu lý do; “kind” là tốt bụng."
+    },
+    {
+      "id": "a1-12-05-20",
+      "vi": "Ngày mai tôi có tiết học yêu thích.",
+      "en": "I have my favorite class tomorrow.",
+      "explanation": "“Favorite class” là tiết học yêu thích; “tomorrow” là ngày mai."
+    }
+  ]
+}

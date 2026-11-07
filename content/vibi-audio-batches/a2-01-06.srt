@@ -1,0 +1,80 @@
+1
+00:00:00,075 --> 00:00:01,880
+I usually get up before seven.
+
+2
+00:00:02,143 --> 00:00:04,280
+I always drink water after I wake up.
+
+3
+00:00:04,528 --> 00:00:06,440
+I have breakfast at home most days.
+
+4
+00:00:06,642 --> 00:00:09,080
+I sometimes buy a sandwich on my way to school.
+
+5
+00:00:09,359 --> 00:00:11,000
+I usually take the bus to school.
+
+6
+00:00:11,400 --> 00:00:13,320
+I rarely arrive late for class.
+
+7
+00:00:13,547 --> 00:00:15,880
+I check my timetable before the first class.
+
+8
+00:00:16,013 --> 00:00:18,440
+I take notes when the teacher explains the lesson.
+
+9
+00:00:18,634 --> 00:00:21,080
+I usually ask questions when I don't understand.
+
+10
+00:00:21,253 --> 00:00:23,720
+Between classes, I talk to my friends.
+
+11
+00:00:24,141 --> 00:00:26,440
+I have lunch at school three times a week.
+
+12
+00:00:26,788 --> 00:00:29,400
+I usually have two more classes in the afternoon.
+
+13
+00:00:29,862 --> 00:00:32,119
+After school, I go straight home.
+
+14
+00:00:32,524 --> 00:00:34,920
+I rest for a while and then do my homework.
+
+15
+00:00:35,297 --> 00:00:36,920
+I help my mother prepare dinner.
+
+16
+00:00:37,173 --> 00:00:38,680
+We usually have dinner together.
+
+17
+00:00:39,090 --> 00:00:41,080
+I don't often watch TV in the evening.
+
+18
+00:00:41,432 --> 00:00:43,320
+I often read for about half an hour.
+
+19
+00:00:43,575 --> 00:00:45,880
+Before I go to bed, I set my alarm.
+
+20
+00:00:46,209 --> 00:00:48,440
+These habits help me keep my day organized.
+

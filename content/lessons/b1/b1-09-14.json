@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-14",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 14,
+  "title": "Viết đoạn giải thích về: Nói về phí phát sinh và Đề xuất cách giảm chi",
+  "sentences": [
+    {"id":"b1-09-14-01","vi":"Tôi viết một đoạn giải thích vì sao giá món ăn trên ứng dụng chưa phải tổng tiền phải trả.","en":"I write a paragraph explaining why the price of a meal in an app is not the final amount to pay.","explanation":"‘Explaining why’ nêu nội dung đoạn viết; ‘final amount’ là tổng tiền cuối cùng."},
+    {"id":"b1-09-14-02","vi":"Câu đầu của tôi nêu rõ rằng phí thêm có thể làm một đơn hàng đắt hơn dự tính.","en":"My opening sentence states that extra fees can make an order cost more than expected.","explanation":"‘States that’ dẫn ý chính; ‘more than expected’ so sánh tổng tiền với dự tính."},
+    {"id":"b1-09-14-03","vi":"Sau đó, tôi kể tên những khoản cần xem trên màn hình thanh toán.","en":"Next, I name the charges to check on the payment screen.","explanation":"‘Next’ chỉ bước triển khai ý; ‘charges to check’ là các khoản phí cần xem."},
+    {"id":"b1-09-14-04","vi":"Phí giao hàng có thể được cộng sau khi người mua chọn địa chỉ.","en":"A delivery fee may be added after the customer chooses an address.","explanation":"‘May be added’ nêu khả năng bị cộng phí; ‘after’ chỉ bước xảy ra trước."},
+    {"id":"b1-09-14-05","vi":"Ứng dụng trong ví dụ của tôi còn hiển thị một khoản phí dịch vụ riêng.","en":"The app in my example also shows a separate service fee.","explanation":"‘In my example’ giới hạn theo tình huống minh họa; ‘separate service fee’ là phí dịch vụ riêng."},
+    {"id":"b1-09-14-06","vi":"Tôi không nói mọi ứng dụng đều thu cùng những khoản phí đó.","en":"I do not claim that every app charges the same fees.","explanation":"‘Do not claim that’ giới hạn nhận định; ‘the same fees’ nhắc các phí trong ví dụ."},
+    {"id":"b1-09-14-07","vi":"Tôi đưa một ví dụ cụ thể để người đọc thấy các khoản cộng lại.","en":"I give a specific example so readers can see how the charges add up.","explanation":"‘So readers can see’ nêu mục đích; ‘add up’ là cộng thành tổng."},
+    {"id":"b1-09-14-08","vi":"Một bữa ăn có giá tám mươi nghìn đồng trên thực đơn.","en":"A meal costs eighty thousand dong on the menu.","explanation":"‘Costs’ nêu giá món ăn; ‘on the menu’ xác định giá được hiển thị ở đâu."},
+    {"id":"b1-09-14-09","vi":"Trong ví dụ này, phí giao hàng là mười lăm nghìn và phí dịch vụ là năm nghìn đồng.","en":"In this example, delivery costs fifteen thousand dong and the service fee is five thousand dong.","explanation":"‘In this example’ giới hạn các số liệu minh họa; hai khoản phí được nêu riêng."},
+    {"id":"b1-09-14-10","vi":"Vậy tổng tiền là một trăm nghìn đồng, cao hơn giá món ăn hai mươi nghìn.","en":"The total is therefore one hundred thousand dong, twenty thousand more than the meal price.","explanation":"‘Therefore’ dẫn kết quả cộng; ‘more than’ so sánh tổng tiền với giá món ăn."},
+    {"id":"b1-09-14-11","vi":"Sau ví dụ, tôi chuyển sang các cách có thể giảm khoản chi này.","en":"After the example, I move on to ways to reduce this expense.","explanation":"‘Move on to’ là chuyển sang phần tiếp; ‘ways to reduce’ giới thiệu các giải pháp."},
+    {"id":"b1-09-14-12","vi":"Nếu đang đi ngang qua quán, người mua có thể tự đến lấy thay vì chọn giao hàng.","en":"If the customer is walking past the restaurant, they can collect the meal instead of choosing delivery.","explanation":"‘If’ nêu điều kiện thuận tiện; sau ‘instead of’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-14-13","vi":"Tôi ghi rằng lựa chọn đó chỉ có ích nếu quán cho phép đến lấy.","en":"I note that this option works only if the restaurant offers collection.","explanation":"‘Only if’ giới hạn điều kiện; ‘offers collection’ nghĩa là cho khách tự đến lấy."},
+    {"id":"b1-09-14-14","vi":"Một cách khác là tự nấu vào những ngày có đủ thời gian.","en":"Another option is to cook at home on days when there is enough time.","explanation":"‘Another option is to’ giới thiệu cách thứ hai; ‘on days when’ nêu hoàn cảnh phù hợp."},
+    {"id":"b1-09-14-15","vi":"Tôi không khuyên mua thêm món chỉ để đạt mức miễn phí giao hàng.","en":"I do not suggest buying extra food just to reach a free-delivery threshold.","explanation":"Sau ‘suggest’ dùng động từ thêm ‘-ing’; ‘just to reach’ chỉ mục đích không nên tự động làm theo."},
+    {"id":"b1-09-14-16","vi":"Nếu món thêm đắt hơn phí giao hàng, tổng chi còn tăng.","en":"If the extra item costs more than the delivery fee, the total cost rises instead.","explanation":"‘If’ nêu điều kiện; ‘more than’ so sánh hai khoản để giải thích hệ quả."},
+    {"id":"b1-09-14-17","vi":"Câu kết của tôi nhắc người đọc xem tổng tiền trước khi xác nhận đơn.","en":"My closing sentence reminds readers to check the total before confirming an order.","explanation":"‘Reminds ... to check’ nêu việc nên làm; sau ‘before’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-09-14-18","vi":"Tôi đọc lại để chắc ví dụ số học khớp với các khoản phí đã nêu.","en":"I reread the paragraph to make sure the numbers match the fees I listed.","explanation":"‘To make sure’ nêu mục đích kiểm tra; ‘match’ là khớp về số liệu."},
+    {"id":"b1-09-14-19","vi":"Tôi bỏ một câu lặp ý để đoạn viết ngắn và dễ theo dõi hơn.","en":"I remove a repeated point to make the paragraph shorter and easier to follow.","explanation":"‘To make ... shorter’ nêu mục đích sửa; ‘easier to follow’ là dễ hiểu mạch ý hơn."},
+    {"id":"b1-09-14-20","vi":"Đoạn hoàn chỉnh giải thích cả nguồn gốc phí thêm lẫn hai cách giảm chi phù hợp.","en":"The finished paragraph explains both where extra fees come from and two practical ways to spend less.","explanation":"‘Both ... and ...’ nối hai nội dung chính; ‘practical ways’ là cách có thể thực hiện."}
+  ]
+}

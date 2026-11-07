@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:05,400
+Dear Ms Lan, I am writing to inform you of my decision to change career direction.
+
+2
+00:00:05,653 --> 00:00:10,680
+After several months of consideration, I have decided to pursue a role in user research.
+
+3
+00:00:10,880 --> 00:00:14,200
+This decision grew out of my interest in how people use products.
+
+4
+00:00:14,482 --> 00:00:18,840
+I am grateful for the learning opportunities the team has given me over the past three years.
+
+5
+00:00:18,924 --> 00:00:23,560
+My customer support experience has helped me listen more carefully to users' needs.
+
+6
+00:00:23,744 --> 00:00:29,080
+In particular, the recent survey project showed me that I wanted to explore this field further.
+
+7
+00:00:29,351 --> 00:00:33,480
+I have taken an evening course and completed two small practical projects.
+
+8
+00:00:33,696 --> 00:00:37,080
+Those steps helped me test this interest through concrete work.
+
+9
+00:00:37,348 --> 00:00:41,000
+I understand that changing roles may affect the team's staffing plans.
+
+10
+00:00:41,223 --> 00:00:45,160
+Therefore, I would like to discuss this early so we have time to prepare.
+
+11
+00:00:45,570 --> 00:00:49,240
+I expect to continue in my current role until the end of this quarter.
+
+12
+00:00:49,623 --> 00:00:54,680
+During that time, I will document procedures and hand over my current responsibilities.
+
+13
+00:00:54,806 --> 00:00:58,920
+I am also willing to train the person taking over if the team finds that helpful.
+
+14
+00:00:59,331 --> 00:01:04,280
+I have not submitted a resignation because I would first like to discuss an internal transfer.
+
+15
+00:01:04,707 --> 00:01:09,320
+If there is a suitable position within the company, I would welcome the chance to learn more.
+
+16
+00:01:09,767 --> 00:01:13,320
+If there is not, I still want to ensure a smooth handover.
+
+17
+00:01:13,533 --> 00:01:17,160
+I appreciate your support and would value your thoughts on this decision.
+
+18
+00:01:17,377 --> 00:01:19,960
+Could you let me know a convenient time to talk next week?
+
+19
+00:01:20,251 --> 00:01:23,640
+Thank you for taking the time to read my letter and consider my request.
+
+20
+00:01:23,913 --> 00:01:25,320
+Kind regards, Minh.
+

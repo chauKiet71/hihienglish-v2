@@ -1,0 +1,130 @@
+{
+  "id": "a1-15-01",
+  "level": "A1",
+  "topicNumber": 15,
+  "topic": "Sở thích và thể thao",
+  "lessonNumber": 1,
+  "title": "Gọi tên sở thích",
+  "sentences": [
+    {
+      "id": "a1-15-01-01",
+      "vi": "Sở thích của tôi là đọc sách.",
+      "en": "My hobby is reading.",
+      "explanation": "“Hobby” là sở thích; “reading” là hoạt động đọc sách."
+    },
+    {
+      "id": "a1-15-01-02",
+      "vi": "Tôi đọc sách sau giờ học.",
+      "en": "I read books after school.",
+      "explanation": "“After school” chỉ thời gian; “books” số nhiều nói chung."
+    },
+    {
+      "id": "a1-15-01-03",
+      "vi": "Em trai tôi thích vẽ tranh.",
+      "en": "My younger brother likes drawing.",
+      "explanation": "“Likes drawing” diễn tả sở thích vẽ."
+    },
+    {
+      "id": "a1-15-01-04",
+      "vi": "Em ấy vẽ động vật.",
+      "en": "He draws animals.",
+      "explanation": "“Draws” đi với chủ ngữ “he” số ít."
+    },
+    {
+      "id": "a1-15-01-05",
+      "vi": "Bạn tôi thích nghe nhạc.",
+      "en": "My friend likes listening to music.",
+      "explanation": "“Listen to music” là nghe nhạc; “likes” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-15-01-06",
+      "vi": "Mẹ tôi thích làm vườn.",
+      "en": "My mother likes gardening.",
+      "explanation": "“Gardening” là làm vườn; “likes” nói sở thích."
+    },
+    {
+      "id": "a1-15-01-07",
+      "vi": "Mẹ trồng hoa trong vườn.",
+      "en": "She grows flowers in the garden.",
+      "explanation": "“Grows” nghĩa là trồng; “in the garden” chỉ nơi."
+    },
+    {
+      "id": "a1-15-01-08",
+      "vi": "Bố tôi thích nấu ăn.",
+      "en": "My father likes cooking.",
+      "explanation": "“Cooking” là nấu ăn; theo sau “likes” để nói sở thích."
+    },
+    {
+      "id": "a1-15-01-09",
+      "vi": "Cuối tuần bố nấu món mới.",
+      "en": "He cooks a new dish on weekends.",
+      "explanation": "“On weekends” chỉ thời gian; “cooks” đi với “he”."
+    },
+    {
+      "id": "a1-15-01-10",
+      "vi": "Chị tôi thích chụp ảnh.",
+      "en": "My older sister likes taking photos.",
+      "explanation": "“Taking photos” là chụp ảnh."
+    },
+    {
+      "id": "a1-15-01-11",
+      "vi": "Chị ấy chụp ảnh những bông hoa.",
+      "en": "She takes photos of flowers.",
+      "explanation": "“Photos of” chỉ ảnh chụp gì."
+    },
+    {
+      "id": "a1-15-01-12",
+      "vi": "Ông tôi thích câu cá.",
+      "en": "My grandfather likes fishing.",
+      "explanation": "“Fishing” là câu cá, một sở thích."
+    },
+    {
+      "id": "a1-15-01-13",
+      "vi": "Tôi thích đạp xe.",
+      "en": "I like cycling.",
+      "explanation": "“Cycling” là đạp xe; “like” nói sở thích."
+    },
+    {
+      "id": "a1-15-01-14",
+      "vi": "Bạn tôi thích chơi cờ.",
+      "en": "My friend likes playing chess.",
+      "explanation": "“Playing chess” là chơi cờ vua."
+    },
+    {
+      "id": "a1-15-01-15",
+      "vi": "Em gái tôi thích nhảy múa.",
+      "en": "My younger sister likes dancing.",
+      "explanation": "“Dancing” là nhảy múa; theo sau “likes”."
+    },
+    {
+      "id": "a1-15-01-16",
+      "vi": "Chúng tôi thích xem phim.",
+      "en": "We like watching movies.",
+      "explanation": "“Watching movies” là xem phim; “we” đi với “like”."
+    },
+    {
+      "id": "a1-15-01-17",
+      "vi": "Tôi thích làm đồ thủ công.",
+      "en": "I like making crafts.",
+      "explanation": "“Making crafts” là làm đồ thủ công."
+    },
+    {
+      "id": "a1-15-01-18",
+      "vi": "Bạn thích trò chơi điện tử không?",
+      "en": "Do you like video games?",
+      "explanation": "“Do you like” hỏi sở thích; “video games” là trò chơi điện tử."
+    },
+    {
+      "id": "a1-15-01-19",
+      "vi": "Sở thích của bạn là gì?",
+      "en": "What is your hobby?",
+      "explanation": "“What” hỏi tên sở thích; “your hobby” là sở thích của bạn."
+    },
+    {
+      "id": "a1-15-01-20",
+      "vi": "Tôi có nhiều sở thích khác nhau.",
+      "en": "I have many different hobbies.",
+      "explanation": "“Hobbies” là số nhiều của “hobby”; “many” đi với danh từ số nhiều."
+    }
+  ]
+}

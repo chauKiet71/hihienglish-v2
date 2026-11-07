@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-14",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 14,
+  "title": "Viết câu ngắn về: Hỏi hoạt động cùng bạn và Mời bạn đi chơi",
+  "sentences": [
+    {
+      "id": "a1-05-14-01",
+      "vi": "Bạn muốn làm gì chiều nay?",
+      "en": "What do you want to do this afternoon?",
+      "explanation": "“Want to + động từ nguyên mẫu” hỏi mong muốn; “this afternoon” không cần giới từ."
+    },
+    {
+      "id": "a1-05-14-02",
+      "vi": "Tôi muốn đi công viên.",
+      "en": "I want to go to the park.",
+      "explanation": "“Want to go” diễn tả mong muốn đi; “to” chỉ điểm đến."
+    },
+    {
+      "id": "a1-05-14-03",
+      "vi": "Chúng ta cùng đi nhé?",
+      "en": "Shall we go together?",
+      "explanation": "“Shall we” đưa ra lời đề nghị; “together” là cùng nhau."
+    },
+    {
+      "id": "a1-05-14-04",
+      "vi": "Bạn rảnh lúc nào?",
+      "en": "When are you free?",
+      "explanation": "Câu hỏi với “be” đảo “are” lên trước “you”."
+    },
+    {
+      "id": "a1-05-14-05",
+      "vi": "Tôi rảnh sau ba giờ.",
+      "en": "I'm free after three o'clock.",
+      "explanation": "“After” chỉ thời điểm muộn hơn ba giờ; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-05-14-06",
+      "vi": "Bạn có muốn gặp lúc bốn giờ không?",
+      "en": "Would you like to meet at four?",
+      "explanation": "“Would you like to” là lời mời lịch sự; “at” đứng trước giờ."
+    },
+    {
+      "id": "a1-05-14-07",
+      "vi": "Được, bốn giờ rất tốt.",
+      "en": "Yes, four o'clock is good.",
+      "explanation": "“Four o'clock” là thời điểm được đề xuất; “is good” nghĩa là phù hợp."
+    },
+    {
+      "id": "a1-05-14-08",
+      "vi": "Chúng ta gặp ở đâu?",
+      "en": "Where shall we meet?",
+      "explanation": "“Where” hỏi địa điểm; “shall we” dùng khi cùng quyết định."
+    },
+    {
+      "id": "a1-05-14-09",
+      "vi": "Chúng ta gặp ở cổng công viên nhé.",
+      "en": "Let's meet at the park gate.",
+      "explanation": "“Let's” đề nghị cùng làm; “at” chỉ điểm gặp cụ thể."
+    },
+    {
+      "id": "a1-05-14-10",
+      "vi": "Bạn có muốn rủ Nam không?",
+      "en": "Do you want to invite Nam?",
+      "explanation": "Sau “want to” dùng động từ nguyên mẫu “invite”."
+    },
+    {
+      "id": "a1-05-14-11",
+      "vi": "Có, Nam cũng thích công viên.",
+      "en": "Yes, Nam likes the park too.",
+      "explanation": "“Too” ở cuối nghĩa là cũng; “Nam” số ít làm “like” thêm “s”."
+    },
+    {
+      "id": "a1-05-14-12",
+      "vi": "Nam có rảnh vào thứ Bảy không?",
+      "en": "Is Nam free on Saturday?",
+      "explanation": "Câu hỏi với “be” bắt đầu bằng “is”; “on” dùng trước thứ."
+    },
+    {
+      "id": "a1-05-14-13",
+      "vi": "Tôi sẽ hỏi Nam.",
+      "en": "I'll ask Nam.",
+      "explanation": "“I'll” là “I will”; “ask” là hỏi."
+    },
+    {
+      "id": "a1-05-14-14",
+      "vi": "Nam nói bạn ấy bận.",
+      "en": "Nam says he is busy.",
+      "explanation": "“Says” đi với chủ ngữ số ít; mệnh đề sau nêu lời Nam nói."
+    },
+    {
+      "id": "a1-05-14-15",
+      "vi": "Vậy chúng ta đi vào Chủ nhật nhé.",
+      "en": "Then let's go on Sunday.",
+      "explanation": "“Then” nối với thông tin trước; “on” dùng với Chủ nhật."
+    },
+    {
+      "id": "a1-05-14-16",
+      "vi": "Chủ nhật bạn có rảnh không?",
+      "en": "Are you free on Sunday?",
+      "explanation": "Câu hỏi với tính từ “free” dùng “are”; “on” đi với ngày."
+    },
+    {
+      "id": "a1-05-14-17",
+      "vi": "Có, tôi rảnh cả ngày.",
+      "en": "Yes, I'm free all day.",
+      "explanation": "“All day” nghĩa là cả ngày; “I'm” là “I am”."
+    },
+    {
+      "id": "a1-05-14-18",
+      "vi": "Tôi sẽ nhắn giờ hẹn cho bạn.",
+      "en": "I'll text you the meeting time.",
+      "explanation": "“Text + người + thông tin” nghĩa là nhắn thông tin cho người đó."
+    },
+    {
+      "id": "a1-05-14-19",
+      "vi": "Hẹn gặp bạn vào Chủ nhật.",
+      "en": "See you on Sunday.",
+      "explanation": "“See you” là lời chào khi đã hẹn; “on” dùng với ngày."
+    },
+    {
+      "id": "a1-05-14-20",
+      "vi": "Cảm ơn bạn đã rủ tôi.",
+      "en": "Thank you for inviting me.",
+      "explanation": "Sau giới từ “for”, động từ “invite” dùng dạng “-ing”."
+    }
+  ]
+}

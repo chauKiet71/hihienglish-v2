@@ -1,0 +1,23 @@
+
+> hihi-english@1.0.0 audio:generate:vibi
+> node scripts/generate-vibi-audio.mjs C:\Users\DELL\Documents\elevanlabs_vibi_pro.txt all
+
+Missing recordings: 20462; this run: 20462.
+Completed 25/20462: a1-02-01-03
+Completed 50/20462: a1-02-02-08
+Completed 75/20462: a1-02-03-13
+Completed 100/20462: a1-02-04-18
+Completed 125/20462: a1-02-06-03
+Completed 150/20462: a1-02-07-08
+Completed 175/20462: a1-02-08-13
+Completed 200/20462: a1-02-09-18
+Completed 225/20462: a1-02-11-03
+Completed 250/20462: a1-02-12-08
+Completed 275/20462: a1-02-13-13
+Completed 300/20462: a1-02-14-18
+Completed 325/20462: a1-03-01-03
+Completed 350/20462: a1-03-02-08
+Completed 375/20462: a1-03-03-13
+Completed 400/20462: a1-03-04-18
+Completed 425/20462: a1-03-06-03
+Completed 450/20462: a1-03-07-08

@@ -1,0 +1,130 @@
+{
+  "id": "a1-02-01",
+  "level": "A1",
+  "topicNumber": 2,
+  "topic": "Bảng chữ cái và đánh vần",
+  "lessonNumber": 1,
+  "title": "Nhận biết chữ cái",
+  "sentences": [
+    {
+      "id": "a1-02-01-01",
+      "vi": "Bảng chữ cái tiếng Anh có hai mươi sáu chữ cái.",
+      "en": "The English alphabet has twenty-six letters.",
+      "explanation": "“The English alphabet” là chủ ngữ số ít nên động từ “have” đổi thành “has”."
+    },
+    {
+      "id": "a1-02-01-02",
+      "vi": "Đây là chữ A.",
+      "en": "This is the letter A.",
+      "explanation": "“The letter A” gọi tên một chữ cái cụ thể; “this is” dùng để chỉ vật ở gần."
+    },
+    {
+      "id": "a1-02-01-03",
+      "vi": "Đây là chữ B.",
+      "en": "This is the letter B.",
+      "explanation": "Dùng “the letter” trước tên chữ cái khi xác định chữ đang chỉ."
+    },
+    {
+      "id": "a1-02-01-04",
+      "vi": "Đó là chữ C.",
+      "en": "That is the letter C.",
+      "explanation": "“That is” dùng khi chỉ một chữ cái ở xa hơn người nói."
+    },
+    {
+      "id": "a1-02-01-05",
+      "vi": "Chữ D đứng sau chữ C.",
+      "en": "D comes after C.",
+      "explanation": "“Comes after” nêu thứ tự; chủ ngữ “D” số ít làm “come” thêm “s”."
+    },
+    {
+      "id": "a1-02-01-06",
+      "vi": "Chữ E đứng trước chữ F.",
+      "en": "E comes before F.",
+      "explanation": "“Comes before” nêu chữ đứng trước trong bảng chữ cái."
+    },
+    {
+      "id": "a1-02-01-07",
+      "vi": "Chữ A là chữ cái đầu tiên.",
+      "en": "A is the first letter.",
+      "explanation": "“First” là số thứ tự, đứng trước danh từ “letter”."
+    },
+    {
+      "id": "a1-02-01-08",
+      "vi": "Chữ Z là chữ cái cuối cùng.",
+      "en": "Z is the last letter.",
+      "explanation": "“Last” nghĩa là cuối cùng; “the” dùng với vị trí xác định."
+    },
+    {
+      "id": "a1-02-01-09",
+      "vi": "Chữ này là chữ gì?",
+      "en": "What letter is this?",
+      "explanation": "“What letter” hỏi tên chữ cái; “is” đứng trước “this” trong câu hỏi."
+    },
+    {
+      "id": "a1-02-01-10",
+      "vi": "Đây là chữ M.",
+      "en": "It's the letter M.",
+      "explanation": "“It's” rút gọn từ “it is”; dùng để trả lời câu hỏi về một chữ cái."
+    },
+    {
+      "id": "a1-02-01-11",
+      "vi": "Hãy chỉ vào chữ N.",
+      "en": "Point to the letter N.",
+      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu “point”; “to” chỉ đối tượng."
+    },
+    {
+      "id": "a1-02-01-12",
+      "vi": "Hãy tìm chữ O.",
+      "en": "Find the letter O.",
+      "explanation": "“Find” ở đầu câu là mệnh lệnh; “the letter O” chỉ chữ cần tìm."
+    },
+    {
+      "id": "a1-02-01-13",
+      "vi": "Tôi thấy chữ P.",
+      "en": "I can see the letter P.",
+      "explanation": "Sau động từ khuyết thiếu “can”, dùng động từ nguyên mẫu “see”."
+    },
+    {
+      "id": "a1-02-01-14",
+      "vi": "Chữ Q ở bên cạnh chữ R.",
+      "en": "Q is next to R.",
+      "explanation": "“Next to” diễn tả vị trí bên cạnh; “Q” đi với “is”."
+    },
+    {
+      "id": "a1-02-01-15",
+      "vi": "Tôi viết chữ S.",
+      "en": "I write the letter S.",
+      "explanation": "“Write” ở hiện tại đơn với “I” không thêm “s”."
+    },
+    {
+      "id": "a1-02-01-16",
+      "vi": "Chữ T ở đầu từ này.",
+      "en": "T is at the start of this word.",
+      "explanation": "“At the start of” chỉ vị trí đầu của một từ."
+    },
+    {
+      "id": "a1-02-01-17",
+      "vi": "Chữ U ở giữa từ này.",
+      "en": "U is in the middle of this word.",
+      "explanation": "“In the middle of” nói vị trí ở giữa."
+    },
+    {
+      "id": "a1-02-01-18",
+      "vi": "Chữ V ở cuối từ này.",
+      "en": "V is at the end of this word.",
+      "explanation": "“At the end of” chỉ vị trí cuối của một từ."
+    },
+    {
+      "id": "a1-02-01-19",
+      "vi": "Tôi biết chữ W.",
+      "en": "I know the letter W.",
+      "explanation": "“Know” là động từ chỉ sự hiểu biết, dùng hiện tại đơn với “I”."
+    },
+    {
+      "id": "a1-02-01-20",
+      "vi": "Hãy đọc các chữ X, Y và Z.",
+      "en": "Read the letters X, Y, and Z.",
+      "explanation": "Có ba chữ cái nên dùng danh từ số nhiều “letters”; “read” ở đầu là mệnh lệnh."
+    }
+  ]
+}

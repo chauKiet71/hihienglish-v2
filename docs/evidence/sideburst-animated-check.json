@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "desktop-full",
+    "centerDx": 0,
+    "centerDy": 0,
+    "contained": true,
+    "pointerEvents": "none",
+    "particles": 72,
+    "movementPx": 82.35299144887443,
+    "motionIntervalMs": 256.79999999701977,
+    "greenFanStrokes": 588,
+    "cornerAlpha": 0,
+    "cleanup": "passed",
+    "pageErrors": []
+  },
+  {
+    "mode": "desktop-reduced",
+    "centerDx": 0,
+    "centerDy": 0,
+    "contained": true,
+    "pointerEvents": "none",
+    "particles": 40,
+    "movementPx": 74.90409355808427,
+    "motionIntervalMs": 256.70000000298023,
+    "greenFanStrokes": 552,
+    "cornerAlpha": 0,
+    "cleanup": "passed",
+    "pageErrors": []
+  },
+  {
+    "mode": "mobile-reduced",
+    "centerDx": 0,
+    "centerDy": 0,
+    "contained": true,
+    "pointerEvents": "none",
+    "particles": 28,
+    "movementPx": 31.537172169338753,
+    "motionIntervalMs": 256.79999999701977,
+    "greenFanStrokes": 544,
+    "cornerAlpha": 0,
+    "cleanup": "passed",
+    "pageErrors": []
+  }
+]

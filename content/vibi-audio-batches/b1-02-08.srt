@@ -1,0 +1,80 @@
+1
+00:00:00,090 --> 00:00:02,920
+I need to change my plan because of my new work schedule.
+
+2
+00:00:03,109 --> 00:00:06,280
+I am no longer free on Wednesday evenings as I used to be.
+
+3
+00:00:06,503 --> 00:00:09,560
+Instead of skipping the session, I move it to Saturday morning.
+
+4
+00:00:09,841 --> 00:00:12,920
+I check whether that morning conflicts with any family plans.
+
+5
+00:00:13,117 --> 00:00:16,040
+If something else comes up, I look for a backup time slot.
+
+6
+00:00:16,314 --> 00:00:18,920
+My final goal is still to complete the course this year.
+
+7
+00:00:19,094 --> 00:00:21,960
+What changes is how I divide my time each week.
+
+8
+00:00:22,308 --> 00:00:25,960
+Previously, I studied in three long sessions each week.
+
+9
+00:00:26,220 --> 00:00:28,520
+Now I study in five shorter sessions.
+
+10
+00:00:28,862 --> 00:00:33,080
+The new approach works better for me after work, when my concentration is lower.
+
+11
+00:00:33,465 --> 00:00:36,600
+I also reduce the number of exercises during busy weeks.
+
+12
+00:00:36,899 --> 00:00:39,960
+I keep the exercises that directly support my main goal.
+
+13
+00:00:40,147 --> 00:00:44,040
+If the material is too difficult, I choose an easier book first.
+
+14
+00:00:44,491 --> 00:00:47,880
+I can return to the original material when I feel more confident.
+
+15
+00:00:48,389 --> 00:00:51,960
+I write down the reason for the change so that I can evaluate it later.
+
+16
+00:00:52,438 --> 00:00:56,600
+After two weeks, I check whether the new schedule helps me study regularly.
+
+17
+00:00:56,791 --> 00:01:00,920
+If the schedule is still too full, I will drop one less important task.
+
+18
+00:01:01,172 --> 00:01:04,600
+I do not want to change everything because of one bad study day.
+
+19
+00:01:04,862 --> 00:01:08,280
+I gather information over several weeks before making a decision.
+
+20
+00:01:08,415 --> 00:01:12,120
+A flexible plan helps me keep moving forward when circumstances change.
+

@@ -1,0 +1,130 @@
+{
+  "id": "a1-16-05",
+  "level": "A1",
+  "topicNumber": 16,
+  "topic": "Thời tiết và các mùa",
+  "lessonNumber": 5,
+  "title": "Chọn quần áo theo thời tiết",
+  "sentences": [
+    {
+      "id": "a1-16-05-01",
+      "vi": "Hôm nay trời lạnh, tôi sẽ mặc áo khoác.",
+      "en": "It's cold today, so I'll wear a coat.",
+      "explanation": "“So” nối thời tiết với lựa chọn trang phục; “I'll” là dự định."
+    },
+    {
+      "id": "a1-16-05-02",
+      "vi": "Tôi cũng cần một chiếc khăn quàng cổ.",
+      "en": "I also need a scarf.",
+      "explanation": "“Also” bổ sung món đồ; “a scarf” là khăn quàng cổ."
+    },
+    {
+      "id": "a1-16-05-03",
+      "vi": "Hãy đeo găng tay khi ra ngoài.",
+      "en": "Wear gloves when you go outside.",
+      "explanation": "“When” chỉ lúc ra ngoài; “wear gloves” là đeo găng tay."
+    },
+    {
+      "id": "a1-16-05-04",
+      "vi": "Trời ấm nên tôi mặc áo len mỏng.",
+      "en": "It's warm, so I wear a light sweater.",
+      "explanation": "“So” chỉ kết quả; “light sweater” là áo len mỏng."
+    },
+    {
+      "id": "a1-16-05-05",
+      "vi": "Chiếc áo khoác dày quá nóng cho hôm nay.",
+      "en": "That thick coat is too warm for today.",
+      "explanation": "“Too warm” nghĩa là giữ nhiệt quá mức; “for today” xét theo thời tiết hôm nay."
+    },
+    {
+      "id": "a1-16-05-06",
+      "vi": "Hôm nay trời nắng, hãy đội mũ.",
+      "en": "It's sunny today, so wear a hat.",
+      "explanation": "“So” đưa ra lời khuyên từ điều kiện trời nắng."
+    },
+    {
+      "id": "a1-16-05-07",
+      "vi": "Tôi sẽ đeo kính râm.",
+      "en": "I'll wear sunglasses.",
+      "explanation": "“Sunglasses” là kính râm, danh từ số nhiều."
+    },
+    {
+      "id": "a1-16-05-08",
+      "vi": "Trời nóng, tôi chọn áo phông.",
+      "en": "It's hot, so I choose a T-shirt.",
+      "explanation": "“Choose” là chọn; “so” nối thời tiết và lựa chọn."
+    },
+    {
+      "id": "a1-16-05-09",
+      "vi": "Tôi mặc quần đùi khi đi chơi ngoài trời.",
+      "en": "I wear shorts when I play outside.",
+      "explanation": "“Shorts” là quần đùi, số nhiều; “when” chỉ lúc."
+    },
+    {
+      "id": "a1-16-05-10",
+      "vi": "Trời đang mưa, bạn có áo mưa không?",
+      "en": "It's raining. Do you have a raincoat?",
+      "explanation": "“It's raining” chỉ mưa đang diễn ra; “raincoat” là áo mưa."
+    },
+    {
+      "id": "a1-16-05-11",
+      "vi": "Có, áo mưa ở trong cặp tôi.",
+      "en": "Yes, my raincoat is in my bag.",
+      "explanation": "“In my bag” chỉ vị trí bên trong cặp."
+    },
+    {
+      "id": "a1-16-05-12",
+      "vi": "Tôi đi ủng khi trời mưa lớn.",
+      "en": "I wear boots when it rains heavily.",
+      "explanation": "“When it rains heavily” là khi mưa lớn."
+    },
+    {
+      "id": "a1-16-05-13",
+      "vi": "Áo của bạn ướt rồi.",
+      "en": "Your shirt is wet.",
+      "explanation": "“Wet” nghĩa là ướt; “your shirt” là áo của bạn."
+    },
+    {
+      "id": "a1-16-05-14",
+      "vi": "Hãy thay áo khô.",
+      "en": "Put on a dry shirt.",
+      "explanation": "“Put on” là mặc vào; “dry” là khô."
+    },
+    {
+      "id": "a1-16-05-15",
+      "vi": "Buổi sáng trời mát nên tôi mang áo khoác nhẹ.",
+      "en": "It's cool in the morning, so I bring a light jacket.",
+      "explanation": "“Bring” là mang theo; “light jacket” là áo khoác mỏng."
+    },
+    {
+      "id": "a1-16-05-16",
+      "vi": "Đến trưa tôi có thể cởi áo khoác.",
+      "en": "I can take off the jacket at noon.",
+      "explanation": "“Take off” là cởi ra; “at noon” là buổi trưa."
+    },
+    {
+      "id": "a1-16-05-17",
+      "vi": "Hãy xem dự báo trước khi chọn quần áo.",
+      "en": "Check the forecast before choosing your clothes.",
+      "explanation": "“Before choosing” chỉ xem dự báo trước khi chọn đồ."
+    },
+    {
+      "id": "a1-16-05-18",
+      "vi": "Ngày mai có gió, tôi sẽ mặc áo kín cổ.",
+      "en": "It'll be windy tomorrow, so I'll wear a high-neck top.",
+      "explanation": "“Windy” là có gió; “high-neck top” là áo kín cổ."
+    },
+    {
+      "id": "a1-16-05-19",
+      "vi": "Tôi chọn giày thoải mái để đi bộ.",
+      "en": "I choose comfortable shoes for walking.",
+      "explanation": "“For walking” nêu mục đích; “comfortable” là thoải mái."
+    },
+    {
+      "id": "a1-16-05-20",
+      "vi": "Quần áo phù hợp giúp tôi dễ chịu.",
+      "en": "The right clothes help me feel comfortable.",
+      "explanation": "“Help me feel” là giúp tôi cảm thấy; “right clothes” là đồ phù hợp."
+    }
+  ]
+}

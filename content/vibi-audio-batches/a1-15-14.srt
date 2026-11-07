@@ -1,0 +1,80 @@
+1
+00:00:00,057 --> 00:00:01,960
+Write an invitation to play soccer.
+
+2
+00:00:02,232 --> 00:00:03,720
+Would you like to play soccer with me?
+
+3
+00:00:03,946 --> 00:00:05,240
+We'll play on the school field.
+
+4
+00:00:05,463 --> 00:00:06,680
+The game starts at four.
+
+5
+00:00:06,907 --> 00:00:08,520
+Write an invitation to go swimming.
+
+6
+00:00:08,773 --> 00:00:10,600
+Would you like to go swimming on Saturday?
+
+7
+00:00:10,903 --> 00:00:11,960
+I can go in the morning.
+
+8
+00:00:12,173 --> 00:00:13,160
+Let's meet at eight.
+
+9
+00:00:13,356 --> 00:00:15,560
+Ask what time badminton practice starts.
+
+10
+00:00:15,831 --> 00:00:17,640
+What time does badminton practice start?
+
+11
+00:00:17,862 --> 00:00:19,160
+Practice starts at five.
+
+12
+00:00:19,367 --> 00:00:21,720
+I practice on Tuesdays and Thursdays.
+
+13
+00:00:22,049 --> 00:00:23,240
+Are you free on Thursday?
+
+14
+00:00:23,488 --> 00:00:25,560
+Yes, I'd like to practice with you.
+
+15
+00:00:25,841 --> 00:00:26,680
+Bring your racket.
+
+16
+00:00:26,914 --> 00:00:28,760
+I'll get to the court ten minutes early.
+
+17
+00:00:29,064 --> 00:00:30,680
+Can you invite Lan to join us?
+
+18
+00:00:30,998 --> 00:00:32,520
+Lan wants to try badminton.
+
+19
+00:00:32,835 --> 00:00:34,520
+The three of us will practice together.
+
+20
+00:00:34,713 --> 00:00:37,000
+Write the practice day and time on the calendar.
+

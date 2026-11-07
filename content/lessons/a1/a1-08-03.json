@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-03",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 3,
+  "title": "Nói chiều cao đơn giản",
+  "sentences": [
+    {
+      "id": "a1-08-03-01",
+      "vi": "Tôi cao.",
+      "en": "I am tall.",
+      "explanation": "“Tall” là tính từ đứng sau động từ “am” để mô tả chiều cao."
+    },
+    {
+      "id": "a1-08-03-02",
+      "vi": "Bạn ấy thấp.",
+      "en": "She is short.",
+      "explanation": "“Short” có thể chỉ chiều cao thấp; “she” đi với “is”."
+    },
+    {
+      "id": "a1-08-03-03",
+      "vi": "Anh trai tôi cao hơn tôi.",
+      "en": "My older brother is taller than me.",
+      "explanation": "“Taller than” là dạng so sánh hơn về chiều cao."
+    },
+    {
+      "id": "a1-08-03-04",
+      "vi": "Em gái tôi thấp hơn tôi.",
+      "en": "My younger sister is shorter than me.",
+      "explanation": "“Shorter than” diễn tả thấp hơn người khác."
+    },
+    {
+      "id": "a1-08-03-05",
+      "vi": "Bố tôi rất cao.",
+      "en": "My father is very tall.",
+      "explanation": "“Very” đứng trước tính từ “tall” để tăng mức độ."
+    },
+    {
+      "id": "a1-08-03-06",
+      "vi": "Mẹ tôi không cao lắm.",
+      "en": "My mother isn't very tall.",
+      "explanation": "“Isn't” là “is not”; “very” bổ nghĩa cho “tall”."
+    },
+    {
+      "id": "a1-08-03-07",
+      "vi": "Bạn cao bao nhiêu?",
+      "en": "How tall are you?",
+      "explanation": "“How tall” hỏi chiều cao; “are” đứng trước chủ ngữ “you”."
+    },
+    {
+      "id": "a1-08-03-08",
+      "vi": "Tôi cao một mét sáu mươi.",
+      "en": "I am 1.60 meters tall.",
+      "explanation": "Mẫu “be + số đo + meters tall” dùng để nói chiều cao; 1.60 m là một mét sáu mươi."
+    },
+    {
+      "id": "a1-08-03-09",
+      "vi": "Tôi cao một mét bảy mươi.",
+      "en": "I am 1.70 meters tall.",
+      "explanation": "“Meters tall” đứng sau số đo chiều cao; 1.70 m là một mét bảy mươi."
+    },
+    {
+      "id": "a1-08-03-10",
+      "vi": "Bạn ấy cao một mét năm mươi lăm.",
+      "en": "She is 1.55 meters tall.",
+      "explanation": "“She” đi với “is”; 1.55 m là một mét năm mươi lăm."
+    },
+    {
+      "id": "a1-08-03-11",
+      "vi": "Anh ấy cao một trăm tám mươi xăng-ti-mét.",
+      "en": "He is one hundred and eighty centimeters tall.",
+      "explanation": "“Centimeters tall” nói số đo chiều cao; “he” đi với “is”."
+    },
+    {
+      "id": "a1-08-03-12",
+      "vi": "Em bé này còn nhỏ.",
+      "en": "This baby is still small.",
+      "explanation": "“Still” diễn tả tình trạng tiếp tục; “small” nói kích thước cơ thể."
+    },
+    {
+      "id": "a1-08-03-13",
+      "vi": "Hai bạn đó cao bằng nhau.",
+      "en": "Those two friends are the same height.",
+      "explanation": "“The same height” nghĩa là bằng chiều cao; chủ ngữ số nhiều dùng “are”."
+    },
+    {
+      "id": "a1-08-03-14",
+      "vi": "Tôi và Lan cao gần bằng nhau.",
+      "en": "Lan and I are almost the same height.",
+      "explanation": "“Almost” nghĩa là gần như; hai người tạo chủ ngữ số nhiều nên dùng “are”."
+    },
+    {
+      "id": "a1-08-03-15",
+      "vi": "Nam cao nhất trong lớp.",
+      "en": "Nam is the tallest in the class.",
+      "explanation": "“The tallest” là dạng so sánh nhất của “tall”."
+    },
+    {
+      "id": "a1-08-03-16",
+      "vi": "Mai là người thấp nhất trong nhóm.",
+      "en": "Mai is the shortest in the group.",
+      "explanation": "“The shortest” là so sánh nhất của “short” trong một nhóm."
+    },
+    {
+      "id": "a1-08-03-17",
+      "vi": "Tôi cao hơn so với năm ngoái.",
+      "en": "I am taller than I was last year.",
+      "explanation": "“Taller than” so sánh chiều cao hiện tại với chiều cao của chính mình năm ngoái."
+    },
+    {
+      "id": "a1-08-03-18",
+      "vi": "Bạn ấy đang lớn lên.",
+      "en": "She is growing.",
+      "explanation": "Hiện tại tiếp diễn “is growing” diễn tả quá trình đang thay đổi."
+    },
+    {
+      "id": "a1-08-03-19",
+      "vi": "Chiều cao của tôi là một mét sáu mươi lăm.",
+      "en": "My height is 1.65 meters.",
+      "explanation": "“My height” số ít đi với “is”; “meters” là đơn vị của số đo 1.65."
+    },
+    {
+      "id": "a1-08-03-20",
+      "vi": "Hãy ghi chiều cao của bạn.",
+      "en": "Write down your height.",
+      "explanation": "“Write down” nghĩa là ghi lại; câu mệnh lệnh bắt đầu bằng động từ."
+    }
+  ]
+}

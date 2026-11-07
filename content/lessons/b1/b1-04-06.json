@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-06",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 6,
+  "title": "Chọn tài liệu phù hợp",
+  "sentences": [
+    {"id":"b1-04-06-01","vi":"Tôi đang tìm tài liệu tiếng Anh phù hợp với trình độ hiện tại.","en":"I am looking for English materials that suit my current level.","explanation":"‘Am looking for’ diễn tả việc đang tìm; ‘that suit my current level’ xác định loại tài liệu."},
+    {"id":"b1-04-06-02","vi":"Một bài đọc quá dễ có thể khiến tôi nhanh chán.","en":"A reading passage that is too easy may bore me quickly.","explanation":"‘Too easy’ chỉ mức độ dễ quá mức; ‘may’ nói khả năng có thể xảy ra."},
+    {"id":"b1-04-06-03","vi":"Ngược lại, một bài có quá nhiều từ lạ sẽ làm tôi mất động lực.","en":"On the other hand, a text with too many unfamiliar words will make me lose motivation.","explanation":"‘On the other hand’ chuyển sang trường hợp đối lập; ‘make me lose’ nêu tác động."},
+    {"id":"b1-04-06-04","vi":"Tôi thường đọc thử một đoạn trước khi chọn cả cuốn sách.","en":"I usually read a sample before choosing a whole book.","explanation":"‘Before choosing’ dùng động từ thêm ‘-ing’ sau giới từ; ‘sample’ là phần đọc thử."},
+    {"id":"b1-04-06-05","vi":"Nếu hiểu được ý chính mà không tra từng từ, tôi có thể tiếp tục đọc.","en":"If I can understand the main idea without looking up every word, I can keep reading.","explanation":"‘If’ nêu tiêu chí lựa chọn; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-06-06","vi":"Tôi cũng chọn chủ đề mình thật sự quan tâm.","en":"I also choose topics that I am genuinely interested in.","explanation":"‘That I am ... interested in’ bổ nghĩa cho ‘topics’; giới từ ‘in’ đi với ‘interested’."},
+    {"id":"b1-04-06-07","vi":"Một câu chuyện về du lịch giúp tôi muốn đọc đến cuối.","en":"A travel story makes me want to read to the end.","explanation":"‘Makes me want to’ diễn tả tác động của chủ đề; ‘to the end’ nghĩa là đến hết."},
+    {"id":"b1-04-06-08","vi":"Khi chọn bài nghe, tôi kiểm tra xem có bản chép lời hay không.","en":"When choosing a listening exercise, I check whether it has a transcript.","explanation":"‘When choosing’ rút gọn mệnh đề thời gian; ‘whether’ dẫn câu hỏi gián tiếp có hoặc không."},
+    {"id":"b1-04-06-09","vi":"Bản chép lời giúp tôi kiểm tra những đoạn mình nghe chưa rõ.","en":"A transcript helps me check the parts I could not hear clearly.","explanation":"‘Helps me check’ nêu lợi ích; ‘the parts I could not hear clearly’ chỉ những đoạn cần xem lại."},
+    {"id":"b1-04-06-10","vi":"Tôi ưu tiên giọng nói rõ ràng trước khi thử các giọng khó hơn.","en":"I start with clear speech before trying harder accents.","explanation":"‘Start with’ nêu lựa chọn ban đầu; ‘before trying’ chỉ bước khó hơn sẽ đến sau."},
+    {"id":"b1-04-06-11","vi":"Tốc độ nói vừa phải giúp tôi theo kịp nội dung.","en":"A moderate speaking speed helps me follow the content.","explanation":"‘Moderate speaking speed’ là tốc độ nói vừa phải; ‘follow the content’ nghĩa là theo kịp ý."},
+    {"id":"b1-04-06-12","vi":"Đối với ngữ pháp, tôi thích sách có ví dụ kèm bài tập ngắn.","en":"For grammar, I prefer books with examples and short exercises.","explanation":"‘For grammar’ giới hạn chủ đề; ‘prefer’ nêu sự lựa chọn cá nhân."},
+    {"id":"b1-04-06-13","vi":"Chỉ đọc quy tắc mà không áp dụng khiến tôi mau quên.","en":"Just reading rules without applying them makes me forget quickly.","explanation":"Cụm ‘Just reading rules’ làm chủ ngữ; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-06-14","vi":"Tôi xem mục lục để biết tài liệu có đúng kỹ năng mình cần không.","en":"I check the table of contents to see whether the material covers the skill I need.","explanation":"‘To see whether’ nêu mục đích kiểm tra; ‘covers the skill’ nghĩa là có nội dung về kỹ năng đó."},
+    {"id":"b1-04-06-15","vi":"Tôi không mua một khóa học chỉ vì quảng cáo nói nó rất hiệu quả.","en":"I do not buy a course just because an advertisement says it is very effective.","explanation":"‘Just because’ nêu lý do chưa đủ thuyết phục; ‘effective’ nghĩa là hiệu quả."},
+    {"id":"b1-04-06-16","vi":"Tôi muốn học thử một bài trước khi quyết định đăng ký.","en":"I want to try one lesson before deciding to enrol.","explanation":"‘Before deciding’ theo sau ‘before’ bằng động từ thêm ‘-ing’; ‘enrol’ nghĩa là đăng ký học."},
+    {"id":"b1-04-06-17","vi":"Tôi cũng hỏi bạn học xem tài liệu đó có dễ sử dụng không.","en":"I also ask a classmate whether the material is easy to use.","explanation":"‘Ask ... whether’ dẫn câu hỏi gián tiếp; ‘easy to use’ đánh giá tính dễ sử dụng."},
+    {"id":"b1-04-06-18","vi":"Sau một tuần, tôi xem tài liệu có giúp mình học đều đặn hơn không.","en":"After a week, I check whether the material helps me study more regularly.","explanation":"‘After a week’ là mốc đánh giá; ‘more regularly’ so sánh mức độ học đều."},
+    {"id":"b1-04-06-19","vi":"Nếu không phù hợp, tôi sẽ đổi tài liệu mà không tự trách mình.","en":"If it does not suit me, I will change materials without blaming myself.","explanation":"‘If’ nêu điều kiện đổi tài liệu; sau ‘without’ dùng động từ thêm ‘-ing’."},
+    {"id":"b1-04-06-20","vi":"Tài liệu tốt nhất là tài liệu tôi hiểu được và muốn dùng tiếp.","en":"The best material is something I can understand and want to keep using.","explanation":"‘The best’ nêu lựa chọn tối ưu; ‘keep using’ diễn tả tiếp tục sử dụng."}
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,040 --> 00:00:02,200
+Do you have any rooms available this weekend?
+
+2
+00:00:02,441 --> 00:00:04,520
+We'd like to stay from Friday to Sunday.
+
+3
+00:00:04,730 --> 00:00:06,600
+How many nights do you need a room for?
+
+4
+00:00:06,921 --> 00:00:08,440
+We need a room for two nights.
+
+5
+00:00:08,633 --> 00:00:11,080
+A double room is still available on Friday night.
+
+6
+00:00:11,405 --> 00:00:13,640
+The hotel is fully booked on Saturday night.
+
+7
+00:00:13,870 --> 00:00:16,360
+Could I stay on Thursday and Friday nights instead?
+
+8
+00:00:16,711 --> 00:00:18,120
+Let me check those two nights.
+
+9
+00:00:18,309 --> 00:00:20,440
+We have rooms available on both nights.
+
+10
+00:00:20,672 --> 00:00:21,560
+Do you have a twin room?
+
+11
+00:00:21,748 --> 00:00:24,040
+There is one twin room on the third floor.
+
+12
+00:00:24,375 --> 00:00:25,720
+Can I book that room now?
+
+13
+00:00:25,898 --> 00:00:27,480
+What date would you like to check in?
+
+14
+00:00:27,915 --> 00:00:29,720
+I'll check in on Thursday the twelfth.
+
+15
+00:00:29,902 --> 00:00:32,439
+You'll check out on Saturday the fourteenth, right?
+
+16
+00:00:32,639 --> 00:00:35,320
+Yes, we're staying for exactly two nights.
+
+17
+00:00:35,623 --> 00:00:38,440
+Are there rooms available on similar dates next month?
+
+18
+00:00:38,674 --> 00:00:40,680
+You can check availability on the website.
+
+19
+00:00:40,905 --> 00:00:43,480
+I'll save the check-in and check-out dates in my calendar.
+
+20
+00:00:43,743 --> 00:00:45,800
+Thank you for helping me find available dates.
+

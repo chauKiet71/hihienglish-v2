@@ -1,0 +1,80 @@
+1
+00:00:00,081 --> 00:00:01,480
+My school is near my home.
+
+2
+00:00:01,842 --> 00:00:03,480
+I walk to school every morning.
+
+3
+00:00:03,805 --> 00:00:05,000
+I leave home at seven.
+
+4
+00:00:05,277 --> 00:00:07,160
+First, I turn left at the gate.
+
+5
+00:00:07,344 --> 00:00:08,840
+I go straight past the park.
+
+6
+00:00:09,047 --> 00:00:10,520
+The bus stop is on my right.
+
+7
+00:00:10,728 --> 00:00:12,120
+I cross at the crosswalk.
+
+8
+00:00:12,239 --> 00:00:14,440
+I always look both ways before crossing.
+
+9
+00:00:14,591 --> 00:00:16,200
+Then I turn right at the bookstore.
+
+10
+00:00:16,414 --> 00:00:18,040
+The school is opposite the library.
+
+11
+00:00:18,279 --> 00:00:19,960
+I get to school in ten minutes.
+
+12
+00:00:20,158 --> 00:00:21,480
+Which way do you go to school?
+
+13
+00:00:21,737 --> 00:00:22,840
+I take the main road.
+
+14
+00:00:23,044 --> 00:00:24,120
+I pass a bakery.
+
+15
+00:00:24,317 --> 00:00:26,200
+The post office is after the bakery.
+
+16
+00:00:26,421 --> 00:00:28,120
+I turn left at the post office.
+
+17
+00:00:28,318 --> 00:00:29,960
+The school is at the end of the street.
+
+18
+00:00:30,234 --> 00:00:31,880
+Today my mother takes me to school.
+
+19
+00:00:32,096 --> 00:00:33,640
+We cycle along the same road.
+
+20
+00:00:33,879 --> 00:00:35,320
+I know the way to school well.
+

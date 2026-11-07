@@ -1,0 +1,130 @@
+{
+  "id": "a1-05-02",
+  "level": "A1",
+  "topicNumber": 5,
+  "topic": "Bạn bè",
+  "lessonNumber": 2,
+  "title": "Hỏi tên bạn mới",
+  "sentences": [
+    {
+      "id": "a1-05-02-01",
+      "vi": "Chào bạn, bạn tên là gì?",
+      "en": "Hi, what's your name?",
+      "explanation": "“What's” rút gọn từ “what is”; “hi” là lời chào thân mật."
+    },
+    {
+      "id": "a1-05-02-02",
+      "vi": "Tôi tên là An.",
+      "en": "My name is An.",
+      "explanation": "“My name” là chủ ngữ số ít nên đi với “is”."
+    },
+    {
+      "id": "a1-05-02-03",
+      "vi": "Tôi có thể biết tên bạn không?",
+      "en": "May I have your name?",
+      "explanation": "“May I” là cách hỏi lịch sự; “have your name” là xin biết tên."
+    },
+    {
+      "id": "a1-05-02-04",
+      "vi": "Bạn muốn tôi gọi bạn là gì?",
+      "en": "What would you like me to call you?",
+      "explanation": "“Would you like” hỏi mong muốn một cách lịch sự; “call you” là gọi bạn."
+    },
+    {
+      "id": "a1-05-02-05",
+      "vi": "Bạn có biệt danh không?",
+      "en": "Do you have a nickname?",
+      "explanation": "Câu hỏi hiện tại đơn với “you” dùng trợ động từ “do”."
+    },
+    {
+      "id": "a1-05-02-06",
+      "vi": "Biệt danh của tôi là Bin.",
+      "en": "My nickname is Bin.",
+      "explanation": "“My nickname” là chủ ngữ số ít nên dùng “is”."
+    },
+    {
+      "id": "a1-05-02-07",
+      "vi": "Tôi có thể gọi bạn là Bin không?",
+      "en": "Can I call you Bin?",
+      "explanation": "“Can I” dùng để xin phép; sau “can” dùng “call”."
+    },
+    {
+      "id": "a1-05-02-08",
+      "vi": "Được, mọi người đều gọi tôi như vậy.",
+      "en": "Yes, everyone calls me that.",
+      "explanation": "“Everyone” là chủ ngữ số ít nên “call” thêm “s”."
+    },
+    {
+      "id": "a1-05-02-09",
+      "vi": "Tên của bạn được viết thế nào?",
+      "en": "How do you spell your name?",
+      "explanation": "“How” hỏi cách làm; câu hỏi hiện tại đơn với “you” dùng “do”."
+    },
+    {
+      "id": "a1-05-02-10",
+      "vi": "Tên tôi được viết là B-I-N.",
+      "en": "My name is spelled B-I-N.",
+      "explanation": "“Is spelled” nêu thứ tự các chữ cái trong tên."
+    },
+    {
+      "id": "a1-05-02-11",
+      "vi": "Tôi phát âm tên bạn đúng chứ?",
+      "en": "Am I saying your name correctly?",
+      "explanation": "Hiện tại tiếp diễn đảo “am” trước “I” trong câu hỏi."
+    },
+    {
+      "id": "a1-05-02-12",
+      "vi": "Vâng, bạn phát âm đúng.",
+      "en": "Yes, you're saying it correctly.",
+      "explanation": "“You're” là “you are”; “correctly” bổ nghĩa cho “saying”."
+    },
+    {
+      "id": "a1-05-02-13",
+      "vi": "Xin lỗi, tôi quên tên bạn rồi.",
+      "en": "Sorry, I forgot your name.",
+      "explanation": "“Forgot” là quá khứ của “forget”; “sorry” mở đầu lời xin lỗi."
+    },
+    {
+      "id": "a1-05-02-14",
+      "vi": "Bạn có thể nhắc lại tên mình không?",
+      "en": "Could you tell me your name again?",
+      "explanation": "“Could you” là lời nhờ lịch sự; “again” nghĩa là một lần nữa."
+    },
+    {
+      "id": "a1-05-02-15",
+      "vi": "Tên tôi là Mai.",
+      "en": "My name is Mai.",
+      "explanation": "“My name” số ít đi với “is”; tên riêng “Mai” viết hoa."
+    },
+    {
+      "id": "a1-05-02-16",
+      "vi": "Mai là một cái tên đẹp.",
+      "en": "Mai is a beautiful name.",
+      "explanation": "“A beautiful name” là cụm danh từ số ít; “beautiful” đứng trước “name”."
+    },
+    {
+      "id": "a1-05-02-17",
+      "vi": "Bạn mới vào lớp này à?",
+      "en": "Are you new to this class?",
+      "explanation": "Câu hỏi với “be” đảo “are” lên trước “you”; “new to” là mới tham gia."
+    },
+    {
+      "id": "a1-05-02-18",
+      "vi": "Vâng, hôm nay là ngày đầu tiên của tôi.",
+      "en": "Yes, today is my first day.",
+      "explanation": "“First” là số thứ tự; “today” nói thời điểm hiện tại."
+    },
+    {
+      "id": "a1-05-02-19",
+      "vi": "Rất vui được gặp bạn, Mai.",
+      "en": "Nice to meet you, Mai.",
+      "explanation": "“Nice to meet you” dùng khi gặp lần đầu; tên người nghe tách bằng dấu phẩy."
+    },
+    {
+      "id": "a1-05-02-20",
+      "vi": "Tôi cũng rất vui được gặp bạn.",
+      "en": "Nice to meet you too.",
+      "explanation": "“Too” ở cuối câu để đáp lại ý “tôi cũng vậy”."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "a1-18-04",
+  "level": "A1",
+  "topicNumber": 18,
+  "topic": "Mua đồ và hỏi giá",
+  "lessonNumber": 4,
+  "title": "Hỏi màu hoặc cỡ",
+  "sentences": [
+    {
+      "id": "a1-18-04-01",
+      "vi": "Bạn muốn màu nào?",
+      "en": "Which color would you like?",
+      "explanation": "“Which color” hỏi chọn màu; “would you like” lịch sự."
+    },
+    {
+      "id": "a1-18-04-02",
+      "vi": "Tôi muốn màu xanh dương.",
+      "en": "I'd like blue.",
+      "explanation": "“I'd like” là muốn một cách lịch sự; tên màu đứng một mình."
+    },
+    {
+      "id": "a1-18-04-03",
+      "vi": "Chiếc áo này có màu đỏ không?",
+      "en": "Do you have this shirt in red?",
+      "explanation": "“In red” hỏi mặt hàng có màu đỏ hay không."
+    },
+    {
+      "id": "a1-18-04-04",
+      "vi": "Có, đây là chiếc áo màu đỏ.",
+      "en": "Yes, here's the red shirt.",
+      "explanation": "“Here's” dùng khi đưa món hàng; “red” đứng trước “shirt”."
+    },
+    {
+      "id": "a1-18-04-05",
+      "vi": "Bạn thích màu đỏ hay màu trắng hơn?",
+      "en": "Do you prefer red or white?",
+      "explanation": "“Prefer” hỏi thích hơn; “or” đưa ra hai lựa chọn."
+    },
+    {
+      "id": "a1-18-04-06",
+      "vi": "Tôi thích màu trắng hơn.",
+      "en": "I prefer white.",
+      "explanation": "“Prefer” chỉ lựa chọn thích hơn trong ngữ cảnh."
+    },
+    {
+      "id": "a1-18-04-07",
+      "vi": "Chiếc mũ kia có màu gì?",
+      "en": "What color is that hat?",
+      "explanation": "“What color” hỏi màu; “that” chỉ mũ ở xa."
+    },
+    {
+      "id": "a1-18-04-08",
+      "vi": "Nó màu vàng.",
+      "en": "It's yellow.",
+      "explanation": "“It's” thay cho chiếc mũ; “yellow” là vàng."
+    },
+    {
+      "id": "a1-18-04-09",
+      "vi": "Bạn mặc cỡ nào?",
+      "en": "What size do you wear?",
+      "explanation": "“What size” hỏi kích cỡ; “wear” là mặc."
+    },
+    {
+      "id": "a1-18-04-10",
+      "vi": "Tôi mặc cỡ vừa.",
+      "en": "I wear a medium.",
+      "explanation": "“A medium” thay cho món quần áo cỡ vừa."
+    },
+    {
+      "id": "a1-18-04-11",
+      "vi": "Bạn có cỡ nhỏ hơn không?",
+      "en": "Do you have a smaller size?",
+      "explanation": "“Smaller” là nhỏ hơn, dạng so sánh của “small”."
+    },
+    {
+      "id": "a1-18-04-12",
+      "vi": "Có, đây là cỡ nhỏ.",
+      "en": "Yes, here's a small.",
+      "explanation": "“A small” là cách gọi tắt cho cỡ nhỏ trong cửa hàng."
+    },
+    {
+      "id": "a1-18-04-13",
+      "vi": "Đôi giày này có cỡ ba mươi tám không?",
+      "en": "Do you have these shoes in size thirty-eight?",
+      "explanation": "“In size thirty-eight” hỏi giày có cỡ đó không."
+    },
+    {
+      "id": "a1-18-04-14",
+      "vi": "Xin lỗi, chúng tôi chỉ còn cỡ bốn mươi.",
+      "en": "Sorry, we only have size forty left.",
+      "explanation": "“Only ... left” nghĩa là chỉ còn; “size forty” là cỡ bốn mươi."
+    },
+    {
+      "id": "a1-18-04-15",
+      "vi": "Chiếc váy này có quá rộng không?",
+      "en": "Is this dress too loose?",
+      "explanation": "“Too loose” nghĩa là rộng quá; đảo “is” để hỏi."
+    },
+    {
+      "id": "a1-18-04-16",
+      "vi": "Không, nó vừa với tôi.",
+      "en": "No, it fits me.",
+      "explanation": "“Fits” đi với “it” số ít và nghĩa là vừa người."
+    },
+    {
+      "id": "a1-18-04-17",
+      "vi": "Bạn cần màu khác không?",
+      "en": "Do you need another color?",
+      "explanation": "“Another color” nghĩa là màu khác."
+    },
+    {
+      "id": "a1-18-04-18",
+      "vi": "Tôi muốn xem màu xanh lá.",
+      "en": "I'd like to see it in green.",
+      "explanation": "“In green” chỉ phiên bản màu xanh lá; “it” thay cho món đồ."
+    },
+    {
+      "id": "a1-18-04-19",
+      "vi": "Màu này hợp với bạn.",
+      "en": "This color suits you.",
+      "explanation": "“Suits you” nghĩa là hợp với bạn; “this” chỉ màu cụ thể."
+    },
+    {
+      "id": "a1-18-04-20",
+      "vi": "Tôi sẽ lấy cỡ vừa màu xanh lá.",
+      "en": "I'll take the medium one in green.",
+      "explanation": "“One” thay cho món hàng; “in green” chỉ màu."
+    }
+  ]
+}

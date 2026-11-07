@@ -1,0 +1,130 @@
+{
+  "id": "a1-08-05",
+  "level": "A1",
+  "topicNumber": 8,
+  "topic": "Cơ thể người",
+  "lessonNumber": 5,
+  "title": "Hỏi ai bị đau ở đâu",
+  "sentences": [
+    {
+      "id": "a1-08-05-01",
+      "vi": "Bạn bị đau ở đâu?",
+      "en": "Where does it hurt?",
+      "explanation": "“Where” hỏi vị trí đau; “it hurts” là cách nói tự nhiên khi hỏi triệu chứng."
+    },
+    {
+      "id": "a1-08-05-02",
+      "vi": "Tôi đau đầu.",
+      "en": "My head hurts.",
+      "explanation": "“My head” số ít nên động từ “hurt” thêm “s”."
+    },
+    {
+      "id": "a1-08-05-03",
+      "vi": "Bạn có đau bụng không?",
+      "en": "Does your stomach hurt?",
+      "explanation": "“Your stomach” số ít nên câu hỏi hiện tại đơn dùng “does”."
+    },
+    {
+      "id": "a1-08-05-04",
+      "vi": "Có, bụng tôi đau.",
+      "en": "Yes, my stomach hurts.",
+      "explanation": "“Hurts” đi với chủ ngữ số ít “my stomach”."
+    },
+    {
+      "id": "a1-08-05-05",
+      "vi": "Chân bạn có đau không?",
+      "en": "Does your leg hurt?",
+      "explanation": "Sau “does” dùng động từ nguyên mẫu “hurt”."
+    },
+    {
+      "id": "a1-08-05-06",
+      "vi": "Chân trái tôi đau.",
+      "en": "My left leg hurts.",
+      "explanation": "“Left” đứng trước “leg”; “leg” số ít làm “hurt” thêm “s”."
+    },
+    {
+      "id": "a1-08-05-07",
+      "vi": "Tay bạn có đau không?",
+      "en": "Does your arm hurt?",
+      "explanation": "“Your arm” số ít nên câu hỏi dùng “does”."
+    },
+    {
+      "id": "a1-08-05-08",
+      "vi": "Cánh tay phải tôi đau.",
+      "en": "My right arm hurts.",
+      "explanation": "“Right” chỉ bên phải; “arm” số ít dùng “hurts”."
+    },
+    {
+      "id": "a1-08-05-09",
+      "vi": "Bạn ấy bị đau lưng.",
+      "en": "Her back hurts.",
+      "explanation": "“Her back” là chủ ngữ số ít nên dùng “hurts”."
+    },
+    {
+      "id": "a1-08-05-10",
+      "vi": "Mắt bạn có đau không?",
+      "en": "Do your eyes hurt?",
+      "explanation": "“Eyes” số nhiều nên câu hỏi hiện tại đơn dùng “do”."
+    },
+    {
+      "id": "a1-08-05-11",
+      "vi": "Mắt tôi hơi đau.",
+      "en": "My eyes hurt a little.",
+      "explanation": "“Eyes” số nhiều nên dùng “hurt” không thêm “s”; “a little” giảm mức độ."
+    },
+    {
+      "id": "a1-08-05-12",
+      "vi": "Tai bên nào bị đau?",
+      "en": "Which ear hurts?",
+      "explanation": "“Which ear” hỏi chọn một bên tai; chủ ngữ số ít dùng “hurts”."
+    },
+    {
+      "id": "a1-08-05-13",
+      "vi": "Tai trái tôi đau.",
+      "en": "My left ear hurts.",
+      "explanation": "“Left” đứng trước “ear”; “ear” số ít làm “hurt” thêm “s”."
+    },
+    {
+      "id": "a1-08-05-14",
+      "vi": "Đầu gối của bạn có đau không?",
+      "en": "Does your knee hurt?",
+      "explanation": "“Your knee” số ít nên câu hỏi dùng “does”; sau đó là “hurt”."
+    },
+    {
+      "id": "a1-08-05-15",
+      "vi": "Đầu gối phải tôi đau.",
+      "en": "My right knee hurts.",
+      "explanation": "“Right knee” là đầu gối phải; chủ ngữ số ít dùng “hurts”."
+    },
+    {
+      "id": "a1-08-05-16",
+      "vi": "Cơn đau bắt đầu khi nào?",
+      "en": "When did the pain start?",
+      "explanation": "“Did” hỏi sự kiện đã xảy ra; sau “did” dùng “start” nguyên mẫu."
+    },
+    {
+      "id": "a1-08-05-17",
+      "vi": "Nó bắt đầu sáng nay.",
+      "en": "It started this morning.",
+      "explanation": "“Started” là quá khứ của “start”; “this morning” chỉ sáng nay."
+    },
+    {
+      "id": "a1-08-05-18",
+      "vi": "Bạn có thể chỉ chỗ đau không?",
+      "en": "Can you point to where it hurts?",
+      "explanation": "Sau “can” dùng “point”; “where it hurts” là chỗ bị đau."
+    },
+    {
+      "id": "a1-08-05-19",
+      "vi": "Tôi đau ở đây.",
+      "en": "It hurts here.",
+      "explanation": "“It hurts” là cách nói tự nhiên về cơn đau; “here” chỉ vị trí."
+    },
+    {
+      "id": "a1-08-05-20",
+      "vi": "Tôi muốn nói với cô giáo.",
+      "en": "I want to tell the teacher.",
+      "explanation": "“Want to + động từ nguyên mẫu” diễn tả mong muốn; “tell” là nói cho ai biết."
+    }
+  ]
+}

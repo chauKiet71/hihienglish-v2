@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-01",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 1,
+  "title": "Gọi tên các phòng",
+  "sentences": [
+    {
+      "id": "a1-11-01-01",
+      "vi": "Đây là nhà của tôi.",
+      "en": "This is my house.",
+      "explanation": "“This is” dùng để giới thiệu; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-11-01-02",
+      "vi": "Nhà tôi có bốn phòng.",
+      "en": "My house has four rooms.",
+      "explanation": "“Has” đi với “my house” số ít; “rooms” số nhiều sau số bốn."
+    },
+    {
+      "id": "a1-11-01-03",
+      "vi": "Đây là phòng khách.",
+      "en": "This is the living room.",
+      "explanation": "“Living room” là phòng khách; “the” chỉ phòng cụ thể."
+    },
+    {
+      "id": "a1-11-01-04",
+      "vi": "Chúng tôi ngồi trong phòng khách.",
+      "en": "We sit in the living room.",
+      "explanation": "“In” chỉ vị trí bên trong phòng."
+    },
+    {
+      "id": "a1-11-01-05",
+      "vi": "Đây là nhà bếp.",
+      "en": "This is the kitchen.",
+      "explanation": "“Kitchen” là bếp hoặc phòng bếp."
+    },
+    {
+      "id": "a1-11-01-06",
+      "vi": "Mẹ tôi nấu ăn trong bếp.",
+      "en": "My mother cooks in the kitchen.",
+      "explanation": "“Cooks” đi với chủ ngữ số ít; “in” chỉ bên trong bếp."
+    },
+    {
+      "id": "a1-11-01-07",
+      "vi": "Đây là phòng ngủ của tôi.",
+      "en": "This is my bedroom.",
+      "explanation": "“Bedroom” là phòng ngủ; “my” chỉ phòng của tôi."
+    },
+    {
+      "id": "a1-11-01-08",
+      "vi": "Tôi ngủ trong phòng ngủ.",
+      "en": "I sleep in my bedroom.",
+      "explanation": "“Sleep” là ngủ; “in my bedroom” chỉ địa điểm."
+    },
+    {
+      "id": "a1-11-01-09",
+      "vi": "Đây là phòng tắm.",
+      "en": "This is the bathroom.",
+      "explanation": "“Bathroom” là phòng tắm; “the” chỉ phòng cụ thể."
+    },
+    {
+      "id": "a1-11-01-10",
+      "vi": "Phòng tắm ở cạnh phòng ngủ.",
+      "en": "The bathroom is next to the bedroom.",
+      "explanation": "“Next to” nghĩa là ở bên cạnh."
+    },
+    {
+      "id": "a1-11-01-11",
+      "vi": "Nhà tôi có một phòng ăn.",
+      "en": "My house has a dining room.",
+      "explanation": "“Dining room” là phòng ăn; “a” chỉ một phòng."
+    },
+    {
+      "id": "a1-11-01-12",
+      "vi": "Gia đình tôi ăn trong phòng ăn.",
+      "en": "My family eats in the dining room.",
+      "explanation": "“Eats” đi với “my family” số ít; “in” chỉ nơi ăn."
+    },
+    {
+      "id": "a1-11-01-13",
+      "vi": "Đây là phòng làm việc của bố.",
+      "en": "This is my father's study.",
+      "explanation": "Dấu sở hữu trong “father's” chỉ phòng của bố; “study” là phòng làm việc."
+    },
+    {
+      "id": "a1-11-01-14",
+      "vi": "Chị tôi học trong phòng học.",
+      "en": "My sister studies in the study room.",
+      "explanation": "“Studies” đi với chủ ngữ số ít; “study room” là phòng học."
+    },
+    {
+      "id": "a1-11-01-15",
+      "vi": "Nhà để xe ở phía sau nhà.",
+      "en": "The garage is behind the house.",
+      "explanation": "“Garage” là nhà để xe; “behind” chỉ phía sau."
+    },
+    {
+      "id": "a1-11-01-16",
+      "vi": "Tôi để xe đạp trong nhà để xe.",
+      "en": "I keep my bicycle in the garage.",
+      "explanation": "“Keep” là để hoặc cất; “in” chỉ bên trong."
+    },
+    {
+      "id": "a1-11-01-17",
+      "vi": "Hành lang nối các phòng.",
+      "en": "The hallway connects the rooms.",
+      "explanation": "“Hallway” là hành lang; “connects” là nối."
+    },
+    {
+      "id": "a1-11-01-18",
+      "vi": "Cầu thang dẫn lên tầng trên.",
+      "en": "The stairs lead upstairs.",
+      "explanation": "“Stairs” là cầu thang, số nhiều nên động từ là “lead”."
+    },
+    {
+      "id": "a1-11-01-19",
+      "vi": "Bạn thích phòng nào nhất?",
+      "en": "Which room do you like best?",
+      "explanation": "“Which room” hỏi chọn một phòng; “best” chỉ thích nhất."
+    },
+    {
+      "id": "a1-11-01-20",
+      "vi": "Tôi thích phòng khách nhất.",
+      "en": "I like the living room best.",
+      "explanation": "“Best” nhấn mạnh mức độ thích nhất."
+    }
+  ]
+}

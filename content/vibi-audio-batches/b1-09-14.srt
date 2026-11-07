@@ -1,0 +1,80 @@
+1
+00:00:00,087 --> 00:00:05,320
+I write a paragraph explaining why the price of a meal in an app is not the final amount to pay.
+
+2
+00:00:05,607 --> 00:00:10,040
+My opening sentence states that extra fees can make an order cost more than expected.
+
+3
+00:00:10,271 --> 00:00:13,240
+Next, I name the charges to check on the payment screen.
+
+4
+00:00:13,539 --> 00:00:16,920
+A delivery fee may be added after the customer chooses an address.
+
+5
+00:00:17,136 --> 00:00:20,120
+The app in my example also shows a separate service fee.
+
+6
+00:00:20,326 --> 00:00:23,480
+I do not claim that every app charges the same fees.
+
+7
+00:00:23,914 --> 00:00:27,800
+I give a specific example so readers can see how the charges add up.
+
+8
+00:00:28,178 --> 00:00:31,000
+A meal costs eighty thousand dong on the menu.
+
+9
+00:00:31,379 --> 00:00:37,480
+In this example, delivery costs fifteen thousand dong and the service fee is five thousand dong.
+
+10
+00:00:37,906 --> 00:00:42,840
+The total is therefore one hundred thousand dong, twenty thousand more than the meal price.
+
+11
+00:00:42,983 --> 00:00:47,000
+After the example, I move on to ways to reduce this expense.
+
+12
+00:00:47,413 --> 00:00:53,000
+If the customer is walking past the restaurant, they can collect the meal instead of choosing delivery.
+
+13
+00:00:53,389 --> 00:00:57,400
+I note that this option works only if the restaurant offers collection.
+
+14
+00:00:57,594 --> 00:01:01,000
+Another option is to cook at home on days when there is enough time.
+
+15
+00:01:01,177 --> 00:01:05,160
+I do not suggest buying extra food just to reach a free-delivery threshold.
+
+16
+00:01:05,468 --> 00:01:09,880
+If the extra item costs more than the delivery fee, the total cost rises instead.
+
+17
+00:01:10,433 --> 00:01:14,280
+My closing sentence reminds readers to check the total before confirming an order.
+
+18
+00:01:14,727 --> 00:01:18,280
+I reread the paragraph to make sure the numbers match the fees I listed.
+
+19
+00:01:18,480 --> 00:01:22,440
+I remove a repeated point to make the paragraph shorter and easier to follow.
+
+20
+00:01:22,728 --> 00:01:28,280
+The finished paragraph explains both where extra fees come from and two practical ways to spend less.
+

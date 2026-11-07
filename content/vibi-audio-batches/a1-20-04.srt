@@ -1,0 +1,80 @@
+1
+00:00:00,078 --> 00:00:01,560
+I like reading in the evening.
+
+2
+00:00:01,879 --> 00:00:03,960
+I enjoy listening to quiet music.
+
+3
+00:00:04,140 --> 00:00:05,640
+I like walking in the park.
+
+4
+00:00:05,884 --> 00:00:08,119
+I like playing badminton with my friends.
+
+5
+00:00:08,393 --> 00:00:09,800
+I like drawing flowers.
+
+6
+00:00:09,986 --> 00:00:11,480
+I like cooking with my father.
+
+7
+00:00:11,815 --> 00:00:13,080
+I like learning English.
+
+8
+00:00:13,277 --> 00:00:15,080
+I like taking family photos.
+
+9
+00:00:15,276 --> 00:00:17,240
+I like going swimming on Sundays.
+
+10
+00:00:17,525 --> 00:00:19,240
+I like playing with my younger brother.
+
+11
+00:00:19,451 --> 00:00:21,480
+I like taking care of plants in the garden.
+
+12
+00:00:21,679 --> 00:00:23,720
+I like telling stories to my grandmother.
+
+13
+00:00:24,119 --> 00:00:26,600
+I like doing homework when the room is quiet.
+
+14
+00:00:26,879 --> 00:00:28,360
+I like trying new foods.
+
+15
+00:00:28,558 --> 00:00:30,280
+I enjoy watching cartoons.
+
+16
+00:00:30,449 --> 00:00:31,960
+I like cycling in the morning.
+
+17
+00:00:32,305 --> 00:00:34,280
+I like going to the library every week.
+
+18
+00:00:34,635 --> 00:00:36,520
+I like helping my mother set the table.
+
+19
+00:00:36,777 --> 00:00:38,600
+I like spending time outdoors.
+
+20
+00:00:38,900 --> 00:00:41,240
+My favorite activity is reading stories.
+

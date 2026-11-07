@@ -1,0 +1,80 @@
+1
+00:00:00,082 --> 00:00:01,160
+This is a circle.
+
+2
+00:00:01,510 --> 00:00:02,680
+This is a square.
+
+3
+00:00:03,072 --> 00:00:04,280
+This circle is red.
+
+4
+00:00:04,716 --> 00:00:06,200
+That square is blue.
+
+5
+00:00:06,591 --> 00:00:08,039
+This clock is round.
+
+6
+00:00:08,421 --> 00:00:10,120
+This tile is square.
+
+7
+00:00:10,582 --> 00:00:11,800
+The plate is round.
+
+8
+00:00:12,570 --> 00:00:14,520
+The box has a square face.
+
+9
+00:00:14,779 --> 00:00:16,120
+Which shape is a circle?
+
+10
+00:00:16,524 --> 00:00:18,360
+The shape on the left is a circle.
+
+11
+00:00:18,774 --> 00:00:19,960
+Which shape is a square?
+
+12
+00:00:20,353 --> 00:00:22,200
+The shape on the right is a square.
+
+13
+00:00:22,410 --> 00:00:24,040
+A circle has no corners.
+
+14
+00:00:24,398 --> 00:00:26,040
+A square has four corners.
+
+15
+00:00:26,166 --> 00:00:27,720
+A square has four sides.
+
+16
+00:00:27,885 --> 00:00:28,920
+Draw a circle.
+
+17
+00:00:29,221 --> 00:00:30,200
+Draw a square.
+
+18
+00:00:30,478 --> 00:00:31,480
+Color the circle.
+
+19
+00:00:31,684 --> 00:00:32,920
+Color the square blue.
+
+20
+00:00:33,166 --> 00:00:35,320
+I see two circles and one square.
+

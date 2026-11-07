@@ -1,0 +1,80 @@
+1
+00:00:00,073 --> 00:00:01,880
+Where would you like to meet this afternoon?
+
+2
+00:00:02,068 --> 00:00:03,400
+Let's meet at the library.
+
+3
+00:00:03,641 --> 00:00:05,160
+Is the library near your home?
+
+4
+00:00:05,570 --> 00:00:08,119
+Yes, I can walk there in five minutes.
+
+5
+00:00:08,402 --> 00:00:09,800
+Which entrance should we meet at?
+
+6
+00:00:10,014 --> 00:00:11,480
+Let's meet at the main entrance.
+
+7
+00:00:11,693 --> 00:00:13,560
+What time does the library close?
+
+8
+00:00:13,815 --> 00:00:15,400
+The library closes at five.
+
+9
+00:00:15,550 --> 00:00:17,240
+Then let's meet at the park afterward.
+
+10
+00:00:17,502 --> 00:00:18,920
+The park has many benches.
+
+11
+00:00:19,171 --> 00:00:20,360
+Let's sit near the lake.
+
+12
+00:00:20,660 --> 00:00:21,800
+What if it rains?
+
+13
+00:00:21,996 --> 00:00:23,880
+If it rains, let's meet at the café.
+
+14
+00:00:24,328 --> 00:00:26,040
+The café is opposite the park.
+
+15
+00:00:26,371 --> 00:00:27,240
+I know that café.
+
+16
+00:00:27,774 --> 00:00:29,480
+Would you like to meet at the bus stop?
+
+17
+00:00:29,787 --> 00:00:31,640
+No, it's quite noisy there.
+
+18
+00:00:31,957 --> 00:00:33,400
+Then let's choose the library.
+
+19
+00:00:33,664 --> 00:00:35,480
+See you at four at the main entrance.
+
+20
+00:00:35,694 --> 00:00:36,600
+I'll be there on time.
+

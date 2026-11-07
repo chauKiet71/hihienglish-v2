@@ -1,0 +1,130 @@
+{
+  "id": "a1-06-15",
+  "level": "A1",
+  "topicNumber": 6,
+  "topic": "Đồ vật trong lớp học",
+  "lessonNumber": 15,
+  "title": "Đóng vai tình huống: Mô tả cặp sách và Kiểm tra đồ dùng trước giờ học",
+  "sentences": [
+    {
+      "id": "a1-06-15-01",
+      "vi": "Cặp sách của bạn màu gì?",
+      "en": "What color is your school bag?",
+      "explanation": "“What color” hỏi màu; “your school bag” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-15-02",
+      "vi": "Cặp của tôi màu xanh dương.",
+      "en": "My bag is blue.",
+      "explanation": "“Blue” là tính từ chỉ màu đứng sau “is”."
+    },
+    {
+      "id": "a1-06-15-03",
+      "vi": "Cặp có mấy ngăn?",
+      "en": "How many compartments does it have?",
+      "explanation": "“How many” hỏi số lượng; “does” dùng với chủ ngữ số ít “it”."
+    },
+    {
+      "id": "a1-06-15-04",
+      "vi": "Cặp có hai ngăn.",
+      "en": "It has two compartments.",
+      "explanation": "“It” thay cho cặp; “has” đi với chủ ngữ số ít."
+    },
+    {
+      "id": "a1-06-15-05",
+      "vi": "Ngăn trước có gì?",
+      "en": "What is in the front pocket?",
+      "explanation": "“What” hỏi vật bên trong; “in” chỉ vị trí trong ngăn."
+    },
+    {
+      "id": "a1-06-15-06",
+      "vi": "Hộp bút của tôi ở đó.",
+      "en": "My pencil case is there.",
+      "explanation": "“There” chỉ vị trí vừa nói; “pencil case” số ít dùng “is”."
+    },
+    {
+      "id": "a1-06-15-07",
+      "vi": "Sách giáo khoa ở đâu?",
+      "en": "Where is your textbook?",
+      "explanation": "“Where” hỏi vị trí; “your textbook” số ít đi với “is”."
+    },
+    {
+      "id": "a1-06-15-08",
+      "vi": "Nó ở trong ngăn chính.",
+      "en": "It's in the main compartment.",
+      "explanation": "“It's” là “it is”; “in” chỉ vị trí bên trong."
+    },
+    {
+      "id": "a1-06-15-09",
+      "vi": "Bạn có mang vở không?",
+      "en": "Did you bring your notebook?",
+      "explanation": "“Did” hỏi việc đã làm; sau “did” dùng “bring” nguyên mẫu."
+    },
+    {
+      "id": "a1-06-15-10",
+      "vi": "Có, vở ở trong cặp.",
+      "en": "Yes, it's in my bag.",
+      "explanation": "“It's” thay cho quyển vở; “in” chỉ bên trong cặp."
+    },
+    {
+      "id": "a1-06-15-11",
+      "vi": "Bạn có bút mực không?",
+      "en": "Do you have a pen?",
+      "explanation": "“Do” tạo câu hỏi hiện tại đơn với “you”."
+    },
+    {
+      "id": "a1-06-15-12",
+      "vi": "Tôi có hai cây bút mực.",
+      "en": "I have two pens.",
+      "explanation": "Sau “two”, danh từ “pen” dùng dạng số nhiều “pens”."
+    },
+    {
+      "id": "a1-06-15-13",
+      "vi": "Bạn có mang cục tẩy không?",
+      "en": "Did you bring an eraser?",
+      "explanation": "“An” đứng trước âm nguyên âm đầu của “eraser”; “did” hỏi quá khứ."
+    },
+    {
+      "id": "a1-06-15-14",
+      "vi": "Chưa, tôi quên cục tẩy.",
+      "en": "No, I forgot my eraser.",
+      "explanation": "“Forgot” là quá khứ của “forget”, diễn tả đã quên mang."
+    },
+    {
+      "id": "a1-06-15-15",
+      "vi": "Bạn có thể dùng cục tẩy của tôi.",
+      "en": "You can use my eraser.",
+      "explanation": "Sau “can” dùng động từ nguyên mẫu “use”; “my” chỉ sở hữu."
+    },
+    {
+      "id": "a1-06-15-16",
+      "vi": "Cảm ơn, tôi sẽ trả lại sau.",
+      "en": "Thanks, I'll give it back later.",
+      "explanation": "“Give it back” nghĩa là trả lại; “later” chỉ sau này."
+    },
+    {
+      "id": "a1-06-15-17",
+      "vi": "Bạn đã có đủ đồ chưa?",
+      "en": "Do you have everything you need?",
+      "explanation": "“Everything you need” nghĩa là mọi thứ bạn cần; “do” dùng với “you”."
+    },
+    {
+      "id": "a1-06-15-18",
+      "vi": "Rồi, tôi đã có đủ.",
+      "en": "Yes, I have everything.",
+      "explanation": "“Everything” nghĩa là mọi thứ; câu đáp xác nhận đã đủ đồ."
+    },
+    {
+      "id": "a1-06-15-19",
+      "vi": "Giờ học sắp bắt đầu.",
+      "en": "Class is about to start.",
+      "explanation": "“Be about to + động từ nguyên mẫu” diễn tả việc sắp xảy ra."
+    },
+    {
+      "id": "a1-06-15-20",
+      "vi": "Hãy đóng cặp và ngồi xuống.",
+      "en": "Close your bag and sit down.",
+      "explanation": "Hai mệnh lệnh “close” và “sit” được nối bằng “and”."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,085 --> 00:00:03,320
+I write a savings plan for a trip to visit my friend in the summer.
+
+2
+00:00:03,596 --> 00:00:06,840
+I call the plan 'Summer Trip' so I can find it easily later.
+
+3
+00:00:07,369 --> 00:00:11,880
+In the first line, I write down a target of two million four hundred thousand dong.
+
+4
+00:00:12,424 --> 00:00:16,200
+This amount includes transport, accommodation and a small reserve.
+
+5
+00:00:16,684 --> 00:00:19,880
+I note that ticket prices may change before the departure date.
+
+6
+00:00:20,003 --> 00:00:23,160
+I have six months to reach the goal if I start saving this month.
+
+7
+00:00:23,395 --> 00:00:27,400
+I divide the target amount by six to get four hundred thousand dong a month.
+
+8
+00:00:27,717 --> 00:00:30,440
+I write the monthly transfer date just below that figure.
+
+9
+00:00:30,773 --> 00:00:34,600
+I choose the day after payday so I can remember it and make the transfer easily.
+
+10
+00:00:34,916 --> 00:00:38,840
+The plan also states that this money will come from the unused part of my leisure budget.
+
+11
+00:00:39,028 --> 00:00:42,760
+I do not count on money I may not receive, such as a bonus.
+
+12
+00:00:43,104 --> 00:00:46,680
+I add a box to record how much I have saved after each month.
+
+13
+00:00:47,024 --> 00:00:51,800
+After two months, the total will be eight hundred thousand dong if I stay on track.
+
+14
+00:00:51,921 --> 00:00:56,040
+I write down that milestone so I can notice early if I fall behind.
+
+15
+00:00:56,509 --> 00:01:01,320
+If essential expenses are higher in a given month, I will transfer less that month.
+
+16
+00:01:01,694 --> 00:01:05,640
+Then I will revise the deadline instead of pretending the plan is unchanged.
+
+17
+00:01:06,100 --> 00:01:09,560
+I also include a date to check ticket prices before booking the trip.
+
+18
+00:01:10,026 --> 00:01:14,920
+If the total cost rises, I can change the itinerary or raise the savings target.
+
+19
+00:01:15,048 --> 00:01:18,600
+I reread the plan to make sure the amounts and dates are consistent.
+
+20
+00:01:18,956 --> 00:01:23,480
+A clear written plan helps me know the next step even if my circumstances change.
+

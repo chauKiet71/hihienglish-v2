@@ -1,0 +1,80 @@
+1
+00:00:00,092 --> 00:00:02,440
+Write a question about where a doctor works.
+
+2
+00:00:02,624 --> 00:00:03,960
+Where does a doctor work?
+
+3
+00:00:04,217 --> 00:00:05,960
+A doctor works at a hospital.
+
+4
+00:00:06,273 --> 00:00:08,440
+Write a question about where a chef works.
+
+5
+00:00:08,700 --> 00:00:09,960
+Where does a chef work?
+
+6
+00:00:10,189 --> 00:00:11,960
+A chef works in a restaurant.
+
+7
+00:00:12,179 --> 00:00:13,960
+Describe a doctor's uniform.
+
+8
+00:00:14,150 --> 00:00:15,880
+The doctor wears a white coat.
+
+9
+00:00:16,122 --> 00:00:18,200
+A nurse often wears a name badge.
+
+10
+00:00:18,387 --> 00:00:20,600
+A firefighter wears protective clothing.
+
+11
+00:00:20,896 --> 00:00:22,680
+The firefighter's helmet is yellow.
+
+12
+00:00:22,830 --> 00:00:25,560
+A police officer wears a dark blue uniform.
+
+13
+00:00:25,815 --> 00:00:27,080
+A baker wears an apron.
+
+14
+00:00:27,275 --> 00:00:28,840
+The chef wears a white hat.
+
+15
+00:00:29,110 --> 00:00:30,920
+Write the firefighter's workplace.
+
+16
+00:00:31,338 --> 00:00:33,480
+A firefighter works at a fire station.
+
+17
+00:00:33,748 --> 00:00:35,480
+The farmer wears boots on the farm.
+
+18
+00:00:35,679 --> 00:00:37,800
+A bus driver may wear a uniform shirt.
+
+19
+00:00:38,119 --> 00:00:40,360
+Choose the person wearing an apron in the picture.
+
+20
+00:00:40,564 --> 00:00:41,720
+That person is a baker.
+

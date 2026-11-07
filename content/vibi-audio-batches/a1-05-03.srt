@@ -1,0 +1,80 @@
+1
+00:00:00,077 --> 00:00:01,720
+My friend lives in Hanoi.
+
+2
+00:00:01,965 --> 00:00:03,320
+She lives near the school.
+
+3
+00:00:03,647 --> 00:00:04,600
+Where does she live?
+
+4
+00:00:04,961 --> 00:00:06,680
+She lives on Le Loi Street.
+
+5
+00:00:07,014 --> 00:00:08,680
+My friend lives with his parents.
+
+6
+00:00:08,929 --> 00:00:10,200
+He lives in an apartment.
+
+7
+00:00:10,522 --> 00:00:11,960
+He lives on the third floor.
+
+8
+00:00:12,278 --> 00:00:13,640
+She lives next to a park.
+
+9
+00:00:13,907 --> 00:00:15,240
+Does she live far from here?
+
+10
+00:00:15,457 --> 00:00:17,240
+No, she lives near here.
+
+11
+00:00:17,574 --> 00:00:19,080
+My friend lives in a village.
+
+12
+00:00:19,422 --> 00:00:21,080
+Her village is very quiet.
+
+13
+00:00:21,286 --> 00:00:22,760
+She lives with her older brother.
+
+14
+00:00:23,015 --> 00:00:24,440
+I know the way to her house.
+
+15
+00:00:24,647 --> 00:00:26,200
+His house is near my house.
+
+16
+00:00:26,400 --> 00:00:27,880
+We walk to school together.
+
+17
+00:00:28,051 --> 00:00:29,400
+She moved here recently.
+
+18
+00:00:29,575 --> 00:00:31,080
+She lived in Hue before.
+
+19
+00:00:31,205 --> 00:00:32,520
+Now she lives in Da Nang.
+
+20
+00:00:32,723 --> 00:00:34,120
+I often visit her at home.
+

@@ -1,0 +1,30 @@
+{
+  "id": "b1-04-12",
+  "level": "B1",
+  "topicNumber": 4,
+  "topic": "Học ngoại ngữ hiệu quả",
+  "lessonNumber": 12,
+  "title": "Đọc và đối chiếu: So sánh cách học từ vựng và Lập lịch luyện nghe",
+  "sentences": [
+    {"id":"b1-04-12-01","vi":"Tôi đọc hai kế hoạch học tiếng Anh của Mai và Nam.","en":"I read Mai's and Nam's English study plans.","explanation":"Hai sở hữu cách ‘Mai's’ và ‘Nam's’ chỉ hai kế hoạch riêng; ‘study plans’ là kế hoạch học."},
+    {"id":"b1-04-12-02","vi":"Cả hai đều muốn nhớ từ mới và nghe hiểu tốt hơn.","en":"Both students want to remember new words and understand spoken English better.","explanation":"‘Both students’ chỉ cả hai người; hai động từ ‘remember’ và ‘understand’ song song."},
+    {"id":"b1-04-12-03","vi":"Mai dùng thẻ từ để ôn trong giờ nghỉ trưa.","en":"Mai uses flashcards to review words during her lunch break.","explanation":"‘To review’ nêu mục đích dùng thẻ; ‘during her lunch break’ chỉ thời điểm."},
+    {"id":"b1-04-12-04","vi":"Cô ấy viết nghĩa tiếng Việt ở mặt sau mỗi thẻ.","en":"She writes the Vietnamese meaning on the back of each card.","explanation":"‘On the back of’ chỉ vị trí mặt sau; ‘each card’ nghĩa là từng thẻ."},
+    {"id":"b1-04-12-05","vi":"Nam thích ghi từ mới trong cả câu hơn.","en":"Nam prefers to write new words in complete sentences.","explanation":"‘Prefers to write’ nêu sở thích; ‘complete sentences’ giúp đặt từ vào ngữ cảnh."},
+    {"id":"b1-04-12-06","vi":"Anh ấy cho rằng ngữ cảnh giúp mình nhớ cách dùng từ.","en":"He believes context helps him remember how to use a word.","explanation":"‘Believes’ nêu quan điểm; ‘how to use a word’ nói về cách dùng từ."},
+    {"id":"b1-04-12-07","vi":"Điểm giống nhau là cả hai đều ôn từ nhiều lần trong tuần.","en":"One similarity is that they both review words several times a week.","explanation":"‘One similarity is that’ nêu điểm chung; ‘several times a week’ là tần suất."},
+    {"id":"b1-04-12-08","vi":"Điểm khác nhau là Mai tự kiểm tra nhanh, còn Nam viết ví dụ dài hơn.","en":"One difference is that Mai tests herself quickly, while Nam writes longer examples.","explanation":"‘One difference is that’ nêu điểm khác; ‘while’ đối chiếu hai cách làm."},
+    {"id":"b1-04-12-09","vi":"Về luyện nghe, Mai nghe một đoạn ngắn mỗi sáng.","en":"For listening practice, Mai listens to a short recording every morning.","explanation":"‘For listening practice’ chuyển sang kỹ năng nghe; ‘every morning’ chỉ lịch lặp."},
+    {"id":"b1-04-12-10","vi":"Cô ấy nghe lại đoạn đó vào buổi tối để kiểm tra những gì đã bỏ lỡ.","en":"She listens to it again in the evening to check what she missed.","explanation":"‘Again’ nêu lần nghe lại; ‘to check’ chỉ mục đích của lần nghe thứ hai."},
+    {"id":"b1-04-12-11","vi":"Nam chỉ luyện nghe vào cuối tuần vì các ngày thường anh ấy quá bận.","en":"Nam practises listening only at weekends because he is too busy on weekdays.","explanation":"‘Only at weekends’ giới hạn thời gian; ‘because’ nêu lý do."},
+    {"id":"b1-04-12-12","vi":"Vào thứ Bảy, anh ấy nghe một bài phỏng vấn dài khoảng ba mươi phút.","en":"On Saturdays, he listens to an interview that lasts about thirty minutes.","explanation":"‘On Saturdays’ nói lịch lặp; ‘that lasts’ bổ nghĩa cho bài phỏng vấn."},
+    {"id":"b1-04-12-13","vi":"Mai học nghe thường xuyên hơn, nhưng mỗi lần học ngắn hơn.","en":"Mai practises listening more often, but each session is shorter.","explanation":"‘More often’ so sánh tần suất; ‘shorter’ so sánh thời lượng từng buổi."},
+    {"id":"b1-04-12-14","vi":"Nam dành nhiều thời gian hơn cho mỗi buổi nghe.","en":"Nam spends more time on each listening session.","explanation":"‘Spends more time on’ diễn tả đầu tư thời gian; ‘each’ nhấn mạnh từng buổi."},
+    {"id":"b1-04-12-15","vi":"Cả hai kế hoạch đều có thể hiệu quả nếu phù hợp với lịch sinh hoạt.","en":"Both plans can work if they fit the students' daily schedules.","explanation":"‘Both plans’ chỉ hai kế hoạch; ‘if’ đặt điều kiện để kế hoạch hiệu quả."},
+    {"id":"b1-04-12-16","vi":"Bài đọc không nói rằng một cách học luôn tốt hơn cách còn lại.","en":"The text does not say that one method is always better than the other.","explanation":"‘Does not say that’ tránh suy diễn ngoài bài; ‘better than’ so sánh hai cách."},
+    {"id":"b1-04-12-17","vi":"Tôi có thể thử thẻ từ của Mai để ôn nhanh vào giờ nghỉ.","en":"I could try Mai's flashcards for quick review during my breaks.","explanation":"‘Could’ nêu khả năng lựa chọn; ‘for quick review’ chỉ mục đích."},
+    {"id":"b1-04-12-18","vi":"Tôi cũng có thể mượn cách ghi câu ví dụ của Nam.","en":"I could also borrow Nam's idea of writing example sentences.","explanation":"‘Could also’ thêm lựa chọn; ‘idea of writing’ dùng động từ thêm ‘-ing’ sau ‘of’."},
+    {"id":"b1-04-12-19","vi":"Với lịch của mình, tôi sẽ chọn các bài nghe ngắn vào ngày thường.","en":"Given my schedule, I will choose short listening exercises on weekdays.","explanation":"‘Given my schedule’ nêu căn cứ lựa chọn; ‘on weekdays’ là các ngày trong tuần."},
+    {"id":"b1-04-12-20","vi":"Nhờ đọc và đối chiếu hai kế hoạch, tôi có thể chọn cách học phù hợp hơn.","en":"By reading and comparing the two plans, I can choose a more suitable way to study.","explanation":"‘By reading and comparing’ nêu cách đưa ra lựa chọn; ‘can choose’ nói khả năng sau khi đối chiếu."}
+  ]
+}

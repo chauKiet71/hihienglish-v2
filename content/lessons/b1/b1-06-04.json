@@ -1,0 +1,30 @@
+{
+  "id": "b1-06-04",
+  "level": "B1",
+  "topicNumber": 6,
+  "topic": "Cuộc sống ở thành phố và nông thôn",
+  "lessonNumber": 4,
+  "title": "So sánh cơ hội việc làm",
+  "sentences": [
+    {"id":"b1-06-04-01","vi":"Tôi đang so sánh cơ hội việc làm ở thành phố và một thị trấn nông thôn.","en":"I am comparing job opportunities in the city and in a rural town.","explanation":"‘Am comparing’ diễn tả việc đang làm; ‘job opportunities’ là cơ hội việc làm."},
+    {"id":"b1-06-04-02","vi":"Ở thành phố tôi sống, có nhiều công ty tuyển nhân viên thiết kế.","en":"In my city, many companies hire designers.","explanation":"‘In my city’ giới hạn phạm vi; ‘hire designers’ là tuyển người thiết kế."},
+    {"id":"b1-06-04-03","vi":"Tôi có thể xem nhiều vị trí trong cùng một lĩnh vực.","en":"I can look at several positions in the same field.","explanation":"‘Several positions’ là nhiều vị trí; ‘in the same field’ nghĩa là cùng lĩnh vực."},
+    {"id":"b1-06-04-04","vi":"Điều đó giúp tôi so mức lương và yêu cầu của từng công việc.","en":"That helps me compare the pay and requirements of each job.","explanation":"‘That’ nhắc lại nhiều vị trí; ‘compare’ nêu hai tiêu chí cần đối chiếu."},
+    {"id":"b1-06-04-05","vi":"Ở thị trấn của bạn tôi, số công ty thiết kế ít hơn.","en":"In my friend's town, there are fewer design companies.","explanation":"‘There are’ nói số lượng; ‘fewer’ dùng với danh từ đếm được ‘companies’."},
+    {"id":"b1-06-04-06","vi":"Tuy nhiên, bạn tôi tìm được công việc làm thiết kế cho một cửa hàng địa phương.","en":"However, my friend found a design job with a local shop.","explanation":"‘However’ chuyển sang cơ hội cụ thể; ‘found a ... job’ kể việc đã xảy ra."},
+    {"id":"b1-06-04-07","vi":"Bạn ấy vừa thiết kế biển hiệu vừa chụp ảnh sản phẩm.","en":"She designs signs and takes product photos.","explanation":"Hai động từ hiện tại ‘designs’ và ‘takes’ nêu hai nhiệm vụ; ‘product photos’ là ảnh sản phẩm."},
+    {"id":"b1-06-04-08","vi":"Công việc của bạn ấy có nhiều loại nhiệm vụ hơn công việc của tôi.","en":"Her job involves a wider range of tasks than mine.","explanation":"‘A wider range ... than’ so sánh độ đa dạng; ‘mine’ thay cho công việc của tôi."},
+    {"id":"b1-06-04-09","vi":"Ở thành phố, tôi dễ tham dự các buổi gặp gỡ trong ngành hơn.","en":"In the city, it is easier for me to attend events in my field.","explanation":"‘It is easier for me to’ so sánh mức dễ; ‘in my field’ chỉ ngành nghề."},
+    {"id":"b1-06-04-10","vi":"Những buổi đó giúp tôi biết về các vị trí tuyển dụng mới.","en":"Those events help me hear about new job openings.","explanation":"‘Those events’ nhắc lại các buổi gặp; ‘job openings’ là vị trí đang tuyển."},
+    {"id":"b1-06-04-11","vi":"Bạn tôi tìm khách hàng qua mạng và qua người quen.","en":"My friend finds clients online and through people she knows.","explanation":"‘Finds clients’ là tìm khách hàng; ‘through’ nêu kênh tìm kiếm."},
+    {"id":"b1-06-04-12","vi":"Làm việc trực tuyến cho phép bạn ấy hợp tác với người ở thành phố khác.","en":"Working online allows her to collaborate with people in other cities.","explanation":"‘Working online’ làm chủ ngữ; ‘allows her to’ nói khả năng do làm trực tuyến mang lại."},
+    {"id":"b1-06-04-13","vi":"Dù vậy, mạng không ổn định đôi khi làm cuộc họp của bạn bị gián đoạn.","en":"Still, an unreliable internet connection sometimes interrupts her meetings.","explanation":"‘Still’ nêu hạn chế; ‘sometimes’ chỉ tần suất gián đoạn."},
+    {"id":"b1-06-04-14","vi":"Nếu chuyển về thị trấn, tôi sẽ phải kiểm tra nơi nào cần kỹ năng của mình.","en":"If I moved to the town, I would need to check which employers need my skills.","explanation":"Câu điều kiện loại hai nói giả định; ‘which employers need’ là câu hỏi gián tiếp."},
+    {"id":"b1-06-04-15","vi":"Tôi cũng cần hỏi công việc đó có thể làm từ xa hay không.","en":"I would also need to ask whether the job could be done remotely.","explanation":"‘Would also need to’ tiếp tục giả định; ‘whether’ dẫn câu hỏi có hoặc không."},
+    {"id":"b1-06-04-16","vi":"Mức lương chỉ là một phần khi tôi đánh giá cơ hội.","en":"Salary is only one part of how I judge an opportunity.","explanation":"‘Only one part of’ giới hạn vai trò tiền lương; ‘how I judge’ là cách đánh giá."},
+    {"id":"b1-06-04-17","vi":"Tôi còn xem thời gian đi lại và khả năng học kỹ năng mới.","en":"I also consider travel time and chances to learn new skills.","explanation":"‘Also consider’ thêm tiêu chí; ‘chances to learn’ là cơ hội học."},
+    {"id":"b1-06-04-18","vi":"Bạn tôi ưu tiên ở gần gia đình hơn là có nhiều công ty để chọn.","en":"My friend values living near family more than having many companies to choose from.","explanation":"‘Values ... more than’ so sánh ưu tiên; sau đó là hai cụm động từ thêm ‘-ing’."},
+    {"id":"b1-06-04-19","vi":"Cơ hội tốt phụ thuộc vào nghề, kỹ năng và mục tiêu của từng người.","en":"A good opportunity depends on each person's profession, skills, and goals.","explanation":"‘Depends on’ là phụ thuộc vào; ba yếu tố được liệt kê song song."},
+    {"id":"b1-06-04-20","vi":"Tôi không thể nói thành phố luôn tốt hơn hay nông thôn luôn ít cơ hội hơn.","en":"I cannot say that cities are always better or that rural areas always offer fewer opportunities.","explanation":"Hai mệnh đề ‘that’ song song nêu hai khái quát không thể kết luận."}
+  ]
+}

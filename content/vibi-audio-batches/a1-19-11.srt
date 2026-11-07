@@ -1,0 +1,76 @@
+1
+00:00:00,081 --> 00:00:01,640
+I hear the word “inside”.
+
+2
+00:00:02,055 --> 00:00:03,720
+The cat is inside the box.
+
+3
+00:00:04,103 --> 00:00:05,720
+I hear the word “outside”.
+
+4
+00:00:06,083 --> 00:00:07,800
+The dog is outside the house.
+
+5
+00:00:08,159 --> 00:00:09,320
+I hear the word “in”.
+
+6
+00:00:09,710 --> 00:00:11,080
+The book is in the schoolbag.
+
+7
+00:00:11,415 --> 00:00:12,600
+I hear the word “on”.
+
+8
+00:00:12,979 --> 00:00:14,280
+The cup is on the table.
+
+9
+00:00:14,635 --> 00:00:15,960
+I hear the word “under”.
+
+10
+00:00:16,421 --> 00:00:17,720
+The ball is under the chair.
+
+11
+00:00:18,247 --> 00:00:19,720
+The speaker mentions a box.
+
+12
+00:00:20,084 --> 00:00:22,200
+Is the pen inside or outside the box?
+
+13
+00:00:22,689 --> 00:00:24,280
+The pen is inside the box.
+
+14
+00:00:24,512 --> 00:00:28,920
+I hear the sentence, “The lamp is on the shelf.” Is the lamp under the shelf?
+
+15
+00:00:29,276 --> 00:00:31,400
+No, the lamp is on the shelf.
+
+16
+00:00:31,757 --> 00:00:33,720
+The speaker puts a book under the table.
+
+17
+00:00:34,066 --> 00:00:36,120
+Choose the picture of the book under the table.
+
+18
+00:00:36,530 --> 00:00:38,280
+I hear two different positions.
+
+19
+00:00:38,594 --> 00:00:41,320
+Write down what is inside and outside the room.
+

@@ -1,0 +1,30 @@
+{
+  "id": "b1-09-07",
+  "level": "B1",
+  "topicNumber": 9,
+  "topic": "Quản lý chi tiêu cá nhân",
+  "lessonNumber": 7,
+  "title": "Nói về phí phát sinh",
+  "sentences": [
+    {"id":"b1-09-07-01","vi":"Tôi đang xem một gói tập thể dục có giá theo tháng.","en":"I am looking at a gym membership with a monthly price.","explanation":"‘Am looking at’ nêu việc đang cân nhắc; ‘monthly price’ là giá tính theo tháng."},
+    {"id":"b1-09-07-02","vi":"Giá quảng cáo khá rõ, nhưng tôi muốn biết tổng số tiền phải trả.","en":"The advertised price is clear, but I want to know the total amount I would pay.","explanation":"‘But’ đối chiếu giá quảng cáo với tổng chi; ‘would pay’ nói số tiền trong trường hợp đăng ký."},
+    {"id":"b1-09-07-03","vi":"Nhân viên cho biết có phí đăng ký trả một lần vào tháng đầu.","en":"A staff member says there is a one-time joining fee in the first month.","explanation":"‘There is’ giới thiệu khoản phí; ‘one-time joining fee’ là phí đăng ký chỉ trả một lần."},
+    {"id":"b1-09-07-04","vi":"Tôi hỏi khoản phí đó đã nằm trong giá ghi trên tờ quảng cáo chưa.","en":"I ask whether that fee is included in the price on the flyer.","explanation":"‘Ask whether’ dẫn câu hỏi có hoặc không; ‘included in’ nghĩa là đã tính trong giá."},
+    {"id":"b1-09-07-05","vi":"Chị ấy nói chưa, nên tháng đầu sẽ đắt hơn các tháng sau.","en":"She says it is not, so the first month will cost more than later months.","explanation":"‘So’ nối thông tin phí với hệ quả; ‘more than’ so sánh chi phí giữa các tháng."},
+    {"id":"b1-09-07-06","vi":"Tôi cũng hỏi việc dùng tủ đồ có cần trả thêm tiền không.","en":"I also ask whether using a locker costs extra.","explanation":"‘Whether ... costs extra’ là hỏi có phí thêm không; ‘locker’ là tủ đồ."},
+    {"id":"b1-09-07-07","vi":"Nếu muốn thuê tủ riêng, tôi phải trả thêm một khoản hằng tháng.","en":"If I want a private locker, I have to pay an extra monthly fee.","explanation":"‘If’ nêu điều kiện lựa chọn; ‘extra monthly fee’ là khoản thêm mỗi tháng."},
+    {"id":"b1-09-07-08","vi":"Tôi có thể dùng tủ chung miễn phí nên chưa cần thuê tủ riêng.","en":"I can use a shared locker for free, so I do not need a private one yet.","explanation":"‘For free’ nghĩa là không mất phí; ‘so’ dẫn lựa chọn tạm thời."},
+    {"id":"b1-09-07-09","vi":"Một số lớp học đặc biệt có giá riêng ngoài phí hội viên.","en":"Some special classes have a separate price on top of the membership fee.","explanation":"‘On top of’ nghĩa là cộng thêm; ‘separate price’ là mức giá riêng."},
+    {"id":"b1-09-07-10","vi":"Tôi đề nghị nhân viên chỉ rõ lớp nào đã bao gồm trong gói.","en":"I ask the staff member to show me which classes are included in the membership.","explanation":"‘Ask ... to show’ là đề nghị chỉ rõ; ‘which classes’ mở câu hỏi gián tiếp."},
+    {"id":"b1-09-07-11","vi":"Tôi ghi phí đăng ký và tiền thuê tủ vào hai dòng khác nhau.","en":"I write the joining fee and locker rental on separate lines.","explanation":"‘On separate lines’ là ghi thành hai dòng; giúp phân biệt phí một lần và phí lặp lại."},
+    {"id":"b1-09-07-12","vi":"Phí đăng ký chỉ xuất hiện lúc đầu, còn tiền thuê tủ sẽ lặp lại mỗi tháng.","en":"The joining fee appears only at the start, while locker rental repeats every month.","explanation":"‘While’ đối chiếu khoản trả một lần và khoản hằng tháng."},
+    {"id":"b1-09-07-13","vi":"Tôi đọc phần điều kiện để xem có phí hủy gói trước hạn không.","en":"I read the terms to check whether there is a fee for canceling early.","explanation":"‘To check whether’ nêu mục đích đọc; ‘canceling early’ là hủy trước hạn."},
+    {"id":"b1-09-07-14","vi":"Tờ điều kiện ghi rằng gói này có thể hủy sau khi báo trước một tháng.","en":"The terms say I can cancel this membership after giving one month's notice.","explanation":"‘The terms say’ dẫn nội dung văn bản; ‘one month's notice’ là báo trước một tháng."},
+    {"id":"b1-09-07-15","vi":"Tôi chưa thấy thông tin về phí hủy nên hỏi lại thay vì tự đoán.","en":"I cannot find information about a cancellation fee, so I ask rather than guess.","explanation":"‘Cannot find’ nói thông tin còn thiếu; ‘rather than’ đối chiếu hỏi lại với tự đoán."},
+    {"id":"b1-09-07-16","vi":"Nhân viên xác nhận không có phí hủy nếu tôi báo đúng thời hạn.","en":"The staff member confirms that there is no cancellation fee if I give notice on time.","explanation":"‘Confirms that’ dẫn thông tin đã xác nhận; ‘if’ nêu điều kiện được miễn phí."},
+    {"id":"b1-09-07-17","vi":"Tôi cộng phí tháng đầu với phí đăng ký để biết mình cần trả lúc bắt đầu.","en":"I add the first month's fee to the joining fee to see what I must pay upfront.","explanation":"‘Add ... to ...’ là cộng hai khoản; ‘upfront’ nghĩa là trả ngay lúc bắt đầu."},
+    {"id":"b1-09-07-18","vi":"Sau đó, tôi tính riêng số tiền sẽ trả mỗi tháng nếu không thuê tủ riêng.","en":"Then I calculate how much I would pay each month without a private locker.","explanation":"‘Then’ chỉ bước tiếp theo; ‘without a private locker’ loại khoản thuê tủ khỏi phép tính."},
+    {"id":"b1-09-07-19","vi":"Tổng chi phí rõ hơn khi tôi tách phí ban đầu khỏi phí lặp lại.","en":"The total cost becomes clearer when I separate initial fees from recurring fees.","explanation":"‘Separate ... from ...’ là tách hai nhóm; ‘recurring fees’ là phí lặp lại."},
+    {"id":"b1-09-07-20","vi":"Trước khi đăng ký, tôi muốn nhận các khoản phí bằng văn bản để kiểm tra lại.","en":"Before joining, I want the fees in writing so I can check them again.","explanation":"Sau ‘before’ dùng động từ thêm ‘-ing’; ‘in writing’ nghĩa là có thông tin bằng văn bản."}
+  ]
+}

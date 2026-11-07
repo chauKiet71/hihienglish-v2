@@ -1,0 +1,130 @@
+{
+  "id": "a2-07-02",
+  "level": "A2",
+  "topicNumber": 7,
+  "topic": "Đi lại bằng phương tiện công cộng",
+  "lessonNumber": 2,
+  "title": "Đọc tuyến và điểm dừng",
+  "sentences": [
+    {
+      "id": "a2-07-02-01",
+      "vi": "Hãy xem bảng tuyến xe trước khi lên xe.",
+      "en": "Check the route board before getting on.",
+      "explanation": "“Before getting on” chỉ thứ tự; “route board” là bảng tuyến."
+    },
+    {
+      "id": "a2-07-02-02",
+      "vi": "Xe buýt số mười hai đi đến trung tâm thành phố.",
+      "en": "Bus number twelve goes to the city center.",
+      "explanation": "“Goes to” nêu điểm đến; “number twelve” là số tuyến."
+    },
+    {
+      "id": "a2-07-02-03",
+      "vi": "Tuyến này có sáu trạm trên đường.",
+      "en": "This route has six stops along the way.",
+      "explanation": "“Along the way” là trên đường; “has six stops” là có sáu trạm."
+    },
+    {
+      "id": "a2-07-02-04",
+      "vi": "Trạm đầu tiên là Bưu điện Trung tâm.",
+      "en": "The first stop is Central Post Office.",
+      "explanation": "“First stop” là trạm đầu tiên; tên riêng làm mốc."
+    },
+    {
+      "id": "a2-07-02-05",
+      "vi": "Trạm thứ hai nằm gần một bệnh viện.",
+      "en": "The second stop is near a hospital.",
+      "explanation": "“Second stop” là trạm thứ hai; “near” là gần."
+    },
+    {
+      "id": "a2-07-02-06",
+      "vi": "Chúng ta muốn xuống ở trạm thứ tư.",
+      "en": "We want to get off at the fourth stop.",
+      "explanation": "“Get off” là xuống xe; “fourth” là thứ tư."
+    },
+    {
+      "id": "a2-07-02-07",
+      "vi": "Tên trạm đó là Công viên Hoa.",
+      "en": "That stop is called Flower Park.",
+      "explanation": "“Is called” nghĩa là được gọi là."
+    },
+    {
+      "id": "a2-07-02-08",
+      "vi": "Trên bản đồ, trạm được đánh dấu bằng chấm xanh.",
+      "en": "On the map, the stop is marked with a blue dot.",
+      "explanation": "“Is marked with” là được đánh dấu bằng."
+    },
+    {
+      "id": "a2-07-02-09",
+      "vi": "Hãy đếm các trạm từ nơi chúng ta lên.",
+      "en": "Count the stops from where we get on.",
+      "explanation": "“From where we get on” lấy điểm lên làm mốc."
+    },
+    {
+      "id": "a2-07-02-10",
+      "vi": "Sau Bưu điện Trung tâm là trạm Bệnh viện.",
+      "en": "Central Post Office is followed by the Hospital stop.",
+      "explanation": "“Is followed by” nghĩa là tiếp sau bởi."
+    },
+    {
+      "id": "a2-07-02-11",
+      "vi": "Trạm thứ ba là Chợ Mới.",
+      "en": "The third stop is New Market.",
+      "explanation": "“Third stop” là trạm thứ ba."
+    },
+    {
+      "id": "a2-07-02-12",
+      "vi": "Trạm Công viên Hoa đến ngay sau Chợ Mới.",
+      "en": "Flower Park comes right after New Market.",
+      "explanation": "“Right after” là ngay sau; “comes” nói thứ tự trạm."
+    },
+    {
+      "id": "a2-07-02-13",
+      "vi": "Tôi sẽ xem bảng điện tử trên xe.",
+      "en": "I'll watch the display on the bus.",
+      "explanation": "“Display” là bảng hiển thị; “on the bus” là trên xe."
+    },
+    {
+      "id": "a2-07-02-14",
+      "vi": "Bảng đó hiện tên trạm tiếp theo.",
+      "en": "It shows the name of the next stop.",
+      "explanation": "“Shows” là hiển thị; “next stop” là trạm tiếp theo."
+    },
+    {
+      "id": "a2-07-02-15",
+      "vi": "Loa cũng thông báo tên từng trạm.",
+      "en": "The speaker also announces the name of each stop.",
+      "explanation": "“Announces” là thông báo; “each stop” là từng trạm."
+    },
+    {
+      "id": "a2-07-02-16",
+      "vi": "Nếu không nghe rõ, tôi sẽ nhìn ra cửa sổ.",
+      "en": "If I can't hear it clearly, I'll look out the window.",
+      "explanation": "“If” nêu tình huống; “look out the window” là nhìn ra cửa sổ."
+    },
+    {
+      "id": "a2-07-02-17",
+      "vi": "Khi thấy công viên, chúng ta chuẩn bị xuống.",
+      "en": "When we see the park, we get ready to get off.",
+      "explanation": "“Get ready to” là chuẩn bị; “get off” là xuống xe."
+    },
+    {
+      "id": "a2-07-02-18",
+      "vi": "Tôi sẽ bấm nút báo dừng trước trạm.",
+      "en": "I'll press the stop button before our stop.",
+      "explanation": "“Press the stop button” là bấm nút báo dừng."
+    },
+    {
+      "id": "a2-07-02-19",
+      "vi": "Chúng ta không cần đi đến bến cuối.",
+      "en": "We don't need to ride to the last stop.",
+      "explanation": "“Don't need to” là không cần; “last stop” là bến cuối."
+    },
+    {
+      "id": "a2-07-02-20",
+      "vi": "Tôi đã ghi tên trạm cần xuống vào điện thoại.",
+      "en": "I saved the stop name on my phone.",
+      "explanation": "“Saved” là đã lưu lại; “stop name” là tên trạm."
+    }
+  ]
+}

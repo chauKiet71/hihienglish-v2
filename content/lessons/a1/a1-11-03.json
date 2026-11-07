@@ -1,0 +1,130 @@
+{
+  "id": "a1-11-03",
+  "level": "A1",
+  "topicNumber": 11,
+  "topic": "Nhà ở và các phòng",
+  "lessonNumber": 3,
+  "title": "Gọi tên đồ đạc cơ bản",
+  "sentences": [
+    {
+      "id": "a1-11-03-01",
+      "vi": "Đây là một chiếc bàn.",
+      "en": "This is a table.",
+      "explanation": "“This is” giới thiệu đồ vật ở gần; “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-11-03-02",
+      "vi": "Chiếc bàn ở trong phòng ăn.",
+      "en": "The table is in the dining room.",
+      "explanation": "“The table” chỉ bàn đã nhắc; “in” chỉ vị trí bên trong."
+    },
+    {
+      "id": "a1-11-03-03",
+      "vi": "Đây là một chiếc ghế.",
+      "en": "This is a chair.",
+      "explanation": "“A chair” là một chiếc ghế đếm được."
+    },
+    {
+      "id": "a1-11-03-04",
+      "vi": "Có bốn chiếc ghế quanh bàn.",
+      "en": "There are four chairs around the table.",
+      "explanation": "“There are” đi với danh từ số nhiều; “around” là xung quanh."
+    },
+    {
+      "id": "a1-11-03-05",
+      "vi": "Đó là một chiếc ghế sofa.",
+      "en": "That is a sofa.",
+      "explanation": "“That” chỉ đồ vật ở xa; “a sofa” là một chiếc ghế sofa."
+    },
+    {
+      "id": "a1-11-03-06",
+      "vi": "Ghế sofa ở trong phòng khách.",
+      "en": "The sofa is in the living room.",
+      "explanation": "“In the living room” chỉ vị trí của ghế sofa."
+    },
+    {
+      "id": "a1-11-03-07",
+      "vi": "Đây là một chiếc giường.",
+      "en": "This is a bed.",
+      "explanation": "“A bed” là một chiếc giường; “this” chỉ vật ở gần."
+    },
+    {
+      "id": "a1-11-03-08",
+      "vi": "Tôi ngủ trên giường.",
+      "en": "I sleep in my bed.",
+      "explanation": "Tiếng Anh thường dùng “in bed” khi nói nằm ngủ trên giường."
+    },
+    {
+      "id": "a1-11-03-09",
+      "vi": "Đây là một chiếc tủ quần áo.",
+      "en": "This is a wardrobe.",
+      "explanation": "“Wardrobe” là tủ đựng quần áo."
+    },
+    {
+      "id": "a1-11-03-10",
+      "vi": "Quần áo của tôi ở trong tủ.",
+      "en": "My clothes are in the wardrobe.",
+      "explanation": "“Clothes” số nhiều đi với “are”; “in” chỉ bên trong."
+    },
+    {
+      "id": "a1-11-03-11",
+      "vi": "Đây là một chiếc đèn.",
+      "en": "This is a lamp.",
+      "explanation": "“A lamp” là một chiếc đèn để bàn hoặc đèn đứng."
+    },
+    {
+      "id": "a1-11-03-12",
+      "vi": "Chiếc đèn ở cạnh giường.",
+      "en": "The lamp is next to the bed.",
+      "explanation": "“Next to” nghĩa là ở bên cạnh."
+    },
+    {
+      "id": "a1-11-03-13",
+      "vi": "Đó là một cái kệ sách.",
+      "en": "That is a bookshelf.",
+      "explanation": "“Bookshelf” là kệ sách; “that” chỉ vật ở xa."
+    },
+    {
+      "id": "a1-11-03-14",
+      "vi": "Sách ở trên kệ.",
+      "en": "The books are on the shelf.",
+      "explanation": "“Books” số nhiều đi với “are”; “on” chỉ trên bề mặt."
+    },
+    {
+      "id": "a1-11-03-15",
+      "vi": "Đây là một chiếc gương.",
+      "en": "This is a mirror.",
+      "explanation": "“Mirror” là gương; “a” chỉ một chiếc."
+    },
+    {
+      "id": "a1-11-03-16",
+      "vi": "Chiếc gương ở trong phòng tắm.",
+      "en": "The mirror is in the bathroom.",
+      "explanation": "“In the bathroom” chỉ vị trí của gương."
+    },
+    {
+      "id": "a1-11-03-17",
+      "vi": "Đó là một chiếc tủ lạnh.",
+      "en": "That is a refrigerator.",
+      "explanation": "“Refrigerator” là tủ lạnh; “that” chỉ vật ở xa."
+    },
+    {
+      "id": "a1-11-03-18",
+      "vi": "Tủ lạnh ở trong bếp.",
+      "en": "The refrigerator is in the kitchen.",
+      "explanation": "“In the kitchen” chỉ vị trí trong nhà bếp."
+    },
+    {
+      "id": "a1-11-03-19",
+      "vi": "Đây là một chiếc ti vi.",
+      "en": "This is a television.",
+      "explanation": "“Television” là ti vi; mạo từ “a” đứng trước danh từ số ít."
+    },
+    {
+      "id": "a1-11-03-20",
+      "vi": "Chúng tôi xem ti vi trong phòng khách.",
+      "en": "We watch television in the living room.",
+      "explanation": "“Watch television” là xem ti vi; “in” chỉ phòng."
+    }
+  ]
+}

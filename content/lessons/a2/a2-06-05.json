@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-05",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 5,
+  "title": "Hỏi thời gian đi bộ",
+  "sentences": [
+    {
+      "id": "a2-06-05-01",
+      "vi": "Đi bộ đến thư viện mất bao lâu?",
+      "en": "How long does it take to walk to the library?",
+      "explanation": "Mẫu “How long does it take” hỏi thời gian cần thiết."
+    },
+    {
+      "id": "a2-06-05-02",
+      "vi": "Đi bộ mất khoảng mười phút.",
+      "en": "It takes about ten minutes on foot.",
+      "explanation": "“On foot” nghĩa là đi bộ; “about” là khoảng."
+    },
+    {
+      "id": "a2-06-05-03",
+      "vi": "Nếu đi chậm, tôi cần thêm năm phút.",
+      "en": "If I walk slowly, I need five more minutes.",
+      "explanation": "“If” nêu điều kiện; “five more minutes” là thêm năm phút."
+    },
+    {
+      "id": "a2-06-05-04",
+      "vi": "Từ khách sạn đến biển đi bộ mất bao lâu?",
+      "en": "How long is the walk from the hotel to the beach?",
+      "explanation": "“How long is the walk” hỏi thời lượng đi bộ."
+    },
+    {
+      "id": "a2-06-05-05",
+      "vi": "Chỉ mất khoảng bảy phút thôi.",
+      "en": "It's only about a seven-minute walk.",
+      "explanation": "“Seven-minute walk” là quãng đi bộ bảy phút."
+    },
+    {
+      "id": "a2-06-05-06",
+      "vi": "Bạn đi bộ đến trường mỗi sáng mất bao lâu?",
+      "en": "How long does it take you to walk to school each morning?",
+      "explanation": "“How long does it take you” hỏi thời gian một người cần."
+    },
+    {
+      "id": "a2-06-05-07",
+      "vi": "Tôi thường mất mười hai phút.",
+      "en": "It usually takes me twelve minutes.",
+      "explanation": "Mẫu “It takes me” nói thời gian cá nhân cần."
+    },
+    {
+      "id": "a2-06-05-08",
+      "vi": "Hôm nay tôi mất lâu hơn vì trời mưa.",
+      "en": "It took longer today because it rained.",
+      "explanation": "“Took longer” là mất nhiều thời gian hơn; “because” nêu lý do."
+    },
+    {
+      "id": "a2-06-05-09",
+      "vi": "Đi bộ từ trạm xe đến bảo tàng mất mấy phút?",
+      "en": "How many minutes does it take to walk from the stop to the museum?",
+      "explanation": "“How many minutes” hỏi số phút; “to walk” xác định đi bộ."
+    },
+    {
+      "id": "a2-06-05-10",
+      "vi": "Đi bộ khoảng hai mươi phút.",
+      "en": "It's about twenty minutes on foot.",
+      "explanation": "“On foot” xác định phương thức đi bộ."
+    },
+    {
+      "id": "a2-06-05-11",
+      "vi": "Chúng ta có kịp đến đó trước giờ đóng cửa không?",
+      "en": "Can we get there before it closes?",
+      "explanation": "“Before it closes” chỉ hạn chót đến nơi."
+    },
+    {
+      "id": "a2-06-05-12",
+      "vi": "Có, bảo tàng còn mở thêm một tiếng.",
+      "en": "Yes, the museum is open for another hour.",
+      "explanation": "“For another hour” nghĩa là còn mở thêm một tiếng."
+    },
+    {
+      "id": "a2-06-05-13",
+      "vi": "Đi bộ đến quán ăn hay đi xe buýt nhanh hơn?",
+      "en": "Is it faster to walk to the restaurant or take the bus?",
+      "explanation": "“Faster” so sánh tốc độ hai cách đi."
+    },
+    {
+      "id": "a2-06-05-14",
+      "vi": "Đi bộ nhanh hơn vì xe buýt phải chờ.",
+      "en": "Walking is faster because we'd have to wait for the bus.",
+      "explanation": "“Because” nêu lý do; “have to wait” là phải chờ."
+    },
+    {
+      "id": "a2-06-05-15",
+      "vi": "Nếu đi bộ, chúng ta đến sau khoảng mười lăm phút.",
+      "en": "If we walk, we'll arrive in about fifteen minutes.",
+      "explanation": "“In about fifteen minutes” nghĩa là khoảng mười lăm phút nữa."
+    },
+    {
+      "id": "a2-06-05-16",
+      "vi": "Tôi cần rời nhà lúc mấy giờ để đi bộ kịp?",
+      "en": "What time should I leave home to walk there on time?",
+      "explanation": "“To ... on time” nêu mục đích đến đúng giờ."
+    },
+    {
+      "id": "a2-06-05-17",
+      "vi": "Hãy rời nhà lúc tám giờ bốn mươi lăm.",
+      "en": "Leave home at eight forty-five.",
+      "explanation": "Câu mệnh lệnh “leave” dùng để đưa chỉ dẫn."
+    },
+    {
+      "id": "a2-06-05-18",
+      "vi": "Cuộc hẹn bắt đầu lúc chín giờ.",
+      "en": "The meeting starts at nine.",
+      "explanation": "Thì hiện tại diễn tả giờ đã ấn định."
+    },
+    {
+      "id": "a2-06-05-19",
+      "vi": "Như vậy bạn có mười lăm phút đi bộ.",
+      "en": "That gives you fifteen minutes to walk.",
+      "explanation": "“Gives you” ở đây là cho đủ khoảng thời gian."
+    },
+    {
+      "id": "a2-06-05-20",
+      "vi": "Nếu cần nghỉ giữa đường, hãy đi sớm hơn.",
+      "en": "If you need a break on the way, leave earlier.",
+      "explanation": "“If” nêu tình huống; “earlier” là sớm hơn."
+    }
+  ]
+}

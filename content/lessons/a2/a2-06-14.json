@@ -1,0 +1,130 @@
+{
+  "id": "a2-06-14",
+  "level": "A2",
+  "topicNumber": 6,
+  "topic": "Hỏi đường và chỉ đường",
+  "lessonNumber": 14,
+  "title": "Viết đoạn ngắn về: Kiểm tra đã hiểu đường và Chỉ đường khi bị lạc",
+  "sentences": [
+    {
+      "id": "a2-06-14-01",
+      "vi": "Hôm qua tôi bị lạc khi tìm nhà bạn.",
+      "en": "Yesterday I got lost while looking for my friend's house.",
+      "explanation": "“Got lost” là bị lạc; “while looking for” là khi đang tìm."
+    },
+    {
+      "id": "a2-06-14-02",
+      "vi": "Tôi đi nhầm vào một con phố nhỏ.",
+      "en": "I turned into the wrong small street.",
+      "explanation": "“Turned into” là rẽ vào; “wrong” là nhầm."
+    },
+    {
+      "id": "a2-06-14-03",
+      "vi": "Tôi dừng trước một tiệm tạp hóa.",
+      "en": "I stopped in front of a grocery shop.",
+      "explanation": "“In front of” là phía trước; “grocery shop” là tiệm tạp hóa."
+    },
+    {
+      "id": "a2-06-14-04",
+      "vi": "Tôi gọi cho bạn để hỏi đường.",
+      "en": "I called my friend to ask for directions.",
+      "explanation": "“To ask for” nêu mục đích gọi; “directions” là chỉ đường."
+    },
+    {
+      "id": "a2-06-14-05",
+      "vi": "Bạn hỏi tôi đang thấy tòa nhà nào.",
+      "en": "My friend asked which building I could see.",
+      "explanation": "“Asked which” dẫn câu hỏi về tòa nhà làm mốc."
+    },
+    {
+      "id": "a2-06-14-06",
+      "vi": "Tôi nói có một nhà thuốc ở bên kia đường.",
+      "en": "I said there was a pharmacy across the street.",
+      "explanation": "“Across the street” là bên kia đường."
+    },
+    {
+      "id": "a2-06-14-07",
+      "vi": "Bạn bảo tôi đang ở phố Hoa, không phải phố Mai.",
+      "en": "My friend said I was on Hoa Street, not Mai Street.",
+      "explanation": "“Not” phủ định lựa chọn sai; “on” đi với tên phố."
+    },
+    {
+      "id": "a2-06-14-08",
+      "vi": "Tôi cần quay lại ngã tư đầu tiên.",
+      "en": "I needed to go back to the first intersection.",
+      "explanation": "“Needed to” là cần; “go back” là quay lại."
+    },
+    {
+      "id": "a2-06-14-09",
+      "vi": "Tôi hỏi có phải rẽ trái ở đó không.",
+      "en": "I asked if I should turn left there.",
+      "explanation": "“Asked if” thuật lại câu hỏi; “there” chỉ ngã tư."
+    },
+    {
+      "id": "a2-06-14-10",
+      "vi": "Bạn nói tôi phải rẽ phải.",
+      "en": "My friend said I had to turn right.",
+      "explanation": "“Had to” là phải; “turn right” là rẽ phải."
+    },
+    {
+      "id": "a2-06-14-11",
+      "vi": "Tôi nhắc lại: “Quay lại rồi rẽ phải.”",
+      "en": "I repeated, “Go back, then turn right.”",
+      "explanation": "“Then” chỉ bước tiếp; lời trong ngoặc là chỉ dẫn."
+    },
+    {
+      "id": "a2-06-14-12",
+      "vi": "Bạn xác nhận tôi đã nhắc đúng.",
+      "en": "My friend confirmed that I was right.",
+      "explanation": "“Confirmed” là xác nhận; “was right” nghĩa là đã đúng."
+    },
+    {
+      "id": "a2-06-14-13",
+      "vi": "Sau khi rẽ, tôi cần đi qua một cửa hàng sách.",
+      "en": "After turning, I needed to go past a bookshop.",
+      "explanation": "“After turning” chỉ thứ tự; “go past” là đi qua."
+    },
+    {
+      "id": "a2-06-14-14",
+      "vi": "Tôi hỏi cửa hàng nằm bên nào đường.",
+      "en": "I asked which side of the street it was on.",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự “it was on”."
+    },
+    {
+      "id": "a2-06-14-15",
+      "vi": "Bạn nói cửa hàng nằm bên trái tôi.",
+      "en": "My friend said it was on my left.",
+      "explanation": "“On my left” là bên trái của tôi."
+    },
+    {
+      "id": "a2-06-14-16",
+      "vi": "Tôi đi chậm và tìm biển hiệu cửa hàng.",
+      "en": "I walked slowly and looked for the shop sign.",
+      "explanation": "“Looked for” là tìm; “shop sign” là biển hiệu."
+    },
+    {
+      "id": "a2-06-14-17",
+      "vi": "Khi nhìn thấy nó, tôi biết mình đã đi đúng.",
+      "en": "When I saw it, I knew I was on the right road.",
+      "explanation": "“Right road” là đúng đường; “when” chỉ thời điểm."
+    },
+    {
+      "id": "a2-06-14-18",
+      "vi": "Nhà bạn tôi cách đó thêm một dãy nhà.",
+      "en": "My friend's house was one more block away.",
+      "explanation": "“One more block away” là còn một dãy nhà."
+    },
+    {
+      "id": "a2-06-14-19",
+      "vi": "Tôi đến nơi và cảm ơn bạn đã chỉ đường.",
+      "en": "I arrived and thanked my friend for the directions.",
+      "explanation": "“Thanked ... for” là cảm ơn ai vì điều gì."
+    },
+    {
+      "id": "a2-06-14-20",
+      "vi": "Lần sau tôi sẽ kiểm tra tên phố trước khi rẽ.",
+      "en": "Next time, I'll check the street name before turning.",
+      "explanation": "“Before turning” chỉ việc kiểm tra trước lúc rẽ."
+    }
+  ]
+}

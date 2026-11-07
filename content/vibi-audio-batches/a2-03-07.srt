@@ -1,0 +1,80 @@
+1
+00:00:00,099 --> 00:00:02,200
+We planned to have a picnic on Sunday.
+
+2
+00:00:02,618 --> 00:00:04,920
+But the forecast says it will rain all day.
+
+3
+00:00:05,365 --> 00:00:07,000
+We should change our plan.
+
+4
+00:00:07,518 --> 00:00:09,640
+How about going to the cinema instead?
+
+5
+00:00:10,064 --> 00:00:11,720
+I've already seen that new movie.
+
+6
+00:00:12,361 --> 00:00:13,960
+Then we could visit the museum.
+
+7
+00:00:14,498 --> 00:00:16,600
+The museum is close to the bus stop.
+
+8
+00:00:17,097 --> 00:00:19,320
+We can still use the bus tickets we bought.
+
+9
+00:00:19,913 --> 00:00:22,440
+Do you think the museum will be crowded on a rainy day?
+
+10
+00:00:22,958 --> 00:00:25,240
+It might be crowded, so let's go early.
+
+11
+00:00:25,441 --> 00:00:27,560
+I'll check the opening hours on the website.
+
+12
+00:00:27,881 --> 00:00:29,960
+It opens at nine on Sunday morning.
+
+13
+00:00:30,169 --> 00:00:32,360
+Shall we meet at the stop at half past eight?
+
+14
+00:00:32,636 --> 00:00:34,680
+I'll message everyone about this change.
+
+15
+00:00:34,835 --> 00:00:36,760
+What should I do with the food I prepared?
+
+16
+00:00:36,969 --> 00:00:38,440
+We can eat it after the visit.
+
+17
+00:00:38,653 --> 00:00:41,560
+Even if it only rains a little, we should bring umbrellas.
+
+18
+00:00:41,772 --> 00:00:44,920
+Right, there's no shelter between the stop and the museum.
+
+19
+00:00:45,132 --> 00:00:47,160
+I think the new plan still sounds fun.
+
+20
+00:00:47,373 --> 00:00:50,200
+We can have the picnic another day when the weather is nice.
+
