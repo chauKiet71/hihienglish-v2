@@ -4,9 +4,7 @@ import { appRequest } from "./lib/auth";
 
 const message = (cause: unknown) => cause instanceof Error ? cause.message : "Có lỗi xảy ra. Vui lòng thử lại.";
 
-export function useProfileViewModel(user: AppUser | null, onNameSaved: (name: string) => void, onAvatarSaved: (url: string) => void) {
-  const [name, setName] = useState(user?.name ?? "");
-  const [editingName, setEditingName] = useState(false);
+export function useProfileViewModel(user: AppUser | null, onAvatarSaved: (url: string) => void) {
   const [currentPassword, setCurrentPassword] = useState("");
   const [newPassword, setNewPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
@@ -14,24 +12,9 @@ export function useProfileViewModel(user: AppUser | null, onNameSaved: (name: st
   const [busy, setBusy] = useState(false);
   const [uploadingAvatar, setUploadingAvatar] = useState(false);
   const [feedback, setFeedback] = useState<{ kind: "success" | "error"; text: string } | null>(null);
-  const [feedbackArea, setFeedbackArea] = useState<"name" | "password" | "avatar">("name");
+  const [feedbackArea, setFeedbackArea] = useState<"account" | "password" | "avatar">("account");
 
-  useEffect(() => { setName(user?.name ?? ""); setEditingName(false); setEditingPassword(false); setFeedback(null); }, [user?.id]);
-
-  async function saveName() {
-    setFeedbackArea("name");
-    const trimmed = name.trim().replace(/\s+/g, " ");
-    if (trimmed.length < 2 || trimmed.length > 80) { setFeedback({ kind: "error", text: "Tên hiển thị cần từ 2 đến 80 ký tự." }); return; }
-    setBusy(true); setFeedback(null);
-    try {
-      const result = await appRequest<{ user: AppUser }>("profile", { name: trimmed });
-      onNameSaved(result.user.name);
-      setName(result.user.name);
-      setEditingName(false);
-      setFeedback({ kind: "success", text: "Đã cập nhật tên hiển thị." });
-    } catch (cause) { setFeedback({ kind: "error", text: message(cause) }); }
-    finally { setBusy(false); }
-  }
+  useEffect(() => { setEditingPassword(false); setFeedback(null); }, [user?.id]);
 
   async function saveAvatar(file: File) {
     setFeedbackArea("avatar"); setFeedback(null);
@@ -73,8 +56,8 @@ export function useProfileViewModel(user: AppUser | null, onNameSaved: (name: st
     setEditingPassword(false);
   }
 
-  return { name, setName, editingName, setEditingName, currentPassword, setCurrentPassword,
+  return { currentPassword, setCurrentPassword,
     newPassword, setNewPassword, confirmPassword, setConfirmPassword, editingPassword,
     setEditingPassword, busy, uploadingAvatar, feedback, feedbackArea, setFeedback, setFeedbackArea,
-    saveName, saveAvatar, changePassword, openPassword, closePassword };
+    saveAvatar, changePassword, openPassword, closePassword };
 }

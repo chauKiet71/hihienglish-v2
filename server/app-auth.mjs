@@ -187,12 +187,6 @@ export async function appAuth(req, res, path, { pool, send, error, body, cookie 
   const user = await currentUser(pool, req, cookie);
   if (req.method === "GET" && path === "/api/app/me") { send(res, 200, { user: user ? publicUser(user) : null }); return true; }
   if (!user) return error(res, 401, "Vui lòng đăng nhập để tiếp tục.");
-  if (req.method === "POST" && path === "/api/app/profile") {
-    const name = typeof input.name === "string" ? input.name.trim().replace(/\s+/g, " ") : "";
-    if (name.length < 2 || name.length > 80) return error(res, 400, "Tên hiển thị cần từ 2 đến 80 ký tự.");
-    const result = await pool.query("UPDATE app_users SET display_name=$2 WHERE id=$1 RETURNING id,email,display_name,password_hash,study_state,avatar_url", [user.id, name]);
-    send(res, 200, { user: publicUser(result.rows[0]) }); return true;
-  }
   if (req.method === "POST" && path === "/api/app/change-password") {
     const currentPassword = typeof input.currentPassword === "string" ? input.currentPassword : "";
     const newPassword = typeof input.newPassword === "string" ? input.newPassword : "";

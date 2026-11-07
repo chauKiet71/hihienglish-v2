@@ -89,7 +89,7 @@ test('desktop: live matching, reveal, completion, sound, drafts and saved review
   await input.fill('My');
   await expect(inputs.nth(1)).toBeFocused();
   await page.keyboard.type(' name is Anna.');
-  await expect(inputs.nth(3)).toBeFocused();
+  await expect(inputs.nth(3)).not.toBeFocused();
   await expect(page.locator('.practice-card.is-correct')).toBeVisible();
   await expect(page.locator('.answer-explanation')).toContainText('Vì sao viết như vậy?');
   await expect.poll(() => page.evaluate(() => (window as unknown as { chimeNotes: number }).chimeNotes)).toBe(12);

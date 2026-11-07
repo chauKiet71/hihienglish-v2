@@ -40,7 +40,7 @@ export function SavedPage({ model, onReview, onBrowseLessons, onNotify }: {
 
       {model.filtered.length > 0 && <div className="saved-quick-review">
         <div className="saved-quick-icon" aria-hidden="true"><RotateCcw size={24} /></div>
-        <div><strong>Ôn nhanh {model.quickReview.length} câu</strong><p>Từ kết quả hiện tại, bắt đầu ngay khi bạn sẵn sàng.</p></div>
+        <div><strong>Ôn nhanh {model.quickReview.length} câu</strong></div>
         <button type="button" onClick={() => onReview(model.quickReview)}><Play size={17} fill="currentColor" aria-hidden="true" /> Bắt đầu ôn</button>
       </div>}
     </>}
@@ -72,7 +72,12 @@ function TopicGroup({ group, open, onOpenChange, onReview, onRemove, onNotify }:
   return <details className="saved-topic-group" open={open} onToggle={event => onOpenChange(event.currentTarget.open)}>
     <summary><span className="saved-topic-level">{group.level}</span><span className="saved-topic-name">{group.topic}</span><span className="saved-topic-count">{group.count} câu</span><ChevronDown size={18} aria-hidden="true" /></summary>
     {open && <div className="saved-topic-content">{visibleLessons.map(({ lessonGroup, visibleItems }) => <section className="saved-lesson-group" key={lessonGroup.lesson.id} aria-label={lessonGroup.lesson.title}>
-      <div className="saved-lesson-heading"><div><span>{lessonGroup.lesson.lessonNumber ? `BÀI ${String(lessonGroup.lesson.lessonNumber).padStart(2, "0")}` : "BÀI HỌC"}</span><h3>{lessonGroup.lesson.title}</h3></div><button type="button" onClick={() => onReview(lessonGroup.items.map(item => item.sentence))}>Ôn {lessonGroup.items.length} câu <ArrowRight size={15} /></button></div>
+      <div className="saved-lesson-heading"><div><span>{lessonGroup.lesson.lessonNumber ? `BÀI ${String(lessonGroup.lesson.lessonNumber).padStart(2, "0")}` : "BÀI HỌC"}</span><h3>{lessonGroup.lesson.title}</h3></div></div>
+      <div className="saved-quick-review saved-lesson-review">
+        <div className="saved-quick-icon" aria-hidden="true"><RotateCcw size={24} /></div>
+        <div><strong>Ôn nhanh {lessonGroup.items.length} câu</strong></div>
+        <button type="button" onClick={() => onReview(lessonGroup.items.map(item => item.sentence))}><Play size={17} fill="currentColor" aria-hidden="true" /> Bắt đầu ôn</button>
+      </div>
       <div className="saved-list">{visibleItems.map(item => <SavedCard key={item.sentence.id} item={item} onReview={onReview} onRemove={onRemove} onNotify={onNotify} />)}</div>
     </section>)}{group.count > visibleCount && <button type="button" className="saved-show-more" onClick={() => setVisibleCount(count => count + 20)}>Xem thêm {Math.min(20, group.count - visibleCount)} câu <ArrowRight size={15} /></button>}</div>}
   </details>;

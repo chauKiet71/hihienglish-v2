@@ -49,9 +49,9 @@ function App() {
     isMobile, helpOpen,
     setHelpOpen, toast, setToast, session, sentenceIndex,
     summary, mainRef,
-    helpReturnFocusRef, acceptAccount, completedSet, streak, completedLessons, levelProgress, totalSentences,
+    helpReturnFocusRef, acceptAccount, completedSet, streak, completedLessons, levelProgress,
     lastLesson, openHelp, navigate, openTopic, openProfile, startLesson, startReview, exitPractice,
-    toggleSaved, completeSentence, moveSentence, selectSentence, nextSentence,
+    toggleSaved, completeSentence, moveSentence, selectSentence, nextSentence, autoPlaySentence,
     toggleSound, saveDraft, logout, chooseImport,
     filteredLessons, savedSentences, contentAccess, proRequired, setProRequired
   } = useStudyViewModel();
@@ -74,8 +74,7 @@ function App() {
             onClick={() => navigate("lessons")}
           >
             <span className="brand-mark" aria-hidden="true">
-              h<span>i</span>
-              <i />
+              <img src="/hihi-logo.png" alt="" width={43} height={44} />
             </span>
             <span aria-hidden="true">
               hihi<span className="brand-english">english</span>
@@ -89,7 +88,7 @@ function App() {
               onClick={() => navigate("lessons")}
             >
               <BookOpen size={20} />
-              Bài học
+              Trang chủ
               <span className="nav-active-dot" />
             </button>
             <button
@@ -129,8 +128,7 @@ function App() {
                 onClick={() => navigate("lessons")}
               >
                 <span className="brand-mark" aria-hidden="true">
-                  h<span>i</span>
-                  <i />
+                  <img src="/hihi-logo.png" alt="" width={34} height={35} />
                 </span>
                 <span aria-hidden="true">
                   hihi<span className="brand-english">english</span>
@@ -186,7 +184,7 @@ function App() {
           ref={mainRef}
           className={page === "practice" ? "focus-main" : "main-content"}
         >
-          {page === "profile" && <ProfilePage user={authUser} study={study} lastLesson={lastLesson} completedLessons={completedLessons} streak={streak} savedSentences={savedSentences} onNameSaved={name => setAuthUser(previous => previous ? { ...previous, name } : previous)} onAvatarSaved={url => setAuthUser(previous => previous && previous.id === authUser?.id ? { ...previous, avatarUrl: url } : previous)} onLogin={() => setAuthOpen(true)} onContinue={startLesson} onProgress={() => navigate("progress")} onSaved={() => navigate("saved")} onReview={() => startReview(savedSentences)} onToggleSound={toggleSound} onLogout={logout}/>} 
+          {page === "profile" && <ProfilePage user={authUser} study={study} lastLesson={lastLesson} completedLessons={completedLessons} streak={streak} savedSentences={savedSentences} onAvatarSaved={url => setAuthUser(previous => previous && previous.id === authUser?.id ? { ...previous, avatarUrl: url } : previous)} onLogin={() => setAuthOpen(true)} onContinue={startLesson} onProgress={() => navigate("progress")} onSaved={() => navigate("saved")} onReview={() => startReview(savedSentences)} onToggleSound={toggleSound} onLogout={logout}/>} 
           {page === "upgrade" && <UpgradePage user={authUser} subscription={proStatus.subscription}
             subscriptionError={proStatus.status === "error"} onPaid={proStatus.refresh}
             onBrowseLessons={() => navigate("lessons")} onLogin={() => setAuthOpen(true)} />}
@@ -294,7 +292,7 @@ function App() {
                         onClick={() => openTopic(topic.number)}>
                         <span>CHỦ ĐỀ {String(topic.number).padStart(2, "0")}</span>
                         <strong>{topic.name}</strong>
-                        {contentAccess.snapshot?.access[topicAccessId(level, topic.number)] === "pro" && <span className="topic-pro-badge"><Crown size={12} fill="currentColor" aria-hidden="true"/> Pro</span>}
+                        {!contentAccess.snapshot?.hasPro && contentAccess.snapshot?.access[topicAccessId(level, topic.number)] === "pro" && <span className="topic-pro-badge"><Crown size={12} fill="currentColor" aria-hidden="true"/> Pro</span>}
                       </button>)}
                     </div>
                   </div>
@@ -313,7 +311,6 @@ function App() {
             completedSentences={study.completed.length}
             completedLessons={completedLessons}
             streak={streak}
-            totalSentences={totalSentences}
             levels={levelProgress}
             onSelectLevel={(selectedLevel) => { setLevel(selectedLevel); navigate("lessons"); }}
           />}
@@ -409,6 +406,7 @@ function App() {
                 <>
                   <Practice
                     key={session.sentences[sentenceIndex].id}
+                    autoPlay={autoPlaySentence}
                     sentence={session.sentences[sentenceIndex]}
                     index={sentenceIndex}
                     total={session.sentences.length}
@@ -437,7 +435,7 @@ function App() {
         {page !== "practice" && isMobile && (
           <nav className="mobile-bottom-nav" aria-label="Điều hướng mobile">
             <button type="button" aria-current={page === "lessons" || page === "topicLessons" ? "page" : undefined} onClick={() => navigate("lessons")}>
-              <BookOpen size={21} aria-hidden="true" /><span>Bài học</span>
+              <BookOpen size={21} aria-hidden="true" /><span>Trang chủ</span>
             </button>
             <button type="button" aria-current={page === "saved" ? "page" : undefined} onClick={() => navigate("saved")}>
               <Bookmark size={21} aria-hidden="true" /><span>Yêu thích</span>
@@ -477,6 +475,7 @@ function App() {
 }
 
 function Practice({
+  autoPlay,
   sentence,
   index,
   total,
@@ -491,6 +490,7 @@ function Practice({
   onNext,
   notify,
 }: {
+  autoPlay: boolean;
   sentence: Sentence;
   index: number;
   total: number;
@@ -509,7 +509,7 @@ function Practice({
     celebrationId, speaking, composing, setComposing, inputRefs, practiceCardRef,
     unlockedThrough, correct, matches, matchedCount, wordStatuses, focusWord,
     changeWord, listen, toggleAnswer, clearInputs, handleWordKeyDown } = usePracticeViewModel({
-    sentence, draft, sound, onDraft, onComplete, notify,
+    sentence, draft, sound, onDraft, onComplete, notify, autoPlay,
   });
   const saveButton = (
     <button

@@ -13,12 +13,11 @@ type Props = {
   completedSentences: number;
   completedLessons: number;
   streak: number;
-  totalSentences: number;
   levels: LevelProgress[];
   onSelectLevel: (level: Level) => void;
 };
 
-export function ProgressPage({ completedSentences, completedLessons, streak, totalSentences, levels, onSelectLevel }: Props) {
+export function ProgressPage({ completedSentences, completedLessons, streak, levels, onSelectLevel }: Props) {
   const statistics = [
     { icon: <Check size={27} strokeWidth={3} />, value: completedSentences, label: "Câu đã viết đúng", tone: "mint" },
     { icon: <BookOpen size={26} strokeWidth={2.3} />, value: completedLessons, label: "Bài đã hoàn thành", tone: "sage" },
@@ -59,7 +58,6 @@ export function ProgressPage({ completedSentences, completedLessons, streak, tot
       <section className="progress-journey" aria-labelledby="progress-journey-title">
         <div className="progress-journey-heading">
           <h2 id="progress-journey-title">Hành trình A1 → C2</h2>
-          <p>Bạn đã chinh phục {completedSentences}/{totalSentences} câu.</p>
         </div>
         <div className="progress-level-list">
           {levels.map((item) => {

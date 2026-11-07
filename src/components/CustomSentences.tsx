@@ -1,9 +1,10 @@
-import { Plus, Sparkles, Volume2, Pencil, Trash2, ArrowRight } from "lucide-react";
+import { Plus, Sparkles, Volume2, Pencil, Trash2, ArrowRight, Play, RotateCcw } from "lucide-react";
 import type { StudyState } from "../lib/storage";
 import type { Sentence } from "../data/lessons";
 import type { useCustomSentencesViewModel } from "../useCustomSentencesViewModel";
 import { speak } from "../lib/audio";
 import "./custom-sentences.css";
+import "./saved-page.css";
 
 export function CustomSentences({ study, model: vm, onReview }: { study: StudyState; model: ReturnType<typeof useCustomSentencesViewModel>; onReview: (items: Sentence[]) => void }) {
   return <section className="custom-library" aria-label="Câu của tôi">
@@ -19,6 +20,6 @@ export function CustomSentences({ study, model: vm, onReview }: { study: StudySt
       <div className="custom-footer"><span>Kiểm tra lại ý nghĩa trước khi lưu.</span><button className="primary-button" type="submit" disabled={vm.busy}>{vm.editing ? "Lưu thay đổi" : "Thêm vào Yêu thích"}<Plus size={17}/></button></div>
     </form>}
     {!!study.customSentences?.length && <><label className="custom-search">Tìm trong câu của tôi<input value={vm.query} onChange={event => vm.setQuery(event.target.value)} placeholder="Tìm câu tiếng Việt hoặc tiếng Anh…"/></label>
-      {vm.items.length > 0 ? <><button className="text-button" onClick={() => onReview(vm.items)}>Ôn {vm.items.length} câu <ArrowRight size={17}/></button><div className="custom-cards">{vm.items.map(item => <article key={item.id}><div className="custom-card-top"><small>CÂU CỦA TÔI</small><div><button type="button" aria-label={`Sửa câu: ${item.vi}`} onClick={() => vm.edit(item)}><Pencil size={17}/></button><button type="button" aria-label={`Xóa câu: ${item.vi}`} onClick={() => { if(window.confirm("Xóa câu này khỏi Câu của tôi?")) vm.remove(item.id); }}><Trash2 size={17}/></button></div></div><h3>{item.vi}</h3><details><summary>Hiện câu tiếng Anh</summary><p lang="en">{item.en}</p><p>{item.explanation}</p></details><div className="custom-card-actions"><button type="button" onClick={() => { if(!speak(item.en, false, () => {}, () => {})) window.alert("Thiết bị chưa hỗ trợ giọng đọc tiếng Anh."); }}><Volume2 size={16}/> Nghe</button><button type="button" onClick={() => onReview([item])}>Luyện lại <ArrowRight size={16}/></button></div></article>)}</div></> : <p>Không tìm thấy câu phù hợp.</p>}</>}
+      {vm.items.length > 0 ? <><div className="saved-quick-review custom-quick-review"><div className="saved-quick-icon" aria-hidden="true"><RotateCcw size={24}/></div><div><strong>Ôn nhanh {vm.items.length} câu</strong></div><button type="button" onClick={() => onReview(vm.items)}><Play size={17} fill="currentColor" aria-hidden="true"/> Bắt đầu ôn</button></div><div className="custom-cards">{vm.items.map(item => <article key={item.id}><div className="custom-card-top"><small>CÂU CỦA TÔI</small><div><button type="button" aria-label={`Sửa câu: ${item.vi}`} onClick={() => vm.edit(item)}><Pencil size={17}/></button><button type="button" aria-label={`Xóa câu: ${item.vi}`} onClick={() => { if(window.confirm("Xóa câu này khỏi Câu của tôi?")) vm.remove(item.id); }}><Trash2 size={17}/></button></div></div><h3>{item.vi}</h3><details><summary>Hiện câu tiếng Anh</summary><p lang="en">{item.en}</p><p>{item.explanation}</p></details><div className="custom-card-actions"><button type="button" onClick={() => { if(!speak(item.en, false, () => {}, () => {})) window.alert("Thiết bị chưa hỗ trợ giọng đọc tiếng Anh."); }}><Volume2 size={16}/> Nghe</button><button type="button" onClick={() => onReview([item])}>Luyện lại <ArrowRight size={16}/></button></div></article>)}</div></> : <p>Không tìm thấy câu phù hợp.</p>}</>}
   </section>;
 }

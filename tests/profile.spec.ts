@@ -38,22 +38,16 @@ test("new guest sees start invitation and empty saved state", async ({ page }) =
   await expect(page.getByRole("heading", { name: "Câu đã lưu." })).toBeVisible();
 });
 
-test("signed-in learner edits name, changes password, and follows shortcuts", async ({ page }) => {
+test("signed-in learner has a read-only name, changes password, and follows shortcuts", async ({ page }) => {
   await page.route("**/api/app/me", route => route.fulfill({ json: { user } }));
   await page.route("**/api/app/progress", route => route.fulfill({ json: { ok: true } }));
-  await page.route("**/api/app/profile", async route => {
-    const payload = route.request().postDataJSON();
-    await route.fulfill({ json: { user: { ...user, name: payload.name } } });
-  });
   await page.route("**/api/app/change-password", route => route.fulfill({ json: { ok: true } }));
   await page.goto("/profile");
   await expect(page.getByText("learner@example.com")).toBeVisible();
   await page.locator(".profile-identity").screenshot({ path: "docs/evidence/profile-identity-desktop.png" });
-  await page.getByRole("button", { name: "Sửa tên" }).click();
-  await page.getByLabel("Tên hiển thị").fill("Tên Mới");
-  await page.getByRole("button", { name: "Lưu tên" }).click();
-  await expect(page.locator(".profile-identity-copy h2")).toHaveText("Tên Mới");
-  await expect(page.getByRole("status").filter({ hasText: "Đã cập nhật tên" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Sửa tên" })).toHaveCount(0);
+  await expect(page.getByLabel("Tên hiển thị")).toHaveCount(0);
+  await expect(page.locator(".profile-identity-copy h2")).toHaveText("Bạn Học");
   await page.getByRole("button", { name: "Đổi mật khẩu" }).click();
   const passwordDialog = page.getByRole("dialog", { name: "Đổi mật khẩu" });
   await expect(passwordDialog).toBeVisible();
@@ -102,17 +96,13 @@ test("new account starts with empty progress and hides password change for Googl
   await expect(page.locator(".profile-stats")).toContainText("0");
 });
 
-test("failed sync and offline profile save keep the profile usable", async ({ page }) => {
+test("failed sync keeps the read-only profile usable", async ({ page }) => {
   await page.route("**/api/app/me", route => route.fulfill({ json: { user } }));
   await page.route("**/api/app/progress", route => route.fulfill({ status: 503, json: { error: "offline" } }));
-  await page.route("**/api/app/profile", route => route.abort());
   await page.goto("/profile");
   await expect(page.getByText("Chưa đồng bộ được tiến độ.", { exact: false })).toBeVisible();
   await expect(page.getByText("Tiến độ học", { exact: true })).toHaveCount(0);
-  await page.getByRole("button", { name: "Sửa tên" }).click();
-  await page.getByLabel("Tên hiển thị").fill("Tên khi offline");
-  await page.getByRole("button", { name: "Lưu tên" }).click();
-  await expect(page.locator(".profile-feedback[role='alert']")).toContainText("Không thể kết nối máy chủ");
+  await expect(page.getByRole("button", { name: "Sửa tên" })).toHaveCount(0);
   await expect(page.locator(".profile-identity-copy h2")).toHaveText("Bạn Học");
 });
 

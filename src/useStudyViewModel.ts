@@ -64,6 +64,7 @@ export function useStudyViewModel() {
   const [toast, setToast] = useState("");
   const [session, setSession] = useState<PracticeSession | null>(null);
   const [sentenceIndex, setSentenceIndex] = useState(0);
+  const [autoPlaySentence, setAutoPlaySentence] = useState(false);
   const [summary, setSummary] = useState(false);
   const mainRef = useRef<HTMLElement>(null);
   const helpReturnFocusRef = useRef<HTMLElement | null>(null);
@@ -246,6 +247,7 @@ export function useStudyViewModel() {
     const allowedIndex = Math.max(0, allowed.findIndex(sentence => sentence.id === requested?.id));
     setSession({ lesson: item, sentences: allowed, review: false, returnToTopic: page === "topicLessons" });
     setSentenceIndex(allowedIndex);
+    setAutoPlaySentence(false);
     setSummary(false);
     setPage("practice");
     setStudy((previous) => ({ ...previous, lastLesson: item.id }));
@@ -268,6 +270,7 @@ export function useStudyViewModel() {
     ) ?? { id: "custom-review", level: "A1" as const, title: "Câu của tôi", subtitle: "Luyện tập câu cá nhân", icon: "book" as const, color: "mint", grammar: "Câu của tôi", sentences };
     setSession({ lesson: owner, sentences, review: true, returnToTopic: false });
     setSentenceIndex(0);
+    setAutoPlaySentence(false);
     setSummary(false);
     setPage("practice");
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -303,7 +306,9 @@ export function useStudyViewModel() {
   }
 
   function moveSentence(index: number) {
+    if (!session || !session.sentences[index] || index === sentenceIndex) return;
     stopSpeech();
+    setAutoPlaySentence(true);
     setSentenceIndex(index);
     if (session && !session.review)
       setStudy((previous) => ({
@@ -342,6 +347,7 @@ export function useStudyViewModel() {
     setSyncReady(false);
     setSyncStatus("pending");
     setStudy(guestStudy.current);
+    navigate("lessons");
     setToast("Đã đăng xuất. Tiến độ trên thiết bị này vẫn sẵn sàng.");
   }
 
@@ -371,7 +377,7 @@ export function useStudyViewModel() {
     pendingImport, setPendingImport, storageError, page, level, setLevel, topicNumber, setTopicNumber, topics, currentTopic,
     isMobile,
     helpOpen, setHelpOpen, toast, setToast, session, setSession,
-    sentenceIndex, setSentenceIndex, summary, setSummary, mainRef,
+    sentenceIndex, setSentenceIndex, autoPlaySentence, summary, setSummary, mainRef,
     helpReturnFocusRef, acceptAccount, completedSet, streak, completedLessons, levelProgress, totalSentences,
     lastLesson, currentLevel, openHelp, navigate, openTopic, openProfile, startLesson, startReview, exitPractice,
     toggleSaved, completeSentence, moveSentence, selectSentence, nextSentence,

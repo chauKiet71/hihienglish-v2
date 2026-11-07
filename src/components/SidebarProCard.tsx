@@ -9,12 +9,7 @@ type Props = {
 };
 
 export function SidebarProCard({ status, subscription, onUpgrade, onRetry }: Props) {
-  if (status === "loading") return <div className="sidebar-pro-active" role="status">
-    <span className="sidebar-pro-active-icon" aria-hidden="true"><ShieldCheck size={24} /></span>
-    <span className="sidebar-pro-active-copy">Đang kiểm tra trạng thái Pro…</span>
-  </div>;
-
-  if (status === "error") return <div className="sidebar-pro-active" role="status">
+  if (status === "error" && !subscription) return <div className="sidebar-pro-active" role="status">
     <span className="sidebar-pro-active-icon" aria-hidden="true"><ShieldCheck size={24} /></span>
     <div className="sidebar-pro-active-copy"><strong>Chưa kiểm tra được Pro</strong>
       <button type="button" className="sidebar-pro-retry" onClick={onRetry}><RefreshCw size={14} aria-hidden="true" /> Thử lại</button></div>

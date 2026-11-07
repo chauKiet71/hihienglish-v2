@@ -1,4 +1,15 @@
 import { test, expect } from "@playwright/test";
+for (const hasPro of [false, true]) {
+  test(`topic Pro badge is ${hasPro ? "hidden for Pro accounts" : "visible for free accounts"}`, async ({ page }) => {
+    await page.route("**/api/app/me", route => route.fulfill({ json: { user: { id: "badge-user", name: "Learner", email: "learner@example.com", study: null } } }));
+    await page.route("**/api/app/progress", route => route.fulfill({ json: { ok: true } }));
+    await page.route("**/api/app/content-access", route => route.fulfill({ json: { access: { "topic-A1-1": "pro" }, hasPro } }));
+    await page.goto("/");
+    const topic = page.getByRole("group", { name: "Chủ đề cấp độ A1" }).getByRole("button").first();
+    await expect(topic).toBeVisible();
+    await expect(topic.locator(".topic-pro-badge")).toHaveCount(hasPro ? 0 : 1);
+  });
+}
 test("topic Pro applies to every lesson even if a sentence has a free override", async ({ page }) => {
   await page.route("**/api/app/me", route => route.fulfill({ json: { user: null } }));
   await page.route("**/api/app/content-access", route => route.fulfill({ json: { access: { "topic-A1-1": "pro", "a1-01-01-01": "free" }, hasPro: false } }));

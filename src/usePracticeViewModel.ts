@@ -5,7 +5,8 @@ import type { SentenceDraft } from "./lib/practice";
 import { answerWords, initialWordInputs, insertWordText, isAnswerCorrect, isWordAnswerCorrect, matchedCharacters, normalizeAnswer } from "./lib/practice";
 import { playCelebration, speak, stopSpeech } from "./lib/audio";
 
-export function usePracticeViewModel({ sentence, draft, sound, onDraft, onComplete, notify }: {
+export function usePracticeViewModel({ sentence, draft, sound, onDraft, onComplete, notify, autoPlay = false }: {
+  autoPlay?: boolean;
   sentence: Sentence;
   draft: SentenceDraft;
   sound: boolean;
@@ -49,12 +50,21 @@ export function usePracticeViewModel({ sentence, draft, sound, onDraft, onComple
 
   useEffect(() => {
     inputRefs.current[unlockedThrough]?.focus({ preventScroll: true });
-    return stopSpeech;
+    // Practice is keyed by sentence ID: start after the previous sentence's cleanup.
+    const timer = autoPlay ? window.setTimeout(() => listen(false, false), 0) : undefined;
+    return () => {
+      window.clearTimeout(timer);
+      stopSpeech();
+    };
   }, []);
 
   useLayoutEffect(() => {
     if (pendingFocus.current === null) return;
-    focusWord(pendingFocus.current);
+    if (pendingFocus.current === -1) {
+      inputRefs.current.find(field => field === document.activeElement)?.blur();
+    } else {
+      focusWord(pendingFocus.current);
+    }
     pendingFocus.current = null;
   }, [inputs]);
 
@@ -68,6 +78,7 @@ export function usePracticeViewModel({ sentence, draft, sound, onDraft, onComple
   function checkInputs(values: string[], isComposing = false) {
     setInputs(values);
     const complete = !isComposing && isWordAnswerCorrect(values, sentence.en);
+    if (complete) pendingFocus.current = -1;
     onDraft(complete ? [] : values);
     if (complete && !celebrated.current) {
       celebrated.current = true;
@@ -93,19 +104,19 @@ export function usePracticeViewModel({ sentence, draft, sound, onDraft, onComple
       const next = words.findIndex(
         (word, position) => !isAnswerCorrect(values[position], word),
       );
-      pendingFocus.current = next < 0 ? words.length - 1 : next;
+      pendingFocus.current = next < 0 ? null : next;
     }
     checkInputs(values, isComposing);
   }
 
-  function listen(slow: boolean) {
+  function listen(slow: boolean, showStatus = true) {
     const mode = slow ? "slow" : "normal";
     if (speaking === mode) {
       stopSpeech();
       setSpeaking(null);
       return;
     }
-    setSpeaking(mode);
+    if (showStatus) setSpeaking(mode);
     const started = speak(
       sentence.en,
       slow,

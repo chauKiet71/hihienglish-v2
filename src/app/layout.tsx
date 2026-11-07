@@ -8,7 +8,7 @@ import "../admin/admin.css";
 export const metadata: Metadata = {
   title: "Hihi English · Học từng câu, tiến từng bước",
   description: "Hihi English — luyện viết tiếng Anh từng câu, từ A1 đến C2. Gõ, nghe, hiểu và tiến bộ mỗi ngày.",
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: "/hihi-logo.png", apple: "/hihi-logo.png" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

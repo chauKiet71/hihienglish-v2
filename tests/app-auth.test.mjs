@@ -24,7 +24,7 @@ test("study progress accepts only the signed-in account ID", async () => {
   assert.equal(writes.length, 1);
 });
 
-test("profile writes are scoped to the authenticated account", async () => {
+test("removed profile rename endpoint rejects updates", async () => {
   const writes = [];
   const account = { id: "account-a", email: "a@example.com", display_name: "A", password_hash: null, study_state: null };
   const pool = { query: async (sql, args) => {
@@ -36,11 +36,11 @@ test("profile writes are scoped to the authenticated account", async () => {
   const context = { pool, body: async req => req.payload, cookie: req => req.session ? { app_session: "token" } : {},
     send: (_res, status, value) => responses.push({ status, value }), error: (_res, status, message) => responses.push({ status, message }) };
   await appAuth({ method: "POST", payload: { name: "Tên mới", userId: "account-b" }, session: true, socket: {} }, {}, "/api/app/profile", context);
-  assert.equal(responses.at(-1).value.user.name, "Tên mới");
-  assert.deepEqual(writes[0], ["account-a", "Tên mới"]);
+  assert.equal(responses.at(-1).status, 404);
+  assert.equal(writes.length, 0);
   await appAuth({ method: "POST", payload: { name: "Đổi trộm" }, session: false, socket: {} }, {}, "/api/app/profile", context);
   assert.equal(responses.at(-1).status, 401);
-  assert.equal(writes.length, 1);
+  assert.equal(writes.length, 0);
 });
 
 test("password change checks the current password and keeps only the current session", async () => {
