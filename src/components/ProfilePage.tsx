@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import type { FormEvent } from "react";
-import { ArrowRight, BarChart3, BookOpen, Bookmark, Camera, Check, Flame, LockKeyhole, LogOut, Mail } from "lucide-react";
+import { ArrowRight, BarChart3, BookOpen, Bookmark, Camera, Check, ChevronRight, Flame, Mail } from "lucide-react";
 import type { Lesson, Sentence } from "../data/lessons";
 import { lessons } from "../data/lessons";
 import type { AppUser } from "../lib/auth";
@@ -62,9 +62,9 @@ export function ProfilePage({ user, study, lastLesson, completedLessons, streak,
 
     <section className="profile-section profile-settings" aria-labelledby="profile-settings-title"><div className="profile-section-heading"><div><h2 id="profile-settings-title">Cài đặt</h2></div></div><div className="profile-card">
       <div className="profile-setting-row"><div><strong>Âm thanh chúc mừng</strong><p>Bật hoặc tắt âm thanh khi hoàn thành câu.</p></div><button type="button" className={`profile-switch ${study.sound ? "on" : ""}`} role="switch" aria-checked={study.sound} aria-label="Âm thanh chúc mừng" onClick={onToggleSound}><span/></button></div>
-      {user?.hasPassword && <div className="profile-setting-row profile-password-row"><div><strong>Đổi mật khẩu</strong><p>Nhập mật khẩu hiện tại để đặt mật khẩu mới.</p></div><button type="button" className="profile-outline" aria-haspopup="dialog" onClick={vm.openPassword}><LockKeyhole size={17}/> Đổi mật khẩu</button></div>}
+      {user?.hasPassword && <button type="button" className="profile-setting-row profile-setting-action" aria-label="Đổi mật khẩu" aria-describedby="profile-password-description" aria-haspopup="dialog" onClick={vm.openPassword}><span className="profile-setting-copy"><strong>Đổi mật khẩu</strong><span id="profile-password-description">Cập nhật mật khẩu để bảo vệ tài khoản</span></span><ChevronRight size={21} aria-hidden="true"/></button>}
       {vm.feedback && vm.feedbackArea === "password" && !vm.editingPassword && <p className={`profile-feedback ${vm.feedback.kind}`} role={vm.feedback.kind === "error" ? "alert" : "status"}>{vm.feedback.text}</p>}
-      {user && <div className="profile-setting-row"><div><strong>Đăng xuất</strong><p>Trở về tiến độ học trên thiết bị này.</p></div><button type="button" className="profile-outline profile-logout" onClick={logout}><LogOut size={17}/> Đăng xuất</button></div>}
+      {user && <button type="button" className="profile-setting-row profile-setting-action profile-logout" aria-label="Đăng xuất" aria-describedby="profile-logout-description" onClick={logout}><span className="profile-setting-copy"><strong>Đăng xuất</strong><span id="profile-logout-description">Đăng xuất khỏi tài khoản trên thiết bị này</span></span><ChevronRight size={21} aria-hidden="true"/></button>}
     </div></section>
     {user?.hasPassword && vm.editingPassword && <ChangePasswordDialog
       currentPassword={vm.currentPassword} onCurrentPasswordChange={vm.setCurrentPassword}

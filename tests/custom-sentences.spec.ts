@@ -26,6 +26,10 @@ test("guest can choose an AI suggestion, persist, edit and practice a personal s
   await page.getByRole("button", { name: "Gợi ý 3 câu tiếng Anh" }).click();
   await page.getByRole("radio").first().check();
   await page.getByRole("button", { name: "Thêm vào Yêu thích", exact: true }).click();
+  const successDialog = page.getByRole("dialog", { name: "Thêm thành công" });
+  await expect(successDialog).toBeVisible();
+  await successDialog.getByRole("button", { name: "Đã hiểu" }).click();
+  await expect(successDialog).toHaveCount(0);
   await expect(page.locator(".custom-cards article")).toHaveCount(1);
   await page.reload();
   await page.getByRole("button", { name: "Yêu thích 1" }).click();
@@ -53,6 +57,9 @@ test("mobile preserves input on AI failure and supports manual saving", async ({
   await expect(page.getByLabel("Câu tiếng Việt", { exact: true })).toHaveValue("Xin chào");
   await page.getByLabel(/Câu tiếng Anh đã chọn/).fill("Hello.");
   await page.getByRole("button", { name: "Thêm vào Yêu thích", exact: true }).click();
+  await expect(page.getByRole("dialog", { name: "Thêm thành công" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("dialog", { name: "Thêm thành công" })).toHaveCount(0);
   await expect(page.locator(".custom-cards article")).toHaveCount(1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });

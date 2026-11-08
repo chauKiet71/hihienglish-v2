@@ -11,6 +11,7 @@ import { useContentAccessViewModel } from "./useContentAccessViewModel";
 import { canStudySentence } from "./lib/contentAccess";
 import { lessonBySentenceId } from "./data/lessons";
 import { useOverlayScrollLock } from "./lib/useOverlayScrollLock";
+import { clearAccountDisplay, readAccountDisplay, writeAccountDisplay } from "./lib/accountDisplay";
 
 type Page = "lessons" | "topicLessons" | "saved" | "progress" | "practice" | "upgrade" | "profile";
 function topicFromPath(pathname: string): { level: Level; number: number } | null {
@@ -44,6 +45,8 @@ export function useStudyViewModel() {
   const guestStudy = useRef<StudyState>(loaded.state);
   const syncQueue = useRef<Promise<unknown>>(Promise.resolve());
   const [authUser, setAuthUser] = useState<AppUser | null>(null);
+  const [cachedAccount, setCachedAccount] = useState(readAccountDisplay);
+  const authRevision = useRef(0);
   const contentAccess = useContentAccessViewModel(authUser?.id);
   const [authChecked, setAuthChecked] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
@@ -72,6 +75,9 @@ export function useStudyViewModel() {
   useOverlayScrollLock(helpOpen || authOpen || pendingImport || proRequired !== null);
 
   const acceptAccount = useCallback((user: AppUser) => {
+    authRevision.current++;
+    writeAccountDisplay(user);
+    setCachedAccount(user);
     setAuthUser(user);
     setAuthChecked(true);
     setSyncStatus("pending");
@@ -94,12 +100,19 @@ export function useStudyViewModel() {
 
   useEffect(() => {
     let active = true;
+    const revision = authRevision.current;
     appRequest<{ user: AppUser | null }>("me").then(({ user }) => {
-      if (active && user) acceptAccount(user);
+      if (!active || revision !== authRevision.current) return;
+      if (user) acceptAccount(user);
+      else { clearAccountDisplay(); setCachedAccount(null); }
     }).catch(() => { /* Guest study remains available while API is offline. */ })
       .finally(() => { if (active) setAuthChecked(true); });
     return () => { active = false; };
   }, [acceptAccount]);
+
+  useEffect(() => {
+    if (authUser) writeAccountDisplay(authUser);
+  }, [authUser]);
 
   useEffect(() => {
     if (!authUser || !syncReady) return;
@@ -247,7 +260,7 @@ export function useStudyViewModel() {
     const allowedIndex = Math.max(0, allowed.findIndex(sentence => sentence.id === requested?.id));
     setSession({ lesson: item, sentences: allowed, review: false, returnToTopic: page === "topicLessons" });
     setSentenceIndex(allowedIndex);
-    setAutoPlaySentence(false);
+    setAutoPlaySentence(true);
     setSummary(false);
     setPage("practice");
     setStudy((previous) => ({ ...previous, lastLesson: item.id }));
@@ -342,6 +355,9 @@ export function useStudyViewModel() {
 
   async function logout() {
     await appRequest("logout", {});
+    authRevision.current++;
+    clearAccountDisplay(authUser?.id);
+    setCachedAccount(null);
     syncRevision.current++;
     setAuthUser(null);
     setSyncReady(false);
@@ -373,6 +389,7 @@ export function useStudyViewModel() {
   const savedSentences = [...study.saved.map((id) => sentenceById.get(id)!).filter(Boolean), ...(study.customSentences ?? [])];
 
   return {
+    displayUser: authUser ?? cachedAccount,
     study, setStudy, authUser, setAuthUser, authChecked, authOpen, setAuthOpen, syncStatus,
     pendingImport, setPendingImport, storageError, page, level, setLevel, topicNumber, setTopicNumber, topics, currentTopic,
     isMobile,

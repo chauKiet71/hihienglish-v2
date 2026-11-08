@@ -7,6 +7,7 @@ import type { useSavedViewModel } from "../useSavedViewModel";
 import { useCustomSentencesViewModel } from "../useCustomSentencesViewModel";
 import { CustomSentences } from "./CustomSentences";
 import { SavedPage } from "./SavedPage";
+import { SentenceAddedDialog } from "./SentenceAddedDialog";
 import "./favorites-page.css";
 
 export function FavoritesPage({ study, setStudy, model, onReview, onBrowseLessons, onNotify }: {
@@ -20,6 +21,7 @@ export function FavoritesPage({ study, setStudy, model, onReview, onBrowseLesson
   const [tab, setTab] = useState<"saved" | "custom">("saved");
   const custom = useCustomSentencesViewModel(study, setStudy);
   return <div className="favorites-page page-enter">
+    {custom.addedSuccessfully && <SentenceAddedDialog onClose={custom.dismissSuccess}/>}
     <header className="favorites-heading">
       <div><h1>Câu yêu thích</h1><p>Lưu lại những câu bạn muốn nhớ và luyện lại bất cứ lúc nào.</p></div>
       <button type="button" className="favorites-add" onClick={() => { setTab("custom"); custom.create(); }}><Plus size={17} aria-hidden="true"/> Thêm câu của tôi</button>

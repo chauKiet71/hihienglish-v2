@@ -16,6 +16,7 @@ export function useCustomSentencesViewModel(study: StudyState, setStudy: Dispatc
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
+  const [addedSuccessfully, setAddedSuccessfully] = useState(false);
   const [query, setQuery] = useState("");
   const revision = useRef(0);
   function changeVi(value: string) { revision.current++; setVi(value); setSuggestions([]); setSelected(-1); setEn(""); setExplanation(""); setError(""); }
@@ -40,12 +41,13 @@ export function useCustomSentencesViewModel(study: StudyState, setStudy: Dispatc
     // A manually edited answer must not retain an explanation for a different sentence.
     if (suggestions[selected]?.en === en) item.explanation = explanation;
     setStudy(previous => ({ ...previous, customSentences: editing ? (previous.customSentences ?? []).map(entry => entry.id === editing ? item : entry) : [...(previous.customSentences ?? []), item], customCompleted: (previous.customCompleted ?? []).filter(id => id !== item.id), drafts: { ...previous.drafts, [item.id]: [] } }));
-    close(); setMessage(editing ? "Đã cập nhật câu." : "Đã thêm câu vào Yêu thích.");
+    close(); setMessage(editing ? "Đã cập nhật câu." : "");
+    if (!editing) setAddedSuccessfully(true);
   }
   function remove(id: string) {
     setStudy(previous => { const drafts = { ...previous.drafts }; delete drafts[id]; return { ...previous, customSentences: (previous.customSentences ?? []).filter(item => item.id !== id), customCompleted: previous.customCompleted?.filter(item => item !== id), drafts }; });
     setMessage("Đã xóa câu cá nhân.");
   }
   const items = (study.customSentences ?? []).filter(item => `${item.vi} ${item.en}`.toLowerCase().includes(query.trim().toLowerCase()));
-  return { open, vi, en, setEn, selected, suggestions, busy, error, message, query, setQuery, items, editing, create, edit, close, changeVi, suggest, select, save, remove };
+  return { open, vi, en, setEn, selected, suggestions, busy, error, message, query, setQuery, items, editing, create, edit, close, changeVi, suggest, select, save, remove, addedSuccessfully, dismissSuccess: () => setAddedSuccessfully(false) };
 }

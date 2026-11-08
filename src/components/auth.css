@@ -50,3 +50,10 @@
   width: 0;
   height: 0;
 }
+
+/* Keep account fields readable without triggering focus zoom on mobile. */
+@media (max-width: 760px), (pointer: coarse) {
+  .auth-dialog .auth-form input {
+    font-size: 16px;
+  }
+}

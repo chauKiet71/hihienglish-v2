@@ -44,7 +44,7 @@ import { usePracticeViewModel } from "./usePracticeViewModel";
 import { useProStatusViewModel } from "./useProStatusViewModel";
 
 function App() {
-  const { study, setStudy, authUser, setAuthUser, authChecked, authOpen, setAuthOpen, pendingImport,
+  const { study, setStudy, authUser, displayUser, setAuthUser, authChecked, authOpen, setAuthOpen, pendingImport,
     storageError, page, level, setLevel, setTopicNumber, topics, currentTopic,
     isMobile, helpOpen,
     setHelpOpen, toast, setToast, session, sentenceIndex,
@@ -56,7 +56,7 @@ function App() {
     filteredLessons, savedSentences, contentAccess, proRequired, setProRequired
   } = useStudyViewModel();
   const savedModel = useSavedViewModel(study.saved, setStudy, contentAccess.snapshot);
-  const proStatus = useProStatusViewModel(authUser, authChecked);
+  const proStatus = useProStatusViewModel(authUser, authChecked, displayUser?.id);
   return (
     <div className={`app-shell ${page === "practice" ? "is-practice" : ""}`}>
       <a className="skip-link" href="#main-content">
@@ -160,16 +160,16 @@ function App() {
               >
                 {study.sound ? <Volume2 size={20} /> : <VolumeX size={20} />}
               </button>
-              {authChecked && (authUser ? (
+              {displayUser ? (
                 <button className="avatar" title="Cá nhân" aria-label="Mở trang Cá nhân" onClick={() => navigate("profile")}>
-                  {authUser.avatarUrl ? <img src={authUser.avatarUrl} alt="" /> : authUser.name.charAt(0).toUpperCase()}
+                  {displayUser.avatarUrl ? <img src={displayUser.avatarUrl} alt="" /> : displayUser.name.charAt(0).toUpperCase()}
                   <span />
                 </button>
               ) : (
                 <button className="header-login-button" type="button" onClick={() => setAuthOpen(true)}>
                   Đăng nhập
                 </button>
-              ))}
+              )}
             </div>
           </header>
         )}
