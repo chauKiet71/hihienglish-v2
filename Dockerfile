@@ -23,5 +23,5 @@ COPY --from=build --chown=node:node /app/public ./public
 COPY --from=build --chown=node:node /app/server ./server
 USER node
 EXPOSE 3001
-# Run the existing schema migration before accepting traffic; honor Railway's PORT.
-CMD ["sh", "-c", "node server/migrate.mjs && exec node node_modules/next/dist/bin/next start --hostname 0.0.0.0 --port \"${PORT:-3001}\""]
+# Match the existing npm start port and the production domain's target port.
+CMD ["sh", "-c", "node server/migrate.mjs && exec node node_modules/next/dist/bin/next start --hostname 0.0.0.0 --port 3001"]
