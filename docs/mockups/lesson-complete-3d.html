@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hihi English — Hoàn thành bài học 3D (mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --green: #228d68; --green-d: #1c7054; --green-dd: #12523b;
+  --ink: #15382b; --muted: #7d8a83;
+  --gold: #f2b52f; --gold-d: #c98a0c; --gold-dd: #9a6600;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+  --clay: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 0 rgba(21,56,43,.05), 0 22px 44px -22px rgba(21,56,43,.28), 0 6px 14px -6px rgba(21,56,43,.12);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: "Be Vietnam Pro", system-ui, sans-serif; color: #2d4238; -webkit-font-smoothing: antialiased; overflow: hidden;
+  background: radial-gradient(ellipse 50% 45% at 15% 0%, rgba(205,235,217,.6), transparent 70%), radial-gradient(ellipse 45% 45% at 100% 60%, rgba(253,227,207,.5), transparent 70%), #f4f7f2; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+svg.fill { fill: currentColor; stroke: none; }
+
+.screen { position: relative; display: grid; place-items: center; height: 100vh; height: 100dvh; padding: clamp(12px, 3vh, 32px) 16px; }
+canvas.confetti { position: fixed; inset: 0; z-index: 5; width: 100%; height: 100%; pointer-events: none; }
+
+/* mockup-only switcher */
+.demo { position: fixed; top: 14px; right: 14px; z-index: 6; display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.85); box-shadow: 0 8px 20px -12px rgba(21,56,43,.4); font-size: 12px; font-weight: 700; }
+.demo span { padding: 6px 8px; color: var(--muted); }
+.demo button { padding: 6px 10px; border-radius: 9px; color: var(--muted); }
+.demo button.on { background: var(--ink); color: #fff; }
+
+.card {
+  position: relative; display: flex; flex-direction: column; align-items: center; width: min(720px, 100%); max-height: 100%;
+  padding: 0 clamp(18px, 4vw, 48px) clamp(18px, 3.4vh, 34px); border-radius: 34px; text-align: center; overflow: hidden;
+  background: radial-gradient(120% 55% at 50% 0%, #fff6dc 0%, rgba(255,246,220,0) 60%), linear-gradient(180deg, #ffffff, #f8fbf9);
+  border: 1px solid rgba(255,255,255,.95); box-shadow: 0 10px 0 #e4ebe6, 0 40px 80px -30px rgba(10,40,28,.45);
+  animation: cardIn .7s var(--spring) both;
+}
+.card.perfect { background: radial-gradient(120% 55% at 50% 0%, #fff0c2 0%, rgba(255,240,194,0) 62%), linear-gradient(180deg, #ffffff, #fbfaf3); }
+@keyframes cardIn { from { opacity: 0; transform: perspective(900px) translateY(40px) rotateX(16deg) scale(.94); } }
+
+/* ---------- 3D stage: trophy, rays, stars ---------- */
+.stage { position: relative; flex: none; width: 100%; height: clamp(160px, 29vh, 245px); perspective: 900px; }
+.rays { position: absolute; left: 50%; top: 60%; width: clamp(240px, 42vh, 360px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255,205,92,.35) 0 10deg, transparent 10deg 24deg);
+  mask-image: radial-gradient(closest-side, #000 30%, transparent 100%); -webkit-mask-image: radial-gradient(closest-side, #000 30%, transparent 100%);
+  animation: spin 22s linear infinite; }
+@keyframes spin { to { rotate: 360deg; } }
+.glow { position: absolute; left: 50%; top: 60%; width: 180px; height: 180px; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,214,110,.55), transparent); animation: glow 2.8s ease-in-out infinite; }
+@keyframes glow { 50% { scale: 1.15; opacity: .75; } }
+.pedestal { position: absolute; left: 50%; bottom: clamp(4px, 1.2vh, 12px); width: clamp(130px, 22vh, 180px); height: clamp(30px, 5vh, 42px); translate: -50% 0; border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 30%, #ffffff, #e8efe9); box-shadow: 0 8px 0 #d4e0d8, 0 20px 26px -10px rgba(21,56,43,.35); }
+.rig { position: absolute; left: 50%; top: 62%; width: 0; height: 0; transform-style: preserve-3d; scale: var(--s, 1); }
+.trophy { position: absolute; left: -62px; top: -70px; transform-style: preserve-3d; animation: rise 1s var(--spring) .2s both; }
+@keyframes rise { from { opacity: 0; transform: translateY(60px) scale(.4) rotateY(-90deg); } }
+.trophy .spin3d { transform-style: preserve-3d; animation: wobble 6s ease-in-out 1.2s infinite; }
+@keyframes wobble { 0%, 100% { transform: rotateY(-20deg) rotateZ(-3deg) translateY(0); } 50% { transform: rotateY(20deg) rotateZ(3deg) translateY(-8px); } }
+.slab { position: relative; display: block; transform-style: preserve-3d; border-radius: var(--r, 30px); }
+.slab > .front { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; transform: translateZ(.5px); }
+.slab > .ly { position: absolute; inset: 0; border-radius: inherit; background: var(--side); }
+.slab > .ly.last { box-shadow: 0 26px 40px -16px rgba(120,80,0,.45); }
+.trophy .slab { --r: 34px; --side: #d99a17; width: 124px; height: 124px; }
+.trophy .front { display: grid; place-items: center; color: #a96c00; background: radial-gradient(circle at 30% 22%, #fffbe9, #ffe49a 55%, #f8c84e); box-shadow: inset 0 0 0 4px rgba(255,255,255,.55), inset 0 -10px 18px rgba(201,138,12,.25); }
+.trophy .front svg { width: 62px; height: 62px; stroke-width: 1.7; filter: drop-shadow(0 3px 0 rgba(255,255,255,.7)); }
+.trophy .front::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.75) 48%, transparent 60%); background-size: 260% 100%; animation: sheen 3.6s ease-in-out 1.4s infinite; }
+@keyframes sheen { 0% { background-position: 130% 0; } 55%, 100% { background-position: -40% 0; } }
+
+.stars { position: absolute; left: 50%; top: clamp(4px, 1.6vh, 14px); z-index: 2; display: flex; align-items: flex-end; gap: 6px; translate: -50% 0; }
+.star { width: clamp(30px, 5vh, 42px); height: clamp(30px, 5vh, 42px); color: #dfe6e1; filter: drop-shadow(0 3px 0 #c9d4cd); }
+.star:nth-child(2) { width: clamp(38px, 6.4vh, 54px); height: clamp(38px, 6.4vh, 54px); margin-bottom: 8px; }
+.star svg { width: 100%; height: 100%; }
+.star.on { color: #ffc93c; filter: drop-shadow(0 3px 0 #c98a0c) drop-shadow(0 0 10px rgba(255,201,60,.6)); animation: starPop .6s var(--spring) both; animation-delay: var(--d); }
+@keyframes starPop { 0% { scale: 0; rotate: -60deg; } 70% { scale: 1.25; } 100% { scale: 1; rotate: 0deg; } }
+
+/* ---------- Copy ---------- */
+.eyebrow { display: inline-flex; align-items: center; gap: 7px; margin-top: clamp(4px, 1vh, 10px); padding: 6px 12px; border-radius: 99px; background: #e4f4ea; color: var(--green-d); font-size: 11.5px; font-weight: 800; letter-spacing: .12em; animation: up .5s var(--ease) .45s both; }
+.card.perfect .eyebrow { background: #fff3d1; color: var(--gold-dd); }
+h1 { margin: clamp(8px, 1.6vh, 14px) 0 6px; color: var(--ink); font-size: clamp(26px, 4.4vh, 38px); font-weight: 800; letter-spacing: -.04em; line-height: 1.15; animation: up .5s var(--ease) .52s both; }
+.lead { margin: 0; color: #5c6e65; font-size: clamp(14px, 2vh, 16px); line-height: 1.6; animation: up .5s var(--ease) .58s both; }
+.lead b { color: var(--ink); }
+@keyframes up { from { opacity: 0; transform: translateY(12px); } }
+
+/* score row */
+.score { display: flex; align-items: center; gap: 16px; margin-top: clamp(10px, 2.2vh, 20px); padding: 10px 18px 10px 10px; border-radius: 20px; background: rgba(255,255,255,.9); box-shadow: var(--clay); animation: up .5s var(--ease) .64s both; }
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+.ring { --p: 0; position: relative; display: grid; place-items: center; width: clamp(50px, 7.4vh, 62px); aspect-ratio: 1; border-radius: 50%; flex: none;
+  background: conic-gradient(var(--ring, var(--green)) calc(var(--p) * 1%), #e3efe7 0); transition: --p 1.2s var(--ease) .8s; }
+.ring::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #fff; box-shadow: inset 0 2px 4px rgba(21,56,43,.1); }
+.ring span { position: relative; color: var(--ink); font-size: 13.5px; font-weight: 800; }
+.score-copy { text-align: left; }
+.score-copy strong { display: block; color: var(--ink); font-size: 16px; }
+.score-copy small { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.score .split { display: flex; gap: 8px; margin-left: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 12px; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
+.chip.ok { background: #e1f5ea; color: var(--green-d); }
+.chip.todo { background: #f1f4f2; color: #6d7e75; }
+.chip svg { width: 14px; height: 14px; stroke-width: 3; }
+
+/* sentence keycaps */
+.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(6px, 1vh, 10px); max-width: 600px; margin-top: clamp(12px, 2.4vh, 22px); }
+.k { position: relative; display: grid; place-items: center; width: clamp(38px, 6vh, 46px); aspect-ratio: 1; border-radius: 13px; color: #6d7e75; font-size: 14px; font-weight: 800;
+  background: linear-gradient(180deg, #ffffff, #f4f8f5); box-shadow: inset 0 0 0 1.5px #dde8e1, 0 4px 0 #dbe5df, 0 10px 14px -10px rgba(21,56,43,.4);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease); animation: keyIn .4s var(--spring) both; animation-delay: var(--d); }
+@keyframes keyIn { from { opacity: 0; translate: 0 10px; scale: .7; } }
+.k:hover { transform: translateY(-3px); }
+.k:active { transform: translateY(3px); box-shadow: inset 0 0 0 1.5px #dde8e1, 0 1px 0 #dbe5df; }
+.k:focus-visible { outline: 3px solid #72bf97; outline-offset: 2px; }
+.k.done { color: #fff; background: radial-gradient(circle at 32% 25%, rgba(255,255,255,.45), transparent 45%), linear-gradient(160deg, #43bd8f, var(--green-d)); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.25), 0 4px 0 var(--green-dd), 0 10px 14px -8px rgba(18,82,59,.55); }
+.k.done svg { width: 18px; height: 18px; stroke-width: 3; }
+.k:not(.done)::after { content: "Thử lại"; position: absolute; bottom: calc(100% + 8px); left: 50%; padding: 4px 8px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 700; white-space: nowrap; opacity: 0; translate: -50% 4px; pointer-events: none; transition: opacity .2s, translate .2s; }
+.k:not(.done):hover::after { opacity: 1; translate: -50% 0; }
+.hint { margin: clamp(8px, 1.6vh, 14px) 0 0; color: #6d7e75; font-size: 13px; animation: up .5s var(--ease) .9s both; }
+
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(14px, 2.8vh, 26px); animation: up .5s var(--ease) .95s both; }
+.key3d { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: clamp(46px, 6.6vh, 56px); padding: 0 22px; border-radius: 16px; font-weight: 800; font-size: 15px;
+  background: #fff; color: #3e5148; box-shadow: inset 0 2px 0 #fff, 0 5px 0 #dbe7df, 0 14px 22px -14px rgba(21,56,43,.4); transition: transform .15s var(--ease), box-shadow .15s var(--ease); }
+.key3d:hover { transform: translateY(-2px); }
+.key3d:active { transform: translateY(4px); box-shadow: inset 0 2px 0 #fff, 0 1px 0 #dbe7df; }
+.key3d.primary { position: relative; overflow: hidden; color: #fff; background: linear-gradient(180deg, #31a77c, var(--green)); box-shadow: inset 0 2px 0 rgba(255,255,255,.3), 0 5px 0 var(--green-dd), 0 16px 24px -12px rgba(18,82,59,.6); }
+.key3d.primary:active { box-shadow: inset 0 2px 0 rgba(255,255,255,.3), 0 1px 0 var(--green-dd); }
+.key3d.primary::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-20deg); animation: shine 3.8s ease-in-out 2s infinite; }
+@keyframes shine { 0%, 60% { left: -60%; } 100% { left: 140%; } }
+.key3d svg { width: 18px; height: 18px; }
+
+@media (max-width: 560px) {
+  .card { border-radius: 26px; padding: 0 16px 16px; }
+  .stage { height: clamp(118px, 19vh, 160px); }
+  .rig { --s: .72; }
+  .rays { width: clamp(200px, 32vh, 260px); }
+  .glow { width: 130px; height: 130px; }
+  .pedestal { width: 112px; height: 28px; }
+  .stars { top: 2px; }
+  .eyebrow { font-size: 10.5px; padding: 5px 10px; }
+  h1 { font-size: clamp(22px, 3.4vh, 28px); }
+  .lead { font-size: 13.5px; }
+  .score { gap: 10px; padding: 8px 14px 8px 8px; }
+  .score .split { display: none; }
+  .grid { gap: 6px; max-width: 310px; }
+  .k { width: 38px; border-radius: 11px; font-size: 13px; }
+  .k.done svg { width: 16px; height: 16px; }
+  .hint { font-size: 12px; }
+  .score { flex-wrap: wrap; justify-content: center; padding: 10px 12px; }
+  .score .split { margin-left: 0; }
+  .actions { width: 100%; }
+  .key3d { flex: 1; gap: 6px; padding: 0 10px; font-size: 13.5px; white-space: nowrap; }
+  .key3d svg { width: 16px; height: 16px; }
+}
+@media (max-height: 700px) {
+  .score .split { display: none; }
+  .hint { display: none; }
+  .stage { height: clamp(110px, 22vh, 170px); }
+  .rig { --s: .78; }
+  .k { width: clamp(32px, 5.4vh, 40px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+</defs></svg>
+
+<canvas class="confetti" id="confetti"></canvas>
+<div class="demo" aria-label="Chỉ dùng cho mockup"><span>Mockup:</span><button data-n="2">2/20</button><button data-n="14" class="on">14/20</button><button data-n="20">20/20</button></div>
+
+<main class="screen">
+  <section class="card" id="card" aria-labelledby="title">
+    <div class="stage" aria-hidden="true">
+      <span class="rays"></span><span class="glow"></span><span class="pedestal"></span>
+      <div class="stars" id="stars"></div>
+      <div class="rig"><div class="trophy"><div class="spin3d"><div class="slab" data-depth="24"><div class="front"><svg class="i"><use href="#i-trophy"/></svg></div></div></div></div></div>
+    </div>
+    <span class="eyebrow" id="eyebrow">THÊM MỘT BƯỚC TIẾN</span>
+    <h1 id="title"></h1>
+    <p class="lead" id="lead"></p>
+    <div class="score">
+      <span class="ring" id="ring"><span id="ringText">0%</span></span>
+      <span class="score-copy"><strong id="scoreText"></strong><small id="scoreSub"></small></span>
+      <span class="split"><span class="chip ok"><svg class="i"><use href="#i-check"/></svg><span id="okCount"></span> đúng</span><span class="chip todo"><svg class="i"><use href="#i-clock"/></svg><span id="todoCount"></span> chờ bạn</span></span>
+    </div>
+    <div class="grid" id="grid" role="group" aria-label="Các câu trong bài"></div>
+    <p class="hint" id="hint">Các câu chưa viết đúng vẫn đang chờ bạn. Nhấn vào số câu để thử lại.</p>
+    <div class="actions">
+      <button class="key3d"><svg class="i"><use href="#i-redo"/></svg>Luyện lại từ đầu</button>
+      <button class="key3d primary">Khám phá tiếp<svg class="i"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TOTAL = 20, TITLE = 'Hỏi tên một đồ vật';
+const $ = id => document.getElementById(id);
+
+document.querySelectorAll('[data-depth]').forEach(el => {
+  const depth = +el.dataset.depth, n = 14;
+  for (let i = 1; i <= n; i++) {
+    const ly = document.createElement('i');
+    ly.className = 'ly' + (i === n ? ' last' : '');
+    ly.style.transform = `translateZ(${(-depth * i / n).toFixed(2)}px)`;
+    ly.style.filter = `brightness(${(1 - .2 * i / n).toFixed(3)})`;
+    el.insertBefore(ly, el.firstChild);
+  }
+});
+
+/* stars: 3 = perfect, 2 = at least 60%, 1 = at least one sentence */
+const starsFor = (done) => done === TOTAL ? 3 : done / TOTAL >= .6 ? 2 : done > 0 ? 1 : 0;
+
+function render(done) {
+  const perfect = done === TOTAL, pct = Math.round(done / TOTAL * 100), stars = starsFor(done);
+  // sample pattern of finished sentences
+  const finished = new Set(Array.from({ length: TOTAL }, (_, i) => i).filter(i => perfect || (done === 2 ? [1, 2].includes(i) : (i * 7) % 10 < 7)).slice(0, done));
+  $('card').classList.toggle('perfect', perfect);
+  $('card').style.animation = 'none'; void $('card').offsetWidth; $('card').style.animation = '';
+  $('eyebrow').textContent = perfect ? 'TRỌN VẸN CẢ BÀI' : 'THÊM MỘT BƯỚC TIẾN';
+  $('title').textContent = perfect ? 'Bạn làm tốt lắm!' : done / TOTAL >= .6 ? 'Gần trọn vẹn rồi!' : 'Một chút nữa là trọn vẹn!';
+  $('lead').innerHTML = `Bạn đã viết đúng <b>${done}/${TOTAL} câu</b> của bài “${TITLE}”.`;
+  $('scoreText').textContent = `${done}/${TOTAL} câu chính xác`;
+  $('scoreSub').textContent = perfect ? 'Không bỏ sót câu nào!' : `Còn ${TOTAL - done} câu để đạt 3 sao`;
+  $('okCount').textContent = done; $('todoCount').textContent = TOTAL - done;
+  $('hint').style.display = perfect ? 'none' : '';
+  $('ring').style.setProperty('--ring', perfect ? '#f2b52f' : '#228d68');
+  $('ring').style.setProperty('--p', 0);
+  $('stars').innerHTML = [0, 1, 2].map(k => `<span class="star ${k < stars ? 'on' : ''}" style="--d:${.7 + k * .18}s"><svg class="i fill"><use href="#i-star"/></svg></span>`).join('');
+  $('grid').innerHTML = Array.from({ length: TOTAL }, (_, i) => {
+    const ok = finished.has(i);
+    return `<button class="k ${ok ? 'done' : ''}" style="--d:${.75 + i * .025}s" aria-label="Luyện lại câu ${i + 1}${ok ? ', đã hoàn thành' : ', chưa hoàn thành'}">${ok ? '<svg class="i"><use href="#i-check"/></svg>' : i + 1}</button>`;
+  }).join('');
+  requestAnimationFrame(() => requestAnimationFrame(() => $('ring').style.setProperty('--p', pct)));
+  const t0 = performance.now() + (reduce ? 0 : 800), dur = reduce ? 0 : 1200;
+  (function step(t) {
+    const k = dur ? Math.max(0, Math.min(1, (t - t0) / dur)) : 1;
+    $('ringText').textContent = Math.round(pct * (1 - Math.pow(1 - k, 3))) + '%';
+    if (k < 1) requestAnimationFrame(step);
+  })(performance.now());
+  setTimeout(() => confetti(perfect), reduce ? 0 : 500);
+}
+
+/* celebration: bigger burst for a perfect lesson */
+function confetti(big) {
+  const c = $('confetti'), ctx = c.getContext('2d'), dpr = devicePixelRatio || 1;
+  c.width = innerWidth * dpr; c.height = innerHeight * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const colors = ['#2fa77a', '#ffc94d', '#f58f6c', '#8f7bea', '#5ec8ea', '#3bb489'];
+  const n = reduce ? 30 : big ? 140 : 70;
+  const parts = Array.from({ length: n }, (_, k) => {
+    const left = k % 2 === 0;
+    return { x: left ? -10 : innerWidth + 10, y: innerHeight * (.45 + Math.random() * .3), vx: (left ? 1 : -1) * (6 + Math.random() * 9), vy: -9 - Math.random() * 9,
+      w: 7 + Math.random() * 6, h: 11 + Math.random() * 8, r: Math.random() * 6, vr: (Math.random() - .5) * .4, col: colors[k % colors.length], shape: k % 4 };
+  });
+  const start = performance.now(), dur = reduce ? 1000 : big ? 2600 : 1800;
+  (function frame(now) {
+    const t = (now - start) / dur;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    parts.forEach(p => {
+      p.vx *= .985; p.vy += .25; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.globalAlpha = Math.max(0, 1 - t * t); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.col;
+      if (p.shape === 0) { ctx.beginPath(); ctx.arc(0, 0, p.w / 2, 0, Math.PI * 2); ctx.fill(); }
+      else if (p.shape === 1) { ctx.beginPath(); ctx.moveTo(0, -p.w / 2); ctx.lineTo(p.w / 2, p.w / 2); ctx.lineTo(-p.w / 2, p.w / 2); ctx.fill(); }
+      else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * .45);
+      ctx.restore();
+    });
+    if (t < 1) requestAnimationFrame(frame); else ctx.clearRect(0, 0, innerWidth, innerHeight);
+  })(start);
+}
+
+document.querySelectorAll('.demo button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.demo button').forEach(x => x.classList.toggle('on', x === b));
+  render(+b.dataset.n);
+}));
+render(14);
+</script>
+</body>
+</html>

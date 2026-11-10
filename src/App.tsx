@@ -14,9 +14,8 @@ import {
   Crown,
   Flame,
   Lightbulb,
+  Star,
   UserRound,
-  Target,
-  Trophy,
   Turtle,
   Volume2,
   VolumeX,
@@ -24,8 +23,13 @@ import {
 } from "lucide-react";
 import { lessons, levels } from "./data/lessons";
 import type { Sentence } from "./data/lessons";
-import { HeroLearningArt } from "./components/HeroLearningArt";
-import "./components/home-hero.css";
+import type { Lesson } from "./data/lessons";
+import { HomeHero3D } from "./components/HomeHero3D";
+import type { HeroResume } from "./components/HomeHero3D";
+import { HomeLevelJourney } from "./components/HomeLevelJourney";
+import { HomeTopicGrid } from "./components/HomeTopicGrid";
+import "./components/home-3d.css";
+import "./components/practice-3d.css";
 import { CelebrationConfetti } from "./components/CelebrationConfetti";
 import { StudyHeader } from "./components/StudyHeader";
 import { AuthDialog } from "./components/AuthDialog";
@@ -37,11 +41,25 @@ import { ProfilePage } from "./components/ProfilePage";
 import { FavoritesPage } from "./components/FavoritesPage";
 import { TopicLessonsPage } from "./components/TopicLessonsPage";
 import { ProgressPage } from "./components/ProgressPage";
+import { LessonSummary3D } from "./components/LessonSummary3D";
 import type { SentenceDraft } from "./lib/practice";
 import { useStudyViewModel } from "./useStudyViewModel";
 import { useSavedViewModel } from "./useSavedViewModel";
 import { usePracticeViewModel } from "./usePracticeViewModel";
 import { useProStatusViewModel } from "./useProStatusViewModel";
+
+/** Summary card shown under the hero CTA: the lesson to resume, or the first lesson for new learners. */
+function heroResume(lastLesson: Lesson | undefined, completed: Set<string>): HeroResume {
+  const lesson = lastLesson ?? lessons[0];
+  const done = lesson.sentences.filter(sentence => completed.has(sentence.id)).length;
+  const total = lesson.sentences.length;
+  return {
+    label: `${lastLesson ? "Đang học" : "Bắt đầu"} · ${lesson.level} · Chủ đề ${String(lesson.topicNumber ?? 1).padStart(2, "0")}`,
+    title: lesson.lessonNumber ? `Bài ${lesson.lessonNumber} · ${lesson.title}` : lesson.title,
+    detail: `${done}/${total} câu đã hoàn thành`,
+    percent: total ? Math.round(done / total * 100) : 0,
+  };
+}
 
 function App() {
   const { study, setStudy, authUser, displayUser, setAuthUser, authChecked, authOpen, setAuthOpen, pendingImport,
@@ -190,111 +208,67 @@ function App() {
             onBrowseLessons={() => navigate("lessons")} onLogin={() => setAuthOpen(true)} />}
           {page === "lessons" && (
             <div className="page-enter">
-              <section className="hero hero-redesign" aria-label="Bắt đầu học">
-                <div className="hero-copy">
-                  <div className="hero-kicker">
-                    <Target size={17} aria-hidden="true" /> Nhỏ mỗi ngày, lớn tương lai
-                  </div>
-                  <h2>
-                    Mở một bài học.
-                    <br />
-                    Mở thêm một <span className="hero-highlight">khả năng.</span>
-                  </h2>
-                  <p>
-                    Từ “Hello” đầu tiên đến những ý tưởng lớn.
-                    <br className="desktop-break" /> Tiếng Anh của bạn bắt đầu
-                    từ đây.
-                  </p>
-                  <button
-                    className="primary-button hero-button"
-                    onClick={() => startLesson(lastLesson ?? lessons[0])}
-                  >
-                    {lastLesson ? "Tiếp tục hành trình" : "Bắt đầu hành trình"}
-                    <ArrowRight size={18} />
-                  </button>
-                </div>
-                <HeroLearningArt />
-              </section>
+              <HomeHero3D
+                ctaLabel={lastLesson ? "Tiếp tục hành trình" : "Bắt đầu hành trình"}
+                onStart={() => startLesson(lastLesson ?? lessons[0])}
+                resume={heroResume(lastLesson, completedSet)}
+              />
               <section
                 className="curriculum"
                 aria-labelledby="curriculum-title"
               >
                 <div className="section-heading">
                   <div>
-                    <h2 id="curriculum-title">Cấp độ {level}</h2>
+                    <h2 id="curriculum-title">Lộ trình của bạn</h2>
+                    <p>Sáu cấp độ từ người mới bắt đầu đến thành thạo. Chọn một cấp để xem chủ đề.</p>
                   </div>
                   <span className="cefr-label">
                     <span />
                     Lộ trình A1 → C2
                   </span>
                 </div>
-                <div
-                  className="level-tabs"
-                  role="tablist"
-                  aria-label="Cấp độ tiếng Anh"
-                >
-                  {levels.map((item) => (
-                    <button
-                      key={item.id}
-                      role="tab"
-                      id={`tab-${item.id}`}
-                      aria-controls="level-lessons"
-                      aria-selected={level === item.id}
-                      aria-label={`${item.id} ${item.name}`}
-                      tabIndex={level === item.id ? 0 : -1}
-                      className={level === item.id ? "selected" : ""}
-                      onClick={() => {
-                        setLevel(item.id);
-                        setTopicNumber(null);
-                      }}
-                      onKeyDown={(event) => {
-                        if (
-                          !["ArrowLeft", "ArrowRight", "Home", "End"].includes(
-                            event.key,
-                          )
-                        )
-                          return;
-                        event.preventDefault();
-                        const index = levels.findIndex(
-                          (entry) => entry.id === level,
-                        );
-                        const next =
-                          event.key === "Home"
-                            ? 0
-                            : event.key === "End"
-                              ? levels.length - 1
-                              : (index +
-                                  (event.key === "ArrowRight" ? 1 : -1) +
-                                  levels.length) %
-                                levels.length;
-                        setLevel(levels[next].id);
-                        setTopicNumber(null);
-                        document
-                          .getElementById(`tab-${levels[next].id}`)
-                          ?.focus();
-                      }}
-                    >
-                      <span className="level-emblem" aria-hidden="true">{item.id}</span>
-                      <strong className="level-card-code" aria-hidden="true">{item.id}</strong>
-                      <span className="level-name" aria-hidden="true">{item.name}</span>
-                    </button>
-                  ))}
-                </div>
+                <HomeLevelJourney
+                  levels={levels.map(item => {
+                    const progress = levelProgress.find(entry => entry.id === item.id);
+                    return {
+                      id: item.id,
+                      name: item.name,
+                      percent: progress && progress.total ? Math.round(progress.completed / progress.total * 100) : 0,
+                      lessonCount: lessons.filter(entry => entry.level === item.id).length,
+                    };
+                  })}
+                  selected={level}
+                  learnerLevel={lastLesson?.level ?? "A1"}
+                  onSelect={(next) => {
+                    setLevel(next);
+                    setTopicNumber(null);
+                  }}
+                />
                 <div
                   id="level-lessons"
                   role="tabpanel"
                   aria-labelledby={`tab-${level}`}
                 >
                   <div className="topic-section">
-                    <h3>Danh sách chủ đề</h3>
-                    <div className="topic-grid" role="group" aria-label={`Chủ đề cấp độ ${level}`}>
-                      {topics.map(topic => <button key={topic.number} type="button"
-                        onClick={() => openTopic(topic.number)}>
-                        <span>CHỦ ĐỀ {String(topic.number).padStart(2, "0")}</span>
-                        <strong>{topic.name}</strong>
-                        {!contentAccess.snapshot?.hasPro && contentAccess.snapshot?.access[topicAccessId(level, topic.number)] === "pro" && <span className="topic-pro-badge"><Crown size={12} fill="currentColor" aria-hidden="true"/> Pro</span>}
-                      </button>)}
-                    </div>
+                    <h3>Chủ đề cấp độ {level}</h3>
+                    <HomeTopicGrid
+                      key={level}
+                      level={level}
+                      topics={topics.map(topic => {
+                        const topicLessons = lessons.filter(entry => entry.level === level && (entry.topicNumber ?? 1) === topic.number);
+                        const sentences = topicLessons.flatMap(entry => entry.sentences);
+                        const done = sentences.filter(sentence => completedSet.has(sentence.id)).length;
+                        return {
+                          number: topic.number,
+                          name: topic.name,
+                          lessonCount: topicLessons.length,
+                          percent: sentences.length ? Math.round(done / sentences.length * 100) : 0,
+                          locked: !contentAccess.snapshot?.hasPro && contentAccess.snapshot?.access[topicAccessId(level, topic.number)] === "pro",
+                        };
+                      })}
+                      currentTopic={lastLesson?.level === level ? lastLesson.topicNumber ?? 1 : null}
+                      onOpen={openTopic}
+                    />
                   </div>
                 </div>
               </section>
@@ -307,14 +281,34 @@ function App() {
 
           {page === "saved" && <FavoritesPage key={authUser?.id ?? "guest"} study={study} setStudy={setStudy} model={savedModel} onReview={startReview} onBrowseLessons={() => navigate("lessons")} onNotify={setToast} />}
 
-          {page === "progress" && <ProgressPage
-            completedSentences={study.completed.length}
-            completedLessons={completedLessons}
-            streak={streak}
-            levels={levelProgress}
-            onSelectLevel={(selectedLevel) => { setLevel(selectedLevel); navigate("lessons"); }}
-          />}
-          {page === "practice" && session && (
+          {page === "progress" && (() => {
+            // The level being worked on: the last lesson's level, else the first level with progress, else A1.
+            const progressLevel = lastLesson?.level
+              ?? levelProgress.find(item => item.completed > 0 && item.completed < item.total)?.id
+              ?? "A1";
+            const continueLesson = lastLesson?.level === progressLevel
+              ? lastLesson
+              : lessons.find(item => item.level === progressLevel && !item.sentences.every(sentence => completedSet.has(sentence.id)))
+                ?? lessons.find(item => item.level === progressLevel)
+                ?? lessons[0];
+            return <ProgressPage
+              completedSentences={study.completed.length}
+              completedLessons={completedLessons}
+              totalLessons={lessons.length}
+              streak={streak}
+              days={study.days}
+              levels={levelProgress}
+              currentLevel={progressLevel}
+              hasStarted={Boolean(lastLesson) || study.completed.length > 0}
+              onSelectLevel={(selectedLevel) => { setLevel(selectedLevel); navigate("lessons"); }}
+              onContinue={() => startLesson(continueLesson)}
+            />;
+          })()}
+          {page === "practice" && session && (() => {
+            // The lesson after this one in curriculum order; none for saved-sentence reviews or the very last lesson.
+            const lessonIndex = lessons.findIndex((item) => item.id === session.lesson.id);
+            const nextLesson = session.review || lessonIndex < 0 ? undefined : lessons[lessonIndex + 1];
+            return (
             <div className="focus-scene page-enter">
               <StudyHeader
                 lesson={session.lesson}
@@ -331,77 +325,17 @@ function App() {
                 onHelp={openHelp}
               />
               {summary ? (
-                <section className="summary-panel">
-                  <div className="summary-trophy">
-                    <Trophy size={53} />
-                  </div>
-                  <div className="eyebrow">THÊM MỘT BƯỚC TIẾN</div>
-                  <h1>
-                    {session.sentences.every((sentence) =>
-                      completedSet.has(sentence.id),
-                    )
-                      ? "Bạn làm tốt lắm!"
-                      : "Một chút nữa là trọn vẹn!"}
-                  </h1>
-                  <p>
-                    Bạn đã viết đúng{" "}
-                    <strong>
-                      {
-                        session.sentences.filter((sentence) =>
-                          completedSet.has(sentence.id),
-                        ).length
-                      }
-                      /{session.sentences.length} câu
-                    </strong>{" "}
-                    {session.review
-                      ? "trong lượt ôn tập này"
-                      : `của bài “${session.lesson.title}”`}
-                    .
-                  </p>
-                  <div className="summary-sentence-dots">
-                    {session.sentences.map((sentence, index) => (
-                      <button
-                        key={sentence.id}
-                        className={
-                          completedSet.has(sentence.id) ? "complete" : ""
-                        }
-                        aria-label={`Luyện lại câu ${index + 1}${completedSet.has(sentence.id) ? ", đã hoàn thành" : ", chưa hoàn thành"}`}
-                        onClick={() => selectSentence(index)}
-                      >
-                        {completedSet.has(sentence.id) ? (
-                          <Check size={16} />
-                        ) : (
-                          index + 1
-                        )}
-                      </button>
-                    ))}
-                  </div>
-                  {!session.sentences.every((sentence) =>
-                    completedSet.has(sentence.id),
-                  ) && (
-                    <p className="summary-hint">
-                      Các câu chưa viết đúng vẫn đang chờ bạn. Nhấn vào số câu
-                      để thử lại.
-                    </p>
-                  )}
-                  <div className="summary-actions">
-                    <button
-                      className="secondary-button"
-                      onClick={() => selectSentence(0)}
-                    >
-                      Luyện lại từ đầu
-                    </button>
-                    <button
-                      className="primary-button"
-                      onClick={() =>
-                        navigate(session.review ? "saved" : "lessons")
-                      }
-                    >
-                      Khám phá tiếp
-                      <ArrowRight size={17} />
-                    </button>
-                  </div>
-                </section>
+                <LessonSummary3D
+                  sentenceIds={session.sentences.map((sentence) => sentence.id)}
+                  completed={completedSet}
+                  lessonTitle={session.lesson.title}
+                  review={session.review}
+                  onRetry={selectSentence}
+                  onRestart={() => selectSentence(0)}
+                  nextLabel={nextLesson ? "Bài tiếp theo" : "Khám phá tiếp"}
+                  nextTitle={nextLesson?.title}
+                  onExplore={() => nextLesson ? startLesson(nextLesson, 0) : navigate(session.review ? "saved" : "lessons")}
+                />
               ) : (
                 <>
                   <Practice
@@ -430,7 +364,8 @@ function App() {
                 </>
               )}
             </div>
-          )}
+            );
+          })()}
         </main>
         {page !== "practice" && isMobile && (
           <nav className="mobile-bottom-nav" aria-label="Điều hướng mobile">
@@ -547,6 +482,11 @@ function Practice({
           className={`practice-card ${correct ? "is-correct" : ""}`}
           aria-labelledby="translation-title"
         >
+          {correct && (
+            <span key={celebrationId} className="practice-cheer" aria-hidden="true">
+              <Star size={15} fill="currentColor" strokeWidth={0} /> Tuyệt vời!
+            </span>
+          )}
           <div className="practice-prompt-content">
             <div className="prompt-top">
               <span className="prompt-label">

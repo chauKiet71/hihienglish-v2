@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hihi English — Tiến độ 3D (mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --green: #228d68; --green-d: #1c7054; --green-dd: #12523b;
+  --ink: #15382b; --text: #2d4238; --muted: #7d8a83;
+  --bg: #f4f7f2; --border: #e3ebe4;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+  --clay: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 0 rgba(21,56,43,.05), 0 22px 44px -22px rgba(21,56,43,.28), 0 6px 14px -6px rgba(21,56,43,.12);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: "Be Vietnam Pro", system-ui, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+svg.fill { fill: currentColor; stroke: none; }
+
+.ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.ambient .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .5; animation: drift 24s ease-in-out infinite alternate; }
+.blob.b1 { width: 520px; height: 520px; background: #cdebd9; left: 20%; top: -180px; }
+.blob.b2 { width: 420px; height: 420px; background: #fde3cf; right: -140px; top: 360px; animation-delay: -8s; }
+.blob.b3 { width: 460px; height: 460px; background: #e3ddfa; left: 35%; bottom: -260px; animation-delay: -14s; }
+@keyframes drift { to { transform: translate3d(60px, 40px, 0) scale(1.1); } }
+
+/* ---------- Shell ---------- */
+.app { display: grid; grid-template-columns: 252px minmax(0, 1fr); min-height: 100vh; }
+.sidebar { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 26px; padding: 30px 20px 22px; background: rgba(255,255,255,.66); backdrop-filter: blur(18px); border-right: 1px solid var(--border); }
+.logo { display: flex; align-items: center; gap: 12px; padding: 0 8px; }
+.logo-tile { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 21px; background: linear-gradient(145deg, #3bb489, var(--green) 60%); box-shadow: inset 0 2px 0 rgba(255,255,255,.35), 0 5px 0 var(--green-dd); }
+.logo-word strong { display: block; font-size: 25px; font-weight: 900; color: var(--ink); letter-spacing: -1px; line-height: 1; }
+.logo-word span { font-size: 11px; letter-spacing: 4.5px; color: var(--muted); font-weight: 600; }
+.nav { display: grid; gap: 6px; }
+.nav button { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 16px; font-weight: 600; font-size: 15px; color: #45574e; }
+.nav .chip { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: #fff; color: var(--green); box-shadow: inset 0 -3px 0 rgba(21,56,43,.06), 0 4px 10px -4px rgba(21,56,43,.18); }
+.nav button.active { background: linear-gradient(135deg, #e5f5eb, #f1faf4); color: var(--green-dd); }
+.nav button.active .chip { background: var(--green); color: #fff; box-shadow: inset 0 2px 0 rgba(255,255,255,.3), 0 4px 0 var(--green-dd); }
+.nav .count { margin-left: auto; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #eef3ef; color: var(--muted); font-weight: 700; }
+.nav .dot { margin-left: auto; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+.pro-card { margin-top: auto; padding: 16px; border-radius: 22px; background: linear-gradient(150deg, #e7f6ed, #f8fcf9 60%, #fff6e3); box-shadow: var(--clay); }
+.pro-card strong { display: block; color: var(--ink); font-size: 14.5px; }
+.pro-card small { display: block; margin-top: 6px; color: var(--muted); font-size: 12.5px; }
+.main { min-width: 0; padding: 0 40px 72px; }
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: flex-end; gap: 12px; height: 80px; margin: 0 -40px; padding: 0 40px; background: linear-gradient(180deg, rgba(244,247,242,.92), rgba(244,247,242,.7)); backdrop-filter: blur(14px); }
+.streak-pill { display: flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 99px; background: #fff; box-shadow: 0 6px 16px -10px rgba(21,56,43,.3); font-size: 13px; color: var(--muted); white-space: nowrap; }
+.streak-pill b { color: var(--ink); font-size: 15px; }
+.streak-pill svg { color: #f08a3c; }
+.icon-btn { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: #fff; color: #4b5d54; box-shadow: inset 0 -3px 0 rgba(21,56,43,.06), 0 6px 16px -10px rgba(21,56,43,.3); }
+.avatar { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: var(--green-dd); background: linear-gradient(145deg, #eaf7ef, #cfeedd); box-shadow: inset 0 2px 0 #fff, 0 4px 0 #b9dcc8; }
+
+/* ---------- 3D slab ---------- */
+.slab { position: relative; display: block; transform-style: preserve-3d; border-radius: var(--r, 14px); }
+.slab > .front { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; transform: translateZ(.5px); }
+.slab > .ly { position: absolute; inset: 0; border-radius: inherit; background: var(--side); pointer-events: none; }
+.slab > .ly.last { box-shadow: 0 26px 40px -18px rgba(21,56,43,.35); }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center;
+  min-height: 400px; padding: 40px 0 40px 52px; border-radius: 34px; overflow: hidden;
+  background: radial-gradient(ellipse 60% 85% at 80% 55%, rgba(178,224,198,.6), transparent 70%), linear-gradient(135deg, #ffffff 0%, #f6fbf8 50%, #ecf7f0 100%);
+  border: 1px solid rgba(255,255,255,.9); box-shadow: var(--clay);
+}
+.hero::before { content: ""; position: absolute; right: -60px; top: -140px; width: 520px; height: 520px; border-radius: 50%; background: conic-gradient(from 200deg, rgba(34,141,104,.12), rgba(255,214,170,.18), rgba(190,176,245,.16), rgba(34,141,104,.12)); filter: blur(40px); animation: spin 30s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.hero-copy { position: relative; z-index: 2; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 99px; background: #e4f4ea; color: var(--green-d); font-size: 12.5px; font-weight: 800; letter-spacing: .1em; box-shadow: inset 0 -2px 0 rgba(21,56,43,.06); }
+h1 { margin: 18px 0 12px; color: var(--ink); font-size: clamp(34px, 3.4vw, 54px); line-height: 1.1; letter-spacing: -.045em; font-weight: 800; }
+h1 .w { display: inline-block; opacity: 0; transform: translateY(30px) rotateX(-60deg); transform-origin: 50% 100%; animation: wordIn .8s var(--spring) forwards; }
+@keyframes wordIn { to { opacity: 1; transform: none; } }
+.hl { display: inline-block; padding: 0 .28em .08em; border-radius: .42em; color: #fff; transform: rotate(-2deg); background: linear-gradient(135deg, #36b083, var(--green) 55%, var(--green-d)); box-shadow: inset 0 3px 0 rgba(255,255,255,.3), 0 6px 0 var(--green-dd), 0 18px 26px -12px rgba(18,82,59,.6); }
+.desc { max-width: 430px; margin: 0; color: #5c6e65; font-size: 15.5px; line-height: 1.7; }
+.overall { display: flex; align-items: center; gap: 16px; width: fit-content; margin-top: 26px; padding: 12px 20px 12px 12px; border-radius: 20px; background: rgba(255,255,255,.85); box-shadow: var(--clay); }
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+.ring { --p: 0; position: relative; width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; flex: none;
+  background: conic-gradient(var(--green) calc(var(--p) * 1%), #e3efe7 0); transition: --p 1.4s var(--ease); }
+.ring::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #fff; box-shadow: inset 0 2px 4px rgba(21,56,43,.1); }
+.ring span { position: relative; font-weight: 800; font-size: 13.5px; color: var(--ink); }
+.overall small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.overall strong { display: block; margin-top: 2px; color: var(--ink); font-size: 15px; }
+.overall em { display: block; margin-top: 1px; color: #6d7e75; font-size: 13px; font-style: normal; }
+
+/* 3D tower staircase: one tower per level, front face fills with progress */
+.scene { position: relative; z-index: 1; height: 400px; perspective: 1300px; perspective-origin: 50% 30%; }
+.rig { position: absolute; left: 50%; top: 84%; transform-style: preserve-3d; transform: scale(.8) rotateX(var(--rx, 14deg)) rotateY(var(--ry, -24deg)); }
+.ground { position: absolute; left: 50%; top: 86%; width: 520px; height: 80px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(21,86,60,.2), transparent); filter: blur(6px); }
+.base { position: absolute; left: -290px; top: -20px; transform-style: preserve-3d; }
+.base .slab { --r: 22px; --side: #cfe2d6; width: 580px; height: 40px; }
+.base .front { background: linear-gradient(180deg, #ffffff, #e9f3ec); }
+.tower { position: absolute; transform-style: preserve-3d; }
+.tower .grow { transform-style: preserve-3d; transform-origin: 50% 100%; animation: rise 1s var(--spring) both; animation-delay: var(--d); }
+@keyframes rise { from { transform: scaleY(.05); opacity: 0; } to { transform: none; opacity: 1; } }
+.tower .slab { --r: 16px; width: 76px; height: var(--h); }
+.tower .front { background: linear-gradient(180deg, #ffffff, #f2f7f4); border: 1px solid #fff; }
+.tower .fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 70%, #fff), var(--c)); transition: height 1.4s var(--ease); transition-delay: calc(var(--d) + .6s); }
+.tower .fill::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: rgba(255,255,255,.55); border-radius: 0 0 6px 6px; }
+.tower .tag { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); padding: 3px 9px; border-radius: 99px; background: #fff; color: var(--cd); font-size: 13px; font-weight: 900; box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 35%, #fff); }
+.tower .pct { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); color: var(--cd); font-size: 12px; font-weight: 800; }
+.flag { position: absolute; transform-style: preserve-3d; animation: bob 4s ease-in-out infinite; }
+.flag .pole { position: absolute; left: 0; bottom: 0; width: 4px; height: 58px; border-radius: 4px; background: #5e7a69; }
+.flag .cloth { position: absolute; left: 4px; bottom: 34px; width: 38px; height: 24px; border-radius: 2px 8px 8px 2px; background: linear-gradient(135deg, #ffcf5c, #f2b52f); transform-origin: 0 50%; animation: wave 1.6s ease-in-out infinite; }
+@keyframes wave { 50% { transform: skewY(-8deg) scaleX(.9); } }
+.you { position: absolute; transform-style: preserve-3d; animation: hop 2.2s ease-in-out infinite; }
+.you .bubble { position: absolute; left: 50%; bottom: 44px; transform: translateX(-50%); padding: 5px 11px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.you .bubble::after { content: ""; position: absolute; left: 50%; bottom: -4px; width: 9px; height: 9px; margin-left: -4.5px; background: var(--ink); transform: rotate(45deg); border-radius: 2px; }
+.you .coin { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 15px;
+  background: radial-gradient(circle at 32% 25%, rgba(255,255,255,.55), transparent 45%), linear-gradient(160deg, #ffcf5c, #e8a21f); box-shadow: 0 4px 0 #b67a0c, 0 10px 14px -6px rgba(182,122,12,.6); }
+@keyframes hop { 0%, 100% { translate: 0 0; } 45% { translate: 0 -14px; } 55% { translate: 0 -14px; } }
+@keyframes bob { 50% { translate: 0 -8px; } }
+.cloud { position: absolute; width: 90px; height: 30px; border-radius: 30px; background: #fff; box-shadow: 0 10px 18px -12px rgba(21,56,43,.3); animation: float 9s ease-in-out infinite; }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50%; }
+.cloud::before { width: 40px; height: 40px; left: 14px; top: -20px; }
+.cloud::after { width: 30px; height: 30px; left: 44px; top: -14px; }
+@keyframes float { 50% { translate: 26px 0; } }
+.spark { position: absolute; color: #f2b33d; animation: twinkle 2.8s ease-in-out infinite; }
+.spark svg { width: 100%; height: 100%; }
+@keyframes twinkle { 0%,100% { scale: .6; opacity: .5; rotate: 0deg; } 50% { scale: 1.1; opacity: 1; rotate: 45deg; } }
+
+/* ---------- Stats ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 22px; }
+.stat { position: relative; display: flex; align-items: center; gap: 16px; padding: 20px 22px; border-radius: 24px; background: #fff; border: 1px solid rgba(255,255,255,.95);
+  box-shadow: inset 0 -4px 0 rgba(21,56,43,.04), 0 18px 34px -26px rgba(21,56,43,.45); animation: cardIn .5s var(--ease) both; animation-delay: var(--d); transition: transform .35s var(--ease); }
+.stat:hover { transform: translateY(-3px); }
+@keyframes cardIn { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+.stat .tile { flex: none; width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; transition: transform .35s var(--ease); }
+.stat:hover .tile { transform: translateY(-2px) rotate(-4deg); }
+.stat .tile svg { width: 27px; height: 27px; }
+.stat .tile.mint { color: #1f8a62; background: linear-gradient(150deg, #fff, #dff3e7 70%); box-shadow: 0 5px 0 #b9e0ca; }
+.stat .tile.book { color: #2f6fbf; background: linear-gradient(150deg, #fff, #dfeefc 70%); box-shadow: 0 5px 0 #bfd6f2; }
+.stat .tile.fire { color: #e2742f; background: linear-gradient(150deg, #fff, #fde6d3 70%); box-shadow: 0 5px 0 #f3cdb0; }
+.stat .tile.fire svg { animation: flicker 1.6s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes flicker { 0%,100% { transform: scale(1) rotate(-3deg); } 50% { transform: scale(1.1, 1.04) rotate(3deg); } }
+.stat strong { display: block; color: var(--ink); font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.stat span.lbl { display: block; color: #5c6e65; font-size: 14px; font-weight: 600; }
+.stat small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+
+/* ---------- Lower grid ---------- */
+.lower { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
+.panel { padding: 24px; border-radius: 28px; background: #fff; border: 1px solid rgba(255,255,255,.95); box-shadow: inset 0 -4px 0 rgba(21,56,43,.04), 0 18px 34px -26px rgba(21,56,43,.45); animation: cardIn .5s var(--ease) both; animation-delay: var(--d, .2s); }
+.panel-head { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.panel h2 { margin: 0; color: var(--ink); font-size: 21px; font-weight: 800; letter-spacing: -.03em; }
+.panel-head p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+
+/* level rows */
+.levels { display: grid; gap: 8px; }
+.lv { position: relative; display: grid; grid-template-columns: 54px minmax(0, 1fr) auto 22px; align-items: center; gap: 16px; width: 100%; padding: 10px 12px; border-radius: 18px; text-align: left;
+  transition: background .3s, transform .35s var(--ease); animation: cardIn .5s var(--ease) both; animation-delay: var(--d); }
+.lv:hover { background: #f5f9f6; transform: translateX(3px); }
+.lv .coin { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 17px; text-shadow: 0 2px 0 rgba(0,0,0,.15);
+  background: radial-gradient(circle at 32% 25%, rgba(255,255,255,.55), transparent 42%), linear-gradient(160deg, var(--c), var(--cd));
+  box-shadow: inset 0 0 0 3px rgba(255,255,255,.28), 0 5px 0 color-mix(in srgb, var(--cd) 75%, #000), 0 12px 16px -8px rgba(21,56,43,.4); transition: transform .5s var(--spring); }
+.lv:hover .coin { transform: translateY(-2px) rotate(-8deg); }
+.lv .name { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; font-size: 15px; }
+.lv .name em { color: var(--muted); font-style: normal; font-size: 12.5px; font-weight: 600; }
+.lv .track { position: relative; display: block; height: 12px; margin-top: 8px; border-radius: 99px; background: #edf2ef; box-shadow: inset 0 2px 3px rgba(21,56,43,.08); overflow: hidden; }
+.lv .track i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 65%, #fff), var(--c)); transition: width 1.2s var(--ease); transition-delay: calc(var(--d) + .3s); }
+.lv .count { color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap; text-align: right; }
+.lv .count b { display: block; color: var(--cd); font-size: 16px; }
+.lv .chev { color: #a9b8b0; transition: transform .35s var(--ease), color .35s; }
+.lv:hover .chev { transform: translateX(3px); color: var(--cd); }
+.lv.current { background: linear-gradient(100deg, color-mix(in srgb, var(--c) 9%, #fff), #fff 60%); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c) 40%, #fff); }
+.lv .now { padding: 2px 8px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .02em; }
+
+/* activity heatmap */
+.side { display: grid; gap: 16px; }
+.heat { display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(7, auto); grid-auto-flow: column; gap: 5px; }
+.heat i { aspect-ratio: 1; border-radius: 5px; background: #edf2ef; box-shadow: inset 0 -2px 0 rgba(21,56,43,.05); animation: pop .4s var(--spring) both; animation-delay: var(--d); }
+.heat i.l1 { background: #c9ead6; box-shadow: inset 0 -2px 0 #a9d7bd; }
+.heat i.l2 { background: #79c99f; box-shadow: inset 0 -2px 0 #4fae80; }
+.heat i.l3 { background: var(--green); box-shadow: inset 0 -2px 0 var(--green-dd); }
+.heat i.today { outline: 2px solid #f2b52f; outline-offset: 1px; }
+@keyframes pop { from { opacity: 0; scale: .4; } to { opacity: 1; scale: 1; } }
+.heat-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; color: var(--muted); font-size: 12px; font-weight: 600; }
+.legend { display: flex; align-items: center; gap: 4px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; background: #edf2ef; }
+.legend i:nth-child(2) { background: #c9ead6; } .legend i:nth-child(3) { background: #79c99f; } .legend i:nth-child(4) { background: var(--green); }
+
+/* next milestone */
+.milestone { position: relative; overflow: hidden; background: linear-gradient(150deg, #fffaf0, #ffffff 55%); }
+.milestone .trophy { position: absolute; right: 18px; top: 18px; width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; color: #b07a06;
+  background: radial-gradient(circle at 30% 22%, #fffbe9, #ffe49a 60%, #f8c84e); box-shadow: inset 0 0 0 3px rgba(255,255,255,.55), 0 6px 0 #d99a17, 0 16px 22px -10px rgba(154,102,0,.5); animation: wobble 5s ease-in-out infinite; }
+.milestone .trophy svg { width: 32px; height: 32px; }
+@keyframes wobble { 0%,100% { transform: rotate(-6deg) translateY(0); } 50% { transform: rotate(6deg) translateY(-5px); } }
+.milestone small { display: block; color: #b3672f; font-size: 11.5px; font-weight: 800; letter-spacing: .1em; }
+.milestone h3 { margin: 6px 90px 6px 0; color: var(--ink); font-size: 19px; font-weight: 800; letter-spacing: -.02em; }
+.milestone p { margin: 0 90px 0 0; color: #5c6e65; font-size: 13.5px; line-height: 1.55; }
+.milestone .bar { height: 10px; margin-top: 16px; border-radius: 99px; background: #f3ead6; overflow: hidden; }
+.milestone .bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #ffd46e, #e8a21f); transition: width 1.2s var(--ease) .9s; }
+.btn3d { position: relative; display: inline-flex; align-items: center; gap: 12px; height: 50px; margin-top: 18px; padding: 0 12px 0 20px; border-radius: 15px; color: #fff; font-weight: 800; font-size: 14.5px; overflow: hidden;
+  background: linear-gradient(180deg, #31a77c, var(--green)); box-shadow: inset 0 2px 0 rgba(255,255,255,.3), 0 5px 0 var(--green-dd), 0 16px 24px -12px rgba(18,82,59,.6); transition: transform .18s var(--ease); }
+.btn3d:hover { transform: translateY(-2px); }
+.btn3d:active { transform: translateY(4px); }
+.btn3d .arrow { width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; background: rgba(255,255,255,.18); }
+
+@media (max-width: 1200px) {
+  .lower { grid-template-columns: 1fr; }
+}
+@media (max-width: 1100px) {
+  .hero { grid-template-columns: 1fr; padding: 34px 30px 0; }
+  .scene { height: 340px; }
+  .rig { transform: scale(.72) rotateX(var(--rx, 14deg)) rotateY(var(--ry, -24deg)); }
+}
+@media (max-width: 860px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .main { padding: 0 16px 48px; }
+  .topbar { margin: 0 -16px; padding: 0 16px; }
+  .hero { padding: 26px 20px 0; border-radius: 24px; }
+  .scene { height: 260px; }
+  .rig { transform: scale(.48) rotateX(var(--rx, 14deg)) rotateY(var(--ry, -24deg)); }
+  .stats { grid-template-columns: 1fr; gap: 10px; }
+  .lv { grid-template-columns: 46px minmax(0, 1fr) auto; gap: 12px; }
+  .lv .coin { width: 46px; height: 46px; font-size: 15px; }
+  .lv .chev { display: none; }
+  .lv .name em { display: none; }
+  .milestone h3, .milestone p { margin-right: 76px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  h1 .w { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></symbol>
+</defs></svg>
+
+<div class="ambient" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><div class="logo-tile">hi</div><div class="logo-word"><strong>hihi</strong><span>english</span></div></div>
+    <nav class="nav">
+      <button><span class="chip"><svg class="i"><use href="#i-book"/></svg></span>Trang chủ</button>
+      <button><span class="chip"><svg class="i"><use href="#i-bookmark"/></svg></span>Yêu thích<span class="count">3</span></button>
+      <button class="active"><span class="chip"><svg class="i"><use href="#i-chart"/></svg></span>Tiến độ của tôi<span class="dot"></span></button>
+      <button><span class="chip"><svg class="i"><use href="#i-user"/></svg></span>Cá nhân</button>
+    </nav>
+    <div class="pro-card"><strong>Pro của bạn đang hoạt động</strong><small>1 tháng · Hiệu lực đến 4/12/2026</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="streak-pill"><svg class="i"><use href="#i-flame"/></svg><b>5</b> ngày liên tiếp</div>
+      <button class="icon-btn" aria-label="Âm thanh"><svg class="i"><use href="#i-volume"/></svg></button>
+      <div class="avatar">K</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">NHÌN LẠI ĐỂ TIẾN XA HƠN</span>
+        <h1><span class="w">Mỗi</span> <span class="w">bước</span> <span class="w">đều</span> <span class="w"><span class="hl">đáng kể.</span></span></h1>
+        <p class="desc">Tiến bộ của bạn bắt đầu từ những điều nhỏ nhất. Mỗi câu đúng là một viên gạch xây lên đỉnh C2.</p>
+        <div class="overall">
+          <span class="ring" id="ring"><span id="ringText">0%</span></span>
+          <span><small>Toàn bộ lộ trình</small><strong>2.139 / 20.740 câu</strong><em>Đang chinh phục A1 · Khởi đầu</em></span>
+        </div>
+      </div>
+
+      <div class="scene" aria-hidden="true">
+        <div class="ground"></div>
+        <span class="cloud" style="left:12%;top:16%"></span>
+        <span class="cloud" style="left:66%;top:8%;transform:scale(.7);animation-delay:-4s"></span>
+        <div class="rig" id="rig">
+          <div class="base"><div class="slab" data-depth="40"><div class="front"></div></div></div>
+          <div id="towers"></div>
+          <span class="spark" style="left:-300px;top:-260px;width:20px;height:20px"><svg class="i fill"><use href="#i-sparkle"/></svg></span>
+          <span class="spark" style="left:250px;top:-330px;width:24px;height:24px;animation-delay:-1.4s;color:#9b86ef"><svg class="i fill"><use href="#i-sparkle"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="stat" style="--d:.15s"><span class="tile mint"><svg class="i" style="stroke-width:3"><use href="#i-check"/></svg></span><span><strong data-count="2139">0</strong><span class="lbl">Câu đã viết đúng</span><small>trên tổng 20.740 câu</small></span></div>
+      <div class="stat" style="--d:.22s"><span class="tile book"><svg class="i"><use href="#i-book"/></svg></span><span><strong data-count="41">0</strong><span class="lbl">Bài đã hoàn thành</span><small>trên tổng 1.037 bài</small></span></div>
+      <div class="stat" style="--d:.29s"><span class="tile fire"><svg class="i fill"><use href="#i-flame"/></svg></span><span><strong data-count="5">0</strong><span class="lbl">Ngày học liên tiếp</span><small>Học hôm nay để giữ chuỗi</small></span></div>
+    </div>
+
+    <div class="lower">
+      <!-- JOURNEY -->
+      <section class="panel" style="--d:.3s">
+        <div class="panel-head"><div><h2>Hành trình A1 → C2</h2><p>Chọn một cấp độ để học tiếp</p></div></div>
+        <div class="levels" id="levels"></div>
+      </section>
+
+      <div class="side">
+        <!-- ACTIVITY -->
+        <section class="panel" style="--d:.38s">
+          <div class="panel-head"><div><h2>Lịch học 12 tuần</h2><p>23 ngày học · dài nhất 9 ngày liền</p></div></div>
+          <div class="heat" id="heat"></div>
+          <div class="heat-foot"><span>12 tuần trước</span><span class="legend">Ít <i></i><i></i><i></i><i></i> Nhiều</span><span>Hôm nay</span></div>
+        </section>
+        <!-- MILESTONE -->
+        <section class="panel milestone" style="--d:.46s">
+          <span class="trophy"><svg class="i"><use href="#i-trophy"/></svg></span>
+          <small>MỐC TIẾP THEO</small>
+          <h3>Hoàn thành cấp A1</h3>
+          <p>Còn <b>4.080 câu</b> nữa để chinh phục cấp Khởi đầu.</p>
+          <div class="bar"><i id="milestoneBar"></i></div>
+          <button class="btn3d">Học tiếp A1<span class="arrow"><svg class="i"><use href="#i-arrow"/></svg></span></button>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LEVELS = [
+  { id: 'A1', name: 'Khởi đầu', c: '#25a077', cd: '#157253', done: 1920, total: 6000 },
+  { id: 'A2', name: 'Cơ bản', c: '#8fae45', cd: '#62802a', done: 219, total: 2740 },
+  { id: 'B1', name: 'Trung cấp', c: '#e0a232', cd: '#a97214', done: 0, total: 3600 },
+  { id: 'B2', name: 'Trên trung cấp', c: '#d97447', cd: '#a44a26', done: 0, total: 6000 },
+  { id: 'C1', name: 'Nâng cao', c: '#5f9878', cd: '#3c6c51', done: 0, total: 1200 },
+  { id: 'C2', name: 'Thành thạo', c: '#62737a', cd: '#3f4d53', done: 0, total: 1200 },
+];
+const CURRENT = 'A1';
+const fmt = n => n.toLocaleString('vi-VN');
+const pct = l => Math.round(l.done / l.total * 100);
+
+/* towers: increasing height staircase, front fill = progress */
+const towers = document.getElementById('towers');
+LEVELS.forEach((l, i) => {
+  const h = 70 + i * 44, x = -268 + i * 92;
+  towers.insertAdjacentHTML('beforeend', `
+    <div class="tower" style="transform:translate3d(${x}px, ${-20 - h}px, 0);--h:${h}px;--c:${l.c};--cd:${l.cd};--d:${.2 + i * .1}s">
+      <div class="grow"><div class="slab" data-depth="60" style="--side:${l.c}"><div class="front">
+        <span class="fill" data-fill="${pct(l)}"></span><span class="pct">${pct(l)}%</span><span class="tag">${l.id}</span>
+      </div></div></div>
+    </div>`);
+  if (l.id === CURRENT) towers.insertAdjacentHTML('beforeend', `<div class="you" style="transform:translate3d(${x + 19}px, ${-20 - h - 40}px, -20px)"><span class="bubble">Bạn ở đây</span><span class="coin">K</span></div>`);
+  if (i === LEVELS.length - 1) towers.insertAdjacentHTML('beforeend', `<div class="flag" style="transform:translate3d(${x + 36}px, ${-20 - h - 58}px, -30px)"><span class="pole"></span><span class="cloth"></span></div>`);
+});
+document.querySelectorAll('[data-depth]').forEach(el => {
+  const depth = +el.dataset.depth, n = Math.max(6, Math.round(depth / 2.2));
+  for (let i = 1; i <= n; i++) {
+    const ly = document.createElement('i');
+    ly.className = 'ly' + (i === n ? ' last' : '');
+    ly.style.transform = `translateZ(${(-depth * i / n).toFixed(2)}px)`;
+    ly.style.filter = `brightness(${(1 - .22 * i / n).toFixed(3)})`;
+    el.insertBefore(ly, el.firstChild);
+  }
+});
+
+/* level rows */
+const levelsEl = document.getElementById('levels');
+LEVELS.forEach((l, i) => {
+  levelsEl.insertAdjacentHTML('beforeend', `
+    <button class="lv ${l.id === CURRENT ? 'current' : ''}" style="--c:${l.c};--cd:${l.cd};--d:${.35 + i * .05}s">
+      <span class="coin">${l.id}</span>
+      <span><span class="name">${l.name}${l.id === CURRENT ? '<span class="now">Đang học</span>' : ''}<em>${fmt(l.total)} câu</em></span><span class="track"><i data-w="${pct(l)}"></i></span></span>
+      <span class="count"><b>${pct(l)}%</b>${fmt(l.done)}/${fmt(l.total)}</span>
+      <svg class="i chev"><use href="#i-chev"/></svg>
+    </button>`);
+});
+
+/* activity heatmap: 12 weeks x 7 days (sample data) */
+const heat = document.getElementById('heat');
+for (let k = 0; k < 84; k++) {
+  const v = k > 78 ? (k % 2 ? 3 : 2) : ((k * 37) % 11 > 7 ? (k * 13) % 3 + 1 : 0);
+  heat.insertAdjacentHTML('beforeend', `<i class="${v ? 'l' + v : ''} ${k === 83 ? 'today' : ''}" style="--d:${.5 + k * .006}s"></i>`);
+}
+
+/* animate numbers and fills once the page has painted */
+const OVERALL = Math.round(2139 / 20740 * 100);
+requestAnimationFrame(() => requestAnimationFrame(() => {
+  document.querySelectorAll('.fill').forEach(f => f.style.height = f.dataset.fill + '%');
+  document.querySelectorAll('.track i').forEach(t => t.style.width = t.dataset.w + '%');
+  document.getElementById('milestoneBar').style.width = '32%';
+  document.getElementById('ring').style.setProperty('--p', OVERALL);
+  const counters = [...document.querySelectorAll('[data-count]')].map(el => ({ el, target: +el.dataset.count }));
+  const ringText = document.getElementById('ringText');
+  const t0 = performance.now(), dur = reduce ? 0 : 1200;
+  (function step(t) {
+    const k = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+    counters.forEach(({ el, target }) => el.textContent = fmt(Math.round(target * e)));
+    ringText.textContent = Math.round(OVERALL * e) + '%';
+    if (k < 1) requestAnimationFrame(step);
+  })(t0);
+}));
+
+/* hero parallax */
+const hero = document.getElementById('hero'), rig = document.getElementById('rig');
+let tx = 0, ty = 0, cx = 0, cy = 0, hover = false;
+hero.addEventListener('pointermove', e => { const b = hero.getBoundingClientRect(); tx = (e.clientX - b.left) / b.width - .5; ty = (e.clientY - b.top) / b.height - .5; hover = true; });
+hero.addEventListener('pointerleave', () => hover = false);
+function loop(t) {
+  if (!hover) { tx = Math.sin(t / 3000) * .2; ty = Math.cos(t / 3800) * .1; }
+  cx += (tx - cx) * .06; cy += (ty - cy) * .06;
+  rig.style.setProperty('--ry', (-24 + cx * 26).toFixed(2) + 'deg');
+  rig.style.setProperty('--rx', (14 - cy * 12).toFixed(2) + 'deg');
+  requestAnimationFrame(loop);
+}
+if (!reduce) requestAnimationFrame(loop);
+document.querySelectorAll('h1 .w').forEach((w, i) => w.style.animationDelay = (.1 + i * .09) + 's');
+</script>
+</body>
+</html>

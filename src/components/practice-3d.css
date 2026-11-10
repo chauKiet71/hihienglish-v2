@@ -1,0 +1,413 @@
+/* ==========================================================================
+   Practice screen — 3D keycap words, clay cards, 3D toolbar keys.
+   Fits one screen (no page scroll) when the viewport is at least 560px tall;
+   shorter screens keep normal scrolling so nothing gets clipped.
+   Every rule is scoped to `.app-shell.is-practice` to win over styles.css/study.css.
+   ========================================================================== */
+.app-shell.is-practice {
+  --p3-green: #228d68;
+  --p3-green-d: #1c7054;
+  --p3-green-dd: #12523b;
+  --p3-ink: #15382b;
+  --p3-muted: #7d8a83;
+  --p3-ease: cubic-bezier(.2, .8, .2, 1);
+  --p3-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --p3-clay:
+    inset 0 1px 0 rgba(255, 255, 255, .95),
+    inset 0 -3px 0 rgba(21, 56, 43, .05),
+    0 22px 44px -22px rgba(21, 56, 43, .28),
+    0 6px 14px -6px rgba(21, 56, 43, .12);
+  --p3-key: inset 0 2px 0 #fff, 0 5px 0 #dbe7df, 0 14px 22px -14px rgba(21, 56, 43, .4);
+  background:
+    radial-gradient(ellipse 50% 40% at 15% 0%, rgba(205, 235, 217, .55), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 100% 40%, rgba(253, 227, 207, .45), transparent 70%),
+    #f4f7f2;
+}
+
+/* ---------- One-screen layout ---------- */
+@media (min-height: 560px) {
+  .app-shell.is-practice .app-body.study-body { height: 100dvh; min-height: 0; overflow: hidden; }
+  .app-shell.is-practice .focus-main:has(.practice-workspace) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    min-height: 0;
+    padding-top: clamp(12px, 2.4vh, 22px);
+    padding-bottom: clamp(12px, 2.6vh, 24px);
+    overflow: hidden;
+  }
+  .app-shell.is-practice .focus-main:has(.practice-workspace) .focus-scene { flex: 1; min-height: 0; }
+  .app-shell.is-practice .focus-main .practice-workspace { flex: 1; min-height: 0; }
+  .app-shell.is-practice .focus-main .practice-card,
+  .app-shell.is-practice .focus-main .practice-notes { min-height: 0; overflow: hidden; }
+}
+
+/* ---------- Top bar ---------- */
+.app-shell.is-practice .study-topbar { gap: clamp(12px, 1.6vw, 22px); margin-bottom: clamp(8px, 1.8vh, 18px); grid-template-columns: 50px minmax(0, 1fr) auto; }
+.app-shell.is-practice .study-topbar .icon-button {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 16px;
+  color: #4b5d54;
+  background: #fff;
+  box-shadow: var(--p3-key);
+  transition: transform .15s var(--p3-ease), box-shadow .15s var(--p3-ease), color .2s;
+}
+.app-shell.is-practice .study-topbar .icon-button:hover { transform: translateY(-2px); }
+.app-shell.is-practice .study-topbar .icon-button:active { transform: translateY(4px); box-shadow: inset 0 2px 0 #fff, 0 1px 0 #dbe7df; }
+.app-shell.is-practice .study-topbar-actions { gap: 10px; }
+.app-shell.is-practice .study-topbar .sentence-progress { height: 16px; }
+.app-shell.is-practice .sentence-progress-track { background: #e1ede5; box-shadow: inset 0 3px 4px rgba(21, 56, 43, .12), 0 1px 0 #fff; }
+.app-shell.is-practice .sentence-progress-fill {
+  position: relative;
+  background: linear-gradient(180deg, #43bd8f, var(--p3-green));
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .35);
+  transition: width .6s var(--p3-ease);
+}
+.app-shell.is-practice .sentence-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .5), transparent) no-repeat;
+  background-size: 40% 100%;
+  animation: p3-sweep 3s ease-in-out infinite;
+}
+.sentence-progress-runner { display: none; }
+.app-shell.is-practice .sentence-progress-runner {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -16px 0 0 -16px;
+  border-radius: 50%;
+  color: #8a5a00;
+  font-size: 11px;
+  font-weight: 800;
+  background: radial-gradient(circle at 32% 25%, #fff8dc, #ffd45c 60%, #e3a215);
+  box-shadow: 0 4px 0 #b67a0c, 0 10px 14px -6px rgba(182, 122, 12, .6);
+  pointer-events: none;
+  transition: left .6s var(--p3-ease);
+  animation: p3-bob 2.4s ease-in-out infinite;
+}
+
+/* ---------- Heading ---------- */
+.app-shell.is-practice .study-lesson-heading { margin-bottom: clamp(8px, 1.8vh, 18px); }
+.app-shell.is-practice .study-lesson-heading .eyebrow { margin-bottom: 4px; color: var(--p3-green-d); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.app-shell.is-practice .study-lesson-heading h1 { color: var(--p3-ink); font-size: clamp(20px, 3.2vh, 30px); font-weight: 800; line-height: 1.25; letter-spacing: -.035em; }
+.app-shell.is-practice .study-question-count { color: var(--p3-muted); font-size: 14px; font-weight: 600; perspective: 300px; }
+.app-shell.is-practice .study-question-count > strong { display: inline-block; color: var(--p3-green); font-size: clamp(22px, 3.2vh, 30px); font-weight: 800; letter-spacing: -.03em; animation: p3-flip .5s var(--p3-spring); }
+
+/* ---------- Workspace ---------- */
+.app-shell.is-practice .practice-workspace { position: relative; grid-template-columns: minmax(0, 1fr) clamp(260px, 24vw, 350px); gap: clamp(14px, 1.4vw, 20px); }
+.app-shell.is-practice .focus-main .practice-card {
+  padding: clamp(14px, 3vh, 40px) clamp(16px, 2.4vw, 32px);
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 32px;
+  background: radial-gradient(ellipse 70% 60% at 50% 0%, #f2fbf5, transparent 70%), #fff;
+  box-shadow: var(--p3-clay);
+}
+.app-shell.is-practice .focus-main .practice-card.is-correct { animation: p3-glow 1.2s var(--p3-ease); }
+.app-shell.is-practice .practice-prompt-content { animation: p3-slide .45s var(--p3-ease) both; }
+.app-shell.is-practice .practice-prompt-content .prompt-label { gap: 10px; color: var(--p3-muted); font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+.app-shell.is-practice .practice-prompt-content .prompt-label > span { padding: 4px 8px; border-radius: 8px; background: #e4f4ea; color: var(--p3-green-d); font-size: 12px; box-shadow: inset 0 -2px 0 rgba(21, 56, 43, .08); }
+.app-shell.is-practice .practice-prompt-content > h2 {
+  margin: clamp(8px, 2vh, 18px) auto clamp(12px, 2.6vh, 26px);
+  color: var(--p3-ink);
+  font-size: clamp(24px, min(3.2vw, 5.2vh), 44px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -.035em;
+}
+
+/* word cells as 3D keycaps */
+.app-shell.is-practice .focus-main .word-inputs { gap: 14px; margin: 0; perspective: 700px; }
+.app-shell.is-practice .word-tile {
+  border: 2px solid #d4e8db;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ffffff, #f6faf7);
+  box-shadow: 0 7px 0 #d9e9df, 0 18px 24px -16px rgba(21, 56, 43, .45);
+  transition: transform .25s var(--p3-ease), border-color .25s, background .25s, box-shadow .25s;
+}
+.app-shell.is-practice .word-tile:has(input:disabled) { border-style: dashed; border-color: #dbe7df; background: #f7faf8; box-shadow: 0 4px 0 #e6eee9; }
+.app-shell.is-practice .word-tile:focus-within:not(.is-revealed) {
+  border-color: #7cc9a5;
+  transform: translateY(-6px);
+  box-shadow: 0 0 0 5px rgba(124, 201, 165, .22), 0 11px 0 #c4e1d0, 0 26px 30px -18px rgba(21, 56, 43, .5);
+}
+.app-shell.is-practice .word-tile.is-matched,
+.app-shell.is-practice .word-tile.is-revealed {
+  border-style: solid;
+  border-color: #2f9e75;
+  background: linear-gradient(180deg, #f0fbf5, #e2f5ea);
+  box-shadow: 0 7px 0 #8fd0b0, 0 18px 24px -16px rgba(34, 141, 104, .6);
+}
+.app-shell.is-practice .word-tile.is-matched { animation: p3-pop .55s var(--p3-spring); }
+.app-shell.is-practice .word-tile.is-matched::after {
+  content: "✓";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
+  background: linear-gradient(160deg, #44c191, var(--p3-green));
+  box-shadow: 0 3px 0 var(--p3-green-dd);
+  animation: p3-tick .4s var(--p3-spring);
+  pointer-events: none;
+}
+.app-shell.is-practice .word-tile input { height: clamp(58px, 10vh, 92px); color: var(--p3-ink); font-size: 17px; font-weight: 600; }
+.app-shell.is-practice .word-tile input::placeholder { color: #a7b5ad; font-size: 14px; }
+.app-shell.is-practice .word-answer { color: var(--p3-green-dd); font-size: clamp(20px, 3vh, 26px); font-weight: 800; }
+.app-shell.is-practice .word-progress { left: 2px; right: 2px; bottom: 2px; height: 7px; border-radius: 0 0 15px 15px; background: #e6f3eb; }
+.app-shell.is-practice .word-progress > span { background: linear-gradient(90deg, #43bd8f, var(--p3-green)); }
+.app-shell.is-practice .practice-card.is-correct .word-tile { animation: p3-wave .7s var(--p3-spring) both; }
+.app-shell.is-practice .practice-card.is-correct .word-tile:nth-child(2) { animation-delay: .08s; }
+.app-shell.is-practice .practice-card.is-correct .word-tile:nth-child(3) { animation-delay: .16s; }
+.app-shell.is-practice .practice-card.is-correct .word-tile:nth-child(4) { animation-delay: .24s; }
+.app-shell.is-practice .practice-card.is-correct .word-tile:nth-child(5) { animation-delay: .32s; }
+.app-shell.is-practice .practice-card.is-correct .word-tile:nth-child(n+6) { animation-delay: .4s; }
+/* manual reveal stays instant (design contract) */
+.app-shell.is-practice .word-inputs.instant-answer .word-tile { animation: none; }
+
+.app-shell.is-practice .focus-main .word-entry .input-bottom { min-height: 40px; margin-top: clamp(10px, 2vh, 18px); gap: 12px; }
+.app-shell.is-practice .word-entry .input-bottom .correct-label {
+  padding: 8px 14px;
+  border-radius: 14px;
+  color: #8a4b12;
+  font-size: 13.5px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #ffe2b8, #ffd08d);
+  box-shadow: 0 4px 0 #e4a96a, 0 12px 18px -10px rgba(154, 102, 0, .5);
+  animation: p3-pop-in .45s var(--p3-spring);
+}
+.app-shell.is-practice .word-entry .input-bottom > button { min-height: 36px; padding: 8px 12px; border-radius: 12px; color: #6d7e75; font-size: 13px; font-weight: 700; transition: background .2s, color .2s; }
+.app-shell.is-practice .word-entry .input-bottom > button:hover { background: #eef3ef; color: var(--p3-ink); }
+
+/* celebration pill that pops at the top of the card when a sentence is completed */
+.practice-cheer { display: none; }
+.app-shell.is-practice .practice-cheer {
+  position: absolute;
+  left: 50%;
+  top: clamp(12px, 2.4vh, 24px);
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 16px;
+  color: #8a4b12;
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+  background: linear-gradient(180deg, #ffe2b8, #ffd08d);
+  box-shadow: 0 5px 0 #e4a96a, 0 16px 24px -12px rgba(154, 102, 0, .5);
+  pointer-events: none;
+  translate: -50% 0;
+  animation: p3-cheer 1.9s var(--p3-ease) both;
+}
+
+/* ---------- Notes panel ---------- */
+.app-shell.is-practice .practice-notes {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(14px, 2.4vh, 22px);
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: var(--p3-clay);
+}
+.app-shell.is-practice .practice-notes::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 24px;
+  bottom: 24px;
+  width: 5px;
+  border-radius: 0 6px 6px 0;
+  background: linear-gradient(180deg, #43bd8f, var(--p3-green));
+  opacity: .4;
+  transform: scaleY(.3);
+  transform-origin: top;
+  transition: transform .6s var(--p3-ease), opacity .4s;
+}
+.app-shell.is-practice .practice-notes.has-explanation::before { opacity: 1; transform: scaleY(1); }
+.app-shell.is-practice .practice-notes-label { align-self: flex-start; gap: 8px; padding: 9px 13px; border-radius: 12px; background: #e4f4ea; color: var(--p3-green-d); font-size: 11.5px; font-weight: 800; letter-spacing: .1em; }
+.app-shell.is-practice .practice-notes-empty { padding-top: clamp(10px, 3vh, 30px); }
+.app-shell.is-practice .practice-notes-icon {
+  width: clamp(64px, 11vh, 92px);
+  height: clamp(64px, 11vh, 92px);
+  margin: 0 0 clamp(12px, 2.6vh, 26px);
+  border-radius: 28px;
+  color: #6a8d79;
+  background: radial-gradient(circle at 30% 22%, #ffffff, #eef6f1 70%);
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .7), 0 8px 0 #cfe2d6, 0 22px 30px -14px rgba(21, 56, 43, .35);
+  transform: none;
+  animation: p3-bulb 4s ease-in-out infinite;
+}
+.app-shell.is-practice .practice-notes-icon > svg { width: 44%; height: 44%; }
+.app-shell.is-practice .practice-notes-empty > h2 { color: var(--p3-ink); font-size: clamp(18px, 2.6vh, 21px); font-weight: 800; letter-spacing: -.03em; }
+.app-shell.is-practice .practice-notes-empty > p { margin-top: 10px; color: #66776e; font-size: 14px; line-height: 1.7; }
+.app-shell.is-practice .practice-notes .answer-explanation { margin-top: clamp(12px, 3vh, 26px); animation: p3-rise .5s var(--p3-ease) both; }
+.app-shell.is-practice .practice-notes .explanation-text { flex-direction: column; gap: 12px; }
+.app-shell.is-practice .practice-notes .explanation-text > span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border-radius: 18px;
+  color: #b07a06;
+  background: radial-gradient(circle at 30% 22%, #fffbe9, #ffe49a 60%, #f8c84e);
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .55), 0 6px 0 #d99a17, 0 0 0 0 rgba(255, 210, 90, .5);
+  animation: p3-lit 2.6s ease-in-out infinite;
+}
+.app-shell.is-practice .practice-notes .explanation-text > span > svg { width: 26px; height: 26px; }
+.app-shell.is-practice .practice-notes .explanation-text strong { color: var(--p3-ink); font-size: clamp(17px, 2.4vh, 20px); font-weight: 800; letter-spacing: -.02em; }
+.app-shell.is-practice .practice-notes .explanation-text p { margin-top: 8px; color: #4f6359; font-size: 14.5px; line-height: 1.7; }
+
+/* ---------- Toolbar: 3D keys ---------- */
+.app-shell.is-practice .focus-main .sentence-navigation {
+  flex: none;
+  margin-top: clamp(10px, 2vh, 18px);
+  padding: clamp(8px, 1.2vh, 12px);
+  border: 0;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, .75);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--p3-clay);
+}
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row { gap: 12px; padding: 0; overflow: visible; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button {
+  height: clamp(44px, 6vh, 54px);
+  min-height: 44px;
+  border: 0;
+  border-radius: 16px;
+  color: #3e5148;
+  font-size: 14.5px;
+  font-weight: 700;
+  background: #fff;
+  box-shadow: var(--p3-key);
+  transition: transform .15s var(--p3-ease), box-shadow .15s var(--p3-ease), background .2s, color .2s;
+}
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button:hover:not(:disabled) { transform: translateY(-2px); box-shadow: inset 0 2px 0 #fff, 0 7px 0 #dbe7df, 0 18px 24px -14px rgba(21, 56, 43, .45); }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button:active:not(:disabled) { transform: translateY(4px); box-shadow: inset 0 2px 0 #fff, 0 1px 0 #dbe7df; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button:disabled { opacity: .55; cursor: not-allowed; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button.listening { color: var(--p3-green-d); background: #e4f4ea; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button.listening > svg { animation: p3-pulse .8s ease-in-out infinite; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .answer-button { color: #8a5a00; background: #fff7e3; box-shadow: inset 0 2px 0 #fffdf6, 0 5px 0 #f1dca8, 0 14px 22px -14px rgba(154, 102, 0, .4); }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .answer-button.open { background: linear-gradient(180deg, #ffe39a, #ffd06a); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), 0 5px 0 #d9a73a, 0 14px 22px -14px rgba(154, 102, 0, .5); }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .save-button.saved { color: var(--p3-green-d); background: #e4f4ea; box-shadow: inset 0 2px 0 #f6fcf8, 0 5px 0 #b9e0ca; }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .save-button.saved > svg { animation: p3-bookmark .45s var(--p3-spring); }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .next-sentence {
+  color: #fff;
+  background: linear-gradient(180deg, #31a77c, var(--p3-green));
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .3), 0 5px 0 var(--p3-green-dd), 0 16px 24px -12px rgba(18, 82, 59, .6);
+}
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .next-sentence:hover { background: linear-gradient(180deg, #31a77c, var(--p3-green)); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .3), 0 7px 0 var(--p3-green-dd), 0 20px 26px -12px rgba(18, 82, 59, .65); }
+.app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .next-sentence:active { box-shadow: inset 0 2px 0 rgba(255, 255, 255, .3), 0 1px 0 var(--p3-green-dd); }
+.app-shell.is-practice .focus-main:has(.practice-card.is-correct) .next-sentence { animation: p3-nudge 1.6s ease-in-out infinite; }
+
+/* ---------- Narrow desktop ---------- */
+@media (max-width: 1100px) {
+  .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row { gap: 8px; }
+  .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button { gap: 6px; font-size: 13px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  /* keep notes beside the card so the page still fits one screen */
+  .app-shell.is-practice .practice-workspace { grid-template-columns: minmax(0, 1fr) 240px; }
+}
+@media (min-width: 761px) and (max-height: 700px) {
+  .app-shell.is-practice .practice-notes-icon { display: none; }
+  .app-shell.is-practice .practice-notes .explanation-text > span { width: 40px; height: 40px; border-radius: 14px; }
+  .app-shell.is-practice .practice-notes .explanation-text p { font-size: 13.5px; line-height: 1.6; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 760px) {
+  .app-shell.is-practice .study-topbar { grid-template-columns: 42px minmax(0, 1fr) auto; gap: 12px; }
+  .app-shell.is-practice .study-topbar .icon-button { width: 42px; height: 42px; border-radius: 13px; }
+  .app-shell.is-practice .study-topbar-actions { gap: 6px; }
+  .app-shell.is-practice .study-lesson-heading .eyebrow { font-size: 10.5px; }
+  .app-shell.is-practice .focus-main .practice-card { padding: 18px 12px; border-radius: 24px; }
+  .app-shell.is-practice .practice-prompt-content > h2 { font-size: clamp(22px, 3.4vh, 28px); }
+  .app-shell.is-practice .focus-main .word-inputs { gap: 10px; }
+  .app-shell.is-practice .word-tile input { height: clamp(54px, 8.5vh, 74px); font-size: 15px; }
+  .app-shell.is-practice .word-answer { font-size: 20px; }
+  .app-shell.is-practice .focus-main .sentence-navigation { border-radius: 20px; padding: 8px; }
+  .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row { gap: 6px; }
+  .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row button { height: 44px; border-radius: 13px; font-size: 13px; }
+}
+@media (max-width: 760px) and (min-height: 560px) {
+  /* controls sit at the bottom of the one-screen column instead of floating */
+  .app-shell.is-practice .focus-main .sentence-navigation { position: static; margin-top: 10px; box-shadow: var(--p3-clay); }
+  .app-shell.is-practice .focus-main .practice-workspace { grid-template-columns: 1fr; margin-bottom: 0; overflow: hidden; border-radius: 24px; }
+  /* notes become a sheet that slides up over the card while an explanation is open */
+  .app-shell.is-practice .practice-notes {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 6;
+    max-height: 72%;
+    padding: 16px 16px 18px;
+    border-radius: 24px;
+    box-shadow: 0 -18px 40px -18px rgba(21, 56, 43, .45);
+    transform: translateY(110%);
+    visibility: hidden;
+    transition: transform .45s var(--p3-ease), visibility 0s .45s;
+  }
+  .app-shell.is-practice .practice-notes.has-explanation { transform: none; visibility: visible; transition: transform .45s var(--p3-ease), visibility 0s; }
+  .app-shell.is-practice .practice-notes::before { display: none; }
+  .app-shell.is-practice .practice-notes .answer-explanation { margin-top: 12px; }
+  .app-shell.is-practice .practice-notes .explanation-text { flex-direction: row; }
+  .app-shell.is-practice .practice-notes .explanation-text > span { flex: none; width: 40px; height: 40px; border-radius: 13px; }
+  .app-shell.is-practice .practice-notes .explanation-text strong { font-size: 17px; }
+  .app-shell.is-practice .practice-notes .explanation-text p { font-size: 13.5px; line-height: 1.6; }
+  .app-shell.is-practice .toast { bottom: calc(120px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes p3-sweep { from { background-position: -40% 0; } to { background-position: 140% 0; } }
+@keyframes p3-bob { 50% { translate: 0 -3px; } }
+@keyframes p3-flip { from { opacity: 0; transform: rotateX(-90deg); } }
+@keyframes p3-slide { from { opacity: 0; transform: translateX(28px); } }
+@keyframes p3-glow { 30% { box-shadow: 0 0 0 4px rgba(59, 180, 137, .35), var(--p3-clay); } }
+@keyframes p3-pop { 35% { transform: translateY(-12px) rotateX(18deg) scale(1.05); } }
+@keyframes p3-wave { 40% { transform: translateY(-14px) scale(1.04); } }
+@keyframes p3-tick { from { transform: scale(0); } }
+@keyframes p3-pop-in { from { opacity: 0; transform: translateY(8px) scale(.7); } }
+@keyframes p3-rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes p3-bulb { 0%, 100% { transform: rotate(-6deg) translateY(0); } 50% { transform: rotate(4deg) translateY(-6px); } }
+@keyframes p3-lit { 50% { box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .55), 0 6px 0 #d99a17, 0 0 0 10px rgba(255, 210, 90, .18); } }
+@keyframes p3-pulse { 50% { transform: scale(1.15); } }
+@keyframes p3-bookmark { 40% { transform: scale(1.35) rotate(-8deg); } }
+@keyframes p3-cheer {
+  0% { opacity: 0; transform: translateY(-20px) scale(.6); }
+  18% { opacity: 1; transform: translateY(0) scale(1.06); }
+  26% { transform: translateY(0) scale(1); }
+  82% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-12px) scale(.9); }
+}
+@keyframes p3-nudge { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 4px 0; } 90% { translate: -2px 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell.is-practice *,
+  .app-shell.is-practice *::before,
+  .app-shell.is-practice *::after {
+    animation: none !important;
+  }
+  .app-shell.is-practice .word-tile:focus-within:not(.is-revealed) { transform: none; }
+  /* without its fade-out the pill would stay; the label under the words already announces success */
+  .app-shell.is-practice .practice-cheer { display: none; }
+}

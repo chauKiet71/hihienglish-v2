@@ -58,6 +58,13 @@ export function StudyHeader({
               }}
             />
           </div>
+          <span
+            className="sentence-progress-runner"
+            aria-hidden="true"
+            style={{ left: `${((currentIndex + 1) / sentences.length) * 100}%` }}
+          >
+            {currentIndex + 1}
+          </span>
           <div
             className="sentence-steps"
             role="group"
@@ -102,12 +109,12 @@ export function StudyHeader({
             <div className="eyebrow">
               {review
                 ? "ÔN TẬP CÂU ĐÃ LƯU"
-                : `${lesson.level} · ${lesson.grammar}`}
+                : `${lesson.level} · ${lesson.grammar || lesson.subtitle}`}
             </div>
             <h1>{review ? "Ôn một chút, nhớ lâu hơn." : lesson.title}</h1>
           </div>
           <span className="study-question-count">
-            <strong>{String(currentIndex + 1).padStart(2, "0")}</strong>
+            <strong key={currentIndex}>{String(currentIndex + 1).padStart(2, "0")}</strong>
             <span>/ {sentences.length} câu</span>
           </span>
         </div>
