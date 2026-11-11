@@ -37,6 +37,9 @@ import { ProgressImportDialog } from "./components/ProgressImportDialog";
 import { ProRequiredDialog } from "./components/ProRequiredDialog";
 import { UpgradePage } from "./components/UpgradePage";
 import { SidebarProCard } from "./components/SidebarProCard";
+
+// Tạm ẩn thẻ "Nâng cấp Pro" ở sidebar và nút "Pro" ở thanh điều hướng mobile. Đổi thành true để hiện lại.
+const SHOW_PRO_ENTRY = false;
 import { ProfilePage } from "./components/ProfilePage";
 import { FavoritesPage } from "./components/FavoritesPage";
 import { TopicLessonsPage } from "./components/TopicLessonsPage";
@@ -127,8 +130,10 @@ function App() {
             </button>
             <button className={page === "profile" ? "active" : ""} aria-current={page === "profile" ? "page" : undefined} disabled={!authChecked} onClick={openProfile}><UserRound size={20}/> Cá nhân</button>
           </nav>
-          <SidebarProCard status={proStatus.status} subscription={proStatus.subscription}
-            onUpgrade={() => navigate("upgrade")} onRetry={proStatus.refresh} />
+          {SHOW_PRO_ENTRY && (
+            <SidebarProCard status={proStatus.status} subscription={proStatus.subscription}
+              onUpgrade={() => navigate("upgrade")} onRetry={proStatus.refresh} />
+          )}
         </aside>
       )}
 
@@ -378,9 +383,11 @@ function App() {
             <button type="button" aria-current={page === "progress" ? "page" : undefined} onClick={() => navigate("progress")}>
               <BarChart3 size={21} aria-hidden="true" /><span>Tiến độ</span>
             </button>
-            <button type="button" aria-current={page === "upgrade" ? "page" : undefined} onClick={() => navigate("upgrade")}>
-              <Crown size={21} aria-hidden="true" /><span>Pro</span>
-            </button>
+            {SHOW_PRO_ENTRY && (
+              <button type="button" aria-current={page === "upgrade" ? "page" : undefined} onClick={() => navigate("upgrade")}>
+                <Crown size={21} aria-hidden="true" /><span>Pro</span>
+              </button>
+            )}
             <button type="button" aria-current={page === "profile" ? "page" : undefined} disabled={!authChecked} onClick={openProfile}>
               <UserRound size={21} aria-hidden="true" /><span>Cá nhân</span>
             </button>
