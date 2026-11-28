@@ -317,6 +317,20 @@
 .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .next-sentence:hover { background: linear-gradient(180deg, #31a77c, var(--p3-green)); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .3), 0 7px 0 var(--p3-green-dd), 0 20px 26px -12px rgba(18, 82, 59, .65); }
 .app-shell.is-practice .focus-main .sentence-navigation .sentence-button-row .next-sentence:active { box-shadow: inset 0 2px 0 rgba(255, 255, 255, .3), 0 1px 0 var(--p3-green-dd); }
 .app-shell.is-practice .focus-main:has(.practice-card.is-correct) .next-sentence { animation: p3-nudge 1.6s ease-in-out infinite; }
+.sentence-navigation .sentence-button-row .next-sentence { flex-direction: column; gap: 1px; line-height: 1.15; }
+.next-sentence .next-sentence-label { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.next-sentence .next-sentence-label > svg { width: 18px; height: 18px; }
+.next-sentence .next-sentence-hint {
+  font: inherit;
+  font-size: 7px;
+  font-weight: 700;
+  color: inherit;
+  opacity: .75;
+  background: none;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+}
 
 /* ---------- Narrow desktop ---------- */
 @media (max-width: 1100px) {

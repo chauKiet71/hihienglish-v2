@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mockup · Bảng xếp hạng · Hihi English</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #15382b; --green: #228d68; --green-d: #1c7054; --green-dd: #12523b; --muted: #7d8a83;
+    --bg: #f3f8f4;
+    --gold-1: #ffe58a; --gold-2: #f5b82e; --gold-3: #c98a0c;
+    --silver-1: #f1f4f7; --silver-2: #c3ccd6; --silver-3: #8a96a3;
+    --bronze-1: #ffd2ad; --bronze-2: #e08a4f; --bronze-3: #a85a26;
+    --clay: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 0 rgba(21,56,43,.05), 0 22px 44px -22px rgba(21,56,43,.28), 0 6px 14px -6px rgba(21,56,43,.12);
+    --spring: cubic-bezier(.34,1.56,.64,1);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Be Vietnam Pro", system-ui, sans-serif; color: var(--ink); background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(178,224,198,.55), transparent 70%), var(--bg); min-height: 100vh; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 120px; }
+
+  .head { text-align: center; margin-bottom: 22px; }
+  .eyebrow { display: inline-flex; gap: 6px; align-items: center; padding: 6px 12px; border-radius: 99px; background: #e5f5e9; color: var(--green-d); font-weight: 600; font-size: 13px; }
+  h1 { margin: 12px 0 4px; font-size: clamp(26px, 5vw, 36px); font-weight: 800; letter-spacing: -.02em; }
+  .sub { margin: 0; color: var(--muted); font-size: 14px; }
+  .sub b { color: var(--ink); }
+
+  .tabs { display: flex; gap: 4px; padding: 5px; margin: 20px auto 0; width: fit-content; background: #fff; border-radius: 16px; box-shadow: var(--clay); }
+  .tabs button { border: 0; background: none; font: inherit; font-weight: 600; font-size: 14px; color: var(--muted); padding: 9px 18px; border-radius: 12px; cursor: pointer; }
+  .tabs button.on { background: var(--green); color: #fff; box-shadow: inset 0 -3px 0 var(--green-dd); }
+
+  .podium { display: grid; grid-template-columns: 1fr 1.15fr 1fr; align-items: end; gap: 12px; margin: 56px 0 26px; }
+  .p { display: flex; flex-direction: column; align-items: center; text-align: center; animation: rise .7s var(--spring) both; min-width: 0; }
+  .p.r1 { animation-delay: .15s; } .p.r2 { animation-delay: .3s; } .p.r3 { animation-delay: .4s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(30px) scale(.9); } }
+
+  .ava { position: relative; width: 74px; height: 74px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 26px; color: #fff; border: 4px solid #fff; box-shadow: 0 10px 22px -8px rgba(21,56,43,.4); }
+  .r1 .ava { width: 98px; height: 98px; font-size: 34px; outline: 4px solid var(--gold-2); outline-offset: 2px; }
+  .r2 .ava { outline: 3px solid var(--silver-2); outline-offset: 2px; }
+  .r3 .ava { outline: 3px solid var(--bronze-2); outline-offset: 2px; }
+  .crown { position: absolute; top: -38px; left: 50%; transform: translateX(-50%) rotate(-8deg); font-size: 34px; filter: drop-shadow(0 4px 4px rgba(201,138,12,.4)); animation: bob 2.6s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateX(-50%) rotate(6deg) translateY(-4px); } }
+  .medal { position: absolute; bottom: -10px; right: -6px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; font-weight: 800; color: #fff; border: 3px solid #fff; }
+  .r1 .medal { background: linear-gradient(135deg, var(--gold-1), var(--gold-2) 50%, var(--gold-3)); color: #6b4800; width: 36px; height: 36px; font-size: 16px; }
+  .r2 .medal { background: linear-gradient(135deg, var(--silver-1), var(--silver-2) 50%, var(--silver-3)); color: #3b4550; }
+  .r3 .medal { background: linear-gradient(135deg, var(--bronze-1), var(--bronze-2) 50%, var(--bronze-3)); }
+
+  .name { margin-top: 16px; font-weight: 700; font-size: 15px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .r1 .name { font-size: 17px; }
+  .xp { margin: 3px 0 10px; font-size: 13px; font-weight: 600; color: var(--green-d); }
+  .xp small { color: var(--muted); font-weight: 500; }
+
+  .block { width: 100%; border-radius: 18px 18px 10px 10px; display: flex; flex-direction: column; align-items: center; padding-top: 14px; font-weight: 800; color: rgba(255,255,255,.95); position: relative; overflow: hidden; }
+  .block .num { font-size: 40px; line-height: 1; text-shadow: 0 3px 0 rgba(0,0,0,.12); }
+  .block .tag { margin-top: 6px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .9; }
+  .block::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.45) 45%, transparent 60%); transform: translateX(-120%); animation: shine 3.5s ease-in-out infinite; }
+  @keyframes shine { 60%, 100% { transform: translateX(120%); } }
+  .r1 .block { height: 170px; background: linear-gradient(180deg, var(--gold-2), var(--gold-3)); box-shadow: inset 0 2px 0 var(--gold-1), inset 0 -6px 0 rgba(0,0,0,.1), 0 24px 40px -18px rgba(201,138,12,.7); }
+  .r1 .block .num { font-size: 54px; }
+  .r2 .block { height: 128px; background: linear-gradient(180deg, var(--silver-2), var(--silver-3)); box-shadow: inset 0 2px 0 var(--silver-1), inset 0 -6px 0 rgba(0,0,0,.1), 0 20px 34px -18px rgba(90,100,115,.6); }
+  .r3 .block { height: 100px; background: linear-gradient(180deg, var(--bronze-2), var(--bronze-3)); box-shadow: inset 0 2px 0 var(--bronze-1), inset 0 -6px 0 rgba(0,0,0,.1), 0 20px 34px -18px rgba(168,90,38,.6); }
+  .r2 .block::after { animation-delay: .6s; } .r3 .block::after { animation-delay: 1.2s; }
+
+  .stats { display: flex; gap: 6px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap; }
+  .chip { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 99px; background: #fff; box-shadow: 0 2px 6px -2px rgba(21,56,43,.18); }
+
+  .list { background: #fff; border-radius: 24px; box-shadow: var(--clay); padding: 8px; }
+  .list-h { display: flex; justify-content: space-between; padding: 10px 14px 8px; font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  .row { display: grid; grid-template-columns: 40px 44px 1fr auto; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 16px; transition: background .2s, transform .2s; animation: fade .5s ease both; }
+  .row:hover { background: #f5faf6; transform: translateX(3px); }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+  .rk { font-weight: 800; font-size: 16px; color: var(--muted); text-align: center; }
+  .row .a { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; }
+  .who { min-width: 0; }
+  .who b { display: block; font-size: 15px; font-weight: 600; }
+  .who small { color: var(--muted); font-size: 12px; }
+  .pts { text-align: right; font-weight: 700; font-size: 15px; }
+  .pts small { display: block; font-size: 11px; font-weight: 600; }
+  .up { color: var(--green); } .down { color: #d4574a; } .same { color: var(--muted); }
+
+  .me { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); width: min(720px, calc(100% - 24px)); display: grid; grid-template-columns: 40px 44px 1fr auto; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 20px; color: #fff;
+    background: linear-gradient(135deg, var(--green), var(--green-d)); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), inset 0 -4px 0 var(--green-dd), 0 20px 40px -14px rgba(18,82,59,.6); }
+  .me .rk { color: #fff; }
+  .me .a { width: 44px; height: 44px; border-radius: 50%; background: #fff; color: var(--green-d); display: grid; place-items: center; font-weight: 800; }
+  .me small { color: rgba(255,255,255,.85); }
+  .bar { height: 6px; border-radius: 99px; background: rgba(255,255,255,.25); margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 72%; background: #ffe58a; border-radius: inherit; }
+
+  .note { margin-top: 28px; padding: 16px 18px; border-radius: 18px; background: #fffbea; border: 1px dashed #e8cf73; font-size: 13px; line-height: 1.6; color: #6b5a1e; }
+
+  @media (max-width: 520px) {
+    .podium { gap: 8px; margin-top: 52px; }
+    .ava { width: 58px; height: 58px; font-size: 20px; }
+    .r1 .ava { width: 78px; height: 78px; font-size: 28px; }
+    .crown { font-size: 28px; top: -32px; }
+    .name { font-size: 13px; } .r1 .name { font-size: 15px; }
+    .stats { display: none; }
+    .r1 .block { height: 140px; } .r2 .block { height: 104px; } .r3 .block { height: 82px; }
+    .block .num { font-size: 30px; } .r1 .block .num { font-size: 42px; }
+    .row, .me { grid-template-columns: 28px 40px 1fr auto; gap: 10px; padding: 10px; }
+    .row .a, .me .a { width: 40px; height: 40px; }
+    .tabs button { padding: 8px 12px; font-size: 13px; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <span class="eyebrow">🏆 Bảng xếp hạng</span>
+    <h1>Ai chăm học nhất tuần này?</h1>
+    <p class="sub">Làm mới sau <b>2 ngày 14 giờ</b> · Top 3 nhận huy hiệu tuần</p>
+    <nav class="tabs">
+      <button class="on">Tuần này</button><button>Tháng này</button><button>Mọi thời gian</button>
+    </nav>
+  </header>
+
+  <section class="podium">
+    <div class="p r2">
+      <div class="ava" style="background:#6b8fd6">L<span class="medal">2</span></div>
+      <div class="name">Lan Phương</div>
+      <div class="xp">2.840 <small>XP</small></div>
+      <div class="stats"><span class="chip">🔥 12 ngày</span><span class="chip">📚 48 bài</span></div>
+      <div class="block"><span class="num">2</span><span class="tag">Bạc</span></div>
+    </div>
+    <div class="p r1">
+      <div class="ava" style="background:#e0824f"><span class="crown">👑</span>M<span class="medal">1</span></div>
+      <div class="name">Minh Anh</div>
+      <div class="xp">3.520 <small>XP</small></div>
+      <div class="stats"><span class="chip">🔥 30 ngày</span><span class="chip">📚 62 bài</span></div>
+      <div class="block"><span class="num">1</span><span class="tag">Vô địch</span></div>
+    </div>
+    <div class="p r3">
+      <div class="ava" style="background:#9b7ad8">T<span class="medal">3</span></div>
+      <div class="name">Tuấn Khang</div>
+      <div class="xp">2.415 <small>XP</small></div>
+      <div class="stats"><span class="chip">🔥 7 ngày</span><span class="chip">📚 39 bài</span></div>
+      <div class="block"><span class="num">3</span><span class="tag">Đồng</span></div>
+    </div>
+  </section>
+
+  <section class="list">
+    <div class="list-h"><span>Hạng · Học viên</span><span>XP tuần</span></div>
+    <div class="row" style="animation-delay:.5s"><span class="rk">4</span><span class="a" style="background:#3fa38a">H</span><span class="who"><b>Hoàng Nam</b><small>🔥 9 ngày · B1</small></span><span class="pts">2.190<small class="up">▲ 2</small></span></div>
+    <div class="row" style="animation-delay:.55s"><span class="rk">5</span><span class="a" style="background:#d66b8f">N</span><span class="who"><b>Ngọc Hân</b><small>🔥 5 ngày · A2</small></span><span class="pts">1.975<small class="down">▼ 1</small></span></div>
+    <div class="row" style="animation-delay:.6s"><span class="rk">6</span><span class="a" style="background:#5b9bd5">Q</span><span class="who"><b>Quốc Bảo</b><small>🔥 14 ngày · B2</small></span><span class="pts">1.860<small class="same">—</small></span></div>
+    <div class="row" style="animation-delay:.65s"><span class="rk">7</span><span class="a" style="background:#c9a23a">T</span><span class="who"><b>Thu Trang</b><small>🔥 3 ngày · A1</small></span><span class="pts">1.720<small class="up">▲ 4</small></span></div>
+    <div class="row" style="animation-delay:.7s"><span class="rk">8</span><span class="a" style="background:#7a8fa3">Đ</span><span class="who"><b>Đức Huy</b><small>🔥 6 ngày · B1</small></span><span class="pts">1.540<small class="down">▼ 3</small></span></div>
+    <div class="row" style="animation-delay:.75s"><span class="rk">9</span><span class="a" style="background:#4fb06e">V</span><span class="who"><b>Vy Nguyễn</b><small>🔥 2 ngày · A2</small></span><span class="pts">1.385<small class="up">▲ 1</small></span></div>
+    <div class="row" style="animation-delay:.8s"><span class="rk">10</span><span class="a" style="background:#b06fc4">K</span><span class="who"><b>Khánh Linh</b><small>🔥 4 ngày · A2</small></span><span class="pts">1.290<small class="same">—</small></span></div>
+  </section>
+
+  <div class="note">
+    <b>Ghi chú mockup:</b> XP tính từ câu đã luyện, bài hoàn thành và chuỗi ngày học. Top 1 có vương miện + bục vàng cao nhất, top 2 bạc, top 3 đồng, có hiệu ứng ánh sáng lướt qua.
+    Hạng 4 trở đi hiển thị dạng danh sách gọn, có mũi tên tăng/giảm hạng. Thanh xanh cố định ở dưới là vị trí của chính người dùng.
+  </div>
+</div>
+
+<div class="me">
+  <span class="rk">23</span>
+  <span class="a">B</span>
+  <span class="who"><b>Bạn</b><small>Còn 180 XP nữa để lên hạng 22</small><div class="bar"><i></i></div></span>
+  <span class="pts">865<small style="color:#ffe58a">▲ 5</small></span>
+</div>
+</body>
+</html>

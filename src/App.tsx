@@ -15,6 +15,7 @@ import {
   Flame,
   Lightbulb,
   Star,
+  Trophy,
   UserRound,
   Turtle,
   Volume2,
@@ -44,6 +45,7 @@ import { ProfilePage } from "./components/ProfilePage";
 import { FavoritesPage } from "./components/FavoritesPage";
 import { TopicLessonsPage } from "./components/TopicLessonsPage";
 import { ProgressPage } from "./components/ProgressPage";
+import { LeaderboardPage } from "./components/LeaderboardPage";
 import { LessonSummary3D } from "./components/LessonSummary3D";
 import type { SentenceDraft } from "./lib/practice";
 import { useStudyViewModel } from "./useStudyViewModel";
@@ -127,6 +129,14 @@ function App() {
             >
               <BarChart3 size={20} />
               Tiến độ của tôi
+            </button>
+            <button
+              className={page === "leaderboard" ? "active" : ""}
+              aria-current={page === "leaderboard" ? "page" : undefined}
+              onClick={() => navigate("leaderboard")}
+            >
+              <Trophy size={20} />
+              Bảng xếp hạng
             </button>
             <button className={page === "profile" ? "active" : ""} aria-current={page === "profile" ? "page" : undefined} disabled={!authChecked} onClick={openProfile}><UserRound size={20}/> Cá nhân</button>
           </nav>
@@ -309,6 +319,9 @@ function App() {
               onContinue={() => startLesson(continueLesson)}
             />;
           })()}
+          {page === "leaderboard" && <LeaderboardPage user={authUser ? { name: displayUser?.name ?? authUser.name, avatarUrl: displayUser?.avatarUrl } : null}
+            completedSentences={study.completed.length} completedLessons={completedLessons} streak={streak}
+            level={lastLesson?.level ?? "A1"} onLogin={() => setAuthOpen(true)} onStart={() => startLesson(lastLesson ?? lessons[0])} />}
           {page === "practice" && session && (() => {
             // The lesson after this one in curriculum order; none for saved-sentence reviews or the very last lesson.
             const lessonIndex = lessons.findIndex((item) => item.id === session.lesson.id);
@@ -335,6 +348,7 @@ function App() {
                   completed={completedSet}
                   lessonTitle={session.lesson.title}
                   review={session.review}
+                  sound={study.sound}
                   onRetry={selectSentence}
                   onRestart={() => selectSentence(0)}
                   nextLabel={nextLesson ? "Bài tiếp theo" : "Khám phá tiếp"}
@@ -382,6 +396,9 @@ function App() {
             </button>
             <button type="button" aria-current={page === "progress" ? "page" : undefined} onClick={() => navigate("progress")}>
               <BarChart3 size={21} aria-hidden="true" /><span>Tiến độ</span>
+            </button>
+            <button type="button" aria-current={page === "leaderboard" ? "page" : undefined} onClick={() => navigate("leaderboard")}>
+              <Trophy size={21} aria-hidden="true" /><span>Xếp hạng</span>
             </button>
             {SHOW_PRO_ENTRY && (
               <button type="button" aria-current={page === "upgrade" ? "page" : undefined} onClick={() => navigate("upgrade")}>
@@ -453,6 +470,29 @@ function Practice({
     changeWord, listen, toggleAnswer, clearInputs, handleWordKeyDown } = usePracticeViewModel({
     sentence, draft, sound, onDraft, onComplete, notify, autoPlay,
   });
+  const goNext = () => {
+    onDraft([]);
+    onNext();
+  };
+  const enterNext = useRef({ goNext, correct });
+  useEffect(() => {
+    enterNext.current = { goNext, correct };
+  });
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Enter" || event.repeat || event.isComposing) return;
+      if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+      const target = event.target instanceof HTMLElement ? event.target : null;
+      // Buttons/links handle Enter themselves; dialogs and inert regions are off-limits.
+      if (target?.closest("button, a, select, textarea, [contenteditable], [role='dialog'], [inert]")) return;
+      // In the word inputs Enter checks the word, so only advance once the sentence is complete.
+      if (target?.closest("input") && !enterNext.current.correct) return;
+      event.preventDefault();
+      enterNext.current.goNext();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
   const saveButton = (
     <button
       key="save"
@@ -702,19 +742,24 @@ function Practice({
           <button
             className="primary-button next-sentence"
             aria-label={index === total - 1 ? "Xem kết quả" : "Câu tiếp theo"}
-            onClick={() => {
-              onDraft([]);
-              onNext();
-            }}
+            aria-keyshortcuts="Enter"
+            onClick={goNext}
           >
-            {index === total - 1
-              ? mobile
-                ? "Kết quả"
-                : "Xem kết quả"
-              : mobile
-                ? "Tiếp"
-                : "Câu tiếp theo"}
-            <ArrowRight size={17} />
+            <span className="next-sentence-label">
+              {index === total - 1
+                ? mobile
+                  ? "Kết quả"
+                  : "Xem kết quả"
+                : mobile
+                  ? "Tiếp"
+                  : "Câu tiếp theo"}
+              <ArrowRight size={17} />
+            </span>
+            {!mobile && (
+              <kbd className="next-sentence-hint" aria-hidden="true">
+                Nhấn enter
+              </kbd>
+            )}
           </button>
         </div>
       </div>

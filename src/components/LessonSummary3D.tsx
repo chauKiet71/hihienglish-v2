@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { ArrowRight, Check, Clock, RotateCcw, Star, Trophy } from "lucide-react";
 import { Slab3D } from "./Slab3D";
 import "./lesson-summary-3d.css";
+import { playLessonFanfare } from "../lib/audio";
 
 type Props = {
   sentenceIds: string[];
@@ -15,6 +16,8 @@ type Props = {
   nextLabel: string;
   nextTitle?: string;
   onExplore: () => void;
+  /** Play the celebration fanfare when the summary appears (the "Âm thanh chúc mừng" setting). */
+  sound?: boolean;
 };
 
 /** 3 stars for a perfect lesson, 2 from 60%, 1 once any sentence is right. */
@@ -46,7 +49,7 @@ function useCountUp(target: number, delay: number) {
   return value;
 }
 
-export function LessonSummary3D({ sentenceIds, completed, lessonTitle, review, onRetry, onRestart, nextLabel, nextTitle, onExplore }: Props) {
+export function LessonSummary3D({ sentenceIds, completed, lessonTitle, review, onRetry, onRestart, nextLabel, nextTitle, onExplore, sound = true }: Props) {
   const total = sentenceIds.length;
   const done = sentenceIds.filter(id => completed.has(id)).length;
   const perfect = total > 0 && done === total;
@@ -77,6 +80,16 @@ export function LessonSummary3D({ sentenceIds, completed, lessonTitle, review, o
   }, []);
 
   const title = perfect ? "Bạn làm tốt lắm!" : done / Math.max(1, total) >= 0.6 ? "Gần trọn vẹn rồi!" : "Một chút nữa là trọn vẹn!";
+
+  // Fanfare once when the summary appears, timed with the trophy reveal. The timer is cleared on
+  // unmount, so a dev StrictMode double-mount still plays it only once.
+  useEffect(() => {
+    if (!sound) return;
+    const kind = perfect ? "perfect" : stars >= 2 ? "good" : "partial";
+    const timer = window.setTimeout(() => playLessonFanfare(kind), 380);
+    return () => window.clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- play only on appearance, not when results change
+  }, []);
 
   // One celebration burst from both sides of the screen; bigger for a perfect lesson.
   useEffect(() => {

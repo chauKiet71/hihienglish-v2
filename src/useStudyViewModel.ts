@@ -13,7 +13,8 @@ import { lessonBySentenceId } from "./data/lessons";
 import { useOverlayScrollLock } from "./lib/useOverlayScrollLock";
 import { clearAccountDisplay, readAccountDisplay, writeAccountDisplay } from "./lib/accountDisplay";
 
-type Page = "lessons" | "topicLessons" | "saved" | "progress" | "practice" | "upgrade" | "profile";
+type Page = "lessons" | "topicLessons" | "saved" | "progress" | "practice" | "upgrade" | "profile" | "leaderboard";
+const PATH_PAGES: Record<string, Page> = { "/upgrade": "upgrade", "/profile": "profile", "/leaderboard": "leaderboard" };
 function topicFromPath(pathname: string): { level: Level; number: number } | null {
   const match = /^\/lessons\/(a1|a2|b1|b2|c1|c2)\/(\d+)\/?$/i.exec(pathname);
   if (!match) return null;
@@ -57,7 +58,7 @@ export function useStudyViewModel() {
   const syncRevision = useRef(0);
   const [storageError, setStorageError] = useState(loaded.unavailable);
   const [initialTopic] = useState(() => topicFromPath(window.location.pathname));
-  const [page, setPage] = useState<Page>(() => initialTopic ? "topicLessons" : window.location.pathname === "/upgrade" ? "upgrade" : window.location.pathname === "/profile" ? "profile" : "lessons");
+  const [page, setPage] = useState<Page>(() => initialTopic ? "topicLessons" : PATH_PAGES[window.location.pathname] ?? "lessons");
   const [level, setLevel] = useState<Level>(() => initialTopic?.level ?? "A1");
   const [topicNumber, setTopicNumber] = useState<number | null>(() => initialTopic?.number ?? null);
   const [isMobile, setIsMobile] = useState(
@@ -158,7 +159,7 @@ export function useStudyViewModel() {
         setPage("topicLessons");
       } else {
         setTopicNumber(null);
-        setPage(window.location.pathname === "/upgrade" ? "upgrade" : window.location.pathname === "/profile" ? "profile" : "lessons");
+        setPage(PATH_PAGES[window.location.pathname] ?? "lessons");
       }
     };
     window.addEventListener("popstate", syncRoute);
@@ -229,7 +230,7 @@ export function useStudyViewModel() {
 
   function navigate(next: Page) {
     stopSpeech();
-    const destination = next === "upgrade" ? "/upgrade" : next === "profile" ? "/profile" : next === "topicLessons" && topicNumber !== null ? `/lessons/${level.toLowerCase()}/${topicNumber}` : "/";
+    const destination = next === "upgrade" ? "/upgrade" : next === "profile" ? "/profile" : next === "leaderboard" ? "/leaderboard" : next === "topicLessons" && topicNumber !== null ? `/lessons/${level.toLowerCase()}/${topicNumber}` : "/";
     if (window.location.pathname !== destination) window.history.pushState(null, "", destination);
     if (next === "lessons") setTopicNumber(null);
     setPage(next);
