@@ -4,6 +4,7 @@ import nodemailer from "nodemailer";
 import { OAuth2Client } from "google-auth-library";
 import { createPayment, readPayment } from "./sepay-payments.mjs";
 import { readContentAccess } from "./content-access.mjs";
+import { notifyNewUser } from "./telegram.mjs";
 
 const scrypt = promisify(scryptCallback);
 const google = new OAuth2Client();
@@ -114,6 +115,7 @@ export async function appAuth(req, res, path, { pool, send, error, body, cookie 
     if (existing.rows.length) return error(res, 409, "Email này đã được sử dụng. Hãy đăng nhập hoặc đặt lại mật khẩu.");
     const user = { id: randomUUID(), email };
     await pool.query("INSERT INTO app_users(id,email,display_name,password_hash) VALUES($1,$2,$3,$4)", [user.id, email, name, await hashPassword(password)]);
+    void notifyNewUser({ name, email, method: "Email + mật khẩu" });
     await sendCode(pool, user, "verify");
     send(res, 200, { ok: true }); return true;
   }
@@ -162,6 +164,7 @@ export async function appAuth(req, res, path, { pool, send, error, body, cookie 
         user = (await pool.query(`INSERT INTO app_users(id,email,display_name,google_sub,email_verified_at)
           VALUES($1,$2,$3,$4,now()) RETURNING id,email,display_name,password_hash,study_state,avatar_url`,
           [randomUUID(), googleEmail, (payload.name || googleEmail.split("@")[0]).slice(0, 80), payload.sub])).rows[0];
+        void notifyNewUser({ name: user.display_name, email: user.email, method: "Google" });
       }
     }
     await issueSession(pool, res, user);
