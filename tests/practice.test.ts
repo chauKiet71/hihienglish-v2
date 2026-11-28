@@ -38,6 +38,17 @@ test("reveals only matching characters at the corresponding positions", () => {
   ]);
 });
 
+test("completion ignores periods and commas inside words", () => {
+  assert.equal(isAnswerCorrect("Hello", "Hello,"), true);
+  assert.equal(isAnswerCorrect("Hello,", "Hello,"), true);
+  assert.equal(isAnswerCorrect("Mr", "Mr."), true);
+  assert.equal(isAnswerCorrect("US", "U.S."), true);
+  assert.equal(isAnswerCorrect("3000", "3,000"), true);
+  assert.equal(isAnswerCorrect("Yes I do", "Yes, I do."), true);
+  assert.equal(isAnswerCorrect("", "Hello,"), false);
+  assert.equal(isAnswerCorrect(",", "Hello,"), false);
+});
+
 test("completion accepts case, terminal punctuation, surrounding and repeated whitespace", () => {
   assert.equal(
     isAnswerCorrect("  my name IS   Anna  ", "My name is Anna."),

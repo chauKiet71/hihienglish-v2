@@ -10,23 +10,24 @@ export function matchedCharacters(input: string, answer: string): boolean[] {
   );
 }
 
-/** Case, surrounding whitespace, smart quotes and terminal punctuation are forgiving. */
+/** Case, surrounding whitespace, smart quotes, terminal punctuation, periods and commas are forgiving. */
 export function normalizeAnswer(value: string): string {
   return value
     .normalize("NFC")
     .toLocaleLowerCase("en")
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')
+    .replace(/[.,]/g, "")
     .trim()
     .replace(/\s+/g, " ")
-    .replace(/[.!?]+$/, "");
+    .replace(/[!?]+$/, "");
 }
 
 export function isAnswerCorrect(input: string, answer: string): boolean {
-  return (
-    normalizeAnswer(input).length > 0 &&
-    normalizeAnswer(input) === normalizeAnswer(answer)
-  );
+  const expected = normalizeAnswer(answer);
+  // A word made only of punctuation (e.g. "...") must still be typed as-is.
+  if (!expected) return input.trim().length > 0 && input.trim() === answer.trim();
+  return normalizeAnswer(input) === expected;
 }
 
 export type SentenceDraft = string | string[];
